@@ -1,0 +1,160 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<srx xmlns="http://www.lisa.org/srx20" version="2.0">
+  <header segmentsubflows="yes" cascade="yes"/>
+  <body>
+    <languagerules>
+      <languagerule languagerulename="CustomEn">
+        <rule break="no">
+          <beforebreak>They may have been created by a newer version of Password Safe\.</beforebreak>
+          <afterbreak>\n\nKeep them in the database for use with that version\?</afterbreak>
+        </rule>
+      </languagerule>
+      <languagerule languagerulename="English">
+        <rule break="no">
+          <beforebreak>etc\.</beforebreak>
+          <afterbreak>\s+\P{Lu}</afterbreak>
+        </rule>
+        <rule break="no">
+          <beforebreak>Dr\.</beforebreak>
+          <afterbreak>\s</afterbreak>
+        </rule>
+        <rule break="no">
+          <beforebreak>U\.K\.</beforebreak>
+          <afterbreak>\s</afterbreak>
+        </rule>
+        <rule break="no">
+          <beforebreak>M\.</beforebreak>
+          <afterbreak>\s</afterbreak>
+        </rule>
+        <rule break="no">
+          <beforebreak>Mr\.</beforebreak>
+          <afterbreak>\s</afterbreak>
+        </rule>
+        <rule break="no">
+          <beforebreak>Mrs\.</beforebreak>
+          <afterbreak>\s</afterbreak>
+        </rule>
+        <rule break="no">
+          <beforebreak>Ms\.</beforebreak>
+          <afterbreak>\s</afterbreak>
+        </rule>
+        <rule break="no">
+          <beforebreak>Prof\.</beforebreak>
+          <afterbreak>\s</afterbreak>
+        </rule>
+        <rule break="no">
+          <beforebreak>(?i)e\.g\.</beforebreak>
+          <afterbreak>\s</afterbreak>
+        </rule>
+        <rule break="no">
+          <beforebreak>(?i)i\.e\.</beforebreak>
+          <afterbreak>\s</afterbreak>
+        </rule>
+        <rule break="no">
+          <beforebreak>resp\.</beforebreak>
+          <afterbreak>\s</afterbreak>
+        </rule>
+        <rule break="no">
+          <beforebreak>\stel\.</beforebreak>
+          <afterbreak>\s</afterbreak>
+        </rule>
+        <rule break="no">
+          <beforebreak>(?i)fig\.</beforebreak>
+          <afterbreak>\s</afterbreak>
+        </rule>
+        <rule break="no">
+          <beforebreak>St\.</beforebreak>
+          <afterbreak>\s</afterbreak>
+        </rule>
+        <rule break="no">
+          <beforebreak>\s[A-Z]\.</beforebreak>
+          <afterbreak>\s</afterbreak>
+        </rule>
+        <rule break="no">
+          <beforebreak>[apAP]\.?[mM]\.</beforebreak>
+          <afterbreak>\s[a-z]</afterbreak>
+        </rule>
+        <rule break="no">
+          <beforebreak>Mt\.</beforebreak>
+          <afterbreak>\s</afterbreak>
+        </rule>
+        <rule break="no">
+          <beforebreak>No\.</beforebreak>
+          <afterbreak>\s\d</afterbreak>
+        </rule>
+        <rule break="no">
+          <beforebreak>[Aa]pprox\.</beforebreak>
+          <afterbreak>\s</afterbreak>
+        </rule>
+        <rule break="no">
+          <beforebreak>\d\smi?n\.</beforebreak>
+          <afterbreak>\s</afterbreak>
+        </rule>
+        <rule break="no">
+          <beforebreak>\d\ssec\.</beforebreak>
+          <afterbreak>\s</afterbreak>
+        </rule>
+        <rule break="no">
+          <beforebreak>\s[vV][sS]?\.</beforebreak>
+          <afterbreak>\s</afterbreak>
+        </rule>
+        <rule break="no">
+          <beforebreak>Misc\.</beforebreak>
+          <afterbreak>\s</afterbreak>
+        </rule>
+      </languagerule>
+      <languagerule languagerulename="Russian">
+        <rule break="no">
+          <beforebreak>(?i)т\.е\.</beforebreak>
+          <afterbreak>\s</afterbreak>
+        </rule>
+        <rule break="no">
+          <beforebreak>(?i)т\.к\.</beforebreak>
+          <afterbreak>\s</afterbreak>
+        </rule>
+        <rule break="no">
+          <beforebreak>рт\.ст\.</beforebreak>
+          <afterbreak>\s</afterbreak>
+        </rule>
+        <rule break="no">
+          <beforebreak>рт\.\sст\.</beforebreak>
+          <afterbreak>\s</afterbreak>
+        </rule>
+      </languagerule>
+      <languagerule languagerulename="Default">
+        <rule break="no">
+          <beforebreak>\.\.\.</beforebreak>
+          <afterbreak>\s+\P{Lu}</afterbreak>
+        </rule>
+        <rule break="yes">
+          <beforebreak>^\s*\p{Nd}+[\p{Nd}\.\)\]]+\s+</beforebreak>
+          <afterbreak>\p{Lu}</afterbreak>
+        </rule>
+        <rule break="yes">
+          <beforebreak>[\.\?\!]+</beforebreak>
+          <afterbreak>\s</afterbreak>
+        </rule>
+      </languagerule>
+      <languagerule languagerulename="Text">
+        <rule break="yes">
+          <beforebreak>\n</beforebreak>
+          <afterbreak> +</afterbreak>
+        </rule>
+      </languagerule>
+      <languagerule languagerulename="HTML">
+        <rule break="yes">
+          <beforebreak>&lt;br\d+/?></beforebreak>
+          <afterbreak>.</afterbreak>
+        </rule>
+      </languagerule>
+    </languagerules>
+    <maprules>
+      <languagemap languagerulename="CustomEn" languagepattern="EN-.*"/>
+      <languagemap languagerulename="English" languagepattern="EN.*"/>
+      <languagemap languagerulename="Russian" languagepattern="RU.*"/>
+      <languagemap languagerulename="Default" languagepattern=".*"/>
+      <languagemap languagerulename="Text" languagepattern=".*"/>
+      <languagemap languagerulename="HTML" languagepattern=".*"/>
+    </maprules>
+  </body>
+</srx>

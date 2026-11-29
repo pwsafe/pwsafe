@@ -1,0 +1,313 @@
+diff -bNau ../../html/export.html ./source/html_wx/export.html
+--- ../../html_wx/export.html	2017-08-14 13:52:02.113196171 +0300
++++ ./source/html_wx/export.html	2017-08-14 23:04:45.982869466 +0300
+@@ -58,7 +58,7 @@
+ <span style="color: rgb(255, 0, 0);"><b>Note:</b> The exported text is an
+ unprotected copy of the specified password entries. Deleting
+ this copy after use is <b>not</b> sufficient for making it inaccessible
+-to a determined attacker and in effect bypasses the security of the program
++to a determined attacker and in effect bypasses the security of the program.
+ Please <b>DO NOT</b> use this function unless you understand and accept the risks.</span>
+ </small>
+ <hr>
+@@ -137,9 +137,7 @@
+ <p>The display of XML files is specified by <i>pwsafe.xsl</i>
+ - an eXtensible Stylesheet Language file. A sample file, which may be
+ modified for your own needs, is supplied as part of the distribution.
+-This file is only an example and you can easily modify it to display
+-whatever fields you want to show. As this only displays the data
+-and will not alter it, you will still be able to import it into
++As this only displays the data and will not alter it, you will still be able to import it into
+ <b>Password Safe</b> at some later time.</p>
+ 
+ <p>As in the Text Export option, you can control what entries and field to
+diff -bNau ../../html_wx/imp_exp_text_details.html ./source/html_wx/imp_exp_text_details.html
+--- ../../html_wx/imp_exp_text_details.html	2016-06-17 21:06:44.356437569 +0300
++++ ./source/html_wx/imp_exp_text_details.html	2017-08-14 22:51:18.154843615 +0300
+@@ -49,25 +49,25 @@
+ <p>The Title Row for full data export currently contains the
+ following fields by default, separated by a tab.</span></p>
+ <ul>
+-<li>Group/Title</li>
+-<li>Username</li>
+-<li>Password</li>
+-<li>URL</li>
+-<li>AutoType</li>
+-<li>Created Time</li>
+-<li>Password Modified Time</li>
+-<li>Last Access Time</li>
+-<li>Password Expiry Date</li>
+-<li>Password Expiry Interval</li>
+-<li>Record Modified Time</li>
+-<li>Password Policy</li>
+-<li>History</li>
+-<li>Run Command</li>
+-<li>DCA</li>
+-<li>e-mail</li>
+-<li>Protected Status</li>
+-<li>Symbol list for password generation</li>
+-<li>Notes</li>
++<li>_Group/Title_</li>
++<li>_Username_</li>
++<li>_Password_</li>
++<li>_URL_</li>
++<li>_AutoType_</li>
++<li>_Created Time_</li>
++<li>_Password Modified Time_</li>
++<li>_Last Access Time_</li>
++<li>_Password Expiry Date_</li>
++<li>_Password Expiry Interval_</li>
++<li>_Record Modified Time_</li>
++<li>_Password Policy_</li>
++<li>_History_</li>
++<li>_Run Command_</li>
++<li>_DCA_</li>
++<li>_e-mail_</li>
++<li>_Protected_</li>
++<li>_Symbols_</li>
++<li>_Notes_</li>
+ </ul>
+ 
+ <p>When exporting data, you may use the 'Advanced' feature to exclude
+@@ -112,84 +112,84 @@
+ </td>
+ </tr>
+ <tr>
+-<td style="padding: 0in 5.4pt;">Column Heading/Field</td>
++<td style="padding: 0in 5.4pt;">_Group/Title_</td>
+ <td style="padding: 0in 5.4pt;">If present, groups are separated by periods ('.').
+ The Title field cannot be blank, empty or contain the delimiter character.</td>
+ </tr>
+ <tr>
+-<td style="padding: 0in 5.4pt;">Username</td>
++<td style="padding: 0in 5.4pt;">_Username_</td>
+ <td style="padding: 0in 5.4pt;"> </td>
+ </tr>
+ <tr>
+-<td style="padding: 0in 5.4pt;">Password</td>
++<td style="padding: 0in 5.4pt;">_Password_</td>
+ <td style="padding: 0in 5.4pt;">Cannot be blank or empty.</td>
+ </tr>
+ <tr>
+-<td style="padding: 0in 5.4pt;">URL</td>
++<td style="padding: 0in 5.4pt;">_URL_</td>
+ <td style="padding: 0in 5.4pt;"> </td>
+ </tr>
+ <tr>
+-<td style="padding: 0in 5.4pt;">AutoType</td>
++<td style="padding: 0in 5.4pt;">_AutoType_</td>
+ <td style="padding: 0in 5.4pt;"> </td>
+ </tr>
+ <tr>
+-<td style="padding: 0in 5.4pt;">Created Time</td>
++<td style="padding: 0in 5.4pt;">_Created Time_</td>
+ <td style="padding: 0in 5.4pt;">See note <a href="#1"><sup>1</sup></a> below</td>
+ </tr>
+ <tr>
+-<td style="padding: 0in 5.4pt;">Password Modified Time</td>
++<td style="padding: 0in 5.4pt;">_Password Modified Time_</td>
+ <td style="padding: 0in 5.4pt;">See note <a href="#1"><sup>1</sup></a> below</td>
+ </tr>
+ <tr>
+-<td style="padding: 0in 5.4pt;">Last Access Time</td>
++<td style="padding: 0in 5.4pt;">_Last Access Time_</td>
+ <td style="padding: 0in 5.4pt;">See note <a href="#1"><sup>1</sup></a> below</td>
+ </tr>
+ <tr>
+-<td style="padding: 0in 5.4pt;">Password Expiry Date</td>
++<td style="padding: 0in 5.4pt;">_Password Expiry Date_</td>
+ <td style="padding: 0in 5.4pt;">See note <a href="#1"><sup>1</sup></a> below</td>
+ </tr>
+ <tr>
+-<td style="padding: 0in 5.4pt;">Password Expiry Interval</td>
++<td style="padding: 0in 5.4pt;">_Password Expiry Interval_</td>
+ <td style="padding: 0in 5.4pt;">See note <a href="#1"><sup>1</sup></a> below</td>
+ </tr>
+ <tr>
+-<td style="padding: 0in 5.4pt;">Record Modified Time</td>
++<td style="padding: 0in 5.4pt;">_Record Modified Time_</td>
+ <td style="padding: 0in 5.4pt;">See note <a href="#1"><sup>1</sup></a> below</td>
+ </tr>
+ <tr>
+-<td style="padding: 0in 5.4pt;">Password Policy</td>
++<td style="padding: 0in 5.4pt;">_Password Policy_</td>
+ <td style="padding: 0in 5.4pt;">See note <a href="#3"><sup>3</sup></a> below</td>
+ </tr>
+ <tr>
+-<td style="padding: 0in 5.4pt;">History</td>
++<td style="padding: 0in 5.4pt;">_History_</td>
+ <td style="padding: 0in 5.4pt;">See note <a href="#2"><sup>2</sup></a> below</td>
+ </tr>
+ <tr>
+-<td style="padding: 0in 5.4pt;">Run command</td>
++<td style="padding: 0in 5.4pt;">_Run command_</td>
+ <td style="padding: 0in 5.4pt;"></td>
+ </tr>
+ <tr>
+-<td style="padding: 0in 5.4pt;">DCA</td>
++<td style="padding: 0in 5.4pt;">_DCA_</td>
+ <td style="padding: 0in 5.4pt;"> = 'Double Click Action'. See note <a href="#4"><sup>4</sup></a> below</td>
+ </tr>
+ <tr>
+-<td style="padding: 0in 5.4pt;">Shift+DCA</td>
++<td style="padding: 0in 5.4pt;">_Shift+DCA_</td>
+ <td style="padding: 0in 5.4pt;"> = 'Double Click Action'. See note <a href="#4"><sup>4</sup></a> below</td>
+ </tr>
+ <tr>
+-<td style="padding: 0in 5.4pt;">e-mail</td>
++<td style="padding: 0in 5.4pt;">_e-mail_</td>
+ <td style="padding: 0in 5.4pt;"></td>
+ </tr>
+ <tr>
+-<td style="padding: 0in 5.4pt;">Protect</td>
++<td style="padding: 0in 5.4pt;">_Protected_</td>
+ <td style="padding: 0in 5.4pt;"></td>
+ </tr>
+ <tr>
+-<td style="padding: 0in 5.4pt;">Symbols</td>
++<td style="padding: 0in 5.4pt;">_Symbols_</td>
+ <td style="padding: 0in 5.4pt;"></td>
+ </tr>
+ <tr>
+-<td style="padding: 0in 5.4pt;">Notes</td>
++<td style="padding: 0in 5.4pt;">_Notes_</td>
+ <td style="padding: 0in 5.4pt;">
+ <ul>
+ <li>The Notes field should be enclosed by double quotes ("like this").</li>
+diff -bNau ../../html_wx/import.html ./source/html_wx/import.html
+--- ../../html_wx/import.html	2016-06-17 21:06:44.356437569 +0300
++++ ./source/html_wx/import.html	2017-08-14 22:51:18.154843615 +0300
+@@ -396,11 +396,11 @@
+ </tr>
+ </thead>
+ <tbody>
+-<tr><td>Title</td><td>&lt;title&gt;</td></tr>
+-<tr><td>Username</td><td>&lt;username&gt;</td></tr>
+-<tr><td>Password</td><td>&lt;password&gt;</td></tr>
+-<tr><td>URL</td><td>&lt;url&gt; or &lt;runcommand&gt;<br>depending on the prefix (see notes above)</td></tr>
+-<tr><td>Notes</td><td>&lt;notes&gt;</td></tr>
++<tr><td>_Title_</td><td>&lt;title&gt;</td></tr>
++<tr><td>_Username_</td><td>&lt;username&gt;</td></tr>
++<tr><td>_Password_</td><td>&lt;password&gt;</td></tr>
++<tr><td>_URL_</td><td>&lt;url&gt; or &lt;runcommand&gt;<br>depending on the prefix (see notes above)</td></tr>
++<tr><td>_Notes_</td><td>&lt;notes&gt;</td></tr>
+ <tr><td>All others</td><td>Inserted into the <b>Password Safe</b> Notes field in the form:<br> "Key: Value"</td></tr>
+ </tbody>
+ </table>
+diff -bNau ../../html_wx/menu_toolbar.html ./source/html_wx/menu_toolbar.html
+--- ../../html_wx/menu_toolbar.html	2017-03-26 18:23:12.595254629 +0300
++++ ./source/html_wx/menu_toolbar.html	2017-08-14 22:51:18.154843615 +0300
+@@ -33,8 +33,8 @@
+ <table align="center" cellspacing="5">
+ <tbody>
+ <tr bgcolor="#003333">
+-<td align="center" width="10%"><b><font color="white">Classic</font></b></td>
+-<td align="center" width="10%"><b><font color="white">New</font></b></td>
++<td align="center" width="10%"><b><font color="white">Classic style</font></b></td>
++<td align="center" width="10%"><b><font color="white">New style</font></b></td>
+ <td align="center" width="10%"><b><font color="white">Default</font></b></td>
+ <td><b><font color="white">Description</font></b></td>
+ </tr>
+diff -bNau ../../html_wx/password_history.html ./source/html_wx/password_history.html
+--- ../../html_wx/password_history.html	2016-11-28 19:21:03.040161384 +0300
++++ ./source/html_wx/password_history.html	2017-08-14 22:51:18.154843615 +0300
+@@ -42,7 +42,7 @@
+ <p>Clicking on a row in the list of recent passwords will copy the password displayed in
+ that row to the clipboard.</p>
+ 
+-<h3>Clear History</h3>
++<h3>Clear</h3>
+ 
+ <p>Clicking on this button will clear the previous passwords stored with this entry.</p>
+ 
+diff -bNau ../../html_wx/password_history_tab.html ./source/html_wx/password_history_tab.html
+--- ../../html_wx/password_history_tab.html	2013-07-10 23:24:23.000000000 +0400
++++ ./source/html_wx/password_history_tab.html	2017-08-14 22:51:18.154843615 +0300
+@@ -1,7 +1,7 @@
+ <!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+ <html>
+ <head>
+-<title>Saving Old Password History</title>
++<title>Password History</title>
+ <link rel="stylesheet" type="text/css" href="style.css">
+ </head>
+ <body>
+diff -bNau ../../html_wx/run_command.html ./source/html_wx/run_command.html
+--- ../../html_wx/run_command.html	2017-03-26 18:23:12.595254629 +0300
++++ ./source/html_wx/run_command.html	2017-08-14 22:51:18.155843615 +0300
+@@ -1,10 +1,10 @@
+ <!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+ <html><head>
+-<title>Run Command</title>
++<title>Using Run Command</title>
+ <link rel="stylesheet" type="text/css" href="style.css"></head>
+ <body>
+ 
+-<h1>Run Command</h1>
++<h1>Using Run Command</h1>
+ 
+ <p>An entry's 'Run Command' field can contain a command that will
+ be run when the Run Command action is selected. On Linux, anything that you can do in the "Run" dialog (Alt+F2) can be used here.</p>
+diff -bNau ../../html_wx/style.css ./source/html_wx/style.css
+--- ../../html_wx/style.css	2013-07-10 23:24:23.000000000 +0400
++++ ./source/html_wx/style.css	2017-08-14 22:51:18.155843615 +0300
+@@ -6,6 +6,7 @@
+ 	color:black;
+ 	font-size="small";
+ 	background-color: white;
++	text-align:justify;
+ 	}
+ 
+ A:link {color: #0069CE; text-decoration: none;} 
+@@ -31,19 +32,23 @@
+ 	{
+ 	margin-top: .75em;
+ 	margin-bottom: 1.25em;	
++	text-align:justify;
+ 	}	
+ 
+ li	{
+ 	margin-left: .15in;
++	text-align:justify;
+ 	}	 
+ 
+ ol li
+ 	{
+ 	margin-left: .10in;
++	text-align:justify;
+ 	}
+ 
+ ul	{
+ 	list-style: disc;
++	text-align:justify;
+ 	}
+ 
+ ul.onestep
+@@ -77,3 +82,16 @@
+ 	vertical-align: top;
+ 	padding: 0;
+ 	}
++
++td p	{
++	margin: .25em;
++	vertical-align: top;
++	padding: 0;
++	text-indent: 0;
++	}
++
++p	{
++        text-align:justify;
++	text-indent: 3ex;
++	margin:0.25em;
++	}
+--- ../../pwsafe.hhc	2017-08-14 13:52:02.118196171 +0300
++++ ./source/pwsafe_wx.hhc	2017-08-14 22:51:18.155843615 +0300
+@@ -161,7 +161,7 @@
+ 			<param name="Local" value="html/display_tab.html">
+ 			</OBJECT>
+ 		<LI> <OBJECT type="text/sitemap">
+-			<param name="Name" value="Misc. Options">
++			<param name="Name" value="Misc Options">
+ 			<param name="Local" value="html/misc_tab.html">
+ 			</OBJECT>
+ 		<LI> <OBJECT type="text/sitemap">

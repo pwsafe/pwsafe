@@ -10,8 +10,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-09-06 15:53+0300\n"
-"PO-Revision-Date: 2026-09-06 16:00+0300\n"
+"POT-Creation-Date: 2026-12-19 16:25+0300\n"
+"PO-Revision-Date: 2026-11-28 22:00+0300\n"
 "Last-Translator: \n"
 "Language-Team: \n"
 "Language: ru\n"
@@ -19,7 +19,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 
-#: src/ui/wxWidgets/AboutDlg.h:54
+#: src/ui/wxWidgets/AboutDlg.h:56
 msgid "About Password Safe"
 msgstr "О Password Safe"
 
@@ -144,7 +144,7 @@ msgstr "Открыть другой контейнер"
 
 #: src/ui/wxWidgets/ToolbarButtons.h:240
 #: src/ui/wxWidgets/ManagePasswordPoliciesDlg.cpp:241
-#: src/ui/wxWidgets/PasswordSafeSearch.cpp:128
+#: src/ui/wxWidgets/PasswordSafeSearch.cpp:144
 msgid "Close"
 msgstr "Закрыть"
 
@@ -172,7 +172,7 @@ msgstr "Разблокировать контейнер"
 #: src/ui/wxWidgets/ToolbarButtons.h:243
 #: src/ui/wxWidgets/MenuFileHandlers.cpp:95
 #: src/ui/wxWidgets/MenuFileHandlers.cpp:596
-#: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:654
+#: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:655
 msgid "Save"
 msgstr "Сохранить"
 
@@ -214,7 +214,7 @@ msgstr "Показать код аутентификации"
 
 # урезано
 #: src/ui/wxWidgets/ToolbarButtons.h:248
-#: src/ui/wxWidgets/PasswordSafeFrame.cpp:1916
+#: src/ui/wxWidgets/PasswordSafeFrame.cpp:1926
 msgid "Display Auth Code"
 msgstr "Показать код аутентификации"
 
@@ -237,8 +237,8 @@ msgid "Clear the clipboard contents"
 msgstr "Очистить содержимое буфера обмена"
 
 #: src/ui/wxWidgets/ToolbarButtons.h:252
-#: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:134
-#: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:570 src/core/core_st.cpp:78
+#: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:135
+#: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:571 src/core/core_st.cpp:78
 msgid "Autotype"
 msgstr "Автонабор"
 
@@ -251,7 +251,7 @@ msgid "Browse URL"
 msgstr "Перейти по ссылке"
 
 #: src/ui/wxWidgets/ToolbarButtons.h:253
-#: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:135 src/core/core_st.cpp:79
+#: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:136 src/core/core_st.cpp:79
 msgid "Browse to URL"
 msgstr "Перейти по ссылке"
 
@@ -281,7 +281,7 @@ msgstr "Редактировать элемент"
 
 #: src/ui/wxWidgets/ToolbarButtons.h:259
 #: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:604
-#: src/ui/wxWidgets/CompareDlg.cpp:502
+#: src/ui/wxWidgets/CompareDlg.cpp:503
 msgid "Delete"
 msgstr "Удалить"
 
@@ -317,26 +317,26 @@ msgstr "Справка"
 msgid "YubiKey Configuration"
 msgstr "Настройки YubiKey"
 
-#: src/ui/wxWidgets/AboutDlg.cpp:113
-#: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:1404
-#: src/ui/wxWidgets/PWSafeApp.cpp:448
+#: src/ui/wxWidgets/AboutDlg.cpp:115
+#: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:1398
+#: src/ui/wxWidgets/PWSafeApp.cpp:498
 msgid "Password Safe"
 msgstr "Password Safe"
 
-#: src/ui/wxWidgets/AboutDlg.cpp:116
+#: src/ui/wxWidgets/AboutDlg.cpp:118
 msgid "Built using "
 msgstr "Информация о сборке: "
 
-#: src/ui/wxWidgets/AboutDlg.cpp:119 src/ui/wxWidgets/AboutDlg.cpp:161
+#: src/ui/wxWidgets/AboutDlg.cpp:121 src/ui/wxWidgets/AboutDlg.cpp:167
 msgid "Build date:"
 msgstr "Дата сборки:"
 
 # AFX_IDS_CHECKLISTBOX_CHECK
-#: src/ui/wxWidgets/AboutDlg.cpp:125
+#: src/ui/wxWidgets/AboutDlg.cpp:128
 msgid "Check"
 msgstr "Проверить"
 
-#: src/ui/wxWidgets/AboutDlg.cpp:127
+#: src/ui/wxWidgets/AboutDlg.cpp:130
 msgid ""
 "Internet access required: Make sure to grant network access to the Flatpak application.\n"
 "The '--share=network' permission is required for this check."
@@ -344,61 +344,61 @@ msgstr ""
 "Требуется доступ к Интернету. Проверьте, что Flatpak-приложению предоставлен сетевой доступ.\n"
 "Для данной проверки требуется разрешение '--share=network'."
 
-#: src/ui/wxWidgets/AboutDlg.cpp:131
+#: src/ui/wxWidgets/AboutDlg.cpp:134
 msgid " for the latest version."
 msgstr " наличие обновлений."
 
-#: src/ui/wxWidgets/AboutDlg.cpp:137
+#: src/ui/wxWidgets/AboutDlg.cpp:141
 msgid "Visit the "
 msgstr "Посетить "
 
-#: src/ui/wxWidgets/AboutDlg.cpp:140
+#: src/ui/wxWidgets/AboutDlg.cpp:144
 msgid "Password Safe website"
 msgstr "сайт Password Safe"
 
-#: src/ui/wxWidgets/AboutDlg.cpp:143
+#: src/ui/wxWidgets/AboutDlg.cpp:147
 msgid "."
 msgstr "."
 
-#: src/ui/wxWidgets/AboutDlg.cpp:146
+#: src/ui/wxWidgets/AboutDlg.cpp:150
 msgid "See LICENSE for open source details."
 msgstr ""
 "См. LICENSE, чтобы узнать подробности\n"
 "о распространении исходного кода."
 
-#: src/ui/wxWidgets/AboutDlg.cpp:149
+#: src/ui/wxWidgets/AboutDlg.cpp:153
 msgid "Copyright (c) 2003-2026 Rony Shapiro"
 msgstr "Copyright (c) 2003-2026 Rony Shapiro"
 
-#: src/ui/wxWidgets/AboutDlg.cpp:156 src/ui/wxWidgets/ManageFiltersDlg.cpp:399
+#: src/ui/wxWidgets/AboutDlg.cpp:162 src/ui/wxWidgets/ManageFiltersDlg.cpp:395
 #: src/ui/wxWidgets/PasswordPolicyDlg.cpp:368
 #: src/ui/wxWidgets/PasswordSafeFrame.cpp:565
 #: src/ui/wxWidgets/PasswordSubsetDlg.cpp:132
-#: src/ui/wxWidgets/SystemTray.cpp:150 src/ui/wxWidgets/YubiCfgDlg.cpp:189
+#: src/ui/wxWidgets/SystemTray.cpp:151 src/ui/wxWidgets/YubiCfgDlg.cpp:189
 msgid "&Close"
 msgstr "&Закрыть"
 
-#: src/ui/wxWidgets/AboutDlg.cpp:271
+#: src/ui/wxWidgets/AboutDlg.cpp:282
 msgid "Could not initialize the Curl library.\n"
 msgstr "Не удалось инициализировать библиотеку Curl.\n"
 
-#: src/ui/wxWidgets/AboutDlg.cpp:284
+#: src/ui/wxWidgets/AboutDlg.cpp:295
 msgid "Could not create a connection session.\n"
 msgstr "Не удалось установить подключение.\n"
 
-#: src/ui/wxWidgets/AboutDlg.cpp:297
+#: src/ui/wxWidgets/AboutDlg.cpp:308
 msgid "Could not set 'URL' option.\n"
 msgstr "Не удалось задать URL.\n"
 
-#: src/ui/wxWidgets/AboutDlg.cpp:307
+#: src/ui/wxWidgets/AboutDlg.cpp:318
 msgid "Could not set 'Timeout' option.\n"
 msgstr "Не удалось задать параметр 'Timeout'.\n"
 
-#: src/ui/wxWidgets/AboutDlg.cpp:320
+#: src/ui/wxWidgets/AboutDlg.cpp:331
 msgid "Could not set 'Write Function' option.\n"
 msgstr "Не удалось задать параметр 'Write Function'.\n"
 
-#: src/ui/wxWidgets/AboutDlg.cpp:406
+#: src/ui/wxWidgets/AboutDlg.cpp:411
 msgid ""
 "For security, the database must be closed before connecting to the Internet.\n"
 "Press OK to close database and continue (Changes will be saved)"
@@ -406,31 +406,31 @@ msgstr ""
 "Из соображений безопасности перед подключением к Интернет необходимо закрыть контейнер.\n"
 "Нажмите OK для закрытия контейнера и продолжения (изменения будут сохранены)."
 
-#: src/ui/wxWidgets/AboutDlg.cpp:411
+#: src/ui/wxWidgets/AboutDlg.cpp:416
 msgid "Confirm Close Dialog"
 msgstr "Диалог подтверждения закрытия"
 
-#: src/ui/wxWidgets/AboutDlg.cpp:480
+#: src/ui/wxWidgets/AboutDlg.cpp:485
 msgid "Trying to contact server..."
 msgstr "Соединение с сервером..."
 
-#: src/ui/wxWidgets/AboutDlg.cpp:533
+#: src/ui/wxWidgets/AboutDlg.cpp:539
 msgid "Couldn't contact server."
 msgstr "Невозможно соединиться с сервером."
 
-#: src/ui/wxWidgets/AboutDlg.cpp:538
+#: src/ui/wxWidgets/AboutDlg.cpp:544
 msgid "This is the latest release!"
 msgstr "У вас самая новая версия!"
 
-#: src/ui/wxWidgets/AboutDlg.cpp:543
+#: src/ui/wxWidgets/AboutDlg.cpp:549
 msgid "Current version: "
 msgstr "Текущая версия: "
 
-#: src/ui/wxWidgets/AboutDlg.cpp:545
+#: src/ui/wxWidgets/AboutDlg.cpp:551
 msgid "Latest version:\t"
 msgstr "Новая версия:\t"
 
-#: src/ui/wxWidgets/AboutDlg.cpp:547
+#: src/ui/wxWidgets/AboutDlg.cpp:553
 msgid ""
 "Use the 'flatpak update' command or your system's software store application"
 " to update to the latest version."
@@ -438,23 +438,23 @@ msgstr ""
 "Для обновления используйте команду 'flatpak update' или соответствующую "
 "команду системного «магазина приложений»."
 
-#: src/ui/wxWidgets/AboutDlg.cpp:549
+#: src/ui/wxWidgets/AboutDlg.cpp:555
 msgid "Visit the Password Safe website to download the latest version."
 msgstr "Посетите сайт Password Safe для загрузки новой версии."
 
-#: src/ui/wxWidgets/AboutDlg.cpp:550
+#: src/ui/wxWidgets/AboutDlg.cpp:556
 msgid "Newer Version Found!"
 msgstr "Обнаружена новая версия!"
 
-#: src/ui/wxWidgets/AboutDlg.cpp:557
+#: src/ui/wxWidgets/AboutDlg.cpp:563
 msgid "Could not read server version data."
 msgstr "Невозможно получить с сервера данные о версии."
 
-#: src/ui/wxWidgets/AboutDlg.cpp:606
+#: src/ui/wxWidgets/AboutDlg.cpp:612
 msgid "No Curl handle to perform download."
 msgstr "Ошибка загрузки: не задан CurlHandle."
 
-#: src/ui/wxWidgets/AboutDlg.cpp:664
+#: src/ui/wxWidgets/AboutDlg.cpp:670
 msgid "Could not download version data.\n"
 msgstr "Невозможно загрузить данные о версии.\n"
 
@@ -498,29 +498,29 @@ msgstr "Имя настраиваемого поля не может быть п
 
 #: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:112
 #: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:119
-#: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:2060
-#: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:2438
-#: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:2493
-#: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:4141
-#: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:4154
-#: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:4165
-#: src/ui/wxWidgets/CryptKeyEntryDlg.cpp:148
-#: src/ui/wxWidgets/CryptKeyEntryDlg.cpp:157
-#: src/ui/wxWidgets/CryptKeyEntryDlg.cpp:173
+#: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:2061
+#: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:2439
+#: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:2494
+#: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:4151
+#: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:4164
+#: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:4175
+#: src/ui/wxWidgets/CryptKeyEntryDlg.cpp:145
+#: src/ui/wxWidgets/CryptKeyEntryDlg.cpp:154
+#: src/ui/wxWidgets/CryptKeyEntryDlg.cpp:170
 #: src/ui/wxWidgets/DbSelectionPanel.cpp:130
 #: src/ui/wxWidgets/DbSelectionPanel.cpp:137
 #: src/ui/wxWidgets/MenuFileHandlers.cpp:212
-#: src/ui/wxWidgets/PasswordSafeFrame.cpp:1847
-#: src/ui/wxWidgets/PWSafeApp.cpp:408
+#: src/ui/wxWidgets/PasswordSafeFrame.cpp:1857
+#: src/ui/wxWidgets/PWSafeApp.cpp:456
 #: src/ui/wxWidgets/SafeCombinationChangeDlg.cpp:294
 #: src/ui/wxWidgets/SafeCombinationChangeDlg.cpp:298
 #: src/ui/wxWidgets/SafeCombinationChangeDlg.cpp:302
 #: src/ui/wxWidgets/SafeCombinationChangeDlg.cpp:406
 #: src/ui/wxWidgets/SafeCombinationCtrl.cpp:77
-#: src/ui/wxWidgets/SafeCombinationEntryDlg.cpp:346
-#: src/ui/wxWidgets/SafeCombinationEntryDlg.cpp:352
-#: src/ui/wxWidgets/SafeCombinationEntryDlg.cpp:554
-#: src/ui/wxWidgets/SafeCombinationEntryDlg.cpp:585
+#: src/ui/wxWidgets/SafeCombinationEntryDlg.cpp:344
+#: src/ui/wxWidgets/SafeCombinationEntryDlg.cpp:350
+#: src/ui/wxWidgets/SafeCombinationEntryDlg.cpp:552
+#: src/ui/wxWidgets/SafeCombinationEntryDlg.cpp:583
 #: src/ui/wxWidgets/SafeCombinationPromptDlg.cpp:271
 #: src/ui/wxWidgets/SafeCombinationPromptDlg.cpp:276
 #: src/ui/wxWidgets/SafeCombinationPromptDlg.cpp:309
@@ -533,55 +533,55 @@ msgid "A custom field with this name already exists for this entry."
 msgstr "В данном элементе уже есть настраиваемое поле с таким именем"
 
 #: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:335
-#: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:1698
+#: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:1695
 msgid "Auto Type"
 msgstr "Автонабор"
 
 #: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:336
-#: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:1699
-#: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:406
-#: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:618
+#: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:1696
+#: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:407
+#: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:619
 msgid "Browse"
 msgstr "Обзор"
 
 #: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:337
-#: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:1700
+#: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:1697
 msgid "Browse + Auto Type"
 msgstr "Перейти по ссылке и выполнить автонабор"
 
 #: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:338
-#: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:1701
+#: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:1698
 msgid "Copy Notes"
 msgstr "Копировать заметки"
 
 #: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:339
-#: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:1702
+#: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:1699
 msgid "Copy Password"
 msgstr "Копировать пароль"
 
 #: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:340
-#: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:1703
+#: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:1700
 msgid "Copy Password + Minimize"
 msgstr "Копировать пароль и свернуть"
 
 #: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:341
-#: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:1704
+#: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:1701
 msgid "Copy Username"
 msgstr "Копировать имя пользователя"
 
 #: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:342
-#: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:1705
+#: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:1702
 msgid "Edit/View Entry"
 msgstr "Редактирование/просмотр элемента"
 
 #: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:343
-#: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:1706
+#: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:1703
 msgid "Execute Run command"
 msgstr "Выполнить команду"
 
 #: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:344
-#: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:1707
-#: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:141
+#: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:1704
+#: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:142
 msgid "Send email"
 msgstr "Отправить письмо"
 
@@ -600,8 +600,8 @@ msgid "Dates and Times"
 msgstr "Дата и время"
 
 #: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:382
-#: src/ui/wxWidgets/PWFiltersEditor.cpp:110
-#: src/ui/wxWidgets/PWFiltersEditor.cpp:120
+#: src/ui/wxWidgets/PWFiltersEditor.cpp:112
+#: src/ui/wxWidgets/PWFiltersEditor.cpp:122
 #: src/ui/wxWidgets/PWFiltersTable.cpp:320
 msgid "Attachment"
 msgstr "Вложение"
@@ -624,7 +624,7 @@ msgstr "Группа"
 #: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:479
 #: src/ui/wxWidgets/DragBarCtrl.cpp:166 src/ui/wxWidgets/GridCtrl.cpp:166
 #: src/ui/wxWidgets/ManagePasswordPoliciesDlg.cpp:271
-#: src/ui/wxWidgets/PWFiltersEditor.cpp:111 src/core/core_st.cpp:179
+#: src/ui/wxWidgets/PWFiltersEditor.cpp:113 src/core/core_st.cpp:179
 msgid "Title"
 msgstr "Заголовок"
 
@@ -646,7 +646,7 @@ msgid "Authentication Code"
 msgstr "Код аутентификации"
 
 #: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:553
-#: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:2273
+#: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:2274
 msgid "Show authentication code"
 msgstr "Показать код двухфакторной аутентификации"
 
@@ -681,7 +681,7 @@ msgid "Autotype (default string: %s)"
 msgstr "Автонабор (по умолчанию: %s)"
 
 #: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:648
-#: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:140 src/core/core_st.cpp:85
+#: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:141 src/core/core_st.cpp:85
 #: src/core/core_st.cpp:176
 msgid "Run Command"
 msgstr "Выполнить команду"
@@ -719,12 +719,12 @@ msgstr ""
 "получить на странице настройки второго фактора."
 
 #: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:685
-#: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:2251
+#: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:2252
 msgid "Show authentication secret"
 msgstr "Показать секретный ключ для двухфакторной аутентификации"
 
 #: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:694
-#: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:234
+#: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:235
 #: src/ui/wxWidgets/PWFiltersTable.cpp:314
 msgid "Password History"
 msgstr "История паролей"
@@ -925,7 +925,7 @@ msgstr "Создавать произносимые пароли"
 
 #: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:1010
 #: src/ui/wxWidgets/PasswordPolicyDlg.cpp:312
-#: src/ui/wxWidgets/PWFiltersEditor.cpp:906
+#: src/ui/wxWidgets/PWFiltersEditor.cpp:910
 #: src/ui/wxWidgets/PWFiltersTable.cpp:284
 #: src/ui/wxWidgets/PWFiltersTable.cpp:296
 #: src/ui/wxWidgets/PWFiltersTable.cpp:456 src/core/core_st.cpp:291
@@ -979,9 +979,9 @@ msgstr "Заголовок:"
 #: src/ui/wxWidgets/CreateShortcutDlg.cpp:195
 #: src/ui/wxWidgets/EditShortcutDlg.cpp:242
 #: src/ui/wxWidgets/EditShortcutDlg.cpp:247
-#: src/ui/wxWidgets/MenuFileHandlers.cpp:943
+#: src/ui/wxWidgets/MenuFileHandlers.cpp:945
 #: src/ui/wxWidgets/PWFiltersPasswordDlg.cpp:210
-#: src/ui/wxWidgets/PWFiltersStringDlg.cpp:250
+#: src/ui/wxWidgets/PWFiltersStringDlg.cpp:252
 msgid "Text"
 msgstr "Текстовый"
 
@@ -1111,36 +1111,36 @@ msgstr "Ошибка при записи файла."
 msgid "Unexpected error occurred during attachment export."
 msgstr "Ошибка при экспорте вложения."
 
-#: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:1728
+#: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:1725
 msgid "default"
 msgstr "по умолчанию"
 
-#: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:1750
+#: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:1747
 #, c-format
 msgid "Expires in %d day (%s)"
 msgstr "Истекает через %d день (%s) "
 
-#: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:1750
+#: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:1747
 #, c-format
 msgid "Expires in %d days (%s)"
 msgstr "Истекает через %d дней (%s)"
 
-#: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:1753
+#: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:1750
 #, c-format
 msgid "Expired on %s"
 msgstr "Истёк %s"
 
-#: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:1760
+#: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:1757
 #, c-format
 msgid "Every %d day from last change"
 msgstr "Через %d день после изменения"
 
-#: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:1761
+#: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:1758
 #, c-format
 msgid "Every %d days from last change"
 msgstr "Через %d дней после изменения"
 
-#: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:1765
+#: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:1762
 #, c-format
 msgid ""
 "\n"
@@ -1149,7 +1149,7 @@ msgstr ""
 "\n"
 "(Истечёт %s)"
 
-#: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:1767
+#: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:1764
 #, c-format
 msgid ""
 "\n"
@@ -1158,27 +1158,27 @@ msgstr ""
 "\n"
 "(Истёк %s)"
 
-#: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:1775
+#: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:1772
 msgid "Never Expires"
 msgstr "Действует бессрочно"
 
-#: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:1936
+#: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:1933
 msgid "[Notes hidden - click here to display]"
 msgstr "[Заметки скрыты. Щёлкните здесь, чтобы показать.]"
 
-#: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:2005
-#: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:2031
-#: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:3090
-#: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:4340 src/core/core_st.cpp:90
+#: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:2006
+#: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:2032
+#: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:3098
+#: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:4351 src/core/core_st.cpp:90
 msgid "Default Policy"
 msgstr "Политика по умолчанию"
 
-#: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:2059
+#: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:2060
 msgid "Couldn't generate password - invalid policy"
 msgstr "Ошибка при создании пароля: некорректная политика создания паролей"
 
-#: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:2172
-#: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:2193
+#: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:2173
+#: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:2194
 msgid ""
 "On changing this entry of type Shortcut Base to an Alias all Shortcut to "
 "this entry will be removed!"
@@ -1186,72 +1186,72 @@ msgstr ""
 "При изменении типа выбранного с исходного элемента на псевдоним все ярлыки, "
 "указывающие на этот элемент, будут удалены!"
 
-#: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:2172
-#: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:2193
-#: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:2196
-#: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:4448
+#: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:2173
+#: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:2194
+#: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:2197
+#: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:4459
 #: src/ui/wxWidgets/PropertiesDlg.cpp:485
-#: src/ui/wxWidgets/SafeCombinationEntryDlg.cpp:397 src/core/core_st.cpp:327
+#: src/ui/wxWidgets/SafeCombinationEntryDlg.cpp:395 src/core/core_st.cpp:327
 msgid "Warning"
 msgstr "Предупреждение"
 
-#: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:2196
+#: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:2197
 msgid "Shortcut or Alias selected, use Base entry instead"
 msgstr "Указан ярлык или псевдоним. Выберите исходный элемент."
 
-#: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:2242
+#: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:2243
 msgid "Hide authentication secret"
 msgstr "Скрыть секретный ключ для двухфакторной аутентификации"
 
-#: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:2262
+#: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:2263
 msgid "Hide authentication code"
 msgstr "Скрыть код двухфакторной аутентификации"
 
-#: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:2285
+#: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:2286
 #: src/ui/wxWidgets/SafeCombinationCtrl.cpp:130
 msgid "Hide password"
 msgstr "Скрыть пароль"
 
-#: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:2297
+#: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:2298
 #: src/ui/wxWidgets/SafeCombinationCtrl.cpp:130
 msgid "Show password"
 msgstr "Показать пароль"
 
-#: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:2360
+#: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:2361
 msgid "Alias:"
 msgstr "Псевдоним:"
 
-#: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:2363
-#: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:2388
+#: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:2364
+#: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:2389
 msgid "Password:"
 msgstr "Пароль:"
 
-#: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:2389
+#: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:2390
 msgid "Confirm:"
 msgstr "Подтверждение:"
 
-#: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:2436
+#: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:2437
 #, c-format
 msgid "This entry must have a %ls"
 msgstr "Элемент должен содержать %ls"
 
-#: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:2437
+#: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:2438
 msgid "title"
 msgstr "Заголовок"
 
-#: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:2437
+#: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:2438
 msgid "password"
 msgstr "Пароль"
 
-#: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:2450
+#: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:2451
 msgid "Passwords do not match."
 msgstr "Пароли не совпадают"
 
-#: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:2451
+#: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:2452
 msgid "Mismatching passwords"
 msgstr "Неверный пароль"
 
-#: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:2476
+#: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:2477
 msgid ""
 "The authentication key is invalid.\n"
 "Allowed characters are a-z, A-Z, 2-7, space and dash."
@@ -1259,77 +1259,77 @@ msgstr ""
 "Некорректный ключ двухфакторной аутентификации.\n"
 "Разрешённые символы a-z, A-Z, 2-7, пробел, дефис."
 
-#: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:2477
+#: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:2478
 msgid "Authentication Key Error"
 msgstr "Ошибка в ключе двухфакторной аутентификации"
 
-#: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:2492
+#: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:2493
 msgid "Database name must not be empty if a database policy shall be used."
 msgstr "Имя политики создания паролей не должно быть пустым."
 
-#: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:2515
+#: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:2516
 msgid ""
 "An entry or shortcut with the same Group, Title and Username already exists."
 msgstr ""
 "Элемент или ярлык с такими же значениями Группы, Заголовка и Имени "
 "пользователя уже существует."
 
-#: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:2516
+#: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:2517
 msgid "Duplicate entry"
 msgstr "Дубликат элемента"
 
-#: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:2650
+#: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:2658
 msgid "Authentication code requires secret key in Additional tab."
 msgstr ""
 "Для использования кодов двухфакторной аутентификации нужно указать секретный"
 " ключ на вкладке «Дополнительно»."
 
-#: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:2693
-#: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:3146
+#: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:2701
+#: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:3154
 msgid "Alias Password Error"
 msgstr "Ошибка в параметрах псевдонима"
 
-#: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:3629
+#: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:3637
 msgid "&Show"
 msgstr "По&казать"
 
-#: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:3629
+#: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:3637
 msgid "&Hide"
 msgstr "С&крыть"
 
-#: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:4140
+#: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:4150
 msgid "Total Length of policy too small"
 msgstr "Общая длина меньше суммы количеств разных классов символов"
 
-#: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:4153
+#: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:4163
 msgid "With password length at least one of the flags has to be set"
 msgstr ""
 "При указанной длине пароля должен быть выбран хотя бы один класс символов"
 
-#: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:4164
+#: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:4174
 msgid "HexDigits implies no easyvision or pronounceable to be set"
 msgstr ""
 "Параметр «шестнадцатеричные цифры» несовместим с «удобочитаемые» и "
 "«произносимые»"
 
-#: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:4246
+#: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:4257
 #: src/ui/wxWidgets/PasswordPolicyDlg.cpp:719
 msgid "\"Easy-to-read\" and \"pronounceable\" cannot be both selected."
 msgstr "Параметры «удобочитаемые» и «произносимые» несовместимы"
 
-#: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:4247
-#: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:4274
+#: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:4258
+#: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:4285
 #: src/ui/wxWidgets/PasswordPolicyDlg.cpp:701
 #: src/ui/wxWidgets/PasswordPolicyDlg.cpp:720
 msgid "Unsupported selection"
 msgstr "Неподдерживаемая комбинация"
 
-#: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:4273
+#: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:4284
 #: src/ui/wxWidgets/PasswordPolicyDlg.cpp:700
 msgid "\"Pronounceable\" and \"easy-to-read\" cannot be both selected."
 msgstr "Параметры «произносимые» и «удобочитаемые» несовместимы"
 
-#: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:4448
+#: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:4459
 #: src/ui/wxWidgets/PropertiesDlg.cpp:485
 msgid ""
 "One or more values have been changed.\n"
@@ -1339,7 +1339,7 @@ msgstr ""
 "Отклонить изменения?"
 
 # Кнопка в диалоге discard + cancel
-#: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:4451
+#: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:4462
 #: src/ui/wxWidgets/MenuFileHandlers.cpp:95
 #: src/ui/wxWidgets/MenuFileHandlers.cpp:596
 #: src/ui/wxWidgets/PropertiesDlg.cpp:488
@@ -1416,96 +1416,96 @@ msgstr "&Просмотр отчёта"
 msgid "&Compare"
 msgstr "&Сравнение"
 
-#: src/ui/wxWidgets/CompareDlg.cpp:214
+#: src/ui/wxWidgets/CompareDlg.cpp:215
 msgid "compare"
 msgstr "сравнения"
 
-#: src/ui/wxWidgets/CompareDlg.cpp:220
+#: src/ui/wxWidgets/CompareDlg.cpp:221
 msgid "Select a database to compare with current database ("
 msgstr "Укажите контейнер для сравнения с текущим ("
 
-#: src/ui/wxWidgets/CompareDlg.cpp:227
-#: src/ui/wxWidgets/SafeCombinationEntryDlg.cpp:155
+#: src/ui/wxWidgets/CompareDlg.cpp:228
+#: src/ui/wxWidgets/SafeCombinationEntryDlg.cpp:157
 #: src/ui/wxWidgets/SafeCombinationPromptDlg.cpp:122
 msgid "Password Database"
 msgstr "Контейнер"
 
-#: src/ui/wxWidgets/CompareDlg.cpp:228
+#: src/ui/wxWidgets/CompareDlg.cpp:229
 msgid "Select a PasswordSafe database to compare"
 msgstr "Укажите контейнер для сравнения"
 
-#: src/ui/wxWidgets/CompareDlg.cpp:245
+#: src/ui/wxWidgets/CompareDlg.cpp:246
 msgid "Advanced Options..."
 msgstr "Расширенные настройки..."
 
-#: src/ui/wxWidgets/CompareDlg.cpp:487
+#: src/ui/wxWidgets/CompareDlg.cpp:488
 msgid "Synchronize this item..."
 msgstr "Синхронизировать элемент..."
 
 # ..., кнопка в мастере и "имя" отчёта в тексте отчёта
-#: src/ui/wxWidgets/CompareDlg.cpp:489 src/ui/wxWidgets/CompareDlg.cpp:810
+#: src/ui/wxWidgets/CompareDlg.cpp:490 src/ui/wxWidgets/CompareDlg.cpp:811
 #: src/core/core_st.cpp:323
 msgid "Synchronize"
 msgstr "Синхронизация"
 
-#: src/ui/wxWidgets/CompareDlg.cpp:489 src/ui/wxWidgets/CompareDlg.cpp:497
-#: src/ui/wxWidgets/CompareDlg.cpp:502
+#: src/ui/wxWidgets/CompareDlg.cpp:490 src/ui/wxWidgets/CompareDlg.cpp:498
+#: src/ui/wxWidgets/CompareDlg.cpp:503
 msgid "selected "
 msgstr "отобранные "
 
-#: src/ui/wxWidgets/CompareDlg.cpp:489
+#: src/ui/wxWidgets/CompareDlg.cpp:490
 msgid "..."
 msgstr "..."
 
-#: src/ui/wxWidgets/CompareDlg.cpp:494
+#: src/ui/wxWidgets/CompareDlg.cpp:495
 msgid "Synchronize all items..."
 msgstr "Синхронизировать все элементы..."
 
-#: src/ui/wxWidgets/CompareDlg.cpp:497
+#: src/ui/wxWidgets/CompareDlg.cpp:498
 msgid "Copy"
 msgstr "Копировать"
 
-#: src/ui/wxWidgets/CompareDlg.cpp:497 src/ui/wxWidgets/CompareDlg.cpp:523
+#: src/ui/wxWidgets/CompareDlg.cpp:498 src/ui/wxWidgets/CompareDlg.cpp:524
 msgid " to current db"
 msgstr " в текущий контейнер"
 
-#: src/ui/wxWidgets/CompareDlg.cpp:502
+#: src/ui/wxWidgets/CompareDlg.cpp:503
 msgid " from current db"
 msgstr " из текущего контейнера"
 
-#: src/ui/wxWidgets/CompareDlg.cpp:510
+#: src/ui/wxWidgets/CompareDlg.cpp:511
 msgid "&View entry in current db"
 msgstr "&Просмотреть элемент в текущем контейнере"
 
-#: src/ui/wxWidgets/CompareDlg.cpp:510
+#: src/ui/wxWidgets/CompareDlg.cpp:511
 msgid "&Edit entry in current db"
 msgstr "&Редактировать элемент в текущем контейнере"
 
-#: src/ui/wxWidgets/CompareDlg.cpp:511
+#: src/ui/wxWidgets/CompareDlg.cpp:512
 msgid "&View entry in comparison db"
 msgstr "&Просмотреть элемент из сравниваемого контейнера"
 
-#: src/ui/wxWidgets/CompareDlg.cpp:519
+#: src/ui/wxWidgets/CompareDlg.cpp:520
 msgid "&Copy "
 msgstr "Копировать "
 
-#: src/ui/wxWidgets/CompareDlg.cpp:519
+#: src/ui/wxWidgets/CompareDlg.cpp:520
 msgid " selected "
 msgstr " отобранные "
 
-#: src/ui/wxWidgets/CompareDlg.cpp:521
+#: src/ui/wxWidgets/CompareDlg.cpp:522
 msgid " fields to current db"
 msgstr " поля в текущий контейнер"
 
-#: src/ui/wxWidgets/CompareDlg.cpp:523
+#: src/ui/wxWidgets/CompareDlg.cpp:524
 msgid "&Copy this "
 msgstr "&Копировать "
 
-#: src/ui/wxWidgets/CompareDlg.cpp:810
+#: src/ui/wxWidgets/CompareDlg.cpp:811
 msgid "Current safe was opened read-only"
 msgstr "Контейнер открыт «только для чтения»"
 
-#: src/ui/wxWidgets/CompareDlg.cpp:817
+#: src/ui/wxWidgets/CompareDlg.cpp:818
 #, c-format
 msgid ""
 "The database:\n"
@@ -1520,24 +1520,24 @@ msgstr ""
 "\n"
 "содержит дубликаты с совпадающими комбинациями Группа/Заголовок/Имя пользователя. Для исправления запустите проверку."
 
-#: src/ui/wxWidgets/CompareDlg.cpp:818 src/ui/wxWidgets/SyncWizard.cpp:672
+#: src/ui/wxWidgets/CompareDlg.cpp:819 src/ui/wxWidgets/SyncWizard.cpp:675
 msgid "Synchronization failed"
 msgstr "Сбой при синхронизации"
 
-#: src/ui/wxWidgets/CompareDlg.cpp:839 src/ui/wxWidgets/CompareDlg.cpp:842
+#: src/ui/wxWidgets/CompareDlg.cpp:840 src/ui/wxWidgets/CompareDlg.cpp:843
 msgid "Synchronize items"
 msgstr "Синхронизация элементов"
 
-#: src/ui/wxWidgets/CompareDlg.cpp:840
+#: src/ui/wxWidgets/CompareDlg.cpp:841
 msgid "Select fields to synchronize"
 msgstr "Выберите поля для синхронизации"
 
-#: src/ui/wxWidgets/CompareDlg.cpp:841
+#: src/ui/wxWidgets/CompareDlg.cpp:842
 msgid "You must select some fields to synchronize"
 msgstr ""
 "Необходимо выбрать одно или несколько полей, чтобы выполнить синхронизацию"
 
-#: src/ui/wxWidgets/CompareDlg.cpp:914
+#: src/ui/wxWidgets/CompareDlg.cpp:915
 msgid ""
 "\n"
 "\n"
@@ -1547,31 +1547,31 @@ msgstr ""
 "\n"
 "Содержимое контейнеров совпадает (сравнивались только указанные поля или поля по умолчанию)!"
 
-#: src/ui/wxWidgets/CompareDlg.cpp:921
+#: src/ui/wxWidgets/CompareDlg.cpp:922
 #, c-format
 msgid "Entries only in current database (%ls):"
 msgstr "Элементы только из текущего контейнера (%ls):"
 
-#: src/ui/wxWidgets/CompareDlg.cpp:934
+#: src/ui/wxWidgets/CompareDlg.cpp:935
 #, c-format
 msgid "Entries only in comparison database (%ls):"
 msgstr "Элементы только из сравниваемого контейнера (%ls):"
 
-#: src/ui/wxWidgets/CompareDlg.cpp:947
+#: src/ui/wxWidgets/CompareDlg.cpp:948
 msgid "Entries in both databases but with differences:"
 msgstr "Элементы встречаются в обоих контейнерах, но присутствуют различия:"
 
-#: src/ui/wxWidgets/CompareDlg.cpp:954
+#: src/ui/wxWidgets/CompareDlg.cpp:955
 msgid "\t\thas differences in the following fields: "
 msgstr "\t\tсодержит следующие отличающиеся поля: "
 
 # No entries satisfied your selection criteria, so none can be %s!, сейчас не
 # используется
-#: src/ui/wxWidgets/CompareDlg.cpp:990
+#: src/ui/wxWidgets/CompareDlg.cpp:991
 msgid "compared"
 msgstr "сравнены"
 
-#: src/ui/wxWidgets/CompareDlg.cpp:996
+#: src/ui/wxWidgets/CompareDlg.cpp:997
 msgid "Comparing current database with: "
 msgstr "Сравнение текущего контейнера с: "
 
@@ -1611,69 +1611,69 @@ msgstr "Исходный элемент"
 msgid "Shortcut to "
 msgstr "Ярлык для "
 
-#: src/ui/wxWidgets/CryptKeyEntryDlg.cpp:46
+#: src/ui/wxWidgets/CryptKeyEntryDlg.cpp:48
 msgid "Encryption"
 msgstr "Шифрование"
 
-#: src/ui/wxWidgets/CryptKeyEntryDlg.cpp:46
+#: src/ui/wxWidgets/CryptKeyEntryDlg.cpp:48
 msgid "Decryption"
 msgstr "Расшифрование"
 
-#: src/ui/wxWidgets/CryptKeyEntryDlg.cpp:82
+#: src/ui/wxWidgets/CryptKeyEntryDlg.cpp:79
 msgid "Enter an encryption key."
 msgstr "Введите ключ для шифрования"
 
-#: src/ui/wxWidgets/CryptKeyEntryDlg.cpp:82
+#: src/ui/wxWidgets/CryptKeyEntryDlg.cpp:79
 msgid "Enter a decryption key."
 msgstr "Введите ключ для расшифрования"
 
-#: src/ui/wxWidgets/CryptKeyEntryDlg.cpp:86
+#: src/ui/wxWidgets/CryptKeyEntryDlg.cpp:83
 msgid "Key"
 msgstr "Ключ"
 
-#: src/ui/wxWidgets/CryptKeyEntryDlg.cpp:98
-#: src/ui/wxWidgets/CryptKeyEntryDlg.cpp:102
+#: src/ui/wxWidgets/CryptKeyEntryDlg.cpp:95
+#: src/ui/wxWidgets/CryptKeyEntryDlg.cpp:99
 msgid "Show key"
 msgstr "Показать ключ"
 
-#: src/ui/wxWidgets/CryptKeyEntryDlg.cpp:102
+#: src/ui/wxWidgets/CryptKeyEntryDlg.cpp:99
 msgid "Hide key"
 msgstr "Скрыть ключ"
 
-#: src/ui/wxWidgets/CryptKeyEntryDlg.cpp:108
+#: src/ui/wxWidgets/CryptKeyEntryDlg.cpp:105
 msgid "Verification Key"
 msgstr "Подтверждение ключа"
 
-#: src/ui/wxWidgets/CryptKeyEntryDlg.cpp:119
-#: src/ui/wxWidgets/CryptKeyEntryDlg.cpp:123
+#: src/ui/wxWidgets/CryptKeyEntryDlg.cpp:116
+#: src/ui/wxWidgets/CryptKeyEntryDlg.cpp:120
 msgid "Show verification key"
 msgstr "Показать подтверждение ключа"
 
-#: src/ui/wxWidgets/CryptKeyEntryDlg.cpp:123
+#: src/ui/wxWidgets/CryptKeyEntryDlg.cpp:120
 msgid "Hide verification key"
 msgstr "Скрыть подтверждение ключа"
 
-#: src/ui/wxWidgets/CryptKeyEntryDlg.cpp:147
+#: src/ui/wxWidgets/CryptKeyEntryDlg.cpp:144
 #: src/ui/wxWidgets/SafeCombinationCtrl.cpp:77
-#: src/ui/wxWidgets/SafeCombinationEntryDlg.cpp:345
+#: src/ui/wxWidgets/SafeCombinationEntryDlg.cpp:343
 #: src/ui/wxWidgets/SafeCombinationPromptDlg.cpp:270
 msgid "The combination cannot be blank."
 msgstr "Пароль не может быть пустым!"
 
 # Выводится при неверном повторе пароля (взоможно, где-то ещё), поэтому entry
 # переведено как «значение»
-#: src/ui/wxWidgets/CryptKeyEntryDlg.cpp:156
+#: src/ui/wxWidgets/CryptKeyEntryDlg.cpp:153
 #: src/ui/wxWidgets/SafeCombinationSetupDlg.cpp:224
 #: src/ui/wxWidgets/SafeCombinationSetupDlg.cpp:271
 msgid "The two entries do not match."
 msgstr "Введённые значения не совпадают"
 
-#: src/ui/wxWidgets/CryptKeyEntryDlg.cpp:172
+#: src/ui/wxWidgets/CryptKeyEntryDlg.cpp:169
 msgid "The entry cannot be blank."
 msgstr "Значение не может быть пустым"
 
 #: src/ui/wxWidgets/DbSelectionPanel.cpp:70
-#: src/ui/wxWidgets/PasswordSafeFrame.cpp:1487
+#: src/ui/wxWidgets/PasswordSafeFrame.cpp:1497
 msgid ""
 "Password Safe Databases (*.psafe4; *.psafe3; "
 "*.dat)|*.psafe4;*.psafe3;*.dat|Password Safe Backups (*.bak)|*.bak|Password "
@@ -1691,20 +1691,20 @@ msgstr "Пароль:"
 
 #: src/ui/wxWidgets/DbSelectionPanel.cpp:100
 #: src/ui/wxWidgets/wxUtilities.cpp:255 src/ui/wxWidgets/YubiCfgDlg.cpp:359
-#: src/ui/wxWidgets/YubiMixin.cpp:64
+#: src/ui/wxWidgets/YubiMixin.cpp:257
 msgid "Insert YubiKey"
 msgstr "Вставьте ваш YubiKey"
 
 #: src/ui/wxWidgets/DbSelectionPanel.cpp:130
-#: src/ui/wxWidgets/SafeCombinationEntryDlg.cpp:351
-#: src/ui/wxWidgets/SafeCombinationEntryDlg.cpp:584
+#: src/ui/wxWidgets/SafeCombinationEntryDlg.cpp:349
+#: src/ui/wxWidgets/SafeCombinationEntryDlg.cpp:582
 #: src/ui/wxWidgets/SafeCombinationPromptDlg.cpp:275
 #: src/ui/wxWidgets/SafeCombinationPromptDlg.cpp:308
 msgid "File or path not found."
 msgstr "Файл или путь к файлу не найден."
 
 #: src/ui/wxWidgets/DbSelectionPanel.cpp:137
-#: src/ui/wxWidgets/PasswordSafeFrame.cpp:1507
+#: src/ui/wxWidgets/PasswordSafeFrame.cpp:1517
 msgid "That file is already open."
 msgstr "Указанный файл уже открыт."
 
@@ -1717,7 +1717,7 @@ msgstr ""
 "контейнером Password Safe."
 
 #: src/ui/wxWidgets/DbSelectionPanel.cpp:145
-#: src/ui/wxWidgets/SafeCombinationEntryDlg.cpp:429
+#: src/ui/wxWidgets/SafeCombinationEntryDlg.cpp:427
 #: src/ui/wxWidgets/SafeCombinationPromptDlg.cpp:222
 msgid "Can't open a password database"
 msgstr "Невозможно открыть контейнер"
@@ -1735,7 +1735,7 @@ msgid "Don't ask me again"
 msgstr "Больше не спрашивать"
 
 #: src/ui/wxWidgets/DeleteConfirmationDlg.cpp:108
-#: src/ui/wxWidgets/ManageFiltersDlg.cpp:387
+#: src/ui/wxWidgets/ManageFiltersDlg.cpp:383
 #: src/ui/wxWidgets/ManagePasswordPoliciesDlg.cpp:160
 #: src/ui/wxWidgets/ViewReportDlg.cpp:67
 msgid "&Delete"
@@ -1746,7 +1746,7 @@ msgstr "&Удалить"
 #: src/ui/wxWidgets/ManagePasswordPoliciesDlg.cpp:223
 #: src/ui/wxWidgets/PasswordPolicyDlg.cpp:353
 #: src/ui/wxWidgets/SafeCombinationChangeDlg.cpp:219
-#: src/ui/wxWidgets/SafeCombinationEntryDlg.cpp:218
+#: src/ui/wxWidgets/SafeCombinationEntryDlg.cpp:220
 #: src/ui/wxWidgets/SafeCombinationPromptDlg.cpp:148
 #: src/ui/wxWidgets/SafeCombinationSetupDlg.cpp:156
 msgid "&Cancel"
@@ -1836,7 +1836,7 @@ msgstr ""
 "Это действие позволяет обойти защиту предоставляемую программой."
 
 #: src/ui/wxWidgets/ExportTextWarningDlg.cpp:70
-#: src/ui/wxWidgets/SafeCombinationEntryDlg.cpp:173
+#: src/ui/wxWidgets/SafeCombinationEntryDlg.cpp:175
 #: src/ui/wxWidgets/SafeCombinationPromptDlg.cpp:131
 #: src/ui/wxWidgets/SafeCombinationSetupDlg.cpp:118
 msgid "Master Password"
@@ -1860,12 +1860,12 @@ msgid "&Advanced..."
 msgstr "&Расширенные..."
 
 #: src/ui/wxWidgets/ExportTextWarningDlg.cpp:102
-#: src/ui/wxWidgets/ManageFiltersDlg.cpp:396
+#: src/ui/wxWidgets/ManageFiltersDlg.cpp:392
 #: src/ui/wxWidgets/ManagePasswordPoliciesDlg.cpp:226
 #: src/ui/wxWidgets/PasswordPolicyDlg.cpp:356
 #: src/ui/wxWidgets/PasswordSafeFrame.cpp:763
 #: src/ui/wxWidgets/SafeCombinationChangeDlg.cpp:212
-#: src/ui/wxWidgets/SafeCombinationEntryDlg.cpp:203
+#: src/ui/wxWidgets/SafeCombinationEntryDlg.cpp:205
 #: src/ui/wxWidgets/SafeCombinationSetupDlg.cpp:159
 #: src/ui/wxWidgets/SetFiltersDlg.cpp:193 src/ui/wxWidgets/YubiCfgDlg.cpp:192
 msgid "&Help"
@@ -1998,12 +1998,12 @@ msgid "Import XML file:"
 msgstr "Импортировать из XML-файла:"
 
 #: src/ui/wxWidgets/ImportXmlDlg.cpp:50
-#: src/ui/wxWidgets/ManageFiltersDlg.cpp:1041
+#: src/ui/wxWidgets/ManageFiltersDlg.cpp:1031
 msgid "Choose an XML File to Import"
 msgstr "Выберите XML-файл для импорта"
 
 #: src/ui/wxWidgets/ImportXmlDlg.cpp:51
-#: src/ui/wxWidgets/ManageFiltersDlg.cpp:1042
+#: src/ui/wxWidgets/ManageFiltersDlg.cpp:1032
 msgid "XML files (*.xml)|*.xml"
 msgstr "XML-файлы (*.xml)|*.xml"
 
@@ -2011,98 +2011,98 @@ msgstr "XML-файлы (*.xml)|*.xml"
 msgid "Import under Group"
 msgstr "Импортировать в группу"
 
-#: src/ui/wxWidgets/ManageFiltersDlg.cpp:297
+#: src/ui/wxWidgets/ManageFiltersDlg.cpp:298
 msgid "Available Filters:"
 msgstr "Доступные фильтры:"
 
-#: src/ui/wxWidgets/ManageFiltersDlg.cpp:341
+#: src/ui/wxWidgets/ManageFiltersDlg.cpp:342
 msgid "Filter 1"
 msgstr "Фильтр 1"
 
-#: src/ui/wxWidgets/ManageFiltersDlg.cpp:378
+#: src/ui/wxWidgets/ManageFiltersDlg.cpp:374
 #: src/ui/wxWidgets/ManagePasswordPoliciesDlg.cpp:154
 msgid "&New"
 msgstr "&Создать"
 
 # главное меню, диалог управления фильтрами/политиками, настраиваемые поля при
 # редактировании
-#: src/ui/wxWidgets/ManageFiltersDlg.cpp:381
+#: src/ui/wxWidgets/ManageFiltersDlg.cpp:377
 #: src/ui/wxWidgets/PasswordSafeFrame.cpp:668
 msgid "&Edit"
 msgstr "П&равка"
 
-#: src/ui/wxWidgets/ManageFiltersDlg.cpp:384
+#: src/ui/wxWidgets/ManageFiltersDlg.cpp:380
 #: src/ui/wxWidgets/ViewReportDlg.cpp:81
 msgid "&Copy"
 msgstr "Копировать"
 
-#: src/ui/wxWidgets/ManageFiltersDlg.cpp:390
+#: src/ui/wxWidgets/ManageFiltersDlg.cpp:386
 msgid "&Import"
 msgstr "&Импорт"
 
-#: src/ui/wxWidgets/ManageFiltersDlg.cpp:393
+#: src/ui/wxWidgets/ManageFiltersDlg.cpp:389
 msgid "E&xport"
 msgstr "&Экспорт"
 
-#: src/ui/wxWidgets/ManageFiltersDlg.cpp:402
-#: src/ui/wxWidgets/ManageFiltersDlg.cpp:608
-#: src/ui/wxWidgets/ManageFiltersDlg.cpp:621
+#: src/ui/wxWidgets/ManageFiltersDlg.cpp:398
+#: src/ui/wxWidgets/ManageFiltersDlg.cpp:600
+#: src/ui/wxWidgets/ManageFiltersDlg.cpp:613
 msgid "Selected Filter Details:"
 msgstr "Параметры фильтра:"
 
-#: src/ui/wxWidgets/ManageFiltersDlg.cpp:779
-#: src/ui/wxWidgets/ManageFiltersDlg.cpp:882
-#: src/ui/wxWidgets/ManageFiltersDlg.cpp:984
+#: src/ui/wxWidgets/ManageFiltersDlg.cpp:771
+#: src/ui/wxWidgets/ManageFiltersDlg.cpp:872
+#: src/ui/wxWidgets/ManageFiltersDlg.cpp:974
 #: src/ui/wxWidgets/MenuViewHandlers.cpp:458
 msgid "This filter already exists"
 msgstr "Фильтр уже существует"
 
-#: src/ui/wxWidgets/ManageFiltersDlg.cpp:779
-#: src/ui/wxWidgets/ManageFiltersDlg.cpp:882
-#: src/ui/wxWidgets/ManageFiltersDlg.cpp:984
+#: src/ui/wxWidgets/ManageFiltersDlg.cpp:771
+#: src/ui/wxWidgets/ManageFiltersDlg.cpp:872
+#: src/ui/wxWidgets/ManageFiltersDlg.cpp:974
 #: src/ui/wxWidgets/MenuViewHandlers.cpp:458
 msgid "Do you wish to replace it?"
 msgstr "Заменить?"
 
-#: src/ui/wxWidgets/ManageFiltersDlg.cpp:1055
+#: src/ui/wxWidgets/ManageFiltersDlg.cpp:1047
 #, c-format
 msgid "File %ls was not imported (failed validation against XML Schema)"
 msgstr "Файл %ls не был импортирован (не соответствует XML-схеме)"
 
-#: src/ui/wxWidgets/ManageFiltersDlg.cpp:1058
+#: src/ui/wxWidgets/ManageFiltersDlg.cpp:1050
 #, c-format
 msgid "File %ls was not imported (error during import)"
 msgstr "Файл %ls не был импортирован (ошибка при импорте)"
 
-#: src/ui/wxWidgets/ManageFiltersDlg.cpp:1061
+#: src/ui/wxWidgets/ManageFiltersDlg.cpp:1053
 #, c-format
 msgid "File %ls was not imported"
 msgstr "Файл %ls не был импортирован"
 
-#: src/ui/wxWidgets/ManageFiltersDlg.cpp:1069
+#: src/ui/wxWidgets/ManageFiltersDlg.cpp:1061
 #, c-format
 msgid "File %ls was imported with error"
 msgstr "Файл %ls был импортирован с ошибкой"
 
-#: src/ui/wxWidgets/ManageFiltersDlg.cpp:1073
+#: src/ui/wxWidgets/ManageFiltersDlg.cpp:1065
 msgid "Filters successfully imported"
 msgstr "Фильтры успешно импортированы"
 
-#: src/ui/wxWidgets/ManageFiltersDlg.cpp:1111
+#: src/ui/wxWidgets/ManageFiltersDlg.cpp:1101
 msgid "filter"
 msgstr "фильтр"
 
-#: src/ui/wxWidgets/ManageFiltersDlg.cpp:1113
-#: src/ui/wxWidgets/MenuFileHandlers.cpp:686
+#: src/ui/wxWidgets/ManageFiltersDlg.cpp:1103
+#: src/ui/wxWidgets/MenuFileHandlers.cpp:687
 msgid "Name the XML file"
 msgstr "Укажите имя XML-файла"
 
-#: src/ui/wxWidgets/ManageFiltersDlg.cpp:1114
-#: src/ui/wxWidgets/MenuFileHandlers.cpp:687
+#: src/ui/wxWidgets/ManageFiltersDlg.cpp:1104
+#: src/ui/wxWidgets/MenuFileHandlers.cpp:688
 msgid "XML files (*.xml)|*.xml|All files (*.*; *)|*.*;*"
 msgstr "XML-файлы (*.xml)|*.xml|Все файлы (*.*; *)|*.*;*"
 
-#: src/ui/wxWidgets/ManageFiltersDlg.cpp:1128
+#: src/ui/wxWidgets/ManageFiltersDlg.cpp:1118
 msgid "Filters successfully exported"
 msgstr "Фильтры успешно экспортированы"
 
@@ -2111,7 +2111,7 @@ msgid "Source"
 msgstr "Источник"
 
 #: src/ui/wxWidgets/ManageFiltersTable.cpp:350
-#: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:718
+#: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:719
 msgid "Apply"
 msgstr "Применить"
 
@@ -2181,7 +2181,7 @@ msgstr "Информация о выбранной политике:"
 
 #: src/ui/wxWidgets/ManagePasswordPoliciesDlg.cpp:220
 #: src/ui/wxWidgets/PasswordPolicyDlg.cpp:350
-#: src/ui/wxWidgets/SafeCombinationEntryDlg.cpp:214
+#: src/ui/wxWidgets/SafeCombinationEntryDlg.cpp:216
 #: src/ui/wxWidgets/SafeCombinationSetupDlg.cpp:152
 msgid "&OK"
 msgstr "&OK"
@@ -2224,7 +2224,7 @@ msgid "Not used"
 msgstr "Не используется"
 
 #: src/ui/wxWidgets/MenuEditHandlers.cpp:333
-#: src/ui/wxWidgets/TreeCtrl.cpp:1835
+#: src/ui/wxWidgets/TreeCtrl.cpp:1836
 msgid " Copy # "
 msgstr " Копия № "
 
@@ -2248,34 +2248,43 @@ msgstr "Очистить буфер обмена"
 msgid "&Don't remind me again"
 msgstr "Больше &не напоминать"
 
-#: src/ui/wxWidgets/MenuEditHandlers.cpp:636
+#: src/ui/wxWidgets/MenuEditHandlers.cpp:637
 msgid ""
 "There is no view available for attachments that are not of image media "
 "type.\n"
 msgstr "Просмотр недоступен для вложений не являющихся картинками.\n"
 
-#: src/ui/wxWidgets/MenuEditHandlers.cpp:637
-#: src/ui/wxWidgets/MenuEditHandlers.cpp:654
+#: src/ui/wxWidgets/MenuEditHandlers.cpp:638
+#: src/ui/wxWidgets/MenuEditHandlers.cpp:655
 #: src/ui/wxWidgets/PasswordSafeFrame.cpp:666
-#: src/ui/wxWidgets/PasswordSafeFrame.cpp:2004
+#: src/ui/wxWidgets/PasswordSafeFrame.cpp:2014
 #: src/ui/wxWidgets/ViewAttachmentDlg.cpp:38
 #: src/ui/wxWidgets/ViewAttachmentDlg.cpp:71
 msgid "View Attachment"
 msgstr "Просмотр вложения"
 
-#: src/ui/wxWidgets/MenuEditHandlers.cpp:653
+#: src/ui/wxWidgets/MenuEditHandlers.cpp:654
 msgid "No preview available due to an error."
 msgstr "Предпросмотр недоступен из-за ошибки."
 
-#: src/ui/wxWidgets/MenuEditHandlers.cpp:789
-msgid "There was an error autotyping.  "
-msgstr "Ошибка при выполнении автонабора  "
+#: src/ui/wxWidgets/MenuEditHandlers.cpp:791
+msgid ""
+"There was an error autotyping. Full X11 access may be required for this action to work properly. Make sure the '--nosocket=fallback-x11 --socket=x11' permissions are granted to the Flatpak application (the order matters).\n"
+"Error: "
+msgstr ""
+"Ошибка при выполнении автонабора. Для корректной работы может потребоваться полный доступ к X11. Убедитесь, что для Flatpack-приложения предоставлены разрешения «--nosocket=fallback-x11 --socket=x11» (с учётом порядка).\n"
+"Ошибка: "
 
-#: src/ui/wxWidgets/MenuEditHandlers.cpp:789
+#: src/ui/wxWidgets/MenuEditHandlers.cpp:791
+#: src/ui/wxWidgets/MenuEditHandlers.cpp:794
 msgid "Autotype error"
 msgstr "Ошибка автонабора"
 
-#: src/ui/wxWidgets/MenuEditHandlers.cpp:809
+#: src/ui/wxWidgets/MenuEditHandlers.cpp:794
+msgid "There was an error autotyping.  "
+msgstr "Ошибка при выполнении автонабора.  "
+
+#: src/ui/wxWidgets/MenuEditHandlers.cpp:816
 msgid ""
 "Error switching to another application before autotyping. Switch manually "
 "within 5 seconds"
@@ -2283,15 +2292,15 @@ msgstr ""
 "Ошибка при переключении в другое приложение для автонабора. Переключите "
 "вручную в течение пяти секунд"
 
-#: src/ui/wxWidgets/MenuEditHandlers.cpp:976
+#: src/ui/wxWidgets/MenuEditHandlers.cpp:983
 msgid "Unable to send email"
 msgstr "Невозможно отправить письмо"
 
-#: src/ui/wxWidgets/MenuEditHandlers.cpp:976
+#: src/ui/wxWidgets/MenuEditHandlers.cpp:983
 msgid "Unable to display URL"
 msgstr "Невозможно перейти по ссылке"
 
-#: src/ui/wxWidgets/MenuEditHandlers.cpp:1047
+#: src/ui/wxWidgets/MenuEditHandlers.cpp:1054
 #, c-format
 msgid ""
 "Error at column %d:\n"
@@ -2302,11 +2311,11 @@ msgstr ""
 "\n"
 "%s"
 
-#: src/ui/wxWidgets/MenuEditHandlers.cpp:1048
+#: src/ui/wxWidgets/MenuEditHandlers.cpp:1055
 msgid "Error parsing Run Command"
 msgstr "Ошибка разбора команды для запуска"
 
-#: src/ui/wxWidgets/MenuEditHandlers.cpp:1184
+#: src/ui/wxWidgets/MenuEditHandlers.cpp:1191
 msgid "Password of "
 msgstr "Пароль для "
 
@@ -2316,13 +2325,13 @@ msgstr "Пароль для "
 #: src/ui/wxWidgets/MenuFileHandlers.cpp:370
 #: src/ui/wxWidgets/MenuFileHandlers.cpp:378
 #: src/ui/wxWidgets/MenuManageHandlers.cpp:190
-#: src/ui/wxWidgets/SafeCombinationEntryDlg.cpp:569
+#: src/ui/wxWidgets/SafeCombinationEntryDlg.cpp:567
 msgid "Write Error"
 msgstr "Ошибка записи"
 
 #: src/ui/wxWidgets/MenuFileHandlers.cpp:62
 #: src/ui/wxWidgets/MenuManageHandlers.cpp:189
-#: src/ui/wxWidgets/SafeCombinationEntryDlg.cpp:568
+#: src/ui/wxWidgets/SafeCombinationEntryDlg.cpp:566
 msgid "Could not open file for writing!"
 msgstr "Невозможно открыть файл для записи!"
 
@@ -2351,7 +2360,7 @@ msgid "Save changes?"
 msgstr "Сохранить изменения?"
 
 #: src/ui/wxWidgets/MenuFileHandlers.cpp:157
-#: src/ui/wxWidgets/SafeCombinationEntryDlg.cpp:502
+#: src/ui/wxWidgets/SafeCombinationEntryDlg.cpp:500
 msgid "Choose a name for the new database"
 msgstr "Укажите имя файла для нового контейнера"
 
@@ -2360,32 +2369,32 @@ msgid "psafe3 files (*.psafe3)|*.psafe3|All files(*.*; *)|*.*;*"
 msgstr "Контейнеры Password Safe (*.psafe3)|*.psafe3|Все файлы (*.*; *)|*.*;*"
 
 #: src/ui/wxWidgets/MenuFileHandlers.cpp:196
-#: src/ui/wxWidgets/MenuManageHandlers.cpp:466
-#: src/ui/wxWidgets/SafeCombinationEntryDlg.cpp:379
-#: src/ui/wxWidgets/SafeCombinationEntryDlg.cpp:538
+#: src/ui/wxWidgets/MenuManageHandlers.cpp:480
+#: src/ui/wxWidgets/SafeCombinationEntryDlg.cpp:377
+#: src/ui/wxWidgets/SafeCombinationEntryDlg.cpp:536
 msgid "Lock is done by yourself"
 msgstr "Заблокировано текущим пользователем на этом узле"
 
 #: src/ui/wxWidgets/MenuFileHandlers.cpp:196
-#: src/ui/wxWidgets/MenuManageHandlers.cpp:466
-#: src/ui/wxWidgets/SafeCombinationEntryDlg.cpp:379
-#: src/ui/wxWidgets/SafeCombinationEntryDlg.cpp:538
+#: src/ui/wxWidgets/MenuManageHandlers.cpp:480
+#: src/ui/wxWidgets/SafeCombinationEntryDlg.cpp:377
+#: src/ui/wxWidgets/SafeCombinationEntryDlg.cpp:536
 msgid "Remove Lock?"
 msgstr "Разблокировать?"
 
 #: src/ui/wxWidgets/MenuFileHandlers.cpp:206
-#: src/ui/wxWidgets/SafeCombinationEntryDlg.cpp:548
+#: src/ui/wxWidgets/SafeCombinationEntryDlg.cpp:546
 msgid "Could not lock file.\n"
 msgstr "Не удалось заблокировать файл.\n"
 
 #: src/ui/wxWidgets/MenuFileHandlers.cpp:208
-#: src/ui/wxWidgets/SafeCombinationEntryDlg.cpp:392
-#: src/ui/wxWidgets/SafeCombinationEntryDlg.cpp:550
+#: src/ui/wxWidgets/SafeCombinationEntryDlg.cpp:390
+#: src/ui/wxWidgets/SafeCombinationEntryDlg.cpp:548
 msgid "Locked by "
 msgstr "Заблокирован "
 
 #: src/ui/wxWidgets/MenuFileHandlers.cpp:248
-#: src/ui/wxWidgets/SafeCombinationEntryDlg.cpp:457
+#: src/ui/wxWidgets/SafeCombinationEntryDlg.cpp:455
 msgid "Open Password Database"
 msgstr "Открыть контейнер"
 
@@ -2461,7 +2470,7 @@ msgid "Choose a new name for the current database:"
 msgstr "Укажите имя файла для нового контейнера:"
 
 #: src/ui/wxWidgets/MenuFileHandlers.cpp:473
-#: src/ui/wxWidgets/MenuFileHandlers.cpp:744
+#: src/ui/wxWidgets/MenuFileHandlers.cpp:746
 msgid "Password Safe Databases (*.psafe4)|*.psafe4|All files (*.*; *)|*.*;*"
 msgstr "Контейнеры Password Safe (*.psafe4)|*.psafe4|Все файлы (*.*; *)|*.*;*"
 
@@ -2505,7 +2514,7 @@ msgid "Name the plaintext file"
 msgstr "Укажите имя текстового файла"
 
 #: src/ui/wxWidgets/MenuFileHandlers.cpp:636
-#: src/ui/wxWidgets/MenuFileHandlers.cpp:1190
+#: src/ui/wxWidgets/MenuFileHandlers.cpp:1192
 msgid ""
 "Text files (*.txt)|*.txt|CSV files (*.csv)|*.csv|All files (*.*; *)|*.*;*"
 msgstr ""
@@ -2516,163 +2525,167 @@ msgstr ""
 msgid "Advanced Text Export Options"
 msgstr "Расширенные настройки экспорта в простой текст"
 
-#: src/ui/wxWidgets/MenuFileHandlers.cpp:666
-#: src/ui/wxWidgets/MenuFileHandlers.cpp:717
+#: src/ui/wxWidgets/MenuFileHandlers.cpp:667
+#: src/ui/wxWidgets/MenuFileHandlers.cpp:719
 msgid "export"
 msgstr "экспорта"
 
-#: src/ui/wxWidgets/MenuFileHandlers.cpp:684
+#: src/ui/wxWidgets/MenuFileHandlers.cpp:685
 msgid "Export XML failed"
 msgstr "Сбой при экспорте в XML"
 
-#: src/ui/wxWidgets/MenuFileHandlers.cpp:698
+#: src/ui/wxWidgets/MenuFileHandlers.cpp:699
 msgid "Advanced XML Export Options"
 msgstr "Расширенные настройки экспорта в XML"
 
-#: src/ui/wxWidgets/MenuFileHandlers.cpp:736
-#: src/ui/wxWidgets/MenuFileHandlers.cpp:740
+#: src/ui/wxWidgets/MenuFileHandlers.cpp:738
+#: src/ui/wxWidgets/MenuFileHandlers.cpp:742
 msgid "Password Safe Databases (*.dat)|*.dat|All files (*.*; *)|*.*;*"
 msgstr "Контейнеры Password Safe (*.dat)|*.dat|Все файлы (*.*; *)|*.*;*"
 
-#: src/ui/wxWidgets/MenuFileHandlers.cpp:755
+#: src/ui/wxWidgets/MenuFileHandlers.cpp:757
 msgid "Name the exported database"
 msgstr "Укажите имя экспортируемого контейнера"
 
-#: src/ui/wxWidgets/MenuFileHandlers.cpp:772
+#: src/ui/wxWidgets/MenuFileHandlers.cpp:774
 msgid "Could not figure out why PasswordSafeFrame::OnExportVx was invoked"
 msgstr "Неожиданный вызов PasswordSafeFrame::OnExportVx"
 
-#: src/ui/wxWidgets/MenuFileHandlers.cpp:806
+#: src/ui/wxWidgets/MenuFileHandlers.cpp:808
 msgid "You must save this database before it can be exported."
 msgstr "Перед экспортом контейнер должен быть сохранён."
 
-#: src/ui/wxWidgets/MenuFileHandlers.cpp:856
+#: src/ui/wxWidgets/MenuFileHandlers.cpp:858
 #, c-format
 msgid "Exporting database: %ls to %ls\r\n"
 msgstr "Экспорт контейнера:  %ls в %ls\n"
 
-#: src/ui/wxWidgets/MenuFileHandlers.cpp:872
+#: src/ui/wxWidgets/MenuFileHandlers.cpp:874
 msgid "Export complete.  Do you wish to see a detailed report?"
 msgstr "Экспорт завершён.  Открыть подробный отчёт?"
 
-#: src/ui/wxWidgets/MenuFileHandlers.cpp:883
+#: src/ui/wxWidgets/MenuFileHandlers.cpp:885
 msgid ""
 "No entries satisfied your selection criteria and so none were exported!"
 msgstr ""
 "Отсутствуют данные для экспорта: нет элементов, удовлетворяющих условиям "
 "фильтра!"
 
-#: src/ui/wxWidgets/MenuFileHandlers.cpp:896
+#: src/ui/wxWidgets/MenuFileHandlers.cpp:898
 msgid "Passkey incorrect"
 msgstr "Неверный пароль"
 
-#: src/ui/wxWidgets/MenuFileHandlers.cpp:909
+#: src/ui/wxWidgets/MenuFileHandlers.cpp:911
 msgid ""
 "The current database was opened in read-only mode.  You cannot import into "
 "it."
 msgstr "Контейнер открыт «только для чтения».  Импорт невозможен."
 
-#: src/ui/wxWidgets/MenuFileHandlers.cpp:910
+#: src/ui/wxWidgets/MenuFileHandlers.cpp:912
 msgid "Import text"
 msgstr "Импорт из простого текста"
 
-#: src/ui/wxWidgets/MenuFileHandlers.cpp:918
+#: src/ui/wxWidgets/MenuFileHandlers.cpp:920
 msgid "The database:"
 msgstr "Контейнер:"
 
-#: src/ui/wxWidgets/MenuFileHandlers.cpp:919
+#: src/ui/wxWidgets/MenuFileHandlers.cpp:921
 msgid "has duplicate entries with the same group/title/user combination."
 msgstr ""
 "содержит дубликаты с совпадающими комбинациями Группа/Заголовок/Имя "
 "пользователя."
 
-#: src/ui/wxWidgets/MenuFileHandlers.cpp:920
+#: src/ui/wxWidgets/MenuFileHandlers.cpp:922
 msgid "  Fix by validating database."
 msgstr "  Для исправления запустите проверку."
 
-#: src/ui/wxWidgets/MenuFileHandlers.cpp:921
-#: src/ui/wxWidgets/MenuFileHandlers.cpp:968
+#: src/ui/wxWidgets/MenuFileHandlers.cpp:923
+#: src/ui/wxWidgets/MenuFileHandlers.cpp:970
 msgid "Import Text failed"
 msgstr "Сбой при импорте из простого текста"
 
-#: src/ui/wxWidgets/MenuFileHandlers.cpp:943
-#: src/ui/wxWidgets/MenuFileHandlers.cpp:1074
+#: src/ui/wxWidgets/MenuFileHandlers.cpp:945
+#: src/ui/wxWidgets/MenuFileHandlers.cpp:1076
 #, c-format
 msgid "%ls file being imported: %ls"
 msgstr "%ls файл импортирован: %ls"
 
-#: src/ui/wxWidgets/MenuFileHandlers.cpp:958
-#: src/ui/wxWidgets/MenuFileHandlers.cpp:963
-#: src/ui/wxWidgets/MenuManageHandlers.cpp:242
-#: src/ui/wxWidgets/SyncWizard.cpp:627 src/ui/wxWidgets/wxUtilities.cpp:72
+#: src/ui/wxWidgets/MenuFileHandlers.cpp:960
+#: src/ui/wxWidgets/MenuFileHandlers.cpp:965
+#: src/ui/wxWidgets/MenuManageHandlers.cpp:244
+#: src/ui/wxWidgets/MenuManageHandlers.cpp:249
+#: src/ui/wxWidgets/MenuManageHandlers.cpp:256
+#: src/ui/wxWidgets/PasswordSafeFrame.cpp:1286
+#: src/ui/wxWidgets/PasswordSafeFrame.cpp:1292
+#: src/ui/wxWidgets/SyncWizard.cpp:630 src/ui/wxWidgets/wxUtilities.cpp:72
 #: src/ui/wxWidgets/wxUtilities.cpp:77 src/ui/wxWidgets/wxUtilities.cpp:84
 msgid "File Read Error"
 msgstr "Ошибка при чтении файла"
 
-#: src/ui/wxWidgets/MenuFileHandlers.cpp:959
-#: src/ui/wxWidgets/MenuManageHandlers.cpp:241
+#: src/ui/wxWidgets/MenuFileHandlers.cpp:961
+#: src/ui/wxWidgets/MenuManageHandlers.cpp:243
 #: src/ui/wxWidgets/wxUtilities.cpp:71
 msgid "Could not open file for reading!"
 msgstr "Невозможно открыть файл для чтения!"
 
-#: src/ui/wxWidgets/MenuFileHandlers.cpp:964
+#: src/ui/wxWidgets/MenuFileHandlers.cpp:966
 msgid "Invalid format"
 msgstr "Недопустимый формат"
 
-#: src/ui/wxWidgets/MenuFileHandlers.cpp:981
+#: src/ui/wxWidgets/MenuFileHandlers.cpp:983
 msgid "Updated "
 msgstr "Обновлено "
 
-#: src/ui/wxWidgets/MenuFileHandlers.cpp:981
+#: src/ui/wxWidgets/MenuFileHandlers.cpp:983
 msgid "Imported "
 msgstr "Импортировано "
 
-#: src/ui/wxWidgets/MenuFileHandlers.cpp:982
-#: src/ui/wxWidgets/MenuFileHandlers.cpp:987
-#: src/ui/wxWidgets/MenuFileHandlers.cpp:1001
+#: src/ui/wxWidgets/MenuFileHandlers.cpp:984
+#: src/ui/wxWidgets/MenuFileHandlers.cpp:989
+#: src/ui/wxWidgets/MenuFileHandlers.cpp:1003
 msgid " entry"
 msgstr " элемент"
 
-#: src/ui/wxWidgets/MenuFileHandlers.cpp:982
-#: src/ui/wxWidgets/MenuFileHandlers.cpp:987
-#: src/ui/wxWidgets/MenuFileHandlers.cpp:1001
+#: src/ui/wxWidgets/MenuFileHandlers.cpp:984
+#: src/ui/wxWidgets/MenuFileHandlers.cpp:989
+#: src/ui/wxWidgets/MenuFileHandlers.cpp:1003
 msgid " entries"
 msgstr " элементов"
 
-#: src/ui/wxWidgets/MenuFileHandlers.cpp:987
+#: src/ui/wxWidgets/MenuFileHandlers.cpp:989
 msgid "Skipped "
 msgstr "Пропущено "
 
-#: src/ui/wxWidgets/MenuFileHandlers.cpp:994
+#: src/ui/wxWidgets/MenuFileHandlers.cpp:996
 msgid "with Password History errors "
 msgstr "с ошибками в истории паролей "
 
-#: src/ui/wxWidgets/MenuFileHandlers.cpp:1001
+#: src/ui/wxWidgets/MenuFileHandlers.cpp:1003
 msgid "Renamed "
 msgstr "Переименовано "
 
-#: src/ui/wxWidgets/MenuFileHandlers.cpp:1006
-#: src/ui/wxWidgets/MenuFileHandlers.cpp:1105
-#: src/ui/wxWidgets/MenuFileHandlers.cpp:1263
+#: src/ui/wxWidgets/MenuFileHandlers.cpp:1008
+#: src/ui/wxWidgets/MenuFileHandlers.cpp:1107
+#: src/ui/wxWidgets/MenuFileHandlers.cpp:1265
 msgid "Completed successfully"
 msgstr "Завершено успешно"
 
-#: src/ui/wxWidgets/MenuFileHandlers.cpp:1006
-#: src/ui/wxWidgets/MenuFileHandlers.cpp:1105
-#: src/ui/wxWidgets/MenuFileHandlers.cpp:1263
+#: src/ui/wxWidgets/MenuFileHandlers.cpp:1008
+#: src/ui/wxWidgets/MenuFileHandlers.cpp:1107
+#: src/ui/wxWidgets/MenuFileHandlers.cpp:1265
 msgid "Completed but ...."
 msgstr "Завершено, но ..."
 
-#: src/ui/wxWidgets/MenuFileHandlers.cpp:1018
-#: src/ui/wxWidgets/MenuFileHandlers.cpp:1169
-#: src/ui/wxWidgets/MenuFileHandlers.cpp:1244
-#: src/ui/wxWidgets/MenuFileHandlers.cpp:1265
-#: src/ui/wxWidgets/MenuFileHandlers.cpp:1333
+#: src/ui/wxWidgets/MenuFileHandlers.cpp:1020
+#: src/ui/wxWidgets/MenuFileHandlers.cpp:1171
+#: src/ui/wxWidgets/MenuFileHandlers.cpp:1246
+#: src/ui/wxWidgets/MenuFileHandlers.cpp:1267
+#: src/ui/wxWidgets/MenuFileHandlers.cpp:1335
 msgid "Do you wish to see a detailed report?"
 msgstr "Открыть подробный отчёт?"
 
-#: src/ui/wxWidgets/MenuFileHandlers.cpp:1038
-#: src/ui/wxWidgets/SyncWizard.cpp:673
+#: src/ui/wxWidgets/MenuFileHandlers.cpp:1040
+#: src/ui/wxWidgets/SyncWizard.cpp:676
 #, c-format
 msgid ""
 "The database:\n"
@@ -2687,12 +2700,12 @@ msgstr ""
 "\n"
 "содержит дубликаты с совпадающими комбинациями Группа/Заголовок/Имя пользователя. Для исправления запустите проверку."
 
-#: src/ui/wxWidgets/MenuFileHandlers.cpp:1039
-#: src/ui/wxWidgets/MenuFileHandlers.cpp:1089
+#: src/ui/wxWidgets/MenuFileHandlers.cpp:1041
+#: src/ui/wxWidgets/MenuFileHandlers.cpp:1091
 msgid "Import XML failed"
 msgstr "Сбой при импорте из XML"
 
-#: src/ui/wxWidgets/MenuFileHandlers.cpp:1049 src/core/core_st.cpp:276
+#: src/ui/wxWidgets/MenuFileHandlers.cpp:1051 src/core/core_st.cpp:276
 #, c-format
 msgid ""
 "Can't find XML Schema Definition file (%ls) in your PasswordSafe Application Directory.\n"
@@ -2701,19 +2714,19 @@ msgstr ""
 "Невозможно найти файл с определением XML-схемы (%ls) в каталоге Password Safe.\n"
 "Скопируйте этот файл из дистрибутива или переустановите Password Safe."
 
-#: src/ui/wxWidgets/MenuFileHandlers.cpp:1050
+#: src/ui/wxWidgets/MenuFileHandlers.cpp:1052
 msgid "Missing XSD File - "
 msgstr "XSD-файл не указан — "
 
-#: src/ui/wxWidgets/MenuFileHandlers.cpp:1050
+#: src/ui/wxWidgets/MenuFileHandlers.cpp:1052
 msgid " Build"
 msgstr " Сборка"
 
-#: src/ui/wxWidgets/MenuFileHandlers.cpp:1074
+#: src/ui/wxWidgets/MenuFileHandlers.cpp:1076
 msgid "XML"
 msgstr "XML"
 
-#: src/ui/wxWidgets/MenuFileHandlers.cpp:1094
+#: src/ui/wxWidgets/MenuFileHandlers.cpp:1096
 #, c-format
 msgid ""
 "File: %ls failed validation against XML Schema:\n"
@@ -2724,7 +2737,7 @@ msgstr ""
 "\n"
 "%ls"
 
-#: src/ui/wxWidgets/MenuFileHandlers.cpp:1099
+#: src/ui/wxWidgets/MenuFileHandlers.cpp:1101
 #, c-format
 msgid ""
 "File: %ls passed Validation but had the following errors during import:\n"
@@ -2735,25 +2748,25 @@ msgstr ""
 "\n"
 "%ls"
 
-#: src/ui/wxWidgets/MenuFileHandlers.cpp:1120
+#: src/ui/wxWidgets/MenuFileHandlers.cpp:1122
 msgid "The following records were skipped:"
 msgstr "Следующие записи были пропущены:"
 
-#: src/ui/wxWidgets/MenuFileHandlers.cpp:1122
+#: src/ui/wxWidgets/MenuFileHandlers.cpp:1124
 #, c-format
 msgid " / skipped %d"
 msgstr " / пропущено %d"
 
-#: src/ui/wxWidgets/MenuFileHandlers.cpp:1127
+#: src/ui/wxWidgets/MenuFileHandlers.cpp:1129
 msgid "The following records had errors in their Password History:"
 msgstr "Указанные записи содержали ошибки в истории паролей:"
 
-#: src/ui/wxWidgets/MenuFileHandlers.cpp:1129
+#: src/ui/wxWidgets/MenuFileHandlers.cpp:1131
 #, c-format
 msgid " / with Password History errors %d"
 msgstr " / с ошибками в истории паролей %d"
 
-#: src/ui/wxWidgets/MenuFileHandlers.cpp:1134
+#: src/ui/wxWidgets/MenuFileHandlers.cpp:1136
 msgid ""
 "The following records were renamed as an entry already exists in your "
 "database or in the Import file:"
@@ -2761,12 +2774,12 @@ msgstr ""
 "Указанные записи были переименованы, т. к. такой элемент уже существует в "
 "контейнере или импортируемом файле:"
 
-#: src/ui/wxWidgets/MenuFileHandlers.cpp:1136
+#: src/ui/wxWidgets/MenuFileHandlers.cpp:1138
 #, c-format
 msgid " / renamed %d"
 msgstr " / переименовано %d"
 
-#: src/ui/wxWidgets/MenuFileHandlers.cpp:1141
+#: src/ui/wxWidgets/MenuFileHandlers.cpp:1143
 #, c-format
 msgid ""
 "File: %ls was imported (entries validated %d / imported %d%ls%ls%ls). See "
@@ -2775,24 +2788,24 @@ msgstr ""
 "Файл %ls был импортирован (проверено элементов %d / импортировано "
 "%d%ls%ls%ls). Подробная информация находится в отчёте."
 
-#: src/ui/wxWidgets/MenuFileHandlers.cpp:1146
-#: src/ui/wxWidgets/MenuFileHandlers.cpp:1147
-#: src/ui/wxWidgets/MenuFileHandlers.cpp:1259
-#: src/ui/wxWidgets/SyncWizard.cpp:642 src/ui/wxWidgets/SyncWizard.cpp:787
-#: src/ui/wxWidgets/SyncWizard.cpp:804 src/core/core_st.cpp:111
+#: src/ui/wxWidgets/MenuFileHandlers.cpp:1148
+#: src/ui/wxWidgets/MenuFileHandlers.cpp:1149
+#: src/ui/wxWidgets/MenuFileHandlers.cpp:1261
+#: src/ui/wxWidgets/SyncWizard.cpp:645 src/ui/wxWidgets/SyncWizard.cpp:790
+#: src/ui/wxWidgets/SyncWizard.cpp:807 src/core/core_st.cpp:111
 msgid "entry"
 msgstr "элемент"
 
 # Ex.: 5 entries
-#: src/ui/wxWidgets/MenuFileHandlers.cpp:1146
-#: src/ui/wxWidgets/MenuFileHandlers.cpp:1147
-#: src/ui/wxWidgets/MenuFileHandlers.cpp:1259
-#: src/ui/wxWidgets/SyncWizard.cpp:642 src/ui/wxWidgets/SyncWizard.cpp:787
-#: src/ui/wxWidgets/SyncWizard.cpp:804 src/core/core_st.cpp:109
+#: src/ui/wxWidgets/MenuFileHandlers.cpp:1148
+#: src/ui/wxWidgets/MenuFileHandlers.cpp:1149
+#: src/ui/wxWidgets/MenuFileHandlers.cpp:1261
+#: src/ui/wxWidgets/SyncWizard.cpp:645 src/ui/wxWidgets/SyncWizard.cpp:790
+#: src/ui/wxWidgets/SyncWizard.cpp:807 src/core/core_st.cpp:109
 msgid "entries"
 msgstr "элементов"
 
-#: src/ui/wxWidgets/MenuFileHandlers.cpp:1148
+#: src/ui/wxWidgets/MenuFileHandlers.cpp:1150
 #, c-format
 msgid ""
 "Validated %d %ls\n"
@@ -2803,26 +2816,26 @@ msgstr ""
 "\n"
 "Импортировано %d %ls"
 
-#: src/ui/wxWidgets/MenuFileHandlers.cpp:1156
+#: src/ui/wxWidgets/MenuFileHandlers.cpp:1158
 msgid "XML import not supported in this release"
 msgstr "Данная версия не поддерживает импорт из XML"
 
-#: src/ui/wxWidgets/MenuFileHandlers.cpp:1159
+#: src/ui/wxWidgets/MenuFileHandlers.cpp:1161
 #, c-format
 msgid "XML import: Unexpected return code(%d)"
 msgstr "Импорт из XML: неизвестный код возврата (%d)"
 
-#: src/ui/wxWidgets/MenuFileHandlers.cpp:1188
+#: src/ui/wxWidgets/MenuFileHandlers.cpp:1190
 msgid "Import a KeePass Text File"
 msgstr "Укажите текстовый файл KeePass для импорта"
 
-#: src/ui/wxWidgets/MenuFileHandlers.cpp:1210
+#: src/ui/wxWidgets/MenuFileHandlers.cpp:1212
 #, c-format
 msgid "Text file being imported: %ls"
 msgstr "Текстовый файл импортирован: %ls"
 
-#: src/ui/wxWidgets/MenuFileHandlers.cpp:1227
-#: src/ui/wxWidgets/SyncWizard.cpp:657
+#: src/ui/wxWidgets/MenuFileHandlers.cpp:1229
+#: src/ui/wxWidgets/SyncWizard.cpp:660
 #, c-format
 msgid ""
 "%ls\n"
@@ -2833,11 +2846,11 @@ msgstr ""
 "\n"
 "Невозможно открыть файл для чтения!"
 
-#: src/ui/wxWidgets/MenuFileHandlers.cpp:1228
+#: src/ui/wxWidgets/MenuFileHandlers.cpp:1230
 msgid "File open error"
 msgstr "Ошибка при открытии файла"
 
-#: src/ui/wxWidgets/MenuFileHandlers.cpp:1242
+#: src/ui/wxWidgets/MenuFileHandlers.cpp:1244
 #, c-format
 msgid ""
 "%ls\n"
@@ -2848,25 +2861,25 @@ msgstr ""
 "\n"
 "Недопустимый формат"
 
-#: src/ui/wxWidgets/MenuFileHandlers.cpp:1245
+#: src/ui/wxWidgets/MenuFileHandlers.cpp:1247
 msgid "Import failed"
 msgstr "Сбой при импорте"
 
-#: src/ui/wxWidgets/MenuFileHandlers.cpp:1260
+#: src/ui/wxWidgets/MenuFileHandlers.cpp:1262
 #, c-format
 msgid "Imported %d %ls"
 msgstr "Импортировано %d %ls"
 
-#: src/ui/wxWidgets/MenuFileHandlers.cpp:1319
+#: src/ui/wxWidgets/MenuFileHandlers.cpp:1321
 msgid "Merging database: "
 msgstr "Слияние с контейнером: "
 
-#: src/ui/wxWidgets/MenuFileHandlers.cpp:1334
+#: src/ui/wxWidgets/MenuFileHandlers.cpp:1336
 msgid "Merge Complete"
 msgstr "Слияние завершено"
 
-#: src/ui/wxWidgets/MenuFileHandlers.cpp:1399
-#: src/ui/wxWidgets/PasswordSafeFrame.cpp:3451
+#: src/ui/wxWidgets/MenuFileHandlers.cpp:1401
+#: src/ui/wxWidgets/PasswordSafeFrame.cpp:3450
 msgid "Can't close database. There are unsaved changes in opened dialogs."
 msgstr ""
 "Невозможно закрыть контейнер. В открытых диалогах есть несохранённые "
@@ -2898,11 +2911,28 @@ msgstr ""
 "Резервные копии Password Safe (*.bak)|*.bak|Промежуточные резервные копии "
 "(*.ibak)|*.ibak||"
 
-#: src/ui/wxWidgets/MenuManageHandlers.cpp:249
+#: src/ui/wxWidgets/MenuManageHandlers.cpp:248
+#: src/ui/wxWidgets/PasswordSafeFrame.cpp:1285
+#: src/ui/wxWidgets/wxUtilities.cpp:76
+msgid ""
+"File corrupt or truncated!\n"
+"Data may have been lost or modified.\n"
+"Continue anyway?"
+msgstr ""
+"Файл повреждён или усечён!\n"
+"Возможно изменение или потеря данных.\n"
+"Всё равно продолжить?"
+
+#: src/ui/wxWidgets/MenuManageHandlers.cpp:255
+#: src/ui/wxWidgets/PasswordSafeFrame.cpp:1291
+msgid "Unspecified read error "
+msgstr "Неопознанная ошибка чтения "
+
+#: src/ui/wxWidgets/MenuManageHandlers.cpp:263
 msgid "Password Safe - <Untitled Restored Backup>"
 msgstr "Password Safe — <Восстановлено из резервной копии>"
 
-#: src/ui/wxWidgets/MenuManageHandlers.cpp:412
+#: src/ui/wxWidgets/MenuManageHandlers.cpp:426
 msgid ""
 "You have chosen not to save your changes, which will be lost. Do you wish to"
 " continue?"
@@ -2910,15 +2940,15 @@ msgstr ""
 "Вы отказались от сохранения изменений, в случае продолжения они будут "
 "потеряны. Продолжить?"
 
-#: src/ui/wxWidgets/MenuManageHandlers.cpp:412
+#: src/ui/wxWidgets/MenuManageHandlers.cpp:426
 msgid "Change database mode?"
 msgstr "Изменить режим доступа к контейнеру?"
 
-#: src/ui/wxWidgets/MenuManageHandlers.cpp:448
+#: src/ui/wxWidgets/MenuManageHandlers.cpp:462
 msgid "Requested mode change failed"
 msgstr "Сбой при изменении режима"
 
-#: src/ui/wxWidgets/MenuManageHandlers.cpp:455
+#: src/ui/wxWidgets/MenuManageHandlers.cpp:469
 msgid ""
 "The database has been changed since you opened it in R-O mode, so it is not possible to switch to R/W mode.\n"
 "\n"
@@ -2931,12 +2961,12 @@ msgstr ""
 # Часть сообщения об ошибке, отображаемого при открытии контейнера,
 # заблокированного другим экземпляром Password Safe. Process ID  -- PID
 # блокирующего экземпляра.
-#: src/ui/wxWidgets/MenuManageHandlers.cpp:479
+#: src/ui/wxWidgets/MenuManageHandlers.cpp:493
 #, c-format
 msgid " [Process ID=%ls]"
 msgstr " [ID процесса=%ls]"
 
-#: src/ui/wxWidgets/MenuManageHandlers.cpp:485
+#: src/ui/wxWidgets/MenuManageHandlers.cpp:499
 #, c-format
 msgid ""
 "Failed to switch from R-O to R/W because database is already open in R/W mode by:\n"
@@ -2947,7 +2977,7 @@ msgstr ""
 "%ls %ls\n"
 "(Файл не может быть одновременно открыт для записи несколькими пользователями)"
 
-#: src/ui/wxWidgets/MenuManageHandlers.cpp:491
+#: src/ui/wxWidgets/MenuManageHandlers.cpp:505
 msgid ""
 "Failed to switch from R-O to R/W: Could not open the database. It may have "
 "been deleted or renamed or there may be a problem with its drive."
@@ -2955,7 +2985,7 @@ msgstr ""
 "Ошибка при переключении в режим «чтение/запись»: невозможно открыть "
 "контейнер. Возможно, он был удалён, перемещён, или произошёл сбой на диске."
 
-#: src/ui/wxWidgets/MenuManageHandlers.cpp:494
+#: src/ui/wxWidgets/MenuManageHandlers.cpp:508
 msgid ""
 "Failed to switch from R-O to R/W: The file appears to be too short to be a "
 "valid database."
@@ -2963,11 +2993,11 @@ msgstr ""
 "Ошибка при переключении в режим «чтение/запись»: файл не является "
 "контейнером Password Safe (размер слишком мал)."
 
-#: src/ui/wxWidgets/MenuManageHandlers.cpp:499
+#: src/ui/wxWidgets/MenuManageHandlers.cpp:513
 msgid "Given path is a directory or file is read-only"
 msgstr "Указанный путь является каталогом или файл доступен только для чтения"
 
-#: src/ui/wxWidgets/MenuManageHandlers.cpp:507
+#: src/ui/wxWidgets/MenuManageHandlers.cpp:521
 msgid ""
 "Failed to switch from R/W to R-O: Could not release database lock.\n"
 "Try exiting and restarting program."
@@ -2985,14 +3015,14 @@ msgstr "Просмотр отчёта: %ls"
 msgid "File '%ls' not readable"
 msgstr "Файл «%ls» не может быть открыт для чтения"
 
-#: src/ui/wxWidgets/MenuViewHandlers.cpp:499
+#: src/ui/wxWidgets/MenuViewHandlers.cpp:500
 #: src/ui/wxWidgets/PasswordSafeFrame.cpp:702
-#: src/ui/wxWidgets/PasswordSafeFrame.cpp:2546
+#: src/ui/wxWidgets/PasswordSafeFrame.cpp:2545
 msgid "&Apply current"
 msgstr "&Применить текущий"
 
-#: src/ui/wxWidgets/MenuViewHandlers.cpp:503
-#: src/ui/wxWidgets/PasswordSafeFrame.cpp:2543
+#: src/ui/wxWidgets/MenuViewHandlers.cpp:504
+#: src/ui/wxWidgets/PasswordSafeFrame.cpp:2542
 msgid "&Clear current"
 msgstr "&Очистить текущий"
 
@@ -3033,93 +3063,93 @@ msgid "Please select a valid file"
 msgstr "Укажите подходящий файл"
 
 # Встречается в отчётах при указании отсутствия элементов
-#: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:123
+#: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:124
 #: src/ui/wxWidgets/PropertiesDlg.cpp:201 src/core/core_st.cpp:287
 msgid "None"
 msgstr "Нет"
 
-#: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:124
+#: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:125
 msgid "YYYYMMMDD_HHMMSS"
 msgstr "YYYYMMMDD_HHMMSS"
 
-#: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:125
+#: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:126
 msgid "Incremented Number [001-999]"
 msgstr "Автонумератор [001-999]"
 
-#: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:132 src/core/core_st.cpp:82
+#: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:133 src/core/core_st.cpp:82
 msgid "Copy password to clipboard"
 msgstr "Копировать пароль в буфер обмена"
 
-#: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:133
+#: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:134
 msgid "Edit/View selected entry"
 msgstr "Редактирование/просмотр выбранного элемента"
 
-#: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:136 src/core/core_st.cpp:81
+#: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:137 src/core/core_st.cpp:81
 msgid "Copy notes to clipboard"
 msgstr "Копировать заметки в буфер обмена"
 
 # урезано: списки DCA
-#: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:137 src/core/core_st.cpp:84
+#: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:138 src/core/core_st.cpp:84
 msgid "Copy username to clipboard"
 msgstr "Копировать имя пользователя в буфер обмена"
 
-#: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:138 src/core/core_st.cpp:83
+#: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:139 src/core/core_st.cpp:83
 msgid "Copy password to clipboard, minimize"
 msgstr "Копировать пароль в буфер и свернуть"
 
 # урезано (в настройках вып. меню для двойного щелчка)
-#: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:139 src/core/core_st.cpp:80
+#: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:140 src/core/core_st.cpp:80
 msgid "Browse to URL + Autotype"
 msgstr "Перейти по ссылке и выполнить автонабор"
 
-#: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:204
+#: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:205
 msgid "Backups"
 msgstr "Резервные копии"
 
 # Вкладка настроек
-#: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:214
+#: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:215
 msgid "Display"
 msgstr "Вид"
 
-#: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:224
+#: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:225
 msgid "Miscellaneous"
 msgstr "Разное"
 
-#: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:244
+#: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:245
 msgid "Security"
 msgstr "Безопасность"
 
-#: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:254
+#: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:255
 msgid "Shortcuts"
 msgstr "Комбинации клавиш"
 
-#: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:267
+#: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:268
 msgid "System"
 msgstr "Система"
 
-#: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:320
+#: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:321
 msgid "Save database immediately after any change"
 msgstr "Сохранять контейнер после любых изменений"
 
-#: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:324
+#: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:325
 msgid "Intermediate Backups"
 msgstr "Промежуточная резервная копия"
 
 # урезано из-за ограничения длины
-#: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:327
+#: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:328
 msgid "Create intermediate backups (.ibak) before saving"
 msgstr "Создавать копию (.ibak) перед сохранением"
 
-#: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:331
+#: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:332
 msgid "Backup Name"
 msgstr "Имя для резервной копии"
 
 # настройки резервных копий, "префикс", чтобы было совместимо с other=другой
-#: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:334
+#: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:335
 msgid "Base:"
 msgstr "Префикс:"
 
-#: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:337
+#: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:338
 msgid "Database name"
 msgstr "Имя контейнера"
 
@@ -3127,302 +3157,302 @@ msgstr "Имя контейнера"
 # копий
 # и
 # Импорт из TXT (разделитель)
-#: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:343
-#: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:399
+#: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:344
+#: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:400
 msgid "Other:"
 msgstr "Другой:"
 
-#: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:353
+#: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:354
 msgid "Suffix:"
 msgstr "Суффикс:"
 
-#: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:365
+#: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:366
 msgid "Max."
 msgstr "Макс."
 
-#: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:381
+#: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:382
 msgid "Example:"
 msgstr "Пример:"
 
-#: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:390
+#: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:391
 msgid "Backup directory:"
 msgstr "Каталог для резервных копий:"
 
-#: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:393
+#: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:394
 msgid "Same as database's"
 msgstr "Такой же как у контейнера"
 
-#: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:427
+#: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:428
 msgid "Always keep Password Safe on top"
 msgstr "Располагать Password Safe поверх всех окон"
 
-#: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:431
+#: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:432
 msgid "Show Username in Tree View"
 msgstr "Показывать имя пользователя в дереве"
 
-#: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:435
+#: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:436
 msgid "Show Password in Tree View"
 msgstr "Показывать пароль в дереве"
 
-#: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:439
+#: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:440
 msgid "Show Password in Add && Edit"
 msgstr "Показывать пароль при добавлении и редактировании"
 
-#: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:443
+#: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:444
 msgid "Show Notes in Edit"
 msgstr "Показывать заметки при редактировании"
 
 # урезано
-#: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:447
+#: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:448
 msgid "Show Notes as ToolTips in Tree && List views"
 msgstr "Показывать заметки во всплывающей подсказке"
 
-#: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:451
+#: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:452
 msgid "Word Wrap Notes in Add && Edit"
 msgstr "При редактировании переносить заметки по словам"
 
-#: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:455
+#: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:456
 msgid "Put Groups first in Tree View"
 msgstr "Размещать группы вверху дерева"
 
 # Предупреждать за n дней до истечения пароля
-#: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:461
+#: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:462
 msgid "Warn"
 msgstr "Предупр. за"
 
-#: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:476
+#: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:477
 msgid "Show Menu Separator"
 msgstr "Показывать разделители меню"
 
-#: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:480
+#: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:481
 msgid "Auto-adjust column width"
 msgstr "Автоматически подбирать ширину столбцов"
 
-#: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:484
+#: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:485
 msgid "Show Text in Toolbar"
 msgstr "Показывать подписи на панели инструментов"
 
-#: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:488
+#: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:489
 msgid "Show Alias Selection in Add && Edit"
 msgstr "Показывать кнопку выбора псевдонима при добавлении и редактировании"
 
-#: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:492
+#: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:493
 msgid "days before passwords expire"
 msgstr "дней до истечения пароля"
 
-#: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:496
+#: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:497
 msgid "&Fully collapsed"
 msgstr "Полностью &свёрнуто"
 
-#: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:497
+#: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:498
 msgid "&Fully expanded"
 msgstr "Полностью &развёрнуто"
 
-#: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:498
+#: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:499
 msgid "&Same as when last saved"
 msgstr "Такой же, как при &последнем сохранении"
 
-#: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:499
+#: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:500
 msgid "Initial Tree View"
 msgstr "Вид дерева при старте"
 
-#: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:529
+#: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:530
 msgid "Confirm deletion of items"
 msgstr "Подтверждать удаление элементов"
 
-#: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:533
+#: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:534
 msgid "Record last access times"
 msgstr "Время последнего доступа"
 
-#: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:537
+#: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:538
 msgid "Escape key closes application"
 msgstr "Закрывать приложение по Esc"
 
 # Вкладка прочее, обычный режим, урезано
-#: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:543
+#: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:544
 msgid "Double-Click Action:"
 msgstr "Действие по двойному щелчку:"
 
-#: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:564
+#: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:565
 msgid "Shift-Double-Click Action:"
 msgstr "Действие по Shift + двойной щелчок:"
 
-#: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:574
+#: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:575
 msgid "Minimize after Autotype"
 msgstr "Свернуть после автонабора"
 
-#: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:581
+#: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:582
 msgid "Default Autotype string:"
 msgstr "Строка автонабора по умолчанию:"
 
-#: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:590
+#: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:591
 msgid "Default Username"
 msgstr "Имя пользователя по умолчанию"
 
-#: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:595
+#: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:596
 msgid "Use"
 msgstr "Задать"
 
-#: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:602
+#: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:603
 msgid "as default username"
 msgstr "как «имя по умолчанию»"
 
-#: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:606
+#: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:607
 msgid "Query user to set default username"
 msgstr "Запросить у пользователя имя по умолчанию"
 
-#: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:610
+#: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:611
 msgid "Alternate Browser"
 msgstr "Альтернативный браузер"
 
-#: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:624
+#: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:625
 msgid "Browser Command Line parameters"
 msgstr "Параметры командной строки браузера"
 
-#: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:669
+#: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:670
 msgid "previous passwords per entry"
 msgstr "предыдущих паролей для элемента"
 
 # вкладка "история паролей"
-#: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:676
+#: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:677
 msgid "Default password expiration (days)"
 msgstr "Срок действия пароля по умолчанию (в днях)"
 
-#: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:691
+#: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:692
 msgid "Manage password history of current entries"
 msgstr "Управление историей паролей для существующих элементов"
 
-#: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:694
+#: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:695
 msgid "No change"
 msgstr "Без изменений"
 
-#: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:698
+#: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:699
 msgid "Stop saving previous passwords"
 msgstr "Перестать сохранять предыдущие пароли"
 
-#: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:702
+#: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:703
 msgid "Start saving previous passwords"
 msgstr "Начать сохранение предыдущих паролей"
 
-#: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:706
+#: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:707
 msgid "Set maximum number of passwords saved to above value"
 msgstr ""
 "Установить максимальное количество сохраняемых паролей равным указанному "
 "значению"
 
-#: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:710
+#: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:711
 msgid "Clear password history for ALL entries"
 msgstr "Очистить историю паролей у ВСЕХ элементов"
 
 # урезано (галка в настройке истории)
-#: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:714
+#: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:715
 msgid "Apply these changes to Protected Entries (if required)."
 msgstr "Применить и к защищённым элементам"
 
-#: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:737
+#: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:738
 msgid "Clear clipboard upon minimize"
 msgstr "Очищать буфер обмена при сворачивании"
 
-#: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:741
+#: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:742
 msgid "Clear clipboard upon exit"
 msgstr "Очищать буфер обмена при выходе"
 
-#: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:745
+#: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:746
 msgid "Confirm copy of password to clipboard"
 msgstr "Подтверждать копирование пароля в буфер обмена"
 
-#: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:749
+#: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:750
 msgid "'Browse to URL' copies password to clipboard"
 msgstr "«Перейти по ссылке» копирует пароль в буфер обмена"
 
-#: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:753
+#: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:754
 msgid "Lock password database on minimize"
 msgstr "Блокировать контейнер при сворачивании"
 
-#: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:757
+#: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:758
 msgid "Lock password database on workstation lock (Not Implemented)"
 msgstr "Блокировать контейнер при блокировке компьютера (не реализовано)"
 
-#: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:763
+#: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:764
 msgid "Lock password database after"
 msgstr "Блокировать контейнер после "
 
 # Ex.: "Lock password database after 5 minutes idle"
-#: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:778
+#: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:779
 msgid "minutes idle"
 msgstr "минут бездействия"
 
-#: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:783
+#: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:784
 msgid "Unlock Difficulty:"
 msgstr "Сложность перебора для мастер-пароля:"
 
 # Unlock difficulty
-#: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:791
+#: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:792
 msgid "Standard"
 msgstr "обычная"
 
 # Unlock difficulty
-#: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:796
+#: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:797
 msgid "Maximum"
 msgstr "максимальная"
 
-#: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:843
+#: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:844
 msgid "System Tray"
 msgstr "Значок в области уведомлений"
 
-#: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:847
+#: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:848
 msgid "Put icon in System Tray"
 msgstr "Отображать значок в области уведомлений"
 
-#: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:853
-#: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:885
+#: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:854
+#: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:886
 msgid "  Remember last"
 msgstr "  Хранить последние"
 
-#: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:867
+#: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:868
 msgid "used entries in System Tray menu"
 msgstr "недавно использованных элементов в меню значка"
 
-#: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:870
+#: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:871
 msgid "Start Password Safe at Login (Not Implemented)"
 msgstr "Запускать Password Safe при входе в систему (не реализовано)"
 
-#: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:875
+#: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:876
 msgid ""
 "There appears to be no system tray support in your current environment."
 msgstr ""
 "Похоже, текущее окружение не поддерживает работу с областью уведомлений."
 
-#: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:880
+#: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:881
 msgid "Recent Password Safe Databases"
 msgstr "Недавние контейнеры"
 
-#: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:899
+#: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:900
 msgid "databases"
 msgstr "контейнеров"
 
-#: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:902
+#: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:903
 msgid "Recent Databases on File Menu rather than as a sub-menu"
 msgstr "Отображать недавние контейнеры в меню Файл, а не в подменю"
 
-#: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:906
+#: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:907
 msgid "Open database as read-only by default"
 msgstr "По умолчанию открывать контейнер только для чтения"
 
-#: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:910
+#: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:911
 msgid "Allow multiple instances"
 msgstr "Разрешить одновременный запуск нескольких копий"
 
-#: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:915
+#: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:916
 msgid "Use Primary Selection for clipboard"
 msgstr ""
 "Использовать «буфер текущего выделения» при копировании в буфер обмена"
 
-#: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:919
+#: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:920
 msgid "Use alternate AutoType method"
 msgstr "Использовать альтернативный способ автонабора"
 
-#: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:921
+#: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:922
 msgid ""
 "When set, use XTEST for AutoType instead of XSendEvent.\n"
 "XSendEvent can handle more control keys, but may be blocked by some applications."
@@ -3430,19 +3460,19 @@ msgstr ""
 "Если выбрано, для автонабора будет использован XTEST вместо XSendEvent.\n"
 "XSendEvent поддерживает большее количество комбинаций, но может быть заблокирован некоторыми приложениями."
 
-#: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:923
+#: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:924
 msgid "If AutoType doesn't work, setting this may help."
 msgstr "Если автонабор не работает, попробуйте установить этот флажок."
 
-#: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:1304
+#: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:1298
 msgid "Select a directory"
 msgstr "Выберите каталог"
 
-#: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:1352
+#: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:1346
 msgid "Select a Browser"
 msgstr "Укажите браузер"
 
-#: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:1376
+#: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:1370
 #, c-format
 msgid ""
 "Number of entries that had their settings changed to not save password "
@@ -3450,14 +3480,14 @@ msgid ""
 msgstr ""
 "Количество элементов для которых отключено ведение истории паролей: %d"
 
-#: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:1381
+#: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:1375
 #, c-format
 msgid ""
 "Number of entries that had their settings changed to save password history "
 "was: %d"
 msgstr "Количество элементов для которых включено ведение истории паролей: %d"
 
-#: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:1386
+#: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:1380
 #, c-format
 msgid ""
 "Number of entries that had their 'maximum saved passwords' changed to the "
@@ -3466,7 +3496,7 @@ msgstr ""
 "Количество элементов у которых значение «количество запоминаемых паролей» "
 "было изменено на новое: %d"
 
-#: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:1391
+#: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:1385
 #, c-format
 msgid "Number of entries that had their password history removed was %d"
 msgstr "Количество элементов для которых была удалена история паролей: %d"
@@ -3601,7 +3631,7 @@ msgid "S&ynchronize..."
 msgstr "Синх&ронизировать..."
 
 #: src/ui/wxWidgets/PasswordSafeFrame.cpp:617
-#: src/ui/wxWidgets/PasswordSafeFrame.cpp:3110
+#: src/ui/wxWidgets/PasswordSafeFrame.cpp:3109
 msgid "Change R/W Mode"
 msgstr "Переключить в режим «чтение/запись» (R-W)"
 
@@ -3646,7 +3676,7 @@ msgid "&Duplicate Entry\tCtrl+D"
 msgstr "Ду&блировать элемент\tCtrl+D"
 
 #: src/ui/wxWidgets/PasswordSafeFrame.cpp:640
-#: src/ui/wxWidgets/PasswordSafeFrame.cpp:2007
+#: src/ui/wxWidgets/PasswordSafeFrame.cpp:2017
 msgid "Protect Entry"
 msgstr "Защитить элемент"
 
@@ -3671,7 +3701,7 @@ msgid "Display subset of Password\tCtrl+B"
 msgstr "Показать часть пароля\tCtrl+B"
 
 #: src/ui/wxWidgets/PasswordSafeFrame.cpp:652
-#: src/ui/wxWidgets/PasswordSafeFrame.cpp:1913
+#: src/ui/wxWidgets/PasswordSafeFrame.cpp:1923
 msgid "Display Password as &QR code"
 msgstr "Показать &QR-код пароля"
 
@@ -3696,19 +3726,19 @@ msgid "&Browse to URL\tCtrl+L"
 msgstr "Пе&рейти по ссылке\tCtrl+L"
 
 #: src/ui/wxWidgets/PasswordSafeFrame.cpp:659
-#: src/ui/wxWidgets/PasswordSafeFrame.cpp:1939
-#: src/ui/wxWidgets/SystemTray.cpp:269
+#: src/ui/wxWidgets/PasswordSafeFrame.cpp:1949
+#: src/ui/wxWidgets/SystemTray.cpp:274
 msgid "Browse to URL + &Autotype"
 msgstr "Перейти по ссылке и выполнить &автонабор"
 
 #: src/ui/wxWidgets/PasswordSafeFrame.cpp:660
-#: src/ui/wxWidgets/PasswordSafeFrame.cpp:1940
+#: src/ui/wxWidgets/PasswordSafeFrame.cpp:1950
 msgid "Send &email"
 msgstr "Отправить &письмо"
 
 #: src/ui/wxWidgets/PasswordSafeFrame.cpp:661
-#: src/ui/wxWidgets/PasswordSafeFrame.cpp:1941
-#: src/ui/wxWidgets/SystemTray.cpp:276
+#: src/ui/wxWidgets/PasswordSafeFrame.cpp:1951
+#: src/ui/wxWidgets/SystemTray.cpp:281
 msgid "&Run Command"
 msgstr "&Выполнить команду"
 
@@ -3717,7 +3747,7 @@ msgid "Perform Auto&type\tCtrl+T"
 msgstr "&Автонабор\tCtrl+T"
 
 #: src/ui/wxWidgets/PasswordSafeFrame.cpp:663
-#: src/ui/wxWidgets/PasswordSafeFrame.cpp:1952
+#: src/ui/wxWidgets/PasswordSafeFrame.cpp:1962
 msgid "Create &Shortcut"
 msgstr "Создать &ярлык"
 
@@ -3928,7 +3958,7 @@ msgid "Visit Password Safe &website..."
 msgstr "Посетить &сайт Password Safe..."
 
 #: src/ui/wxWidgets/PasswordSafeFrame.cpp:762
-#: src/ui/wxWidgets/SystemTray.cpp:162
+#: src/ui/wxWidgets/SystemTray.cpp:163
 msgid "&About Password Safe..."
 msgstr "&О Password Safe..."
 
@@ -3936,301 +3966,319 @@ msgstr "&О Password Safe..."
 msgid "Select Language"
 msgstr "Выбрать язык"
 
-#: src/ui/wxWidgets/PasswordSafeFrame.cpp:1507
+#: src/ui/wxWidgets/PasswordSafeFrame.cpp:1517
 msgid "Open database"
 msgstr "Открыть контейнер"
 
-#: src/ui/wxWidgets/PasswordSafeFrame.cpp:1845
+#: src/ui/wxWidgets/PasswordSafeFrame.cpp:1855
 #, c-format
 msgid "Unknown code: %d"
 msgstr "Неизвестный код: %d"
 
-#: src/ui/wxWidgets/PasswordSafeFrame.cpp:1886
-#: src/ui/wxWidgets/PasswordSafeFrame.cpp:1902
+#: src/ui/wxWidgets/PasswordSafeFrame.cpp:1896
+#: src/ui/wxWidgets/PasswordSafeFrame.cpp:1912
 msgid "Add &Entry"
 msgstr "Добавить &элемент"
 
-#: src/ui/wxWidgets/PasswordSafeFrame.cpp:1889
+#: src/ui/wxWidgets/PasswordSafeFrame.cpp:1899
 msgid "Add &Group"
 msgstr "Добавить &группу"
 
-#: src/ui/wxWidgets/PasswordSafeFrame.cpp:1892
+#: src/ui/wxWidgets/PasswordSafeFrame.cpp:1902
 msgid "&Rename Group"
 msgstr "&Переименовать группу"
 
-#: src/ui/wxWidgets/PasswordSafeFrame.cpp:1893
+#: src/ui/wxWidgets/PasswordSafeFrame.cpp:1903
 msgid "&Delete Group"
 msgstr "&Удалить группу"
 
-#: src/ui/wxWidgets/PasswordSafeFrame.cpp:1909
+#: src/ui/wxWidgets/PasswordSafeFrame.cpp:1919
 msgid "Copy &Username to Clipboard"
 msgstr "Копировать &имя пользователя в буфер обмена"
 
-#: src/ui/wxWidgets/PasswordSafeFrame.cpp:1910
+#: src/ui/wxWidgets/PasswordSafeFrame.cpp:1920
 msgid "&Copy Password to Clipboard"
 msgstr "&Копировать пароль в буфер обмена"
 
-#: src/ui/wxWidgets/PasswordSafeFrame.cpp:1911
+#: src/ui/wxWidgets/PasswordSafeFrame.cpp:1921
 msgid "Display subset of Password"
 msgstr "Показать часть пароля"
 
 # урезано, д.б. двухфакторной аутентификации
-#: src/ui/wxWidgets/PasswordSafeFrame.cpp:1915
+#: src/ui/wxWidgets/PasswordSafeFrame.cpp:1925
 msgid "Copy Aut&h Code to Clipboard"
 msgstr "Копировать код &аутентификации в буфер обмена"
 
-#: src/ui/wxWidgets/PasswordSafeFrame.cpp:1917
+#: src/ui/wxWidgets/PasswordSafeFrame.cpp:1927
 msgid "Copy &Notes to Clipboard"
 msgstr "Копировать &заметки в буфер обмена"
 
-#: src/ui/wxWidgets/PasswordSafeFrame.cpp:1918
+#: src/ui/wxWidgets/PasswordSafeFrame.cpp:1928
 msgid "Copy UR&L to Clipboard"
 msgstr "Копировать &ссылку в буфер обмена"
 
-#: src/ui/wxWidgets/PasswordSafeFrame.cpp:1919
+#: src/ui/wxWidgets/PasswordSafeFrame.cpp:1929
 msgid "Copy email to Clipboard"
 msgstr "Копировать E-mail в буфер обмена"
 
-#: src/ui/wxWidgets/PasswordSafeFrame.cpp:1920
+#: src/ui/wxWidgets/PasswordSafeFrame.cpp:1930
 msgid "Copy Run Command to Clipboard"
 msgstr "Копировать команду в буфер обмена"
 
-#: src/ui/wxWidgets/PasswordSafeFrame.cpp:1935
+#: src/ui/wxWidgets/PasswordSafeFrame.cpp:1945
 msgid "Copy Custom &Field Value..."
 msgstr "Копировать значение &настраиваемого поля..."
 
-#: src/ui/wxWidgets/PasswordSafeFrame.cpp:1938
-#: src/ui/wxWidgets/SystemTray.cpp:268
+#: src/ui/wxWidgets/PasswordSafeFrame.cpp:1948
+#: src/ui/wxWidgets/SystemTray.cpp:273
 msgid "&Browse to URL"
 msgstr "Пе&рейти по ссылке"
 
-#: src/ui/wxWidgets/PasswordSafeFrame.cpp:1942
+#: src/ui/wxWidgets/PasswordSafeFrame.cpp:1952
 msgid "Perform Auto &Type"
 msgstr "&Автонабор"
 
-#: src/ui/wxWidgets/PasswordSafeFrame.cpp:1945
+#: src/ui/wxWidgets/PasswordSafeFrame.cpp:1955
 #: src/ui/wxWidgets/SelectAliasDlg.cpp:496
 msgid "&View Entry..."
 msgstr "&Просмотр элемента..."
 
-#: src/ui/wxWidgets/PasswordSafeFrame.cpp:1948
+#: src/ui/wxWidgets/PasswordSafeFrame.cpp:1958
 msgid "Edit Entry..."
 msgstr "Редактировать элемент..."
 
-#: src/ui/wxWidgets/PasswordSafeFrame.cpp:1950
+#: src/ui/wxWidgets/PasswordSafeFrame.cpp:1960
 msgid "&Duplicate Entry"
 msgstr "Ду&блировать элемент"
 
-#: src/ui/wxWidgets/PasswordSafeFrame.cpp:1951
+#: src/ui/wxWidgets/PasswordSafeFrame.cpp:1961
 msgid "Delete Entry"
 msgstr "Удалить элемент"
 
-#: src/ui/wxWidgets/PasswordSafeFrame.cpp:1993
+#: src/ui/wxWidgets/PasswordSafeFrame.cpp:2003
 msgid "Goto &Shortcuts..."
 msgstr "Перейти к ярлыку..."
 
-#: src/ui/wxWidgets/PasswordSafeFrame.cpp:1996
+#: src/ui/wxWidgets/PasswordSafeFrame.cpp:2006
 msgid "&Go to Base entry"
 msgstr "Перейти &к исходному элементу"
 
-#: src/ui/wxWidgets/PasswordSafeFrame.cpp:1998
+#: src/ui/wxWidgets/PasswordSafeFrame.cpp:2008
 msgid "View &Base entry"
 msgstr "Просмотр &исходного элемента"
 
-#: src/ui/wxWidgets/PasswordSafeFrame.cpp:2001
+#: src/ui/wxWidgets/PasswordSafeFrame.cpp:2011
 msgid "&Edit Base entry"
 msgstr "&Редактировать исходный элемент"
 
-#: src/ui/wxWidgets/PasswordSafeFrame.cpp:2129
+#: src/ui/wxWidgets/PasswordSafeFrame.cpp:2116
 msgid "Missing authentication secret key."
 msgstr "Не указан секретный ключ для двухфакторной аутентификации."
 
 # заголовок диалога
-#: src/ui/wxWidgets/PasswordSafeFrame.cpp:2130
-#: src/ui/wxWidgets/PasswordSafeFrame.cpp:2140
+#: src/ui/wxWidgets/PasswordSafeFrame.cpp:2117
+#: src/ui/wxWidgets/PasswordSafeFrame.cpp:2127
 msgid "Authentication Code Error"
 msgstr "Ошибка при получении кода двухфакторной аутентификации"
 
-#: src/ui/wxWidgets/PasswordSafeFrame.cpp:2139
+#: src/ui/wxWidgets/PasswordSafeFrame.cpp:2126
 msgid "An error occurred obtaining the authentication code."
 msgstr "Ошибка при получении кода двухфакторной аутентификации."
 
-#: src/ui/wxWidgets/PasswordSafeFrame.cpp:2238
+#: src/ui/wxWidgets/PasswordSafeFrame.cpp:2237
 #, c-format
 msgid "\tAuthentication code %ls is valid for %ls seconds"
 msgstr "\tКод аутентификации %ls действителен %ls с"
 
-#: src/ui/wxWidgets/PasswordSafeFrame.cpp:2759
+#: src/ui/wxWidgets/PasswordSafeFrame.cpp:2758
 msgid "Could not re-load database: "
 msgstr "Невозможно перезагрузить контейнер: "
 
-#: src/ui/wxWidgets/PasswordSafeFrame.cpp:2760
+#: src/ui/wxWidgets/PasswordSafeFrame.cpp:2759
 msgid "Error re-loading last database"
 msgstr "Ошибка при загрузке последнего контейнера"
 
-#: src/ui/wxWidgets/PasswordSafeFrame.cpp:3046
+#: src/ui/wxWidgets/PasswordSafeFrame.cpp:3045
 msgid "There was an error loading the database: "
 msgstr "Ошибка при загрузке контейнера: "
 
-#: src/ui/wxWidgets/PasswordSafeFrame.cpp:3047
+#: src/ui/wxWidgets/PasswordSafeFrame.cpp:3046
 msgid "Could not load database"
 msgstr "Невозможно загрузить контейнер"
 
-#: src/ui/wxWidgets/PasswordSafeFrame.cpp:3099
+#: src/ui/wxWidgets/PasswordSafeFrame.cpp:3098
 msgid "Change to R/W"
 msgstr "Переключить в режим «чтение/запись» (R-W)"
 
-#: src/ui/wxWidgets/PasswordSafeFrame.cpp:3099
+#: src/ui/wxWidgets/PasswordSafeFrame.cpp:3098
 msgid "Change to R-O"
 msgstr "Переключить в режим «только чтение» (R-O)"
 
-#: src/ui/wxWidgets/PasswordSafeFrame.cpp:3128
+#: src/ui/wxWidgets/PasswordSafeFrame.cpp:3127
 msgid "Group copied "
 msgstr "Группа скопирована "
 
-#: src/ui/wxWidgets/PasswordSafeFrame.cpp:3131
+#: src/ui/wxWidgets/PasswordSafeFrame.cpp:3130
 msgid "Title copied "
 msgstr "Заголовок скопирован "
 
-#: src/ui/wxWidgets/PasswordSafeFrame.cpp:3134
+#: src/ui/wxWidgets/PasswordSafeFrame.cpp:3133
 msgid "User copied "
 msgstr "Имя пользователя скопировано "
 
-#: src/ui/wxWidgets/PasswordSafeFrame.cpp:3137
+#: src/ui/wxWidgets/PasswordSafeFrame.cpp:3136
 msgid "Pswd copied "
 msgstr "Пароль скопирован "
 
-#: src/ui/wxWidgets/PasswordSafeFrame.cpp:3140
+#: src/ui/wxWidgets/PasswordSafeFrame.cpp:3139
 msgid "Auth Code copied "
 msgstr "Код аутентификации скопирован "
 
-#: src/ui/wxWidgets/PasswordSafeFrame.cpp:3143
+#: src/ui/wxWidgets/PasswordSafeFrame.cpp:3142
 msgid "Notes copied "
 msgstr "Заметки скопированы "
 
 # не 'ссылка', т. к. коллизия со ссылками на пароли
-#: src/ui/wxWidgets/PasswordSafeFrame.cpp:3146
+#: src/ui/wxWidgets/PasswordSafeFrame.cpp:3145
 msgid "URL copied "
 msgstr "URL скопирован "
 
-#: src/ui/wxWidgets/PasswordSafeFrame.cpp:3149
+#: src/ui/wxWidgets/PasswordSafeFrame.cpp:3148
 msgid "Autotype copied "
 msgstr "«Автонабор» скопирован "
 
-#: src/ui/wxWidgets/PasswordSafeFrame.cpp:3152
+#: src/ui/wxWidgets/PasswordSafeFrame.cpp:3151
 msgid "RunCmd copied "
 msgstr "Команда скопирована "
 
-#: src/ui/wxWidgets/PasswordSafeFrame.cpp:3155
+#: src/ui/wxWidgets/PasswordSafeFrame.cpp:3154
 msgid "Email copied "
 msgstr "E-mail скопирован "
 
-#: src/ui/wxWidgets/PasswordSafeFrame.cpp:3158
+#: src/ui/wxWidgets/PasswordSafeFrame.cpp:3157
 msgid "Custom field copied "
 msgstr "Значение настраиваемого поля скопировано  "
 
-#: src/ui/wxWidgets/PasswordSafeFrame.cpp:3161
+#: src/ui/wxWidgets/PasswordSafeFrame.cpp:3160
 msgid "Password History copied "
 msgstr "Скопирована история паролей "
 
-#: src/ui/wxWidgets/PasswordSafeFrame.cpp:3164
+#: src/ui/wxWidgets/PasswordSafeFrame.cpp:3163
 msgid "Old Pswd copied "
 msgstr "Старый пароль скопирован "
 
-#: src/ui/wxWidgets/PasswordSafeFrame.cpp:3209
+#: src/ui/wxWidgets/PasswordSafeFrame.cpp:3208
 msgid "Select Tree/List display font"
 msgstr "Выбор шрифта для дерева/списка"
 
-#: src/ui/wxWidgets/PasswordSafeFrame.cpp:3226
+#: src/ui/wxWidgets/PasswordSafeFrame.cpp:3225
 msgid "Select Add/Edit display font"
 msgstr "Выбор шрифта для диалога Вставки/Редактирования"
 
-#: src/ui/wxWidgets/PasswordSafeFrame.cpp:3230
+#: src/ui/wxWidgets/PasswordSafeFrame.cpp:3229
 msgid "Select Password display font"
 msgstr "Выбор шрифта для отображения паролей"
 
-#: src/ui/wxWidgets/PasswordSafeFrame.cpp:3234
+#: src/ui/wxWidgets/PasswordSafeFrame.cpp:3233
 msgid "Select Notes display font"
 msgstr "Выбор шрифта для заметок"
 
-#: src/ui/wxWidgets/PasswordSafeFrame.cpp:3238
+#: src/ui/wxWidgets/PasswordSafeFrame.cpp:3237
 msgid "Select Virtual Keyboard font"
 msgstr "Выбор шрифта для экранной клавиатуры"
 
-#: src/ui/wxWidgets/PasswordSafeSearch.cpp:129
+#: src/ui/wxWidgets/PasswordSafeSearch.cpp:145
 msgid "Search text input field"
 msgstr "Поле ввода для поиска"
 
-#: src/ui/wxWidgets/PasswordSafeSearch.cpp:130
+#: src/ui/wxWidgets/PasswordSafeSearch.cpp:146
 msgid "Find Next"
 msgstr "Найти следующий"
 
-#: src/ui/wxWidgets/PasswordSafeSearch.cpp:131
+#: src/ui/wxWidgets/PasswordSafeSearch.cpp:147
+#: src/ui/wxWidgets/PasswordSafeSearch.cpp:458
 msgid "Case Insensitive Search"
 msgstr "Поиск без учёта регистра"
 
-#: src/ui/wxWidgets/PasswordSafeSearch.cpp:457
-msgid "Case Sensitive Search"
-msgstr "Поиск с учётом регистра"
-
-#: src/ui/wxWidgets/PasswordSafeSearch.cpp:132
-#: src/ui/wxWidgets/PasswordSafeSearch.cpp:394
+#: src/ui/wxWidgets/PasswordSafeSearch.cpp:148
+#: src/ui/wxWidgets/PasswordSafeSearch.cpp:423
 msgid "Advanced Find Options"
 msgstr "Расширенные настройки поиска"
 
-#: src/ui/wxWidgets/PasswordSafeSearch.cpp:133
+#: src/ui/wxWidgets/PasswordSafeSearch.cpp:149
 msgid "Create report of previous Find search"
 msgstr "Создать отчёт по результатам предыдущего поиска"
 
-#: src/ui/wxWidgets/PasswordSafeSearch.cpp:134
+#: src/ui/wxWidgets/PasswordSafeSearch.cpp:150
 msgid "Clear Find"
 msgstr "Очистить поле поиска"
 
-#: src/ui/wxWidgets/PasswordSafeSearch.cpp:135
+#: src/ui/wxWidgets/PasswordSafeSearch.cpp:151
 msgid "Search status"
 msgstr "Статус поиска"
 
-#: src/ui/wxWidgets/PasswordSafeSearch.cpp:238
+#: src/ui/wxWidgets/PasswordSafeSearch.cpp:255
 msgid "&Find next...\tF3"
 msgstr "&Найти следующий...\tF3"
 
-#: src/ui/wxWidgets/PasswordSafeSearch.cpp:241
+#: src/ui/wxWidgets/PasswordSafeSearch.cpp:258
 msgid "&Find previous...\tSHIFT+F3"
 msgstr "Найти &предыдущий...\tSHIFT+F3"
 
-#: src/ui/wxWidgets/PasswordSafeSearch.cpp:429
+#: src/ui/wxWidgets/PasswordSafeSearch.cpp:443
 msgid "search"
 msgstr "поиска"
 
-#: src/ui/wxWidgets/PasswordSafeSearch.cpp:486
-msgid "searched"
-msgstr "проверены"
+#: src/ui/wxWidgets/PasswordSafeSearch.cpp:458
+msgid "Case Sensitive Search"
+msgstr "Поиск с учётом регистра"
 
-#: src/ui/wxWidgets/PasswordSafeSearch.cpp:489
+#: src/ui/wxWidgets/PasswordSafeSearch.cpp:511
+msgid "searched"
+msgstr "были использованы при поиске"
+
+#: src/ui/wxWidgets/PasswordSafeSearch.cpp:527
+#: src/ui/wxWidgets/SelectionCriteria.cpp:106
+msgid "All entries"
+msgstr "Все элементы"
+
+#: src/ui/wxWidgets/PasswordSafeSearch.cpp:528
+#: src/ui/wxWidgets/SelectionCriteria.cpp:117
+#: src/ui/wxWidgets/SelectionCriteria.cpp:119
+msgid " were "
+msgstr " были "
+
+#: src/ui/wxWidgets/PasswordSafeSearch.cpp:531
+#: src/ui/wxWidgets/SelectionCriteria.cpp:130
+#, c-format
+msgid "\tThe following fields were %ls"
+msgstr "\tСледующие поля были %ls"
+
+#: src/ui/wxWidgets/PasswordSafeSearch.cpp:541
 msgid "(case-sensitive)"
 msgstr "(с учётом регистра)"
 
-#: src/ui/wxWidgets/PasswordSafeSearch.cpp:489
+#: src/ui/wxWidgets/PasswordSafeSearch.cpp:541
 msgid "(not case-sensitive)"
 msgstr "(без учёта регистра)"
 
-#: src/ui/wxWidgets/PasswordSafeSearch.cpp:711
+#: src/ui/wxWidgets/PasswordSafeSearch.cpp:778
 msgid "Search hit bottom, continuing at top."
 msgstr "Поиск достиг конца, продолжено с начала."
 
-#: src/ui/wxWidgets/PasswordSafeSearch.cpp:729
+#: src/ui/wxWidgets/PasswordSafeSearch.cpp:796
 msgid "Search hit top, continuing at bottom."
 msgstr "Поиск достиг начала, продолжено с конца."
 
-#: src/ui/wxWidgets/PasswordSafeSearch.cpp:746
+#: src/ui/wxWidgets/PasswordSafeSearch.cpp:813
 msgid "No matches found"
 msgstr "Совпадений не обнаружено"
 
-#: src/ui/wxWidgets/PasswordSafeSearch.cpp:749
+#: src/ui/wxWidgets/PasswordSafeSearch.cpp:816
 msgid "1 match"
 msgstr "одно совпадение"
 
-#: src/ui/wxWidgets/PasswordSafeSearch.cpp:754
+#: src/ui/wxWidgets/PasswordSafeSearch.cpp:821
 #, c-format
 msgid "%td/%zu matches"
 msgstr "совпадение %td из %zu"
@@ -4371,7 +4419,7 @@ msgstr "Фильтр отображения — логическое значе�
 #: src/ui/wxWidgets/PWFiltersMediaDlg.cpp:266
 #: src/ui/wxWidgets/PWFiltersPasswordDlg.cpp:204
 #: src/ui/wxWidgets/PWFiltersStatusDlg.cpp:225
-#: src/ui/wxWidgets/PWFiltersStringDlg.cpp:244
+#: src/ui/wxWidgets/PWFiltersStringDlg.cpp:246
 #: src/ui/wxWidgets/PWFiltersTypeDlg.cpp:227
 msgid "Rule"
 msgstr "Правило"
@@ -4471,125 +4519,125 @@ msgstr "Фильтр отображения — действие по двойн
 msgid "DCA"
 msgstr "Действие по двойному щелчку"
 
-#: src/ui/wxWidgets/PWFiltersEditor.cpp:88
+#: src/ui/wxWidgets/PWFiltersEditor.cpp:90
 msgid "Entry size"
 msgstr "Размер элемента"
 
-#: src/ui/wxWidgets/PWFiltersEditor.cpp:89
+#: src/ui/wxWidgets/PWFiltersEditor.cpp:91
 msgid "Entry type"
 msgstr "Тип элемента"
 
-#: src/ui/wxWidgets/PWFiltersEditor.cpp:90
+#: src/ui/wxWidgets/PWFiltersEditor.cpp:92
 msgid "Entry status"
 msgstr "Статус элемента"
 
-#: src/ui/wxWidgets/PWFiltersEditor.cpp:91
+#: src/ui/wxWidgets/PWFiltersEditor.cpp:93
 msgid "Unknown fields"
 msgstr "Неопознанные поля"
 
-#: src/ui/wxWidgets/PWFiltersEditor.cpp:92
+#: src/ui/wxWidgets/PWFiltersEditor.cpp:94
 msgid "Password Length"
 msgstr "Длина пароля"
 
-#: src/ui/wxWidgets/PWFiltersEditor.cpp:93
-#: src/ui/wxWidgets/PWFiltersEditor.cpp:100
+#: src/ui/wxWidgets/PWFiltersEditor.cpp:95
+#: src/ui/wxWidgets/PWFiltersEditor.cpp:102
 msgid "Field present"
 msgstr "Поле присутствует"
 
-#: src/ui/wxWidgets/PWFiltersEditor.cpp:94
+#: src/ui/wxWidgets/PWFiltersEditor.cpp:96
 msgid "Field active"
 msgstr "Поле активно"
 
-#: src/ui/wxWidgets/PWFiltersEditor.cpp:95
+#: src/ui/wxWidgets/PWFiltersEditor.cpp:97
 msgid "Number stored"
 msgstr "Сохранено значений"
 
-#: src/ui/wxWidgets/PWFiltersEditor.cpp:96
+#: src/ui/wxWidgets/PWFiltersEditor.cpp:98
 msgid "Maximal Number stored"
 msgstr "Максимальное кол-во сохранённых"
 
 # условие фильтра
-#: src/ui/wxWidgets/PWFiltersEditor.cpp:97
+#: src/ui/wxWidgets/PWFiltersEditor.cpp:99
 msgid "Change Date"
 msgstr "Дата изменения"
 
-#: src/ui/wxWidgets/PWFiltersEditor.cpp:98
+#: src/ui/wxWidgets/PWFiltersEditor.cpp:100
 msgid "Previous Passwords"
 msgstr "Предыдущие пароли"
 
-#: src/ui/wxWidgets/PWFiltersEditor.cpp:101 src/core/core_st.cpp:296
+#: src/ui/wxWidgets/PWFiltersEditor.cpp:103 src/core/core_st.cpp:296
 msgid "Password length"
 msgstr "Длина пароля"
 
-#: src/ui/wxWidgets/PWFiltersEditor.cpp:102
+#: src/ui/wxWidgets/PWFiltersEditor.cpp:104
 msgid "Minimum lowercase characters"
 msgstr "Минимально кол-во строчных букв"
 
-#: src/ui/wxWidgets/PWFiltersEditor.cpp:103
+#: src/ui/wxWidgets/PWFiltersEditor.cpp:105
 msgid "Minimum uppercase characters"
 msgstr "Минимальное кол-во прописных букв"
 
-#: src/ui/wxWidgets/PWFiltersEditor.cpp:104
+#: src/ui/wxWidgets/PWFiltersEditor.cpp:106
 msgid "Minimum digits"
 msgstr "Минимальное кол-во цифр"
 
-#: src/ui/wxWidgets/PWFiltersEditor.cpp:105
+#: src/ui/wxWidgets/PWFiltersEditor.cpp:107
 msgid "Minimum symbols"
 msgstr "Минимальное кол-во символов"
 
-#: src/ui/wxWidgets/PWFiltersEditor.cpp:106 src/core/core_st.cpp:294
+#: src/ui/wxWidgets/PWFiltersEditor.cpp:108 src/core/core_st.cpp:294
 msgid "Easyvision characters"
 msgstr "Удобочитаемые символы"
 
-#: src/ui/wxWidgets/PWFiltersEditor.cpp:107 src/core/core_st.cpp:297
+#: src/ui/wxWidgets/PWFiltersEditor.cpp:109 src/core/core_st.cpp:297
 msgid "Pronounceable passwords"
 msgstr "Произносимые пароли"
 
-#: src/ui/wxWidgets/PWFiltersEditor.cpp:108 src/core/core_st.cpp:295
+#: src/ui/wxWidgets/PWFiltersEditor.cpp:110 src/core/core_st.cpp:295
 msgid "Hexadecimal characters"
 msgstr "Шестнадцатеричные цифры"
 
 # свойства вложения
-#: src/ui/wxWidgets/PWFiltersEditor.cpp:112
+#: src/ui/wxWidgets/PWFiltersEditor.cpp:114
 msgid "Date added"
 msgstr "Дата добавления"
 
 # mime-type вложения
-#: src/ui/wxWidgets/PWFiltersEditor.cpp:113
+#: src/ui/wxWidgets/PWFiltersEditor.cpp:115
 #: src/ui/wxWidgets/PWFiltersMediaDlg.cpp:272
 msgid "Media Type"
 msgstr "Тип файла"
 
 # Свойства вложения
-#: src/ui/wxWidgets/PWFiltersEditor.cpp:114
+#: src/ui/wxWidgets/PWFiltersEditor.cpp:116
 msgid "File Name"
 msgstr "Имя файла"
 
 # Свойства вложения
-#: src/ui/wxWidgets/PWFiltersEditor.cpp:115
+#: src/ui/wxWidgets/PWFiltersEditor.cpp:117
 msgid "File Path"
 msgstr "Путь к файлу"
 
 # Свойства вложения
-#: src/ui/wxWidgets/PWFiltersEditor.cpp:116
+#: src/ui/wxWidgets/PWFiltersEditor.cpp:118
 msgid "File Creation Date"
 msgstr "Дата создания файла"
 
 # Свойства вложения
-#: src/ui/wxWidgets/PWFiltersEditor.cpp:117
+#: src/ui/wxWidgets/PWFiltersEditor.cpp:119
 msgid "File Last Modified Date"
 msgstr "Дата изменения файла"
 
 # Свойства вложения
-#: src/ui/wxWidgets/PWFiltersEditor.cpp:118
+#: src/ui/wxWidgets/PWFiltersEditor.cpp:120
 msgid "File Last Accessed date"
 msgstr "Дата последнего доступа к файлу"
 
-#: src/ui/wxWidgets/PWFiltersEditor.cpp:121
+#: src/ui/wxWidgets/PWFiltersEditor.cpp:123
 msgid "Click here to pick a field"
 msgstr "Нажмите для выбора поля"
 
-#: src/ui/wxWidgets/PWFiltersEditor.cpp:904
+#: src/ui/wxWidgets/PWFiltersEditor.cpp:908
 #: src/ui/wxWidgets/PWFiltersTable.cpp:281
 #: src/ui/wxWidgets/PWFiltersTable.cpp:293
 #: src/ui/wxWidgets/PWFiltersTable.cpp:453 src/core/core_st.cpp:44
@@ -4622,7 +4670,7 @@ msgstr "Фильтр отображения — вложения"
 
 #: src/ui/wxWidgets/PWFiltersMediaDlg.cpp:280
 #: src/ui/wxWidgets/PWFiltersPasswordDlg.cpp:218
-#: src/ui/wxWidgets/PWFiltersStringDlg.cpp:258
+#: src/ui/wxWidgets/PWFiltersStringDlg.cpp:260
 msgid "Case Sensitive"
 msgstr "С учётом регистра"
 
@@ -4674,44 +4722,44 @@ msgstr "Фильтр отображения — тип элемента"
 msgid "Type"
 msgstr "Тип"
 
-#: src/ui/wxWidgets/PWSafeApp.cpp:448
+#: src/ui/wxWidgets/PWSafeApp.cpp:498
 msgid "Another instance of Password Safe is already running"
 msgstr "Запущен другой экземпляр Password Safe"
 
-#: src/ui/wxWidgets/PWSafeApp.cpp:484 src/ui/wxWidgets/PWSafeApp.cpp:493
+#: src/ui/wxWidgets/PWSafeApp.cpp:534 src/ui/wxWidgets/PWSafeApp.cpp:543
 msgid "Could not initialize help subsystem. Help will not be available."
 msgstr ""
 "Не удалось инициализировать справочную подсистему. Справка будет недоступна."
 
-#: src/ui/wxWidgets/PWSafeApp.cpp:485 src/ui/wxWidgets/PWSafeApp.cpp:494
+#: src/ui/wxWidgets/PWSafeApp.cpp:535 src/ui/wxWidgets/PWSafeApp.cpp:544
 msgid "Password Safe: Error initializing help"
 msgstr "Password Safe: Ошибка при инициализации справочной подсистемы"
 
-#: src/ui/wxWidgets/PWSafeApp.cpp:486
+#: src/ui/wxWidgets/PWSafeApp.cpp:536
 msgid "Don't show this warning again"
 msgstr "Больше не показывать это предупреждение"
 
-#: src/ui/wxWidgets/PWSafeApp.cpp:555
+#: src/ui/wxWidgets/PWSafeApp.cpp:611
 msgid "Unable to import \"autoload_filters.xml\""
 msgstr "Невозможно импортировать фильтры из «autoload_filters.xml»"
 
-#: src/ui/wxWidgets/PWSafeApp.cpp:973
+#: src/ui/wxWidgets/PWSafeApp.cpp:1034
 msgid "Missing help definition for page \""
 msgstr "Не найдена справка для вкладки \""
 
-#: src/ui/wxWidgets/PWSafeApp.cpp:974
+#: src/ui/wxWidgets/PWSafeApp.cpp:1035
 msgid "\" of \""
 msgstr "\" из \""
 
-#: src/ui/wxWidgets/PWSafeApp.cpp:979
+#: src/ui/wxWidgets/PWSafeApp.cpp:1040
 msgid "Missing help definition for window \""
 msgstr "Не найдена справка для окна \""
 
-#: src/ui/wxWidgets/PWSafeApp.cpp:989
+#: src/ui/wxWidgets/PWSafeApp.cpp:1050
 msgid "Please inform the developers."
 msgstr "Пожалуйста, сообщите об этом разработчикам."
 
-#: src/ui/wxWidgets/PWSafeApp.cpp:990
+#: src/ui/wxWidgets/PWSafeApp.cpp:1051
 msgid "Help Undefined"
 msgstr "Справка отсутствует"
 
@@ -4760,7 +4808,7 @@ msgid "Confirmation"
 msgstr "Подтверждение"
 
 #: src/ui/wxWidgets/SafeCombinationChangeDlg.cpp:204
-#: src/ui/wxWidgets/SafeCombinationEntryDlg.cpp:194
+#: src/ui/wxWidgets/SafeCombinationEntryDlg.cpp:196
 msgid "Insert your YubiKey"
 msgstr "Вставьте ваш YubiKey"
 
@@ -4799,73 +4847,73 @@ msgstr "Укажите старый пароль для контейнера"
 msgid "Current master password incorrect"
 msgstr "Неверный пароль для контейнера"
 
-#: src/ui/wxWidgets/SafeCombinationEntryDlg.cpp:166
+#: src/ui/wxWidgets/SafeCombinationEntryDlg.cpp:168
 msgid "Browse for an existing password database"
 msgstr "Выбрать существующий контейнер"
 
-#: src/ui/wxWidgets/SafeCombinationEntryDlg.cpp:169
+#: src/ui/wxWidgets/SafeCombinationEntryDlg.cpp:171
 msgid "New..."
 msgstr "Новый..."
 
-#: src/ui/wxWidgets/SafeCombinationEntryDlg.cpp:170
+#: src/ui/wxWidgets/SafeCombinationEntryDlg.cpp:172
 msgid "Create a new password database"
 msgstr "Создать новый контейнер"
 
 # урезано (флаг в диалоге ввода пароля)
-#: src/ui/wxWidgets/SafeCombinationEntryDlg.cpp:180
+#: src/ui/wxWidgets/SafeCombinationEntryDlg.cpp:182
 msgid "Open as read-only"
 msgstr "Открыть только для чтения"
 
-#: src/ui/wxWidgets/SafeCombinationEntryDlg.cpp:389
+#: src/ui/wxWidgets/SafeCombinationEntryDlg.cpp:387
 msgid "Could not lock file, opening read-only.\n"
 msgstr ""
 "Не удалось заблокировать файл, контейнер будет открыт «только для чтения».\n"
 
-#: src/ui/wxWidgets/SafeCombinationEntryDlg.cpp:415
+#: src/ui/wxWidgets/SafeCombinationEntryDlg.cpp:413
 #: src/ui/wxWidgets/SafeCombinationPromptDlg.cpp:211
 #, c-format
 msgid "The master password has been entered %d times without success:\n"
 msgstr ""
 "Пароль для контейнера был введён неверно %d раз(а) подряд. Убедитесь, что\n"
 
-#: src/ui/wxWidgets/SafeCombinationEntryDlg.cpp:416
+#: src/ui/wxWidgets/SafeCombinationEntryDlg.cpp:414
 #: src/ui/wxWidgets/SafeCombinationPromptDlg.cpp:212
 msgid "- Is Caps Lock off?\n"
 msgstr "- Не нажата клавиша Caps Lock.\n"
 
-#: src/ui/wxWidgets/SafeCombinationEntryDlg.cpp:417
+#: src/ui/wxWidgets/SafeCombinationEntryDlg.cpp:415
 #: src/ui/wxWidgets/SafeCombinationPromptDlg.cpp:213
 msgid "- Is the language correct (if multilingual)?\n"
 msgstr ""
 "- Выбрана верная раскладка клавиатуры (если вы используете несколько языков "
 "ввода).\n"
 
-#: src/ui/wxWidgets/SafeCombinationEntryDlg.cpp:418
+#: src/ui/wxWidgets/SafeCombinationEntryDlg.cpp:416
 #: src/ui/wxWidgets/SafeCombinationPromptDlg.cpp:214
 msgid "- Is this the correct database?\n"
 msgstr "- Верно выбран контейнер.\n"
 
-#: src/ui/wxWidgets/SafeCombinationEntryDlg.cpp:419
+#: src/ui/wxWidgets/SafeCombinationEntryDlg.cpp:417
 #: src/ui/wxWidgets/SafeCombinationPromptDlg.cpp:215
 msgid "- Perhaps the database was damaged. Try opening a backup copy."
 msgstr "Возможно, контейнер повреждён. Попробуйте открыть резервную копию."
 
-#: src/ui/wxWidgets/SafeCombinationEntryDlg.cpp:421
+#: src/ui/wxWidgets/SafeCombinationEntryDlg.cpp:419
 #: src/ui/wxWidgets/SafeCombinationPromptDlg.cpp:217
 msgid "Incorrect master password,\n"
 msgstr "Неверный пароль,\n"
 
-#: src/ui/wxWidgets/SafeCombinationEntryDlg.cpp:422
+#: src/ui/wxWidgets/SafeCombinationEntryDlg.cpp:420
 #: src/ui/wxWidgets/SafeCombinationPromptDlg.cpp:218
 msgid "not a Password Safe database,\n"
 msgstr "файл не является контейнером Password Safe\n"
 
-#: src/ui/wxWidgets/SafeCombinationEntryDlg.cpp:423
+#: src/ui/wxWidgets/SafeCombinationEntryDlg.cpp:421
 #: src/ui/wxWidgets/SafeCombinationPromptDlg.cpp:219
 msgid "or a corrupt database."
 msgstr "или повреждён."
 
-#: src/ui/wxWidgets/SafeCombinationEntryDlg.cpp:459
+#: src/ui/wxWidgets/SafeCombinationEntryDlg.cpp:457
 msgid ""
 "Password Safe Databases (*.psafe4; *.psafe3; *.dat)|*.psafe4;*.psafe3;*.dat|"
 " All files (*.*; *)|*.*;*"
@@ -4873,7 +4921,7 @@ msgstr ""
 "Контейнеры Password Safe (*.psafe4; *.psafe3; "
 "*.dat)|*.psafe4;*.psafe3;*.dat|Все файлы (*.*; *)|*.*;*"
 
-#: src/ui/wxWidgets/SafeCombinationEntryDlg.cpp:504
+#: src/ui/wxWidgets/SafeCombinationEntryDlg.cpp:502
 msgid ""
 "Password Safe Databases (*.psafe3; *.dat)|*.psafe3;*.dat| All files (*.*; "
 "*)|*.*;*"
@@ -4886,7 +4934,7 @@ msgid "filename"
 msgstr "имя файла"
 
 #: src/ui/wxWidgets/SafeCombinationPromptDlg.cpp:152
-#: src/ui/wxWidgets/SystemTray.cpp:136
+#: src/ui/wxWidgets/SystemTray.cpp:137
 msgid "&Unlock"
 msgstr "&Разблокировать"
 
@@ -4959,39 +5007,26 @@ msgstr "содержит"
 msgid "does not contain"
 msgstr "не содержит"
 
-#: src/ui/wxWidgets/SelectionCriteria.cpp:103
-msgid "All entries"
-msgstr "Все элементы"
-
-#: src/ui/wxWidgets/SelectionCriteria.cpp:105
+#: src/ui/wxWidgets/SelectionCriteria.cpp:108
 msgid "Entries whose "
 msgstr "Элементы, у которых "
 
-#: src/ui/wxWidgets/SelectionCriteria.cpp:107
+#: src/ui/wxWidgets/SelectionCriteria.cpp:110
 msgid "not "
 msgstr "не "
 
-#: src/ui/wxWidgets/SelectionCriteria.cpp:107
+#: src/ui/wxWidgets/SelectionCriteria.cpp:110
 msgid "case-sensitive]"
 msgstr "регистро-зависимый]"
 
-#: src/ui/wxWidgets/SelectionCriteria.cpp:113
-msgid " were "
-msgstr " были "
-
-#: src/ui/wxWidgets/SelectionCriteria.cpp:113
+#: src/ui/wxWidgets/SelectionCriteria.cpp:119
 msgid " with corresponding entries from \""
 msgstr " с использованием значений из \""
 
-#: src/ui/wxWidgets/SelectionCriteria.cpp:121
+#: src/ui/wxWidgets/SelectionCriteria.cpp:126
 #, c-format
 msgid "\tAll fields in matching entries were %ls"
 msgstr "\tВсе поля соответствующих элементов были %ls"
-
-#: src/ui/wxWidgets/SelectionCriteria.cpp:125
-#, c-format
-msgid "\tThe following fields were %ls"
-msgstr "\tСледующие поля были %ls"
 
 #: src/ui/wxWidgets/SetDatabaseIdDlg.cpp:73
 msgid ""
@@ -5090,25 +5125,25 @@ msgstr "Пароль средней надёжности"
 msgid "Strong Password"
 msgstr "Надёжный пароль"
 
-#: src/ui/wxWidgets/SyncWizard.cpp:145
+#: src/ui/wxWidgets/SyncWizard.cpp:148
 msgid "synchronize"
 msgstr "синхронизации"
 
-#: src/ui/wxWidgets/SyncWizard.cpp:223
+#: src/ui/wxWidgets/SyncWizard.cpp:226
 msgid "Synchronize another database with currently open database"
 msgstr "Синхронизация контейнеров"
 
-#: src/ui/wxWidgets/SyncWizard.cpp:303
+#: src/ui/wxWidgets/SyncWizard.cpp:306
 msgid "One or more items have been changed. Are you sure you wish to cancel?"
 msgstr ""
 "Один или несколько элементов были изменены. Вы уверены, что нужно отклонить "
 "изменения?"
 
-#: src/ui/wxWidgets/SyncWizard.cpp:404
+#: src/ui/wxWidgets/SyncWizard.cpp:407
 msgid "Introduction"
 msgstr "Введение"
 
-#: src/ui/wxWidgets/SyncWizard.cpp:408
+#: src/ui/wxWidgets/SyncWizard.cpp:411
 msgid ""
 "Synchronizing with another database will update the entries in your\n"
 "database with matching entries from the other database."
@@ -5117,11 +5152,11 @@ msgstr ""
 "текущего контейнера данными из соответствующих элементов другого\n"
 "контейнера"
 
-#: src/ui/wxWidgets/SyncWizard.cpp:411
+#: src/ui/wxWidgets/SyncWizard.cpp:414
 msgid "More Info"
 msgstr "Дополнительная информация"
 
-#: src/ui/wxWidgets/SyncWizard.cpp:414
+#: src/ui/wxWidgets/SyncWizard.cpp:417
 msgid ""
 "1. Two entries from different databases match if their Group, Title\n"
 "and User fields match."
@@ -5130,7 +5165,7 @@ msgstr ""
 "соответствующими, если у них совпадают поля «Группа», «Заголовок» и\n"
 "«Имя пользователя»."
 
-#: src/ui/wxWidgets/SyncWizard.cpp:415
+#: src/ui/wxWidgets/SyncWizard.cpp:418
 msgid ""
 "2. You can select the fields to update, as well as filter the entries\n"
 "for synchronization."
@@ -5138,7 +5173,7 @@ msgstr ""
 "2. Вы можете выбрать поля для обновления и указать фильтр для отбора\n"
 "синхронизируемых элементов."
 
-#: src/ui/wxWidgets/SyncWizard.cpp:416
+#: src/ui/wxWidgets/SyncWizard.cpp:419
 msgid ""
 "3. Only existing entries in your database are updated.  No new entries are\n"
 "added or existing entries removed during this process."
@@ -5147,7 +5182,7 @@ msgstr ""
 "контейнере.  Во время синхронизации не происходит удаления или добавления\n"
 "элементов."
 
-#: src/ui/wxWidgets/SyncWizard.cpp:417
+#: src/ui/wxWidgets/SyncWizard.cpp:420
 msgid ""
 "4. You can undo the operation once it is complete, but won't be\n"
 "able to abort it mid-way."
@@ -5155,27 +5190,27 @@ msgstr ""
 "4. Действия могут быть отменены после завершения, но сам\n"
 "процесс не может быть прерван."
 
-#: src/ui/wxWidgets/SyncWizard.cpp:434
+#: src/ui/wxWidgets/SyncWizard.cpp:437
 msgid "Select another database"
 msgstr "Выберите контейнер"
 
-#: src/ui/wxWidgets/SyncWizard.cpp:436
+#: src/ui/wxWidgets/SyncWizard.cpp:439
 msgid "Choose Database to Synchronize with \""
 msgstr "Укажите контейнер для синхронизации с \""
 
-#: src/ui/wxWidgets/SyncWizard.cpp:437
+#: src/ui/wxWidgets/SyncWizard.cpp:440
 msgid "Choose a Database to Synchronize with the current database"
 msgstr "Выберите контейнер для синхронизации с открытым контейнером"
 
-#: src/ui/wxWidgets/SyncWizard.cpp:460
+#: src/ui/wxWidgets/SyncWizard.cpp:463
 msgid "Synchronization options"
 msgstr "Параметры синхронизации"
 
-#: src/ui/wxWidgets/SyncWizard.cpp:484
+#: src/ui/wxWidgets/SyncWizard.cpp:487
 msgid "Options Summary"
 msgstr "Сводка настроек"
 
-#: src/ui/wxWidgets/SyncWizard.cpp:509
+#: src/ui/wxWidgets/SyncWizard.cpp:512
 msgid ""
 "WARNING!!\n"
 "\n"
@@ -5186,53 +5221,53 @@ msgstr ""
 "\n"
 "В случае продолжения, значения элементов текущего контейнера будут заменены на значения из указанного контейнера"
 
-#: src/ui/wxWidgets/SyncWizard.cpp:526
+#: src/ui/wxWidgets/SyncWizard.cpp:529
 msgid " will be updated with corresponding entries from \""
 msgstr " будут обновлены с использованием значений из \""
 
-#: src/ui/wxWidgets/SyncWizard.cpp:533
+#: src/ui/wxWidgets/SyncWizard.cpp:536
 msgid "All fields in matching entries will be updated"
 msgstr "Все поля соответствующих элементов будут обновлены"
 
-#: src/ui/wxWidgets/SyncWizard.cpp:539
+#: src/ui/wxWidgets/SyncWizard.cpp:542
 msgid "Following fields in matching entries will be updated:"
 msgstr "В соответствующих элементах будут обновлены следующие поля:"
 
-#: src/ui/wxWidgets/SyncWizard.cpp:543
+#: src/ui/wxWidgets/SyncWizard.cpp:546
 msgid "Following fields will not be updated:"
 msgstr "Следующие поля не будут обновлены:"
 
-#: src/ui/wxWidgets/SyncWizard.cpp:562
+#: src/ui/wxWidgets/SyncWizard.cpp:565
 msgid "Synchronization status"
 msgstr "Состояние синхронизации"
 
-#: src/ui/wxWidgets/SyncWizard.cpp:580
+#: src/ui/wxWidgets/SyncWizard.cpp:583
 msgid "See a detailed report"
 msgstr "Открыть подробный отчёт"
 
-#: src/ui/wxWidgets/SyncWizard.cpp:616
+#: src/ui/wxWidgets/SyncWizard.cpp:619
 msgid "Your database is being synchronized with \""
 msgstr "Контейнер синхронизируется с \""
 
-#: src/ui/wxWidgets/SyncWizard.cpp:626
+#: src/ui/wxWidgets/SyncWizard.cpp:629
 msgid "There was an error during synchronization"
 msgstr "Во время синхронизации произошла ошибка"
 
-#: src/ui/wxWidgets/SyncWizard.cpp:640
+#: src/ui/wxWidgets/SyncWizard.cpp:643
 #, c-format
 msgid "Your database has been synchronized with \"%ls\""
 msgstr "Контейнер был синхронизирован с «%ls»"
 
-#: src/ui/wxWidgets/SyncWizard.cpp:641
+#: src/ui/wxWidgets/SyncWizard.cpp:644
 #, c-format
 msgid "%ld %ls updated"
 msgstr "%ld %ls обновлено"
 
-#: src/ui/wxWidgets/SyncWizard.cpp:643
+#: src/ui/wxWidgets/SyncWizard.cpp:646
 msgid "Synchronization completed successfully"
 msgstr "Синхронизация успешно завершена"
 
-#: src/ui/wxWidgets/SyncWizard.cpp:659
+#: src/ui/wxWidgets/SyncWizard.cpp:662
 #, c-format
 msgid ""
 "%ls\n"
@@ -5245,7 +5280,7 @@ msgstr ""
 "Файл повреждён или усечён!\n"
 "Возможно изменение или потеря данных."
 
-#: src/ui/wxWidgets/SyncWizard.cpp:661
+#: src/ui/wxWidgets/SyncWizard.cpp:664
 #, c-format
 msgid ""
 "%ls\n"
@@ -5256,28 +5291,28 @@ msgstr ""
 "\n"
 "Неопознанная ошибка"
 
-#: src/ui/wxWidgets/SyncWizard.cpp:695
+#: src/ui/wxWidgets/SyncWizard.cpp:698
 #, c-format
 msgid "Synchronizing from database: %ls\n"
 msgstr "Синхронизация с контейнером: %ls\n"
 
-#: src/ui/wxWidgets/SyncWizard.cpp:698
+#: src/ui/wxWidgets/SyncWizard.cpp:701
 msgid "synchronized"
 msgstr "синхронизировано"
 
 # The following new %ls %ls merged into this database: и т.п. (случай для 1
 # элемента)
-#: src/ui/wxWidgets/SyncWizard.cpp:788 src/core/core_st.cpp:383
+#: src/ui/wxWidgets/SyncWizard.cpp:791 src/core/core_st.cpp:383
 msgid "was"
 msgstr "был"
 
 # The following new %ls %ls merged into this database: и т.п. (случай для
 # нескольких элементов)
-#: src/ui/wxWidgets/SyncWizard.cpp:788 src/core/core_st.cpp:384
+#: src/ui/wxWidgets/SyncWizard.cpp:791 src/core/core_st.cpp:384
 msgid "were"
 msgstr "были"
 
-#: src/ui/wxWidgets/SyncWizard.cpp:789 src/core/core_st.cpp:351
+#: src/ui/wxWidgets/SyncWizard.cpp:792 src/core/core_st.cpp:351
 #, c-format
 msgid ""
 "\n"
@@ -5286,7 +5321,7 @@ msgstr ""
 "\n"
 "Следующие %ls %ls обновлены:"
 
-#: src/ui/wxWidgets/SyncWizard.cpp:805 src/core/core_st.cpp:350
+#: src/ui/wxWidgets/SyncWizard.cpp:808 src/core/core_st.cpp:350
 #, c-format
 msgid ""
 "\n"
@@ -5295,79 +5330,83 @@ msgstr ""
 "\n"
 "Синхронизация завершена: %d %ls обновлено"
 
-#: src/ui/wxWidgets/SystemTray.cpp:132
+#: src/ui/wxWidgets/SystemTray.cpp:133
 msgid "&Lock"
 msgstr "За&блокировать"
 
-#: src/ui/wxWidgets/SystemTray.cpp:140
+#: src/ui/wxWidgets/SystemTray.cpp:141
 msgid "No Password Database Open"
 msgstr "Нет открытого контейнера"
 
-#: src/ui/wxWidgets/SystemTray.cpp:152
+#: src/ui/wxWidgets/SystemTray.cpp:153
 msgid "&Recent Entries History"
 msgstr "&Недавние элементы"
 
-#: src/ui/wxWidgets/SystemTray.cpp:156
+#: src/ui/wxWidgets/SystemTray.cpp:157
 msgid "&Minimize"
 msgstr "&Свернуть"
 
-#: src/ui/wxWidgets/SystemTray.cpp:157
+#: src/ui/wxWidgets/SystemTray.cpp:158
 msgid "&Restore"
 msgstr "&Восстановить"
 
-#: src/ui/wxWidgets/SystemTray.cpp:159
+#: src/ui/wxWidgets/SystemTray.cpp:160
 msgid "Set Database &ID"
 msgstr "Задать номер &контейнера"
 
-#: src/ui/wxWidgets/SystemTray.cpp:161
+#: src/ui/wxWidgets/SystemTray.cpp:162
 msgid "&Clear Clipboard"
 msgstr "&Очистить буфер обмена"
 
-#: src/ui/wxWidgets/SystemTray.cpp:164
+#: src/ui/wxWidgets/SystemTray.cpp:165
 msgid "&Exit"
 msgstr "Вы&ход"
 
-#: src/ui/wxWidgets/SystemTray.cpp:225
+#: src/ui/wxWidgets/SystemTray.cpp:226
 msgid "&Clear Recent History"
 msgstr "&Очистить историю"
 
-#: src/ui/wxWidgets/SystemTray.cpp:226
+#: src/ui/wxWidgets/SystemTray.cpp:227
 msgid "Note: Entry format is «Group» «Title» «Username»"
 msgstr "Примечание. Формат элемента: «Группа» «Заголовок» «Имя пользователя»"
 
-#: src/ui/wxWidgets/SystemTray.cpp:227
+#: src/ui/wxWidgets/SystemTray.cpp:228
 msgid "Note: Empty fields are shown as « »"
 msgstr "Примечание. Пустые поля отображаются как « »"
 
-#: src/ui/wxWidgets/SystemTray.cpp:251
+#: src/ui/wxWidgets/SystemTray.cpp:252
 msgid "&Copy Password to clipboard"
 msgstr "&Копировать пароль в буфер обмена"
 
-#: src/ui/wxWidgets/SystemTray.cpp:254
+#: src/ui/wxWidgets/SystemTray.cpp:255
 msgid "Copy &Username to clipboard"
 msgstr "Копировать &имя пользователя в буфер обмена"
 
-#: src/ui/wxWidgets/SystemTray.cpp:257
+#: src/ui/wxWidgets/SystemTray.cpp:258
 msgid "Copy &Notes to clipboard"
 msgstr "Копировать &заметки в буфер обмена"
 
-#: src/ui/wxWidgets/SystemTray.cpp:259
+#: src/ui/wxWidgets/SystemTray.cpp:262
+msgid "Copy Aut&h Code to clipboard"
+msgstr "Копировать код &аутентификации в буфер обмена"
+
+#: src/ui/wxWidgets/SystemTray.cpp:264
 msgid "Perform Auto&Type"
 msgstr "&Автонабор"
 
-#: src/ui/wxWidgets/SystemTray.cpp:262
+#: src/ui/wxWidgets/SystemTray.cpp:267
 msgid "Copy URL to clipboard"
 msgstr "Копировать ссылку в буфер обмена"
 
-#: src/ui/wxWidgets/SystemTray.cpp:265
+#: src/ui/wxWidgets/SystemTray.cpp:270
 msgid "Copy email to clipboard"
 msgstr "Копировать E-mail в буфер обмена"
 
-#: src/ui/wxWidgets/SystemTray.cpp:273
+#: src/ui/wxWidgets/SystemTray.cpp:278
 msgid "&Send email"
 msgstr "&Отправить письмо"
 
-#: src/ui/wxWidgets/SystemTray.cpp:278
+#: src/ui/wxWidgets/SystemTray.cpp:283
 msgid "&Delete from Recent Entry List"
 msgstr "&Удалить из списка недавних"
 
@@ -5393,7 +5432,7 @@ msgid "name exists"
 msgstr "уже существует"
 
 #: src/ui/wxWidgets/TreeCtrl.cpp:1051 src/ui/wxWidgets/TreeCtrl.cpp:1112
-#: src/ui/wxWidgets/TreeCtrl.cpp:1592
+#: src/ui/wxWidgets/TreeCtrl.cpp:1593
 msgid "Duplicate group name"
 msgstr "Дубликат группы"
 
@@ -5417,31 +5456,31 @@ msgstr "Использование точек в имени группы зап�
 msgid "Invalid Character"
 msgstr "Недопустимый символ"
 
-#: src/ui/wxWidgets/TreeCtrl.cpp:1520 src/ui/wxWidgets/TreeCtrl.cpp:2842
+#: src/ui/wxWidgets/TreeCtrl.cpp:1521 src/ui/wxWidgets/TreeCtrl.cpp:2822
 msgid "Destination cannot be inside source tree"
 msgstr "Новое расположение не может быть внутри исходного поддерева"
 
-#: src/ui/wxWidgets/TreeCtrl.cpp:1520 src/ui/wxWidgets/TreeCtrl.cpp:2690
-#: src/ui/wxWidgets/TreeCtrl.cpp:2697 src/ui/wxWidgets/TreeCtrl.cpp:2714
-#: src/ui/wxWidgets/TreeCtrl.cpp:2842
+#: src/ui/wxWidgets/TreeCtrl.cpp:1521 src/ui/wxWidgets/TreeCtrl.cpp:2670
+#: src/ui/wxWidgets/TreeCtrl.cpp:2677 src/ui/wxWidgets/TreeCtrl.cpp:2694
+#: src/ui/wxWidgets/TreeCtrl.cpp:2822
 msgid "Drag and Drop failed"
 msgstr "Ошибка при перетаскивании"
 
-#: src/ui/wxWidgets/TreeCtrl.cpp:1592
+#: src/ui/wxWidgets/TreeCtrl.cpp:1593
 msgid "Duplicate group name (use Shift to overrule)"
 msgstr ""
 "Группа с таким именем уже существует (чтобы игнорировать, нажмите Shift при "
 "перетаскивании)"
 
-#: src/ui/wxWidgets/TreeCtrl.cpp:2464
+#: src/ui/wxWidgets/TreeCtrl.cpp:2473
 msgid "Attachments not overtaken due to data base version"
 msgstr "Вложение не было перенесено из-за несоответствия версии контейнера"
 
-#: src/ui/wxWidgets/TreeCtrl.cpp:2464
+#: src/ui/wxWidgets/TreeCtrl.cpp:2473
 msgid "Drag and Drop"
 msgstr "Перетаскивание"
 
-#: src/ui/wxWidgets/TreeCtrl.cpp:2686
+#: src/ui/wxWidgets/TreeCtrl.cpp:2666
 #, c-format
 msgid ""
 "Dropped entry '%ls:%ls:%ls' password points to an entry that is also an alias.\n"
@@ -5452,21 +5491,21 @@ msgstr ""
 "\n"
 "Скопированный элемент теперь ссылается на исходный элемент."
 
-#: src/ui/wxWidgets/TreeCtrl.cpp:2693
+#: src/ui/wxWidgets/TreeCtrl.cpp:2673
 #, c-format
 msgid "This alias's target [%ls:%ls:%ls] is not a normal entry."
 msgstr ""
 "Исходный элемент [%ls:%ls:%ls] для данного псевдонима не является обычным "
 "элементом."
 
-#: src/ui/wxWidgets/TreeCtrl.cpp:2710
+#: src/ui/wxWidgets/TreeCtrl.cpp:2690
 #, c-format
 msgid "This shortcut's target [%ls:%ls:%ls] is not a normal entry."
 msgstr ""
 "Целевой элемент [%ls:%ls:%ls] для данного ярлыка не является обычным "
 "элементом."
 
-#: src/ui/wxWidgets/TreeCtrl.cpp:2793 src/core/core_st.cpp:110
+#: src/ui/wxWidgets/TreeCtrl.cpp:2773 src/core/core_st.cpp:110
 #, c-format
 msgid ""
 "The following entries had a policy name that already existed in this database but with different settings.\n"
@@ -5475,11 +5514,11 @@ msgstr ""
 "Указанные элементы были связаны с политиками, которые уже есть в данном контейнере, но имеют другие настройки.\n"
 "Для них были созданы новые политики, к имени которых добавлены текущие дата и время (%ls): %ls"
 
-#: src/ui/wxWidgets/TreeCtrl.cpp:2796
+#: src/ui/wxWidgets/TreeCtrl.cpp:2776
 msgid "Entry Password Policy Changes"
 msgstr "Изменения в политике создания паролей"
 
-#: src/ui/wxWidgets/TreeCtrl.cpp:2803
+#: src/ui/wxWidgets/TreeCtrl.cpp:2783
 #, c-format
 msgid ""
 "The following alias or shortcut entries did not match to a base entry and "
@@ -5488,7 +5527,7 @@ msgstr ""
 "Указанные псевдонимы или ярлыки указывают на отсутствующий исходный элемент "
 "и были преобразованы в обычные элементы:%ls"
 
-#: src/ui/wxWidgets/TreeCtrl.cpp:2805
+#: src/ui/wxWidgets/TreeCtrl.cpp:2785
 msgid "Entry Type Changed"
 msgstr "Изменён тип элемента"
 
@@ -5523,16 +5562,6 @@ msgstr "Выбор каталога для сохранения"
 #: src/ui/wxWidgets/ViewReportDlg.cpp:127
 msgid "Delete Report?"
 msgstr "Удалить отчёт?"
-
-#: src/ui/wxWidgets/wxUtilities.cpp:76
-msgid ""
-"File corrupt or truncated!\n"
-"Data may have been lost or modified.\n"
-"Continue anyway?"
-msgstr ""
-"Файл повреждён или усечён!\n"
-"Возможно изменение или потеря данных.\n"
-"Всё равно продолжить?"
 
 #: src/ui/wxWidgets/wxUtilities.cpp:208
 msgid "Use it anyway?"
@@ -5612,23 +5641,27 @@ msgstr "Сохранить"
 msgid "Show"
 msgstr "Показать"
 
-#: src/ui/wxWidgets/YubiMixin.cpp:32
+#: src/ui/wxWidgets/YubiMixin.cpp:201
 msgid "Activate YubiKey"
 msgstr "Активируйте YubiKey"
 
-#: src/ui/wxWidgets/YubiMixin.cpp:33
+#: src/ui/wxWidgets/YubiMixin.cpp:202
 msgid "Touch YubiKey's button"
 msgstr "Нажмите кнопку на YubiKey"
 
-#: src/ui/wxWidgets/YubiMixin.cpp:192
-msgid "Timeout - please try again"
-msgstr "Время истекло. Попробуйте снова."
-
-#: src/ui/wxWidgets/YubiMixin.cpp:195
+#: src/ui/wxWidgets/YubiMixin.cpp:387 src/ui/wxWidgets/YubiMixin.cpp:430
 msgid "Error: Bad response from YubiKey"
 msgstr "Ошибка: некорректный ответ от YubiKey"
 
-#: src/ui/wxWidgets/YubiMixin.cpp:200
+#: src/ui/wxWidgets/YubiMixin.cpp:427
+msgid "Timeout - please try again"
+msgstr "Время истекло. Попробуйте снова."
+
+#: src/ui/wxWidgets/YubiMixin.cpp:436
+msgid "YubiKey busy - try again when flashing stops"
+msgstr "YubiKey занят. Попробуйте снова после того, как он перестанет мигать"
+
+#: src/ui/wxWidgets/YubiMixin.cpp:439
 msgid "Error: Unconfigured YubiKey?"
 msgstr "Ошибка: YubiKey не настроен?"
 
@@ -5807,11 +5840,13 @@ msgstr ""
 
 #: src/core/core_st.cpp:56
 msgid ""
-"Trouble reading stored filters (version mismatch?). Filters will be "
-"unusable."
+"One or more of the filters stored in this database could not be read, and will not be available. They may have been created by a newer version of Password Safe.\n"
+"\n"
+"Keep them in the database for use with that version?\n"
+"If you choose No, they will be removed the next time the database is saved."
 msgstr ""
-"Проблемы при чтении сохранённых фильтров (неверная версия?). Фильтры будут "
-"недоступны."
+"Не удалось прочитать один или несколько сохранённых фильтров. Они будут недоступны. Выберите «Да», если фильтры были созданы в более новой версии Password Safe, и вы желаете их сохранить.\n"
+"Иначе они будут удалены при сохранении контейнера."
 
 #: src/core/core_st.cpp:57
 msgid "Unable to read locker?"
