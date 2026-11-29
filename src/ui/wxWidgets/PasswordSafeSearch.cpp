@@ -73,6 +73,22 @@ enum {
   ID_FIND_STATUS_AREA
 }; // see also PasswordSafeSearch::CalculateToolsWidth() in case of updates
 
+// Only the following text fields are searched
+const CItemData::FieldType searchFields[] = { CItemData::GROUP,
+                                              CItemData::TITLE,
+                                              CItemData::USER,
+                                              CItemData::PASSWORD,
+                                              CItemData::NOTES,
+                                              CItemData::URL,
+                                              CItemData::AUTOTYPE,
+                                              CItemData::PWHIST,
+                                              CItemData::SYMBOLS,
+                                              CItemData::RUNCMD,
+                                              CItemData::EMAIL,
+                                              CItemData::DATA_ATT_TITLE,
+                                              CItemData::DATA_ATT_FILENAME,
+                                            };
+
 struct SearchBarToolInfo {
   wxWindowID id;
   const wxString tooltip;
@@ -404,24 +420,7 @@ struct FindDlgType {
   }
 
   static bool IsUsableField(CItemData::FieldType field) {
-    switch (field) {
-      case CItemData::GROUP:
-      case CItemData::TITLE:
-      case CItemData::USER:
-      case CItemData::NOTES:
-      case CItemData::PASSWORD:
-      case CItemData::URL:
-      case CItemData::AUTOTYPE:
-      case CItemData::PWHIST:
-      case CItemData::RUNCMD:
-      case CItemData::EMAIL:
-      case CItemData::SYMBOLS:
-      case CItemData::DATA_ATT_TITLE:
-      case CItemData::DATA_ATT_FILENAME:
-        return true;
-      default:
-        return false;
-    }
+    return std::find(std::begin(searchFields), std::end(searchFields), field) != std::end(searchFields);
   }
 
   static bool ShowFieldSelection() {
@@ -497,6 +496,7 @@ void PasswordSafeSearch::DoToolBarFindReport(int controlId)
   wxCHECK_RET(txtCtrl, wxT("Could not get search control of toolbar"));
 
   const wxString searchText = txtCtrl->GetValue();
+  const wxString operation = _("found");
 
   if (searchText.IsEmpty()) {
     return;
@@ -505,8 +505,26 @@ void PasswordSafeSearch::DoToolBarFindReport(int controlId)
   CReport report;
   report.StartReport(IDSC_RPTFIND, m_parentFrame->GetCurrentFile().c_str());
   
-  if(m_criteria) {
-    m_criteria->ReportAdvancedOptions(&report, _("found"), m_parentFrame->GetCurrentFile().c_str());
+  if (m_criteria) {
+    if (GetToolToggled(ID_FIND_ADVANCED_OPTIONS)) {
+      m_criteria->ReportAdvancedOptions(&report, operation, m_parentFrame->GetCurrentFile().c_str());
+    }
+    // A simplified version of ReportAdvancedOptions() for the Find operation
+    // Basic search: no restrictions on the subset of entries, predefined fields are always searched
+    else {
+      wxString line = _("All entries");
+      line << _(" were ") << operation << _(" with corresponding entries from \"")
+           << m_parentFrame->GetCurrentFile().c_str() << wxT('"');
+      report.WriteLine(line.c_str());
+      report.WriteLine();
+      line.Printf(_("\tThe following fields were %ls"), operation);
+      report.WriteLine(line.c_str());
+      for (size_t idx = 0; idx < WXSIZEOF(searchFields); ++idx) {
+        line.Printf(wxT("\t\t* %ls"), towxstring(CItemData::FieldName(searchFields[idx])));
+        report.WriteLine(line.c_str());
+       }
+      report.WriteLine();
+    }
   }
   
   stringT line, searchT(searchText.c_str()), searchCaseT(GetToolToggled(ID_FIND_IGNORE_CASE) ? _("(case-sensitive)"): _("(not case-sensitive)"));
