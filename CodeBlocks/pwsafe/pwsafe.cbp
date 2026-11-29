@@ -313,9 +313,6 @@
 			<Add library="xerces-c" />
 			<Add library="magic" />
 		</Linker>
-		<ExtraCommands>
-			<Add before="../cb-ver-update" />
-		</ExtraCommands>
 		<Unit filename="../../src/ui/wxWidgets/AboutDlg.cpp" />
 		<Unit filename="../../src/ui/wxWidgets/AboutDlg.h" />
 		<Unit filename="../../src/ui/wxWidgets/AddEditPropSheetDlg.cpp" />
