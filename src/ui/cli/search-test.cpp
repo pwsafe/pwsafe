@@ -14,6 +14,8 @@
 #include "./argutils.h"
 #include "./search-internal.h"
 #include "./safeutils-internal.h"
+#include "../../core/PWScore.h"
+#include "../../os/file.h"
 
 namespace {
 
@@ -37,6 +39,10 @@ class SearchTest : public ::testing::Test {
   virtual void SetUp() {
     // Code here will be called immediately after the constructor (right
     // before each test).
+    AddTestEntry();
+  }
+
+  void AddTestEntry() {
     using std::make_tuple;
 
     AddEntryWithFields(core, {make_tuple(CItemData::TITLE, L"SomeTitle"),
@@ -47,15 +53,28 @@ class SearchTest : public ::testing::Test {
                               make_tuple(CItemData::NOTES, L"Line1\nLine2\nLine3"), }, os);
   }
 
+  // Saves the database with the test entry, so that it starts out unchanged
+  // as it does after opening a file.
+  void StartFromSavedDatabase() {
+    core.SetCurFile(dbfile.c_str());
+    core.NewFile(L"passphrase");
+    AddTestEntry();
+    ASSERT_EQ( core.WriteCurFile(), PWSfile::SUCCESS );
+    ASSERT_FALSE( core.HasDBChanged() );
+  }
+
   virtual void TearDown() {
     // Code here will be called immediately after each test (right
     // before the destructor).
     core.ClearDBData();
+    if (pws_os::FileExists(dbfile))
+      pws_os::DeleteAFile(dbfile);
   }
 
   // Objects declared here can be used by all tests in the test case for SearchTest.
   PWScore core;
   std::wstringstream os;
+  const stringT dbfile{_T("search-test.psafe3")};
 };
 
 // Tests that the Split works correctly for single-char separators
@@ -100,6 +119,38 @@ TEST_F(SearchTest, SearchAndUpdate) {
   const CItemData &entry = core.GetEntryIter()->second;
   EXPECT_EQ( entry.GetEmail(), L"e-mail=somerandomenewemail@nosuchdomain.com" );
   EXPECT_EQ( entry.GetURL(), L"nowaysuchadomainexists.pwsafe" );
+}
+
+TEST_F(SearchTest, SearchAndClearFieldsMarksTheDatabaseChanged) {
+  StartFromSavedDatabase();
+
+  UserArgs ua;
+
+  ua.Operation = UserArgs::OpType::Search;
+  ua.opArg = L"SomeTitle";
+  ua.confirmed = true;
+  ua.SearchAction = UserArgs::ClearFields;
+  ua.opArg2 = L"Notes";
+
+  SearchInternal(core, ua, os);
+
+  // SaveAfterSearch() only writes the file when the database has changed.
+  EXPECT_TRUE( core.HasDBChanged() );
+}
+
+TEST_F(SearchTest, SearchAndChangePasswordsMarksTheDatabaseChanged) {
+  StartFromSavedDatabase();
+
+  UserArgs ua;
+
+  ua.Operation = UserArgs::OpType::Search;
+  ua.opArg = L"SomeTitle";
+  ua.confirmed = true;
+  ua.SearchAction = UserArgs::ChangePassword;
+
+  SearchInternal(core, ua, os);
+
+  EXPECT_TRUE( core.HasDBChanged() );
 }
 
 TEST_F(SearchTest, SearchAndClearFields) {

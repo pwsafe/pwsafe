@@ -91,10 +91,15 @@ int UpdateSearchResults(const ItemPtrVec &items, PWScore &core, const FieldUpdat
 
 int ClearFieldsOfSearchResults(const ItemPtrVec &items, PWScore &core,
                                   const CItemData::FieldBits &ftp) {
-  for( auto p: items ) {
-    ItemListIter it = core.Find(p->GetUUID());
-    for (auto ft : known_fields)
-      if (ftp.test(ft)) it->second.ClearField(ft);
+  if ( !items.empty() ) {
+    MultiCommands *mc{MultiCommands::Create(&core)};
+    for( auto p: items ) {
+      CItemData edited{*p};
+      for (auto ft : known_fields)
+        if (ftp.test(ft)) edited.ClearField(ft);
+      mc->Add(EditEntryCommand::Create(&core, *p, edited));
+    }
+    return core.Execute(mc);
   }
   return PWScore::SUCCESS;
 }
@@ -136,10 +141,15 @@ int ChangePasswordOfSearchResults(const ItemPtrVec &items, PWScore &core)
     }
   };
 
-  PWPolicyForEntry pol(&core);
-  for( auto p: items ) {
-    auto it = core.Find(p->GetUUID());
-    it->second.SetPassword( pol.Get(p).MakeRandomPassword() );
+  if ( !items.empty() ) {
+    PWPolicyForEntry pol(&core);
+    MultiCommands *mc{MultiCommands::Create(&core)};
+    for( auto p: items ) {
+      CItemData edited{*p};
+      edited.SetPassword( pol.Get(p).MakeRandomPassword() );
+      mc->Add(EditEntryCommand::Create(&core, *p, edited));
+    }
+    return core.Execute(mc);
   }
   return PWScore::SUCCESS;
 }
