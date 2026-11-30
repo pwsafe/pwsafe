@@ -136,4 +136,31 @@ TEST_F(SearchTest, SearchAndChangePasswords) {
 }
 
 
+TEST_F(SearchTest, SubsetCaseModifiers) {
+  UserArgs ua;
+
+  ua.Operation = UserArgs::OpType::Search;
+  ua.opArg = L"SomeTitle";
+
+  // Without a modifier the subset comparison is case sensitive.
+  ua.SetSubset(L"Username==exampleuser");
+  SearchInternal(core, ua, os);
+  EXPECT_EQ( os.str().find(L"SomeTitle"), std::wstring::npos );
+
+  // /I explicitly asks for a case sensitive comparison.
+  ua.SetSubset(L"Username==exampleuser/I");
+  SearchInternal(core, ua, os);
+  EXPECT_EQ( os.str().find(L"SomeTitle"), std::wstring::npos );
+
+  ua.SetSubset(L"Username==ExampleUser/I");
+  SearchInternal(core, ua, os);
+  EXPECT_NE( os.str().find(L"SomeTitle"), std::wstring::npos );
+
+  // /i asks for a case insensitive comparison.
+  os.str(L"");
+  ua.SetSubset(L"Username==exampleuser/i");
+  SearchInternal(core, ua, os);
+  EXPECT_NE( os.str().find(L"SomeTitle"), std::wstring::npos );
+}
+
 }  // namespace

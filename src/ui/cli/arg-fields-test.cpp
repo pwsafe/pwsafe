@@ -78,4 +78,23 @@ TEST(ParsesFieldValue, ParsesSingleFieldValueWithSpacesBeforeSeparator) {
   EXPECT_EQ(std::get<1>(upd[0]), L"NewGroup");
 }
 
+TEST(ParseSubsetTest, DefaultsToCaseSensitive) {
+  const Restriction r = ParseSubset(L"Username==Example");
+  EXPECT_EQ(r.field, CItemData::USER);
+  EXPECT_EQ(r.value, L"Example");
+  EXPECT_TRUE(r.caseSensitive);
+}
+
+TEST(ParseSubsetTest, LowerCaseModifierIsCaseInsensitive) {
+  const Restriction r = ParseSubset(L"Username==Example/i");
+  EXPECT_EQ(r.value, L"Example");
+  EXPECT_FALSE(r.caseSensitive);
+}
+
+TEST(ParseSubsetTest, UpperCaseModifierIsCaseSensitive) {
+  const Restriction r = ParseSubset(L"Username==Example/I");
+  EXPECT_EQ(r.value, L"Example");
+  EXPECT_TRUE(r.caseSensitive);
+}
+
 }  // namespace
