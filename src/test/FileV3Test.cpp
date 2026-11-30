@@ -420,6 +420,46 @@ TEST_F(FileV3Test, BadFilterKeepOrDiscard)
   }
 }
 
+TEST_F(FileV3Test, FilterWillExpireDays)
+{
+#if defined(USE_XML_LIBRARY) && (defined(_WIN32) || USE_XML_LIBRARY != MSXML)
+  // Without the schema the filters are read as an unknown header field
+  if (!pws_os::FileExists(PWSdirs::GetXMLDir() + PWSFilters::schema_filename))
+    GTEST_SKIP() << "Filter schema not found";
+#endif
+  // "Password will expire within 10 days": the days are in fnum1
+  st_FilterRow row;
+  row.bFilterComplete = true;
+  row.ftype = FT_PASSWORD;
+  row.mtype = PWSMatch::MT_PASSWORD;
+  row.rule = PWSMatch::MR_WILLEXPIRE;
+  row.ltype = LC_OR;
+  row.fnum1 = 10;
+  st_filters filter;
+  filter.fname = _T("Expiring");
+  filter.num_Mactive = 1;
+  filter.vMfldata.push_back(row);
+  PWSFilters filters;
+  filters.insert(PWSFilters::Pair(st_Filterkey{FPOOL_DATABASE, filter.fname}, filter));
+
+  PWSfileV3 fw(fname.c_str(), PWSfile::Write, PWSfile::V30);
+  fw.SetDBFilters(filters);
+  ASSERT_EQ(PWSfile::SUCCESS, fw.Open(passphrase));
+  ASSERT_EQ(PWSfile::SUCCESS, fw.Close());
+
+  PWSfileV3 fr(fname.c_str(), PWSfile::Read, PWSfile::V30);
+  ASSERT_EQ(PWSfile::SUCCESS, fr.Open(passphrase));
+  EXPECT_EQ(PWSfile::END_OF_FILE, fr.ReadRecord(item));
+  EXPECT_EQ(PWSfile::SUCCESS, fr.Close());
+
+  const PWSFilters *read = fr.GetDBFilters();
+  ASSERT_EQ(1u, read->size());
+  const st_filters &readFilter = read->begin()->second;
+  ASSERT_EQ(1u, readFilter.vMfldata.size());
+  EXPECT_EQ(PWSMatch::MR_WILLEXPIRE, readFilter.vMfldata[0].rule);
+  EXPECT_EQ(10, readFilter.vMfldata[0].fnum1);
+}
+
 TEST_F(FileV3Test, AttachmentTest)
 {
   int attSizes[] = {0, 1, 8, 15, 16, 17, 32, 48 };

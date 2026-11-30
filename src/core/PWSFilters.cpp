@@ -93,7 +93,7 @@ static void GetFilterTestXML(const st_FilterRow &st_fldata,
       PWSUtil::WriteXMLField(oss, "string", st_fldata.fstring, utf8conv, sztab5);
       oss << sztab5 << "<case>" << st_fldata.fcase 
                                               << "</case>" << szendl;
-      oss << sztab5 << "<warn>" << st_fldata.fcase 
+      oss << sztab5 << "<warn>" << st_fldata.fnum1 
                                               << "</warn>" << szendl;
       break;
     case PWSMatch::MT_INTEGER:
