@@ -2487,11 +2487,13 @@ int PWScore::DoAddDependentEntries(UUIDVector &dependentlist, CReport *pRpt,
 
     for (paiter = dependentlist.begin();
          paiter != dependentlist.end(); paiter++) {
-      iter = m_pwlist.find(*paiter);
-      if (iter == m_pwlist.end())
+      // iter is used for the base below, so keep the dependent's own iterator
+      // to delete it if its base is of the wrong kind
+      const ItemListIter dep_iter = m_pwlist.find(*paiter);
+      if (dep_iter == m_pwlist.end())
         return num_warnings;
 
-      CItemData *pci_curitem = &iter->second;
+      CItemData *pci_curitem = &dep_iter->second;
       CUUID entry_uuid = pci_curitem->GetUUID();
 
       if (iVia == CItemData::UUID) {
@@ -2509,7 +2511,8 @@ int PWScore::DoAddDependentEntries(UUIDVector &dependentlist, CReport *pRpt,
           // Skip over 'title:'
           sxPwdUser = tmp.substr(sxPwdTitle.length() + 1);
           iter = Find(sxPwdGroup, sxPwdTitle, sxPwdUser);
-          base_uuid = iter->second.GetUUID();
+          if (iter != m_pwlist.end())
+            base_uuid = iter->second.GetUUID();
         } else {
           iter = m_pwlist.end();
         }
@@ -2538,7 +2541,7 @@ int PWScore::DoAddDependentEntries(UUIDVector &dependentlist, CReport *pRpt,
             // Invalid - delete!
             if (pmapDeletedItems != nullptr)
               pmapDeletedItems->insert(ItemList_Pair(*paiter, *pci_curitem));
-            m_pwlist.erase(iter);
+            m_pwlist.erase(dep_iter);
             continue;
           }
         }
@@ -2562,7 +2565,7 @@ int PWScore::DoAddDependentEntries(UUIDVector &dependentlist, CReport *pRpt,
             // Invalid - delete!
             if (pmapDeletedItems != nullptr)
               pmapDeletedItems->insert(ItemList_Pair(*paiter, *pci_curitem));
-            m_pwlist.erase(iter);
+            m_pwlist.erase(dep_iter);
             continue;
           }
           if (iter->second.IsAlias()) {

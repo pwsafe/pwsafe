@@ -243,6 +243,101 @@ TEST_F(ImportTextTest, keepass_v1_csv_short_line)
 
 namespace {
 
+// Imports tab-separated text into core without clearing it first, and executes
+// the import command. Aliases and shortcuts are added after all entries.
+void importDependents(PWScore &core, const char *text, int expectedImports)
+{
+  const stringT txtFile = L"import-text-dependents.txt";
+  pws_os::DeleteAFile(txtFile);
+  FILE *f = pws_os::FOpen(txtFile, L"wt");
+  ASSERT_NE(f, nullptr);
+  fputs("Group\tTitle\tUsername\tPassword\tNotes\n", f);
+  fputs(text, f);
+  fclose(f);
+
+  stringT errorStr;
+  int numImported(0), numSkipped(0), numPWHErrors(0), numRenamed(0), numNoPolicy(0);
+  CReport rpt;
+  Command *cmd = nullptr;
+  const int status = core.ImportPlaintextFile(L"", txtFile.c_str(), L'\t', L'\xbb', false,
+                                              errorStr, numImported, numSkipped,
+                                              numPWHErrors, numRenamed, numNoPolicy,
+                                              rpt, cmd);
+  EXPECT_TRUE(pws_os::DeleteAFile(txtFile));
+  ASSERT_EQ(status, PWScore::SUCCESS);
+  EXPECT_EQ(numImported, expectedImports);
+  ASSERT_NE(cmd, nullptr);
+  EXPECT_EQ(core.Execute(cmd), 0);
+}
+
+} // namespace
+
+TEST_F(ImportTextTest, shortcut_to_alias_base_is_dropped)
+{
+  // An entry can't be the base of both aliases and shortcuts. Aliases are added
+  // first, so Base becomes an alias base and the shortcut is invalid: it must be
+  // dropped, not Base
+  core.ReInit();
+  importDependents(core,
+                   "Test\tBase\tbob\tsecret\tbase entry\n"
+                   "Test\tMyAlias\tbob\t[[Test:Base:bob]]\talias of Base\n"
+                   "Test\tMyShortcut\tbob\t[~Test:Base:bob~]\tshortcut to Base\n", 3);
+
+  auto iter = core.Find(L"Test", L"Base", L"bob");
+  ASSERT_NE(iter, core.GetEntryEndIter());
+  EXPECT_TRUE(core.GetEntry(iter).IsAliasBase());
+  EXPECT_EQ(core.GetEntry(iter).GetPassword(), L"secret");
+  iter = core.Find(L"Test", L"MyAlias", L"bob");
+  ASSERT_NE(iter, core.GetEntryEndIter());
+  EXPECT_TRUE(core.GetEntry(iter).IsAlias());
+  EXPECT_EQ(core.Find(L"Test", L"MyShortcut", L"bob"), core.GetEntryEndIter());
+  EXPECT_EQ(core.GetNumEntries(), 2u);
+
+  // Undo removes the whole import
+  core.Undo();
+  EXPECT_EQ(core.GetNumEntries(), 0u);
+}
+
+TEST_F(ImportTextTest, alias_to_shortcut_base_is_dropped)
+{
+  // Base is already a shortcut base when the alias is imported
+  core.ReInit();
+  importDependents(core,
+                   "Test\tBase\tbob\tsecret\tbase entry\n"
+                   "Test\tMyShortcut\tbob\t[~Test:Base:bob~]\tshortcut to Base\n", 2);
+  importDependents(core,
+                   "Test\tMyAlias\tbob\t[[Test:Base:bob]]\talias of Base\n", 1);
+
+  auto iter = core.Find(L"Test", L"Base", L"bob");
+  ASSERT_NE(iter, core.GetEntryEndIter());
+  EXPECT_TRUE(core.GetEntry(iter).IsShortcutBase());
+  iter = core.Find(L"Test", L"MyShortcut", L"bob");
+  ASSERT_NE(iter, core.GetEntryEndIter());
+  EXPECT_TRUE(core.GetEntry(iter).IsShortcut());
+  EXPECT_EQ(core.Find(L"Test", L"MyAlias", L"bob"), core.GetEntryEndIter());
+  EXPECT_EQ(core.GetNumEntries(), 2u);
+
+  // Undoing the second import leaves the first as it was
+  core.Undo();
+  EXPECT_NE(core.Find(L"Test", L"Base", L"bob"), core.GetEntryEndIter());
+  EXPECT_NE(core.Find(L"Test", L"MyShortcut", L"bob"), core.GetEntryEndIter());
+  EXPECT_EQ(core.GetNumEntries(), 2u);
+}
+
+TEST_F(ImportTextTest, alias_to_missing_entry_stays_normal)
+{
+  core.ReInit();
+  importDependents(core,
+                   "Test\tMyAlias\tbob\t[[Test:Missing:bob]]\talias of a missing entry\n", 1);
+
+  auto iter = core.Find(L"Test", L"MyAlias", L"bob");
+  ASSERT_NE(iter, core.GetEntryEndIter());
+  EXPECT_TRUE(core.GetEntry(iter).IsNormal());
+  EXPECT_EQ(core.GetEntry(iter).GetPassword(), L"[[Test:Missing:bob]]");
+}
+
+namespace {
+
 const CItemData::FieldType optionalFields[] = {
   CItemData::TOTPCONFIG, CItemData::TOTPSTARTTIME,
   CItemData::TOTPTIMESTEP, CItemData::TOTPLENGTH,
