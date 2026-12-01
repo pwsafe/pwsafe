@@ -91,55 +91,69 @@ int UpdateSearchResults(const ItemPtrVec &items, PWScore &core, const FieldUpdat
 
 int ClearFieldsOfSearchResults(const ItemPtrVec &items, PWScore &core,
                                   const CItemData::FieldBits &ftp) {
-  for( auto p: items ) {
-    ItemListIter it = core.Find(p->GetUUID());
-    for (auto ft : known_fields)
-      if (ftp.test(ft)) it->second.ClearField(ft);
+  if ( !items.empty() && ftp.any() ) {
+    MultiCommands *mc{MultiCommands::Create(&core)};
+    for( auto item: items ) {
+      CItemData edited{*item};
+      for (auto ft : known_fields)
+        if (ftp.test(ft)) edited.ClearField(ft);
+      mc->Add(EditEntryCommand::Create(&core, *item, edited));
+    }
+    return core.Execute(mc);
   }
   return PWScore::SUCCESS;
 }
 
+namespace {
+
+// Helper class to (1) find the correct policy for an entry and (2) to
+// initialize the default policy only once & only if required
+class PWPolicyForEntry
+{
+  PWScore *core;
+  std::unique_ptr<PWPolicy> defpwp;
+
+public:
+  PWPolicyForEntry(PWScore *c): core{c} {}
+  PWPolicy Get(const CItemData *entry)
+  {
+    PWPolicy pwp;
+    if ( entry->IsPolicyNameSet() ) {
+      if ( core->GetPolicyFromName( entry->GetPolicyName(), pwp ) )
+        return pwp;
+    }
+
+    if ( entry->IsPasswordPolicySet() ) {
+      entry->GetPWPolicy(pwp);
+      return pwp;
+    }
+
+    if ( !defpwp ) {
+      defpwp.reset( new PWPolicy );
+      auto initfn = [this]() {
+        if ( InitPWPolicy(*defpwp, *core) != PWScore::SUCCESS )
+            throw std::logic_error("Could not initialize default password policy");
+      };
+      initfn();
+    };
+
+    return *defpwp;
+  }
+};
+
+}  // namespace
+
 int ChangePasswordOfSearchResults(const ItemPtrVec &items, PWScore &core)
 {
-  // Helper class to (1) find the correct policy for an entry and (2) to
-  // initialize the default policy only once & only if required
-  class PWPolicyForEntry
-  {
-    PWScore *core;
-    std::unique_ptr<PWPolicy> defpwp;
-
-  public:
-    PWPolicyForEntry(PWScore *c): core{c} {}
-    PWPolicy Get(const CItemData *entry)
-    {
-      PWPolicy pwp;
-      if ( entry->IsPolicyNameSet() ) {
-        if ( core->GetPolicyFromName( entry->GetPolicyName(), pwp ) )
-          return pwp;
-      }
-
-      if ( entry->IsPasswordPolicySet() ) {
-        entry->GetPWPolicy(pwp);
-        return pwp;
-      }
-
-      if ( !defpwp ) {
-        defpwp.reset( new PWPolicy );
-        auto initfn = [this]() {
-          if ( InitPWPolicy(*defpwp, *core) != PWScore::SUCCESS )
-              throw std::logic_error("Could not initialize default password policy");
-        };
-        initfn();
-      };
-
-      return *defpwp;
+  if ( !items.empty() ) {
+    PWPolicyForEntry pol(&core);
+    MultiCommands *mc{MultiCommands::Create(&core)};
+    for( auto item: items ) {
+      CItemData edited{*item};
+      edited.SetPassword( pol.Get(item).MakeRandomPassword() );
+      mc->Add(EditEntryCommand::Create(&core, *item, edited));
     }
-  };
-
-  PWPolicyForEntry pol(&core);
-  for( auto p: items ) {
-    auto it = core.Find(p->GetUUID());
-    it->second.SetPassword( pol.Get(p).MakeRandomPassword() );
+    return core.Execute(mc);
   }
   return PWScore::SUCCESS;
 }

@@ -14,6 +14,7 @@
 #include "./argutils.h"
 #include "./search-internal.h"
 #include "./safeutils-internal.h"
+#include "../../core/PWScore.h"
 
 namespace {
 
@@ -37,14 +38,22 @@ class SearchTest : public ::testing::Test {
   virtual void SetUp() {
     // Code here will be called immediately after the constructor (right
     // before each test).
-    using std::make_tuple;
+    AddTestEntry();
+  }
 
-    AddEntryWithFields(core, {make_tuple(CItemData::TITLE, L"SomeTitle"),
-                              make_tuple(CItemData::EMAIL, L"test@example.com"),
-                              make_tuple(CItemData::URL,   L"http://example.com"),
-                              make_tuple(CItemData::GROUP, L"Example.Group"),
-                              make_tuple(CItemData::USER,  L"ExampleUser"),
-                              make_tuple(CItemData::NOTES, L"Line1\nLine2\nLine3"), }, os);
+  // Adds the entry directly instead of through a command, so that the
+  // database starts out unchanged, as it does after opening a file.
+  void AddTestEntry() {
+    CItemData item;
+    item.CreateUUID();
+    item.SetTitle(L"SomeTitle");
+    item.SetPassword(L"InitialPass1");
+    item.SetEmail(L"test@example.com");
+    item.SetURL(L"http://example.com");
+    item.SetGroup(L"Example.Group");
+    item.SetUser(L"ExampleUser");
+    item.SetNotes(L"Line1\nLine2\nLine3");
+    static_cast<CommandInterface &>(core).DoAddEntry(item, nullptr);
   }
 
   virtual void TearDown() {
@@ -111,11 +120,14 @@ TEST_F(SearchTest, SearchAndClearFields) {
   ua.SearchAction = UserArgs::ClearFields;
   ua.opArg2 = L"Notes";
 
+  ASSERT_FALSE( core.HasDBChanged() );
   SearchInternal(core, ua, os);
 
   EXPECT_EQ( core.GetNumEntries(), 1u );
   const CItemData &entry = core.GetEntryIter()->second;
   EXPECT_TRUE( entry.IsNotesEmpty() );
+  // SaveAfterSearch() only writes the file when the database has changed.
+  EXPECT_TRUE( core.HasDBChanged() );
 }
 
 TEST_F(SearchTest, SearchAndChangePasswords) {
@@ -126,6 +138,7 @@ TEST_F(SearchTest, SearchAndChangePasswords) {
   ua.confirmed = true;
   ua.SearchAction = UserArgs::ChangePassword;
 
+  ASSERT_FALSE( core.HasDBChanged() );
   const StringX before = core.GetEntryIter()->second.GetPassword();
   SearchInternal(core, ua, os);
 
@@ -133,6 +146,7 @@ TEST_F(SearchTest, SearchAndChangePasswords) {
   const StringX after = core.GetEntryIter()->second.GetPassword();
 
   EXPECT_NE( before, after );
+  EXPECT_TRUE( core.HasDBChanged() );
 }
 
 
