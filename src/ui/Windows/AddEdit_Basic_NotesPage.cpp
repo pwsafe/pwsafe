@@ -217,9 +217,10 @@ void CAddEdit_Basic_NotesPage::OnENChangeNotes()
   if (m_ex_hidden_notes.IsWindowVisible()) {
     return;
   } else {
+    auto normalise = [](CSecString s) { s.Replace(L"\r\n", L"\n"); s.Remove(L'\r'); return s; };
     CSecString current_notes;
     m_ex_notes.GetWindowText(current_notes);
-    if (current_notes == M_notes())
+    if (normalise(current_notes) == normalise(M_notes()))
       return;
   }
 
