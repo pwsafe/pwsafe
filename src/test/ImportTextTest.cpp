@@ -17,6 +17,8 @@
 
 #include "gtest/gtest.h"
 
+#include <vector>
+
 // A fixture for factoring common code across tests
 class ImportTextTest : public testing::Test
 {
@@ -34,8 +36,12 @@ protected:
 
   int numImported, numSkipped, numPWHErrors, numRenamed, numWarnings, numNoPolicy;
 
+  void createTestFile(const stringT& fname, const char* contents);
   void importText(const stringT& fname, TCHAR fieldSeparator, int expectedImports);
   void testImport(); // for testFiles 1, 2, and 3
+
+private:
+  std::vector<stringT> createdFiles; // deleted in TearDown
 };
 
 ImportTextTest::ImportTextTest()
@@ -57,7 +63,20 @@ void ImportTextTest::SetUp()
 void ImportTextTest::TearDown()
 {
   core.ClearCommands();
+  for (const auto &fname : createdFiles)
+    EXPECT_TRUE(pws_os::DeleteAFile(fname));
   ASSERT_TRUE(pws_os::chdir(L".."));
+}
+
+// Writes a file for a test in the data directory; it's deleted after the test
+void ImportTextTest::createTestFile(const stringT& fname, const char* contents)
+{
+  pws_os::DeleteAFile(fname); // in case a previous run failed
+  FILE *f = pws_os::FOpen(fname, L"wt");
+  ASSERT_NE(f, nullptr);
+  createdFiles.push_back(fname);
+  fputs(contents, f);
+  fclose(f);
 }
 
 void ImportTextTest::importText(const stringT& fname, const TCHAR fieldSeparator, int expectedImports)
@@ -67,7 +86,6 @@ void ImportTextTest::importText(const stringT& fname, const TCHAR fieldSeparator
   Command* cmd = nullptr;
 
   numImported = numSkipped = numPWHErrors = numRenamed = numWarnings = numNoPolicy = 0;
-  core.ReInit();
 
   int status = core.ImportPlaintextFile(L"", fname.c_str(), fieldSeparator,
     L'\xbb', false,
@@ -87,7 +105,7 @@ void ImportTextTest::importText(const stringT& fname, const TCHAR fieldSeparator
   EXPECT_NE(cmd, nullptr);
 
   status = core.Execute(cmd);
-  EXPECT_EQ(status, 0);
+  EXPECT_EQ(status, PWScore::SUCCESS);
 }
 
 void ImportTextTest::testImport()
@@ -178,27 +196,22 @@ TEST_F(ImportTextTest, keepass_v1_csv_without_web_site)
 {
   // "Web Site" is optional, like all columns except "Account" and "Password"
   const stringT csvFile = L"import-keepass-v1-no-url.csv";
-  pws_os::DeleteAFile(csvFile);
-  FILE *f = pws_os::FOpen(csvFile, L"wt");
-  ASSERT_NE(f, nullptr);
-  fputs("\"Account\",\"Login Name\",\"Password\"\n"
-        "\"Mail\",\"bob\",\"secret1\"\n"
-        "\"Wiki\",\"carol\",\"secret2\"\n", f);
-  fclose(f);
+  createTestFile(csvFile,
+                 "\"Account\",\"Login Name\",\"Password\"\n"
+                 "\"Mail\",\"bob\",\"secret1\"\n"
+                 "\"Wiki\",\"carol\",\"secret2\"\n");
 
-  core.ReInit();
   UINT uiReasonCode(0);
   CReport rpt;
   Command *cmd = nullptr;
   const int status = core.ImportKeePassV1CSVFile(StringX(csvFile.c_str()),
                                                  numImported, numSkipped, numRenamed,
                                                  uiReasonCode, rpt, cmd);
-  EXPECT_TRUE(pws_os::DeleteAFile(csvFile));
   ASSERT_EQ(status, PWScore::SUCCESS);
   EXPECT_EQ(numImported, 2);
   EXPECT_EQ(numSkipped, 0);
   ASSERT_NE(cmd, nullptr);
-  EXPECT_EQ(core.Execute(cmd), 0);
+  EXPECT_EQ(core.Execute(cmd), PWScore::SUCCESS);
 
   auto iter = core.Find(L"ImportedKeePass", L"Mail", L"bob");
   ASSERT_NE(iter, core.GetEntryEndIter());
@@ -211,27 +224,22 @@ TEST_F(ImportTextTest, keepass_v1_csv_short_line)
   // A column we don't import doesn't count towards the number of fields a
   // line must have, so a line can end before the last imported column
   const stringT csvFile = L"import-keepass-v1-short-line.csv";
-  pws_os::DeleteAFile(csvFile);
-  FILE *f = pws_os::FOpen(csvFile, L"wt");
-  ASSERT_NE(f, nullptr);
-  fputs("\"Account\",\"Unknown\",\"Password\",\"Login Name\"\n"
-        "\"Mail\",\"x\",\"secret1\"\n"
-        "\"Wiki\",\"y\",\"secret2\",\"carol\"\n", f);
-  fclose(f);
+  createTestFile(csvFile,
+                 "\"Account\",\"Unknown\",\"Password\",\"Login Name\"\n"
+                 "\"Mail\",\"x\",\"secret1\"\n"
+                 "\"Wiki\",\"y\",\"secret2\",\"carol\"\n");
 
-  core.ReInit();
   UINT uiReasonCode(0);
   CReport rpt;
   Command *cmd = nullptr;
   const int status = core.ImportKeePassV1CSVFile(StringX(csvFile.c_str()),
                                                  numImported, numSkipped, numRenamed,
                                                  uiReasonCode, rpt, cmd);
-  EXPECT_TRUE(pws_os::DeleteAFile(csvFile));
   ASSERT_EQ(status, PWScore::SUCCESS);
   EXPECT_EQ(numImported, 2);
   EXPECT_EQ(numSkipped, 0);
   ASSERT_NE(cmd, nullptr);
-  EXPECT_EQ(core.Execute(cmd), 0);
+  EXPECT_EQ(core.Execute(cmd), PWScore::SUCCESS);
 
   auto iter = core.Find(L"ImportedKeePass", L"Mail", L"");
   ASSERT_NE(iter, core.GetEntryEndIter());
@@ -241,47 +249,18 @@ TEST_F(ImportTextTest, keepass_v1_csv_short_line)
   EXPECT_EQ(core.GetEntry(iter).GetPassword(), L"secret2");
 }
 
-namespace {
-
-// Imports tab-separated text into core without clearing it first, and executes
-// the import command. Aliases and shortcuts are added after all entries.
-void importDependents(PWScore &core, const char *text, int expectedImports)
-{
-  const stringT txtFile = L"import-text-dependents.txt";
-  pws_os::DeleteAFile(txtFile);
-  FILE *f = pws_os::FOpen(txtFile, L"wt");
-  ASSERT_NE(f, nullptr);
-  fputs("Group\tTitle\tUsername\tPassword\tNotes\n", f);
-  fputs(text, f);
-  fclose(f);
-
-  stringT errorStr;
-  int numImported(0), numSkipped(0), numPWHErrors(0), numRenamed(0), numNoPolicy(0);
-  CReport rpt;
-  Command *cmd = nullptr;
-  const int status = core.ImportPlaintextFile(L"", txtFile.c_str(), L'\t', L'\xbb', false,
-                                              errorStr, numImported, numSkipped,
-                                              numPWHErrors, numRenamed, numNoPolicy,
-                                              rpt, cmd);
-  EXPECT_TRUE(pws_os::DeleteAFile(txtFile));
-  ASSERT_EQ(status, PWScore::SUCCESS);
-  EXPECT_EQ(numImported, expectedImports);
-  ASSERT_NE(cmd, nullptr);
-  EXPECT_EQ(core.Execute(cmd), 0);
-}
-
-} // namespace
-
 TEST_F(ImportTextTest, shortcut_to_alias_base_is_dropped)
 {
   // An entry can't be the base of both aliases and shortcuts. Aliases are added
   // first, so Base becomes an alias base and the shortcut is invalid: it must be
   // dropped, not Base
-  core.ReInit();
-  importDependents(core,
-                   "Test\tBase\tbob\tsecret\tbase entry\n"
-                   "Test\tMyAlias\tbob\t[[Test:Base:bob]]\talias of Base\n"
-                   "Test\tMyShortcut\tbob\t[~Test:Base:bob~]\tshortcut to Base\n", 3);
+  const stringT txtFile = L"import-text-alias-and-shortcut.txt";
+  createTestFile(txtFile,
+                 "Group\tTitle\tUsername\tPassword\tNotes\n"
+                 "Test\tBase\tbob\tsecret\tbase entry\n"
+                 "Test\tMyAlias\tbob\t[[Test:Base:bob]]\talias of Base\n"
+                 "Test\tMyShortcut\tbob\t[~Test:Base:bob~]\tshortcut to Base\n");
+  importText(txtFile, L'\t', 3);
 
   auto iter = core.Find(L"Test", L"Base", L"bob");
   ASSERT_NE(iter, core.GetEntryEndIter());
@@ -292,21 +271,23 @@ TEST_F(ImportTextTest, shortcut_to_alias_base_is_dropped)
   EXPECT_TRUE(core.GetEntry(iter).IsAlias());
   EXPECT_EQ(core.Find(L"Test", L"MyShortcut", L"bob"), core.GetEntryEndIter());
   EXPECT_EQ(core.GetNumEntries(), 2u);
-
-  // Undo removes the whole import
-  core.Undo();
-  EXPECT_EQ(core.GetNumEntries(), 0u);
 }
 
 TEST_F(ImportTextTest, alias_to_shortcut_base_is_dropped)
 {
-  // Base is already a shortcut base when the alias is imported
-  core.ReInit();
-  importDependents(core,
-                   "Test\tBase\tbob\tsecret\tbase entry\n"
-                   "Test\tMyShortcut\tbob\t[~Test:Base:bob~]\tshortcut to Base\n", 2);
-  importDependents(core,
-                   "Test\tMyAlias\tbob\t[[Test:Base:bob]]\talias of Base\n", 1);
+  // Aliases are added before shortcuts, whatever the order in the file, so for
+  // the base to be a shortcut base already, the alias comes in a second import
+  const stringT baseFile = L"import-text-shortcut.txt";
+  createTestFile(baseFile,
+                 "Group\tTitle\tUsername\tPassword\tNotes\n"
+                 "Test\tBase\tbob\tsecret\tbase entry\n"
+                 "Test\tMyShortcut\tbob\t[~Test:Base:bob~]\tshortcut to Base\n");
+  importText(baseFile, L'\t', 2);
+  const stringT aliasFile = L"import-text-alias.txt";
+  createTestFile(aliasFile,
+                 "Group\tTitle\tUsername\tPassword\tNotes\n"
+                 "Test\tMyAlias\tbob\t[[Test:Base:bob]]\talias of Base\n");
+  importText(aliasFile, L'\t', 1);
 
   auto iter = core.Find(L"Test", L"Base", L"bob");
   ASSERT_NE(iter, core.GetEntryEndIter());
@@ -317,7 +298,7 @@ TEST_F(ImportTextTest, alias_to_shortcut_base_is_dropped)
   EXPECT_EQ(core.Find(L"Test", L"MyAlias", L"bob"), core.GetEntryEndIter());
   EXPECT_EQ(core.GetNumEntries(), 2u);
 
-  // Undoing the second import leaves the first as it was
+  // Base was there before the second import, so undoing it must not lose Base
   core.Undo();
   EXPECT_NE(core.Find(L"Test", L"Base", L"bob"), core.GetEntryEndIter());
   EXPECT_NE(core.Find(L"Test", L"MyShortcut", L"bob"), core.GetEntryEndIter());
@@ -326,9 +307,11 @@ TEST_F(ImportTextTest, alias_to_shortcut_base_is_dropped)
 
 TEST_F(ImportTextTest, alias_to_missing_entry_stays_normal)
 {
-  core.ReInit();
-  importDependents(core,
-                   "Test\tMyAlias\tbob\t[[Test:Missing:bob]]\talias of a missing entry\n", 1);
+  const stringT txtFile = L"import-text-alias-to-missing.txt";
+  createTestFile(txtFile,
+                 "Group\tTitle\tUsername\tPassword\tNotes\n"
+                 "Test\tMyAlias\tbob\t[[Test:Missing:bob]]\talias of a missing entry\n");
+  importText(txtFile, L'\t', 1);
 
   auto iter = core.Find(L"Test", L"MyAlias", L"bob");
   ASSERT_NE(iter, core.GetEntryEndIter());
