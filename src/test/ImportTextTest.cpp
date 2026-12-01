@@ -14,6 +14,7 @@
 #include "os/file.h"
 #include "os/dir.h"
 #include "core/PWScore.h"
+#include "TestCommon.h"
 
 #include "gtest/gtest.h"
 
@@ -317,6 +318,40 @@ TEST_F(ImportTextTest, alias_to_missing_entry_stays_normal)
   ASSERT_NE(iter, core.GetEntryEndIter());
   EXPECT_TRUE(core.GetEntry(iter).IsNormal());
   EXPECT_EQ(core.GetEntry(iter).GetPassword(), L"[[Test:Missing:bob]]");
+}
+
+TEST_F(ImportTextTest, alias_to_entry_with_null_uuid)
+{
+  // ReadFile replaces null UUIDs, but AddEntryCommand stores an entry without
+  // one under the null UUID, and Find then returns it as the alias's base.
+  // That's a logic error: it ASSERTs in debug builds, and in release builds
+  // the alias is handled as one to a missing entry
+  CItemData base;
+  base.SetGroup(L"Test");
+  base.SetTitle(L"Base");
+  base.SetUser(L"bob");
+  base.SetPassword(L"secret");
+  ASSERT_EQ(base.GetUUID(), pws_os::CUUID::NullUUID());
+  ASSERT_EQ(core.Execute(AddEntryCommand::Create(&core, base)), PWScore::SUCCESS);
+  ASSERT_NE(core.Find(L"Test", L"Base", L"bob"), core.GetEntryEndIter());
+
+  const stringT txtFile = L"import-text-alias-to-null-uuid.txt";
+  createTestFile(txtFile,
+                 "Group\tTitle\tUsername\tPassword\tNotes\n"
+                 "Test\tMyAlias\tbob\t[[Test:Base:bob]]\talias of Base\n");
+#ifdef NDEBUG
+  importText(txtFile, L'\t', 1);
+
+  auto iter = core.Find(L"Test", L"MyAlias", L"bob");
+  ASSERT_NE(iter, core.GetEntryEndIter());
+  EXPECT_TRUE(core.GetEntry(iter).IsNormal());
+  EXPECT_EQ(core.GetEntry(iter).GetPassword(), L"[[Test:Base:bob]]");
+  iter = core.Find(L"Test", L"Base", L"bob");
+  ASSERT_NE(iter, core.GetEntryEndIter());
+  EXPECT_TRUE(core.GetEntry(iter).IsNormal());
+#else
+  EXPECT_DEATH({ DEATH_GUARD; importText(txtFile, L'\t', 1); }, "Assertion");
+#endif
 }
 
 namespace {

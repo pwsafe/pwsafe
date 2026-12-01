@@ -2516,6 +2516,10 @@ int PWScore::DoAddDependentEntries(UUIDVector &dependentlist, CReport *pRpt,
         }
       }
 
+      // A base that was found must have a UUID; if not (a logic error), treat
+      // it as missing
+      if (base_iter != m_pwlist.end())
+        ASSERT(base_uuid != CUUID::NullUUID());
       if (base_iter != m_pwlist.end() && base_uuid != CUUID::NullUUID()) {
         pci_curitem->SetBaseUUID(base_uuid);
         if (type == CItemData::ET_SHORTCUT) {
