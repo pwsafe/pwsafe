@@ -127,7 +127,7 @@ void UserArgs::SetFields(const wstring &f)
 inline bool CaseSensitive(const wstring &str)
 {
   assert(str.length() == 0 || (str.length() == 2 && str[0] == '/' && (str[1] == L'i' || str[1] == 'I')));
-  return str.length() == 0 || str[0] == L'i';
+  return str.length() == 0 || str[1] == L'I';
 }
 
 Restriction ParseSubset(const std::wstring &s)
