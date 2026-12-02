@@ -61,14 +61,28 @@ void XFileSAX2Handlers::startDocument( )
 {
   m_strXMLErrors = _T("");
   m_bEntryBeingProcessed = false;
+  m_bRootElementChecked = false;
 }
 
-void XFileSAX2Handlers::startElement(const XMLCh* const /* uri */,
+void XFileSAX2Handlers::startElement(const XMLCh* const uri,
                                      const XMLCh* const /* localname */,
                                      const XMLCh* const qname,
                                      const Attributes& attrs)
 {
   USES_XMLCH_STR
+
+  if (!m_bRootElementChecked) {
+    // The schema only constrains a document whose root element it declares:
+    // Xerces accepts any other root that has an xsi:type attribute (e.g.
+    // xs:string) and then doesn't check its content at all. As we rely on
+    // the schema for the nesting of the elements, the root must be ours.
+    m_bRootElementChecked = true;
+    if (XMLString::stringLen(uri) != 0 || !XMLString::equals(qname, _A2X("passwordsafe"))) {
+      const SAXParseException e(_A2X("The root element must be 'passwordsafe'."), *m_pLocator);
+      fatalError(e);
+      throw e; // Stop parsing
+    }
+  }
 
   if (m_bValidation) {
     const XMLCh* pwsafe = _A2X("passwordsafe");

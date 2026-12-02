@@ -83,6 +83,7 @@ private:
   const Locator *m_pLocator;
 
   stringT m_strValidationResult;
+  bool m_bRootElementChecked;
 };
 
 #endif /* __XFILESAX2HANDLERS_H */
