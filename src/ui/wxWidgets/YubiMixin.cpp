@@ -34,7 +34,7 @@ void YubiMixin::SetupMixin(wxEvtHandler *eventHandler, wxWindow *btn, wxWindow *
   m_btn = btn;
   m_status = status;
   m_present = !IsYubiInserted(); // lie to trigger correct actions in timer event
-#ifdef __linux__
+#ifdef __cpp_lib_jthread
   // Start background polling thread
   m_yubiThread = std::jthread(
     [this](std::stop_token stopToken) {
@@ -99,7 +99,7 @@ void YubiMixin::HandlePollingTimer()
 
   // Currently hmac check is blocking (ugh), so no need to check here
   // if a request is in-progress.
-#ifdef __linux__
+#ifdef __cpp_lib_jthread
   bool inserted = m_yubiInserted.load(); // Use a background polling thread to avoid blocking the main thread
 #else
   bool inserted = IsYubiInserted();

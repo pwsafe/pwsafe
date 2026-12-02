@@ -18,7 +18,10 @@
 #ifndef _YUBIMXIN_H_
 #define _YUBIMXIN_H_
 
-#ifdef __linux__
+#if __has_include(<version>)
+#include <version>
+#endif
+#ifdef __cpp_lib_jthread // defined in version if this is supported
 // Use background polling thread to avoid blocking the main thread
 #include <atomic>
 #include <thread>
@@ -75,7 +78,7 @@ private:
   wxString m_prompt1;
   wxString m_prompt2;
   static int s_pollingInterval;
-#ifdef __linux__
+#ifdef __cpp_lib_jthread
   std::atomic<bool> m_yubiInserted{false};
   std::jthread m_yubiThread;
 #endif
