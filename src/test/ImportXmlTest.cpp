@@ -370,12 +370,9 @@ TEST_F(ImportXmlTest, import_custom_fields_without_sensitive_element_defaults_fa
   EXPECT_TRUE(pws_os::DeleteAFile(exportFile));
 }
 
-#if !defined(USE_XML_LIBRARY) || USE_XML_LIBRARY != MSXML
 // The schema doesn't constrain a root element that it doesn't declare: given
 // an xsi:type, Xerces accepts such a document whatever it contains. As the
 // structure of what is read isn't checked then, it must be rejected up front.
-// (Not run with MSXML: its handlers don't check the root element themselves,
-// and whether they need to hasn't been verified.)
 TEST_F(ImportXmlTest, import_rejects_undeclared_root_element)
 {
   const stringT importFile = _T("import-xml-unit-test-badroot.xml");
@@ -443,4 +440,3 @@ TEST_F(ImportXmlTest, filter_import_rejects_undeclared_root_element)
     EXPECT_TRUE(filters.empty());
   }
 }
-#endif

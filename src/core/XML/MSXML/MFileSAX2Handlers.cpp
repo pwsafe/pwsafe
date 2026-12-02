@@ -113,6 +113,7 @@ MFileSAX2ContentHandler::MFileSAX2ContentHandler()
 {
   m_refCnt = 0;
   m_pValidator = new MFileValidator;
+  m_bRootElementChecked = false;
 }
 
 //  -----------------------------------------------------------------------
@@ -156,6 +157,7 @@ HRESULT STDMETHODCALLTYPE  MFileSAX2ContentHandler::startDocument()
   m_strXMLErrors = _T("");
   m_bEntryBeingProcessed = false;
   m_bPolicyBeingProcessed = false;
+  m_bRootElementChecked = false;
   return S_OK;
 }
 
@@ -194,7 +196,7 @@ TCHAR * FileProcessAttributes(
 //  ---------------------------------------------------------------------------
 HRESULT STDMETHODCALLTYPE MFileSAX2ContentHandler::startElement(
   /* [in] */ const wchar_t __RPC_FAR * /*pwchNamespaceUri*/,
-  /* [in] */ int /*cchNamespaceUri*/,
+  /* [in] */ int cchNamespaceUri,
   /* [in] */ const wchar_t __RPC_FAR * /*pwchLocalName*/,
   /* [in] */ int /*cchLocalName*/,
   /* [in] */ const wchar_t __RPC_FAR *pwchRawName,
@@ -204,6 +206,17 @@ HRESULT STDMETHODCALLTYPE MFileSAX2ContentHandler::startElement(
   wchar_t szCurElement[MAX_PATH + 1] = {0};
 
   wcsncpy_s(szCurElement, MAX_PATH + 1, pwchRawName, cchRawName);
+
+  if (!m_bRootElementChecked) {
+    // The schema only constrains a document whose root element it declares:
+    // a validating parser may accept any other root that has an xsi:type
+    // attribute (e.g. xs:string), or that is in another namespace, and then
+    // not check its content as we expect. As we rely on the schema for the
+    // nesting of the elements, the root must be ours (in both passes).
+    m_bRootElementChecked = true;
+    if (cchNamespaceUri != 0 || wcscmp(szCurElement, L"passwordsafe") != 0)
+      return E_FAIL; // Stop parsing
+  }
 
   if (m_bValidation) {
     if (wcscmp(szCurElement, L"passwordsafe") == 0) {

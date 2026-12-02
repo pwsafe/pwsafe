@@ -129,6 +129,7 @@ public:
 private:
   // Local variables
   MFileValidator *m_pValidator;
+  bool m_bRootElementChecked;
 
   // REQUIRED variable
   ULONG m_refCnt;
