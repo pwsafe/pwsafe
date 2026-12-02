@@ -496,7 +496,7 @@ void PasswordSafeSearch::DoToolBarFindReport(int controlId)
   wxCHECK_RET(txtCtrl, wxT("Could not get search control of toolbar"));
 
   const wxString searchText = txtCtrl->GetValue();
-  const wxString operation = _("found");
+  const wxString operation = _("searched");
 
   if (searchText.IsEmpty()) {
     return;
@@ -507,14 +507,13 @@ void PasswordSafeSearch::DoToolBarFindReport(int controlId)
   
   if (m_criteria) {
     if (GetToolToggled(ID_FIND_ADVANCED_OPTIONS)) {
-      m_criteria->ReportAdvancedOptions(&report, operation, m_parentFrame->GetCurrentFile().c_str());
+      m_criteria->ReportAdvancedOptions(&report, operation, wxEmptyString); // The Find operation does not involve a second file
     }
     // A simplified version of ReportAdvancedOptions() for the Find operation
     // Basic search: no restrictions on the subset of entries, predefined fields are always searched
     else {
       wxString line = _("All entries");
-      line << _(" were ") << operation << _(" with corresponding entries from \"")
-           << m_parentFrame->GetCurrentFile().c_str() << wxT('"');
+      line << _(" were ") << operation << wxT('.');
       report.WriteLine(line.c_str());
       report.WriteLine();
       line.Printf(_("\tThe following fields were %ls"), operation);
