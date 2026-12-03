@@ -2478,25 +2478,25 @@ int PWScore::DoAddDependentEntries(UUIDVector &dependentlist, CReport *pRpt,
   st_SaveTypePW st_typepw;
 
   if (!dependentlist.empty()) {
-    UUIDVectorIter paiter;
-    ItemListIter iter;
+    UUIDVectorIter dep_uuid_iter;
+    ItemListIter base_iter;
     StringX sxPwdGroup, sxPwdTitle, sxPwdUser, tmp;
     CUUID base_uuid(CUUID::NullUUID());
     bool bwarnings(false);
     stringT strError;
 
-    for (paiter = dependentlist.begin();
-         paiter != dependentlist.end(); paiter++) {
-      iter = m_pwlist.find(*paiter);
-      if (iter == m_pwlist.end())
+    for (dep_uuid_iter = dependentlist.begin();
+         dep_uuid_iter != dependentlist.end(); dep_uuid_iter++) {
+      const ItemListIter dep_iter = m_pwlist.find(*dep_uuid_iter);
+      if (dep_iter == m_pwlist.end())
         return num_warnings;
 
-      CItemData *pci_curitem = &iter->second;
+      CItemData *pci_curitem = &dep_iter->second;
       CUUID entry_uuid = pci_curitem->GetUUID();
 
       if (iVia == CItemData::UUID) {
         base_uuid = pci_curitem->GetBaseUUID();
-        iter = m_pwlist.find(base_uuid);
+        base_iter = m_pwlist.find(base_uuid);
       } else {
         tmp = pci_curitem->GetPassword();
         // Remove leading '[['/'[~' & trailing ']]'/'~]'
@@ -2508,19 +2508,22 @@ int PWScore::DoAddDependentEntries(UUIDVector &dependentlist, CReport *pRpt,
           sxPwdTitle = tmp.substr(0, tmp.find_first_of(_T(':')));
           // Skip over 'title:'
           sxPwdUser = tmp.substr(sxPwdTitle.length() + 1);
-          iter = Find(sxPwdGroup, sxPwdTitle, sxPwdUser);
-          base_uuid = iter->second.GetUUID();
+          base_iter = Find(sxPwdGroup, sxPwdTitle, sxPwdUser);
+          if (base_iter != m_pwlist.end())
+            base_uuid = base_iter->second.GetUUID();
         } else {
-          iter = m_pwlist.end();
+          base_iter = m_pwlist.end();
         }
       }
 
-      if (iter != m_pwlist.end()) {
-        ASSERT(base_uuid != CUUID::NullUUID());
+      // A base that was found must have a UUID; if not (a logic error), treat
+      // it as missing
+      ASSERT(base_iter == m_pwlist.end() || base_uuid != CUUID::NullUUID());
+      if (base_iter != m_pwlist.end() && base_uuid != CUUID::NullUUID()) {
         pci_curitem->SetBaseUUID(base_uuid);
         if (type == CItemData::ET_SHORTCUT) {
           // Adding shortcuts -> Base must be normal or already a shortcut base
-          if (!iter->second.IsNormal() && !iter->second.IsShortcutBase()) {
+          if (!base_iter->second.IsNormal() && !base_iter->second.IsShortcutBase()) {
             // Bad news!
             if (pRpt != nullptr) {
               if (!bwarnings) {
@@ -2537,14 +2540,14 @@ int PWScore::DoAddDependentEntries(UUIDVector &dependentlist, CReport *pRpt,
             }
             // Invalid - delete!
             if (pmapDeletedItems != nullptr)
-              pmapDeletedItems->insert(ItemList_Pair(*paiter, *pci_curitem));
-            m_pwlist.erase(iter);
+              pmapDeletedItems->insert(ItemList_Pair(*dep_uuid_iter, *pci_curitem));
+            m_pwlist.erase(dep_iter);
             continue;
           }
         }
         if (type == CItemData::ET_ALIAS) {
           // Adding Aliases -> Base must be normal or already a alias base
-          if (!iter->second.IsNormal() && !iter->second.IsAliasBase()) {
+          if (!base_iter->second.IsNormal() && !base_iter->second.IsAliasBase()) {
             // Bad news!
             if (pRpt != nullptr) {
               if (!bwarnings) {
@@ -2561,15 +2564,15 @@ int PWScore::DoAddDependentEntries(UUIDVector &dependentlist, CReport *pRpt,
             }
             // Invalid - delete!
             if (pmapDeletedItems != nullptr)
-              pmapDeletedItems->insert(ItemList_Pair(*paiter, *pci_curitem));
-            m_pwlist.erase(iter);
+              pmapDeletedItems->insert(ItemList_Pair(*dep_uuid_iter, *pci_curitem));
+            m_pwlist.erase(dep_iter);
             continue;
           }
-          if (iter->second.IsAlias()) {
+          if (base_iter->second.IsAlias()) {
             // This is an alias too!  Not allowed!  Make new one point to original base
             // Note: this may be random as who knows the order of reading records?
-            CUUID temp_uuid = iter->second.GetUUID();
-            base_uuid = iter->second.GetBaseUUID(); // ??? used here ???
+            CUUID temp_uuid = base_iter->second.GetUUID();
+            base_uuid = base_iter->second.GetBaseUUID(); // ??? used here ???
             if (pRpt != nullptr) {
               if (!bwarnings) {
                 bwarnings = true;
@@ -2583,47 +2586,47 @@ int PWScore::DoAddDependentEntries(UUIDVector &dependentlist, CReport *pRpt,
               pRpt->WriteLine(strError);
             }
             if (pmapSaveTypePW != nullptr) {
-              st_typepw.et = iter->second.GetEntryType();
+              st_typepw.et = base_iter->second.GetEntryType();
               st_typepw.sxpw = _T("");
-              pmapSaveTypePW->insert(SaveTypePWMap_Pair(*paiter, st_typepw));
+              pmapSaveTypePW->insert(SaveTypePWMap_Pair(*dep_uuid_iter, st_typepw));
             }
             pci_curitem->SetAlias();
             num_warnings++;
           }
         }
-        base_uuid = iter->second.GetUUID();
+        base_uuid = base_iter->second.GetUUID();
         if (type == CItemData::ET_ALIAS) {
           if (pmapSaveTypePW != nullptr) {
-            st_typepw.et = iter->second.GetEntryType();
+            st_typepw.et = base_iter->second.GetEntryType();
             st_typepw.sxpw = _T("");
-            pmapSaveTypePW->insert(SaveTypePWMap_Pair(*paiter, st_typepw));
+            pmapSaveTypePW->insert(SaveTypePWMap_Pair(*dep_uuid_iter, st_typepw));
           }
-          iter->second.SetAliasBase();
+          base_iter->second.SetAliasBase();
         } else
         if (type == CItemData::ET_SHORTCUT) {
           if (pmapSaveTypePW != nullptr) {
-            st_typepw.et = iter->second.GetEntryType();
+            st_typepw.et = base_iter->second.GetEntryType();
             st_typepw.sxpw = _T("");
-            pmapSaveTypePW->insert(SaveTypePWMap_Pair(*paiter, st_typepw));
+            pmapSaveTypePW->insert(SaveTypePWMap_Pair(*dep_uuid_iter, st_typepw));
           }
-          iter->second.SetShortcutBase();
+          base_iter->second.SetShortcutBase();
         }
 
         pmmap->insert(ItemMMap_Pair(base_uuid, entry_uuid));
         if (type == CItemData::ET_ALIAS) {
           if (pmapSaveTypePW != nullptr) {
-            st_typepw.et = iter->second.GetEntryType();
+            st_typepw.et = base_iter->second.GetEntryType();
             st_typepw.sxpw = pci_curitem->GetPassword();
-            pmapSaveTypePW->insert(SaveTypePWMap_Pair(*paiter, st_typepw));
+            pmapSaveTypePW->insert(SaveTypePWMap_Pair(*dep_uuid_iter, st_typepw));
           }
           pci_curitem->SetPassword(_T("[Alias]"));
           pci_curitem->SetAlias();
         } else
         if (type == CItemData::ET_SHORTCUT) {
           if (pmapSaveTypePW != nullptr) {
-            st_typepw.et = iter->second.GetEntryType();
+            st_typepw.et = base_iter->second.GetEntryType();
             st_typepw.sxpw = pci_curitem->GetPassword();
-            pmapSaveTypePW->insert(SaveTypePWMap_Pair(*paiter, st_typepw));
+            pmapSaveTypePW->insert(SaveTypePWMap_Pair(*dep_uuid_iter, st_typepw));
           }
           pci_curitem->SetPassword(_T("[Shortcut]"));
           pci_curitem->SetShortcut();
@@ -2644,12 +2647,12 @@ int PWScore::DoAddDependentEntries(UUIDVector &dependentlist, CReport *pRpt,
         }
         if (type == CItemData::ET_SHORTCUT) {
           if (pmapDeletedItems != nullptr)
-            pmapDeletedItems->insert(ItemList_Pair(*paiter, *pci_curitem));
+            pmapDeletedItems->insert(ItemList_Pair(*dep_uuid_iter, *pci_curitem));
         } else {
           if (pmapSaveTypePW != nullptr) {
             st_typepw.et = CItemData::ET_ALIAS;
             st_typepw.sxpw = _T("");
-            pmapSaveTypePW->insert(SaveTypePWMap_Pair(*paiter, st_typepw));
+            pmapSaveTypePW->insert(SaveTypePWMap_Pair(*dep_uuid_iter, st_typepw));
           }
           pci_curitem->SetNormal(); // but can make invalid alias a normal entry
         }

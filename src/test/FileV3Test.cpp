@@ -460,6 +460,43 @@ TEST_F(FileV3Test, FilterWillExpireDays)
   EXPECT_EQ(10, readFilter.vMfldata[0].fnum1);
 }
 
+TEST_F(FileV3Test, AliasAndShortcutToSameBase)
+{
+  // An entry can't be the base of both aliases and shortcuts, but a file from
+  // elsewhere may have it. Aliases are added first when reading, so the shortcut
+  // is invalid: it must be dropped, not the base
+  CItemData base, alias, shortcut;
+  base.CreateUUID();
+  base.SetTitle(_T("Base"));
+  base.SetPassword(_T("secret"));
+  alias.CreateUUID();
+  alias.SetTitle(_T("MyAlias"));
+  alias.SetAlias();
+  alias.SetBaseUUID(base.GetUUID());
+  shortcut.CreateUUID();
+  shortcut.SetTitle(_T("MyShortcut"));
+  shortcut.SetShortcut();
+  shortcut.SetBaseUUID(base.GetUUID());
+
+  PWSfileV3 fw(fname.c_str(), PWSfile::Write, PWSfile::V30);
+  ASSERT_EQ(PWSfile::SUCCESS, fw.Open(passphrase));
+  EXPECT_EQ(PWSfile::SUCCESS, fw.WriteRecord(base));
+  EXPECT_EQ(PWSfile::SUCCESS, fw.WriteRecord(alias));
+  EXPECT_EQ(PWSfile::SUCCESS, fw.WriteRecord(shortcut));
+  ASSERT_EQ(PWSfile::SUCCESS, fw.Close());
+
+  ASSERT_EQ(PWScore::SUCCESS, core.ReadFile(fname.c_str(), passphrase));
+  auto iter = core.Find(base.GetUUID());
+  ASSERT_NE(iter, core.GetEntryEndIter());
+  EXPECT_TRUE(iter->second.IsAliasBase());
+  EXPECT_EQ(iter->second.GetPassword(), _T("secret"));
+  iter = core.Find(alias.GetUUID());
+  ASSERT_NE(iter, core.GetEntryEndIter());
+  EXPECT_TRUE(iter->second.IsAlias());
+  EXPECT_EQ(core.Find(shortcut.GetUUID()), core.GetEntryEndIter());
+  EXPECT_EQ(core.GetNumEntries(), 2u);
+}
+
 TEST_F(FileV3Test, AttachmentTest)
 {
   int attSizes[] = {0, 1, 8, 15, 16, 17, 32, 48 };
