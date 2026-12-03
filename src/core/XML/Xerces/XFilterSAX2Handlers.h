@@ -100,6 +100,7 @@ private:
   int m_iSchema_Version;
   bool m_bValidation;
   bool m_bEntryBeingProcessed;
+  bool m_bRootElementChecked;
   bool m_bErrors;
 };
 

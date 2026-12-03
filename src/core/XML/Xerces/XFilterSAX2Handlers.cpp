@@ -59,25 +59,44 @@ XFilterSAX2Handlers::XFilterSAX2Handlers()
   m_iXMLVersion = -1;
   m_iSchemaVersion = -1;
   m_bErrors = false;
+  cur_filter = nullptr;
+  cur_filterentry = nullptr;
   m_pAsker = nullptr;
 }
 
 XFilterSAX2Handlers::~XFilterSAX2Handlers()
 {
+  // Only if parsing stopped within a filter
+  delete cur_filterentry;
+  delete cur_filter;
 }
 
 void XFilterSAX2Handlers::startDocument()
 {
   m_strXMLErrors = _T("");
   m_bEntryBeingProcessed = false;
+  m_bRootElementChecked = false;
 }
 
-void XFilterSAX2Handlers::startElement(const XMLCh* const /* uri */,
+void XFilterSAX2Handlers::startElement(const XMLCh* const uri,
                                       const XMLCh* const /* localname */,
                                       const XMLCh* const qname,
                                       const Attributes& attrs)
 {
   USES_XMLCH_STR
+
+  if (!m_bRootElementChecked) {
+    // The schema only constrains a document whose root element it declares:
+    // Xerces accepts any other root that has an xsi:type attribute (e.g.
+    // xs:string) and then doesn't check its content at all. As we rely on
+    // the schema for the nesting of the elements, the root must be ours.
+    m_bRootElementChecked = true;
+    if (XMLString::stringLen(uri) != 0 || !XMLString::equals(qname, _A2X("filters"))) {
+      const SAXParseException e(_A2X("The root element must be 'filters'."), *m_pLocator);
+      fatalError(e);
+      throw e; // Stop parsing
+    }
+  }
 
   if (m_bValidation && XMLString::equals(qname, _A2X("filters"))) {
     if (m_pSchema_Version == nullptr) {
@@ -106,6 +125,14 @@ void XFilterSAX2Handlers::startElement(const XMLCh* const /* uri */,
 
   bool bfilter = XMLString::equals(qname, _A2X("filter"));
   bool bfilter_entry = XMLString::equals(qname, _A2X("filter_entry"));
+
+  // Don't rely on the schema alone to ensure that a filter isn't within a
+  // filter, and that a filter entry is within a filter and not within an entry
+  if ((bfilter && cur_filter != nullptr) ||
+      (bfilter_entry && (cur_filter == nullptr || cur_filterentry != nullptr))) {
+    m_bErrors = true;
+    return;
+  }
 
    if (bfilter) {
     cur_filter = new st_filters;
@@ -199,7 +226,17 @@ void XFilterSAX2Handlers::endElement(const XMLCh* const /* uri */,
     return;
   }
 
-  if (XMLString::equals(qname, _A2X("filter"))) {
+  // Don't rely on the schema alone to ensure that the filter or the filter
+  // entry that an element belongs to is being processed, and that a filter
+  // doesn't end within one of its entries
+  const bool bfilter = XMLString::equals(qname, _A2X("filter"));
+  if ((bfilter && (cur_filter == nullptr || cur_filterentry != nullptr)) ||
+      (!bfilter && cur_filterentry == nullptr && !XMLString::equals(qname, _A2X("filters")))) {
+    m_bErrors = true;
+    return;
+  }
+
+  if (bfilter) {
     bool bAddFilter(true);
     st_Filterkey fk;
     fk.fpool = m_FPool;
@@ -215,6 +252,7 @@ void XFilterSAX2Handlers::endElement(const XMLCh* const /* uri */,
       m_MapXMLFilters->insert(PWSFilters::Pair(fk, *cur_filter));
     }
     delete cur_filter;
+    cur_filter = nullptr;
     return;
   }
 
@@ -236,6 +274,7 @@ void XFilterSAX2Handlers::endElement(const XMLCh* const /* uri */,
       cur_filter->vPfldata.push_back(*cur_filterentry);
     }
     delete cur_filterentry;
+    cur_filterentry = nullptr;
   }
 
   else if (XMLString::equals(qname, _A2X("grouptitle"))) {

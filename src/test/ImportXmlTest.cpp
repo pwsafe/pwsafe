@@ -14,6 +14,9 @@
 #include "os/file.h"
 #include "os/dir.h"
 #include "core/PWScore.h"
+#include "core/PWSFilters.h"
+#include "core/PWSdirs.h"
+#include "core/XML/XMLDefs.h"
 
 #include "gtest/gtest.h"
 
@@ -365,4 +368,75 @@ TEST_F(ImportXmlTest, import_custom_fields_without_sensitive_element_defaults_fa
   EXPECT_FALSE(importedFields[0].IsSensitive());
 
   EXPECT_TRUE(pws_os::DeleteAFile(exportFile));
+}
+
+// The schema doesn't constrain a root element that it doesn't declare: given
+// an xsi:type, Xerces accepts such a document whatever it contains. As the
+// structure of what is read isn't checked then, it must be rejected up front.
+TEST_F(ImportXmlTest, import_rejects_undeclared_root_element)
+{
+  const stringT importFile = _T("import-xml-unit-test-badroot.xml");
+  const std::string entry = "<entry id=\"1\"><title>t</title><password>p</password><bogus/></entry>\n";
+  const std::string xsi = "xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" "
+                          "xmlns:xs=\"http://www.w3.org/2001/XMLSchema\" xsi:type=\"xs:string\"";
+
+  for (const std::string root : {"x", "passwordsafe xmlns=\"urn:x\""}) {
+    SCOPED_TRACE(root);
+    writeFileUtf8(importFile, "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<" + root + " " + xsi + ">\n" +
+                              entry + "</" + root.substr(0, root.find(' ')) + ">\n");
+
+    stringT xmlErrors, skippedList, pwhErrorList, renameList;
+    CReport rpt;
+    Command *cmd(nullptr);
+    core.ReInit();
+
+    EXPECT_EQ(core.ImportXMLFile(_T(""), importFile, xsdFile, false,
+                                 xmlErrors, skippedList, pwhErrorList, renameList,
+                                 numValidated, numImported, numSkipped,
+                                 numPWHErrors, numRenamed, numNoPolicy,
+                                 numRenamedPolicies, numShortcutsRemoved,
+                                 numEmptyGroupsImported, rpt, cmd),
+              PWScore::XML_FAILED_VALIDATION);
+    EXPECT_FALSE(xmlErrors.empty());
+    delete cmd;
+  }
+
+  EXPECT_TRUE(pws_os::DeleteAFile(importFile));
+}
+
+// As above, for filters: these are also read from the header of a database
+TEST_F(ImportXmlTest, filter_import_rejects_undeclared_root_element)
+{
+  const stringT filterXsdFile = PWSdirs::GetXMLDir() + PWSFilters::schema_filename;
+#if defined(USE_XML_LIBRARY)
+  if (!pws_os::FileExists(filterXsdFile))
+    GTEST_SKIP() << "Filter schema not found";
+#endif
+  const std::string entry = "<filter_entry active=\"yes\"><title><rule>EQ</rule><logic>and</logic>"
+                            "<test><string>q</string><case>0</case></test></title></filter_entry>";
+  const std::string xsi = "xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" "
+                          "xmlns:xs=\"http://www.w3.org/2001/XMLSchema\" xsi:type=\"xs:string\"";
+  stringT errors;
+
+  // Control: a valid filter is imported
+  PWSFilters filters;
+  const std::string good = "<filters version=\"1\"><filter filtername=\"a\">" + entry + "</filter></filters>";
+  EXPECT_EQ(filters.ImportFilterXMLFile(FPOOL_IMPORTED, StringX(good.begin(), good.end()), _T(""),
+                                        filterXsdFile, errors, nullptr),
+            PWScore::SUCCESS);
+  EXPECT_EQ(filters.size(), 1U);
+
+  // An entry within an entry, an entry and a value that aren't within a filter
+  for (const std::string root : {"x", "filters xmlns=\"urn:x\""}) {
+    SCOPED_TRACE(root);
+    const std::string bad = "<" + root + " " + xsi + "><filter filtername=\"b\">"
+                            "<filter_entry>" + entry + "</filter_entry></filter>" + entry +
+                            "<string>s</string></" + root.substr(0, root.find(' ')) + ">";
+    filters.clear();
+    EXPECT_EQ(filters.ImportFilterXMLFile(FPOOL_IMPORTED, StringX(bad.begin(), bad.end()), _T(""),
+                                          filterXsdFile, errors, nullptr),
+              PWScore::XML_FAILED_VALIDATION);
+    EXPECT_FALSE(errors.empty());
+    EXPECT_TRUE(filters.empty());
+  }
 }

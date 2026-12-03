@@ -131,11 +131,15 @@ MFilterSAX2ContentHandler::MFilterSAX2ContentHandler()
   cur_filter = nullptr;
   cur_filterentry = nullptr;
   m_pAsker = nullptr;
+  m_bRootElementChecked = false;
 }
 
 //  -----------------------------------------------------------------------
 MFilterSAX2ContentHandler::~MFilterSAX2ContentHandler()
 {
+  // Only if parsing stopped within a filter
+  delete cur_filterentry;
+  delete cur_filter;
 }
 
 long __stdcall MFilterSAX2ContentHandler::QueryInterface(const struct _GUID &riid,void ** ppvObject)
@@ -172,6 +176,7 @@ HRESULT STDMETHODCALLTYPE MFilterSAX2ContentHandler::startDocument ( )
 {
   m_strXMLErrors = _T("");
   m_bEntryBeingProcessed = false;
+  m_bRootElementChecked = false;
   return S_OK;
 }
 
@@ -183,7 +188,7 @@ HRESULT STDMETHODCALLTYPE MFilterSAX2ContentHandler::putDocumentLocator (struct 
 //  ---------------------------------------------------------------------------
 HRESULT STDMETHODCALLTYPE MFilterSAX2ContentHandler::startElement(
   /* [in] */ const wchar_t __RPC_FAR * /*pwchNamespaceUri*/,
-  /* [in] */ int /*cchNamespaceUri*/,
+  /* [in] */ int cchNamespaceUri,
   /* [in] */ const wchar_t __RPC_FAR * /*pwchLocalName*/,
   /* [in] */ int /*cchLocalName*/,
   /* [in] */ const wchar_t __RPC_FAR *pwchRawName,
@@ -193,6 +198,17 @@ HRESULT STDMETHODCALLTYPE MFilterSAX2ContentHandler::startElement(
   TCHAR szCurElement[MAX_PATH + 1] = {0};
 
   _tcsncpy_s(szCurElement, MAX_PATH + 1, pwchRawName, cchRawName);
+
+  if (!m_bRootElementChecked) {
+    // The schema only constrains a document whose root element it declares:
+    // a validating parser may accept any other root that has an xsi:type
+    // attribute (e.g. xs:string), or that is in another namespace, and then
+    // not check its content as we expect. As we rely on the schema for the
+    // nesting of the elements, the root must be ours (in both passes).
+    m_bRootElementChecked = true;
+    if (cchNamespaceUri != 0 || _tcscmp(szCurElement, _T("filters")) != 0)
+      return E_FAIL; // Stop parsing
+  }
 
   if (m_bValidation && _tcscmp(szCurElement, _T("filters")) == 0) {
     int iAttribs = 0;
@@ -229,6 +245,13 @@ HRESULT STDMETHODCALLTYPE MFilterSAX2ContentHandler::startElement(
 
   bool bfilter = (_tcscmp(szCurElement, _T("filter")) == 0);
   bool bfilter_entry = (_tcscmp(szCurElement, _T("filter_entry")) == 0);
+
+  // Don't rely on the schema alone to ensure that a filter isn't within a
+  // filter, and that a filter entry is within a filter and not within an entry
+  if ((bfilter && cur_filter != nullptr) ||
+      (bfilter_entry && (cur_filter == nullptr || cur_filterentry != nullptr))) {
+    return E_FAIL; // Stop parsing
+  }
 
   if (bfilter) {
     cur_filter = new st_filters;
@@ -329,7 +352,16 @@ HRESULT STDMETHODCALLTYPE MFilterSAX2ContentHandler::endElement (
     return S_OK;
   }
 
-  if (_tcscmp(szCurElement, _T("filter")) == 0) {
+  // Don't rely on the schema alone to ensure that the filter or the filter
+  // entry that an element belongs to is being processed, and that a filter
+  // doesn't end within one of its entries
+  const bool bfilter = (_tcscmp(szCurElement, _T("filter")) == 0);
+  if ((bfilter && (cur_filter == nullptr || cur_filterentry != nullptr)) ||
+      (!bfilter && cur_filterentry == nullptr && _tcscmp(szCurElement, _T("filters")) != 0)) {
+    return E_FAIL; // Stop parsing
+  }
+
+  if (bfilter) {
     INT_PTR rc = IDYES;
     st_Filterkey fk;
     fk.fpool = m_FPool;
@@ -345,6 +377,7 @@ HRESULT STDMETHODCALLTYPE MFilterSAX2ContentHandler::endElement (
       m_MapXMLFilters->insert(PWSFilters::Pair(fk, *cur_filter));
     }
     delete cur_filter;
+    cur_filter = nullptr;
     return S_OK;
   }
 
@@ -369,6 +402,7 @@ HRESULT STDMETHODCALLTYPE MFilterSAX2ContentHandler::endElement (
       cur_filter->vAfldata.push_back(*cur_filterentry);
     }
     delete cur_filterentry;
+    cur_filterentry = nullptr;
   }
 
   else if (_tcscmp(szCurElement, _T("grouptitle")) == 0) {

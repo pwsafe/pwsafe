@@ -145,12 +145,12 @@ bool XFilterXMLProcessor::Process(const bool &bvalidation,
         throw std::runtime_error("Can't convert data to UTF-8");
       }
       //2nd parameter must be number of bytes, so we use a length for char* representation
-      const auto memBufIS = new MemBufInputSource(
+      // Not on the heap, as parse() may throw
+      const MemBufInputSource memBufIS(
                     reinterpret_cast<const XMLByte *>(buffer),
                     strlen(reinterpret_cast<const char*>(buffer)),
                     szID, false);
-      pSAX2Parser->parse(*memBufIS);
-      delete memBufIS;
+      pSAX2Parser->parse(memBufIS);
     }
   }
   catch (const OutOfMemoryException&)
