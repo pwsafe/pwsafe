@@ -3808,8 +3808,8 @@ msgid "search"
 msgstr "Suche"
 
 #: ../../../ui/wxWidgets/PasswordSafeSearch.cpp:486
-msgid "found"
-msgstr "gefunden"
+msgid "searched"
+msgstr "gesucht"
 
 #: ../../../ui/wxWidgets/PasswordSafeSearch.cpp:489
 msgid "(case-sensitive)"

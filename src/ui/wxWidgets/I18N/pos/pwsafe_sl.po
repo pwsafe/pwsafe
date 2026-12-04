@@ -6271,8 +6271,8 @@ msgid "search"
 msgstr "išči"
 
 #: /home/ronys/git/pwsafe/src/ui/wxWidgets/PasswordSafeSearch.cpp:486
-msgid "found"
-msgstr "našel"
+msgid "searched"
+msgstr "poiskane"
 
 #: /home/ronys/git/pwsafe/src/ui/wxWidgets/PasswordSafeSearch.cpp:489
 msgid "(case-sensitive)"
@@ -6656,7 +6656,7 @@ msgstr "Vse izbire"
 
 #: /home/ronys/git/pwsafe/src/ui/wxWidgets/SelectionCriteria.cpp:105
 msgid "Entries whose "
-msgstr "Vnosi, ki"
+msgstr "Vnosi, ki "
 
 #: /home/ronys/git/pwsafe/src/ui/wxWidgets/SelectionCriteria.cpp:107
 msgid "not "
@@ -6668,11 +6668,11 @@ msgstr "občutljivi na velikost črk]"
 
 #: /home/ronys/git/pwsafe/src/ui/wxWidgets/SelectionCriteria.cpp:113
 msgid " were "
-msgstr "so bile"
+msgstr " so bile "
 
 #: /home/ronys/git/pwsafe/src/ui/wxWidgets/SelectionCriteria.cpp:113
 msgid " with corresponding entries from \""
-msgstr "z izbranimi vnosi iz \""
+msgstr " z izbranimi vnosi iz \""
 
 #: /home/ronys/git/pwsafe/src/ui/wxWidgets/SelectionCriteria.cpp:121
 #, c-format

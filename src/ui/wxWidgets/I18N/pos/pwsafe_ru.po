@@ -4203,8 +4203,8 @@ msgid "search"
 msgstr "поиска"
 
 #: src/ui/wxWidgets/PasswordSafeSearch.cpp:486
-msgid "found"
-msgstr "найдено"
+msgid "searched"
+msgstr "проверены"
 
 #: src/ui/wxWidgets/PasswordSafeSearch.cpp:489
 msgid "(case-sensitive)"
