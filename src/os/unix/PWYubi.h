@@ -10,6 +10,7 @@
 #define __PWYUBI_H
 
 #include <pthread.h> // for pthread_mutex_*
+#include <atomic>
 #include <string>
 
 class PWYubi {
@@ -39,7 +40,7 @@ public:
 private:
   void report_error() const;
   mutable bool m_isInited;
-  static bool s_yubiDetected;
+  static std::atomic<bool> s_yubiDetected;
   static pthread_mutex_t s_mutex;
   mutable std::wstring m_ykerrstr;
   RequestStatus m_reqstat;

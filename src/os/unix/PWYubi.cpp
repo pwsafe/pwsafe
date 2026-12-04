@@ -25,7 +25,7 @@
 
 using namespace std;
 
-bool PWYubi::s_yubiDetected = false;
+std::atomic<bool> PWYubi::s_yubiDetected{false};
 pthread_mutex_t PWYubi::s_mutex = PTHREAD_MUTEX_INITIALIZER;
 
 PWYubi::PWYubi() : m_isInited(false), m_reqstat(ERROR)
