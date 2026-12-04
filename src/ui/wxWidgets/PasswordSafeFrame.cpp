@@ -3072,7 +3072,7 @@ void PasswordSafeFrame::UpdateStatusBar()
     wxString text;
     // SB_DBLCLICK pane is set per selected entry, not here
 
-    m_statusBar->SetStatusText(m_LastClipboardAction, StatusBar::Field::CLIPBOARDACTION);
+    m_statusBar->SetClipboardActionText(m_LastClipboardAction);
 
     text  = m_core.HasDBChanged()       ? wxT("*") : wxT(" ");
     text += m_core.HaveDBPrefsChanged() ? wxT("°") : wxT(" ");
@@ -3093,7 +3093,7 @@ void PasswordSafeFrame::UpdateStatusBar()
   }
   else { // no open file
     m_statusBar->SetStatusText(PWSprefs::GetDCAdescription(-1), StatusBar::Field::DOUBLECLICK);
-    m_statusBar->SetStatusText(wxEmptyString, StatusBar::Field::CLIPBOARDACTION);
+    m_statusBar->SetClipboardActionText(wxEmptyString);
     m_statusBar->SetStatusText(wxEmptyString, StatusBar::Field::MODIFIED);
     m_statusBar->SetStatusText(wxEmptyString, StatusBar::Field::READONLY);
     m_statusBar->SetStatusText(wxEmptyString, StatusBar::Field::NUM_ENT);
