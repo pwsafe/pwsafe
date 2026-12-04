@@ -39,11 +39,23 @@ TIMEINT_SB_SHOWING The length of time the tool tip window remains visible
 #define HOVER_TIME_SB      1000
 #define TIMEINT_SB_SHOWING 5000
 
+// Timer event number used by StatusBar to show the clipboard action
+// pane's new text after blanking it. See Windowsdefs.h
+#define TIMER_SB_FLASH     0x10
+
+/*
+SB_FLASH_TIME       The length of time, in milliseconds, that the clipboard
+                    action pane is left blank before its new text is shown,
+                    as a visual cue that something was copied.
+*/
+#define SB_FLASH_TIME      300
+
 IMPLEMENT_DYNAMIC(CPWStatusBar, CStatusBar)
 
 CPWStatusBar::CPWStatusBar()
   : m_pSBToolTips(nullptr), m_bSTBFilterStatus(false), m_bUseToolTips(false),
-  m_bMouseInWindow(false), m_bFileReadOnly(false), m_bFileOpen(false)
+  m_bMouseInWindow(false), m_bFileReadOnly(false), m_bFileOpen(false),
+  m_nFlashSBTimerID(0)
 {
 
   // from https://docs.microsoft.com/en-us/windows/win32/hidpi/high-dpi-desktop-application-development-on-windows
@@ -227,6 +239,32 @@ bool CPWStatusBar::ShowToolTip(int nPane, const bool bVisible)
   return true;
 }
 
+void CPWStatusBar::SetClipboardActionText(const CString &csText)
+{
+  if (csText != m_csClipboardActionText) {
+    m_csClipboardActionText = csText;
+
+    if (m_nFlashSBTimerID != 0) {
+      KillTimer(TIMER_SB_FLASH);
+      m_nFlashSBTimerID = 0;
+    }
+
+    // Blank the pane, and let the timer show the new text. Don't bother
+    // if the new text is itself blank - there's nothing to draw attention to.
+    CString csVisible(csText);
+    csVisible.Trim();
+    if (!csVisible.IsEmpty()) {
+      m_nFlashSBTimerID = SetTimer(TIMER_SB_FLASH, SB_FLASH_TIME, NULL);
+      if (m_nFlashSBTimerID != 0)
+        SetPaneText(SB_CLIPBOARDACTION, L"");
+    }
+  }
+
+  // Show the text now, unless we're waiting for the timer to do so
+  if (m_nFlashSBTimerID == 0)
+    SetPaneText(SB_CLIPBOARDACTION, m_csClipboardActionText);
+}
+
 void CPWStatusBar::OnTimer(UINT_PTR nIDEvent)
 {
   switch (nIDEvent) {
@@ -247,6 +285,11 @@ void CPWStatusBar::OnTimer(UINT_PTR nIDEvent)
       m_HoverSBPoint = CPoint(0, 0);
       m_HoverSBnPane = -1;
       ShowToolTip(m_HoverSBnPane, false);
+      break;
+    case TIMER_SB_FLASH:
+      KillTimer(TIMER_SB_FLASH);
+      m_nFlashSBTimerID = 0;
+      SetPaneText(SB_CLIPBOARDACTION, m_csClipboardActionText);
       break;
     default:
       CStatusBar::OnTimer(nIDEvent);
