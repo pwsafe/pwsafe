@@ -3770,8 +3770,8 @@ msgid "&Unsaved Changes"
 msgstr "&Несохранённые изменения"
 
 #: src/ui/wxWidgets/PasswordSafeFrame.cpp:696
-msgid "Entries with E&xpiry Dates"
-msgstr "Элементы с заданными &датами истечения пароля"
+msgid "Entries with an E&xpiry Date"
+msgstr "Элементы с заданной &датой истечения пароля"
 
 #: src/ui/wxWidgets/PasswordSafeFrame.cpp:697
 msgid "Last Find results"

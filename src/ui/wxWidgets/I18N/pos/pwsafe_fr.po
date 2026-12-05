@@ -3449,7 +3449,7 @@ msgid "&Unsaved Changes"
 msgstr "&Changements non enregistrés"
 
 #: ../../../ui/wxWidgets/PasswordSafeFrame.cpp:683
-msgid "Entries with E&xpiry Dates"
+msgid "Entries with an E&xpiry Date"
 msgstr "Entrées avec dates d'e&xpiration"
 
 #: ../../../ui/wxWidgets/PasswordSafeFrame.cpp:684

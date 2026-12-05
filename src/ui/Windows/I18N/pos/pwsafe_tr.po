@@ -3740,13 +3740,13 @@ msgstr "Adlandırılmış Parola Politikası'nı kullanan girişler: "
 msgid "Entries using selected policy:"
 msgstr "Seçili planı kullanan girdiler:"
 
-#. Resource IDs: (32131 - MenuEx)
-msgid "Entries with E&xpiry dates"
-msgstr "E&xpiry tarihlerine sahip girişler"
-
 #. Resource IDs: (3348)
 msgid "Entries with a password expiry"
 msgstr "Şifre süresi olan girdiler"
+
+#. Resource IDs: (32131 - MenuEx)
+msgid "Entries with an E&xpiry Date"
+msgstr "E&xpiry tarihlerine sahip girişler"
 
 #. Resource IDs: (3372)
 #, c-format
@@ -9265,7 +9265,7 @@ msgstr ""
 #. Resource IDs: (32131)
 msgid ""
 "\n"
-"Show entries with Password Expiry dates"
+"Show entries with a password expiry date"
 msgstr ""
 "\n"
 "Şifre geçerlilik süresi olan girdileri göster"

@@ -3562,7 +3562,7 @@ msgstr "Vis &Ugemte Ændringer"
 
 #: ../../../ui/wxWidgets/PasswordSafeFrame.cpp:683
 #, fuzzy
-msgid "Entries with E&xpiry Dates"
+msgid "Entries with an E&xpiry Date"
 msgstr "Adgangskode Udløbs Dato"
 
 #: ../../../ui/wxWidgets/PasswordSafeFrame.cpp:684

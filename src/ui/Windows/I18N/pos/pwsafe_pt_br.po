@@ -3746,13 +3746,13 @@ msgstr "Entradas usando a Política de Senha Chamada: "
 msgid "Entries using selected policy:"
 msgstr "Entradas usando a política selecionada:"
 
-#. Resource IDs: (32131 - MenuEx)
-msgid "Entries with E&xpiry dates"
-msgstr "Entradas com datas de e&xpiração"
-
 #. Resource IDs: (3348)
 msgid "Entries with a password expiry"
 msgstr "Entradas com uma senha expirada"
+
+#. Resource IDs: (32131 - MenuEx)
+msgid "Entries with an E&xpiry Date"
+msgstr "Entradas com datas de e&xpiração"
 
 #. Resource IDs: (3372)
 #, c-format
@@ -9307,7 +9307,7 @@ msgstr ""
 #. Resource IDs: (32131)
 msgid ""
 "\n"
-"Show entries with Password Expiry dates"
+"Show entries with a password expiry date"
 msgstr ""
 "\n"
 "Mostrar entradas com datas de expiração de senha"

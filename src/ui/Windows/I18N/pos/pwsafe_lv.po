@@ -3714,13 +3714,13 @@ msgstr "Ieraksti, izmantojot nosauktās paroles politiku: "
 msgid "Entries using selected policy:"
 msgstr "Ieraksti, izmantojot atlasīto politiku:"
 
-#. Resource IDs: (32131 - MenuEx)
-msgid "Entries with E&xpiry dates"
-msgstr "Ieraksti ar &derīguma termiņiem"
-
 #. Resource IDs: (3348)
 msgid "Entries with a password expiry"
 msgstr "Ieraksti ar paroles derīguma termiņu"
+
+#. Resource IDs: (32131 - MenuEx)
+msgid "Entries with an E&xpiry Date"
+msgstr "Ieraksti ar &derīguma termiņiem"
 
 #. Resource IDs: (3372)
 #, c-format
@@ -9275,7 +9275,7 @@ msgstr ""
 #. Resource IDs: (32131)
 msgid ""
 "\n"
-"Show entries with Password Expiry dates"
+"Show entries with a password expiry date"
 msgstr ""
 "\n"
 "Rādīt ierakstus ar paroles derīguma termiņu"

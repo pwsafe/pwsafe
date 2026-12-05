@@ -3300,12 +3300,12 @@ msgstr ""
 msgid "Entries using selected policy:"
 msgstr ""
 
-#. Resource IDs: (32131 - MenuEx)
-msgid "Entries with E&xpiry dates"
-msgstr ""
-
 #. Resource IDs: (3348)
 msgid "Entries with a password expiry"
+msgstr ""
+
+#. Resource IDs: (32131 - MenuEx)
+msgid "Entries with an E&xpiry Date"
 msgstr ""
 
 #. Resource IDs: (3372)
@@ -5231,6 +5231,10 @@ msgstr ""
 msgid "One or more auto-saved documents were found."
 msgstr ""
 
+#. Resource IDs: (3317)
+msgid "One or more of the filters stored in this database could not be read, and will not be available. They may have been created by a newer version of Password Safe.\n\nKeep them in the database for use with that version?\nIf you choose No, they will be removed the next time the database is saved."
+msgstr ""
+
 #. Resource IDs: (5732)
 msgid "One or more preferences have been changed. Are you sure you wish to cancel?"
 msgstr ""
@@ -7128,7 +7132,6 @@ msgstr ""
 msgid "Tree1"
 msgstr ""
 
-#. Resource IDs: (3317)
 msgid "Trouble reading stored filters (version mismatch?). Filters will be unusable."
 msgstr ""
 
@@ -8104,7 +8107,7 @@ msgid "\nShow Unsaved Changes"
 msgstr ""
 
 #. Resource IDs: (32131)
-msgid "\nShow entries with Password Expiry dates"
+msgid "\nShow entries with a password expiry date"
 msgstr ""
 
 #. Resource IDs: (32140)

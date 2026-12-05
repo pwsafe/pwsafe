@@ -7667,10 +7667,10 @@
     </tu>
     <tu>
       <tuv lang="en-US">
-        <seg>Expiry dates</seg>
+        <seg>Entries with an Expiry Date</seg>
       </tuv>
       <tuv lang="ru-RU" changeid="pm_kan" changedate="20170326T172857Z" creationid="pm_kan" creationdate="20170326T172857Z">
-        <seg>Элементы с заданными датами истечения пароля</seg>
+        <seg>Элементы с заданной датой истечения пароля</seg>
       </tuv>
     </tu>
     <tu>
@@ -9867,10 +9867,10 @@
     </tu>
     <tu>
       <tuv lang="en-US">
-        <seg>If there aren't any entries with expiry date, this menu item will be grayed out.</seg>
+        <seg>If there aren't any entries with an expiry date, this menu item will be grayed out.</seg>
       </tuv>
       <tuv lang="ru-RU" changeid="pm_kan" changedate="20110307T102505Z">
-        <seg>Пункт меню неактивен, если отсутствуют элементы с заданными датами истечения пароля.</seg>
+        <seg>Пункт меню неактивен, если отсутствуют элементы с заданной датой истечения пароля.</seg>
       </tuv>
     </tu>
     <tu>
@@ -17877,10 +17877,10 @@
     </tu>
     <tu>
       <tuv lang="en-US">
-        <seg>There is a menu item ( &lt;a2&gt;"View → Show Entries with Expiry dates"&lt;/a2&gt;) that will invoke an internal filter to display all the entries with an expiry date set, whether it be not yet expired, soon to expire or already expired.</seg>
+        <seg>There is a menu item ( &lt;a2&gt;"View → Subviews → Entries with an Expiry Date"&lt;/a2&gt;) that will invoke an internal filter to display all the entries with an expiry date set, whether it be not yet expired, soon to expire or already expired.</seg>
       </tuv>
       <tuv lang="ru-RU" changeid="pm_kan" changedate="20260322T114517Z" creationid="pm_kan" creationdate="20260322T114517Z">
-        <seg>Пункт меню &lt;a2&gt;Вид→Стандартные фильтры→Показать элементы с заданными датами истечения пароля&lt;/a2&gt; применяет встроенный фильтр, отображающий только те элементы, у которых задана дата истечения пароля (независимо от того, наступила она или нет).</seg>
+        <seg>Пункт меню &lt;a2&gt;Вид→Стандартные фильтры→Элементы с заданной датой истечения пароля&lt;/a2&gt; применяет встроенный фильтр, отображающий только те элементы, у которых задана дата истечения пароля (независимо от того, наступила она или нет).</seg>
       </tuv>
     </tu>
     <tu>
