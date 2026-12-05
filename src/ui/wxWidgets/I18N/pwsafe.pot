@@ -5516,7 +5516,7 @@ msgid "&Unsaved Changes"
 msgstr ""
 
 #: /home/ronys/git/pwsafe/src/ui/wxWidgets/PasswordSafeFrame.cpp:684
-msgid "Entries with E&xpiry Dates"
+msgid "Entries with an E&xpiry Date"
 msgstr ""
 
 #: /home/ronys/git/pwsafe/src/ui/wxWidgets/PasswordSafeFrame.cpp:685

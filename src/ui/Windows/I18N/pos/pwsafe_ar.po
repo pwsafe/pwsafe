@@ -3811,13 +3811,13 @@ msgstr "مدخلات تستخدم سياسة كلمة المرور المسما�
 msgid "Entries using selected policy:"
 msgstr "مدخلات بإستخدام السياسة المختارة:"
 
-#. Resource IDs: (32131 - MenuEx)
-msgid "Entries with E&xpiry dates"
-msgstr "مدخلات مع تواريخ منتهية"
-
 #. Resource IDs: (3348)
 msgid "Entries with a password expiry"
 msgstr "مدخلات انتهت صلاحية كلمات سرها"
+
+#. Resource IDs: (32131 - MenuEx)
+msgid "Entries with an E&xpiry Date"
+msgstr "مدخلات مع تواريخ منتهية"
 
 #. Resource IDs: (3372)
 #, c-format
@@ -9367,7 +9367,7 @@ msgstr ""
 #. Resource IDs: (32131)
 msgid ""
 "\n"
-"Show entries with Password Expiry dates"
+"Show entries with a password expiry date"
 msgstr ""
 "\n"
 "إعرض المدخلات التي انتهت صلاحية كلمات سرها"

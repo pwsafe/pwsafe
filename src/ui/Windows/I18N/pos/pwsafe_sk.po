@@ -3558,12 +3558,12 @@ msgstr "Záznamy používajúce vlastné zásady hesiel: "
 msgid "Entries using selected policy:"
 msgstr "Záznamy používajúce vybraté zásady hesiel:"
 
-#. Resource IDs: (32131 - MenuEx)
-msgid "Entries with E&xpiry dates"
-msgstr "Záznamy s nastaveným dátumom platnosti"
-
 #. Resource IDs: (3348)
 msgid "Entries with a password expiry"
+msgstr "Záznamy s nastaveným dátumom platnosti"
+
+#. Resource IDs: (32131 - MenuEx)
+msgid "Entries with an E&xpiry Date"
 msgstr "Záznamy s nastaveným dátumom platnosti"
 
 #. Resource IDs: (3372)
@@ -9123,7 +9123,7 @@ msgstr ""
 #. Resource IDs: (32131)
 msgid ""
 "\n"
-"Show entries with Password Expiry dates"
+"Show entries with a password expiry date"
 msgstr ""
 "\n"
 "Zobraziť záznamy s dátumom platnosti hesla"

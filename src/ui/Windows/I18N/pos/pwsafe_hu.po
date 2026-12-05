@@ -3678,13 +3678,13 @@ msgstr "Bejegyzések a Named Password Policy használatával:"
 msgid "Entries using selected policy:"
 msgstr "Bejegyzések, amelyek a kiválasztott szabályt használják:"
 
-#. Resource IDs: (32131 - MenuEx)
-msgid "Entries with E&xpiry dates"
-msgstr "L&ejárati dátumú bejegyzések"
-
 #. Resource IDs: (3348)
 msgid "Entries with a password expiry"
 msgstr "Jelszólejárattal rendelkező bejegyzések"
+
+#. Resource IDs: (32131 - MenuEx)
+msgid "Entries with an E&xpiry Date"
+msgstr "L&ejárati dátumú bejegyzések"
 
 #. Resource IDs: (3372)
 #, c-format
@@ -9252,7 +9252,7 @@ msgstr ""
 #. Resource IDs: (32131)
 msgid ""
 "\n"
-"Show entries with Password Expiry dates"
+"Show entries with a password expiry date"
 msgstr ""
 "\n"
 "Jelszó lejárattal rendelkező bejegyzések mutatása"

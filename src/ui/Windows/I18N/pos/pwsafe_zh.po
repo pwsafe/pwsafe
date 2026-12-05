@@ -3762,13 +3762,13 @@ msgstr "使用命名的密码策略的条目: "
 msgid "Entries using selected policy:"
 msgstr "使用选择策略的条目:"
 
-#. Resource IDs: (32131 - MenuEx)
-msgid "Entries with E&xpiry dates"
-msgstr "带有效日期的条目(&X)"
-
 #. Resource IDs: (3348)
 msgid "Entries with a password expiry"
 msgstr "带一个密码有效期的条目"
+
+#. Resource IDs: (32131 - MenuEx)
+msgid "Entries with an E&xpiry Date"
+msgstr "带有效日期的条目(&X)"
 
 #. Resource IDs: (3372)
 #, c-format
@@ -9323,7 +9323,7 @@ msgstr ""
 #. Resource IDs: (32131)
 msgid ""
 "\n"
-"Show entries with Password Expiry dates"
+"Show entries with a password expiry date"
 msgstr ""
 "\n"
 "显示具有密码失效日期的条目"

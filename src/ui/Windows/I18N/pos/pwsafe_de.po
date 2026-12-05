@@ -3776,13 +3776,13 @@ msgstr "Einträge mit benannter Passwortrichlinie:"
 msgid "Entries using selected policy:"
 msgstr "Einträge welche die ausgewählte Richtlinie verwenden:"
 
-#. Resource IDs: (32131 - MenuEx)
-msgid "Entries with E&xpiry dates"
-msgstr "Einträge mit &Ablaufdatum"
-
 #. Resource IDs: (3348)
 msgid "Entries with a password expiry"
 msgstr "Einträge mit abgelaufenem Passwort"
+
+#. Resource IDs: (32131 - MenuEx)
+msgid "Entries with an E&xpiry Date"
+msgstr "Einträge mit &Ablaufdatum"
 
 #. Resource IDs: (3372)
 #, c-format
@@ -9335,7 +9335,7 @@ msgstr ""
 #. Resource IDs: (32131)
 msgid ""
 "\n"
-"Show entries with Password Expiry dates"
+"Show entries with a password expiry date"
 msgstr ""
 "\n"
 "Zeige Einträge mit abgelaufenem Datum des Passworts"

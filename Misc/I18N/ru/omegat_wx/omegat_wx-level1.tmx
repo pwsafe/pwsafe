@@ -4586,10 +4586,10 @@ offset approximately at %d</seg>
     </tu>
     <tu>
       <tuv lang="en-US">
-        <seg>Entries with E&amp;xpiry Dates</seg>
+        <seg>Entries with an E&amp;xpiry Date</seg>
       </tuv>
       <tuv lang="ru-RU" changeid="pm_kan" changedate="20200823T120119Z" creationid="pm_kan" creationdate="20200823T120119Z">
-        <seg>Элементы с заданными &amp;датами истечения пароля</seg>
+        <seg>Элементы с заданной &amp;датой истечения пароля</seg>
       </tuv>
     </tu>
     <tu>
