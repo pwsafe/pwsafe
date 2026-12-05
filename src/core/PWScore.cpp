@@ -1822,10 +1822,10 @@ bool PWScore::HasGroupDisplayChanged() const
 bool PWScore::HasRUEListChanged() const
 {
   // m_InitialRUEList is set while reading and saving a file.
-  // m_hdr.m_RUEList may be changed via PWScore::SetRUEList
+  // m_RUEList may be changed via PWScore::SetRUEList
   // Only for V3 and later
   return m_ReadFileVersion >= PWSfile::V30 &&
-         (m_hdr.m_RUEList != m_InitialRUEList);
+         (m_RUEList != m_InitialRUEList);
 }
 
 static void collectGroups(const StringX &sxg, std::set<stringT> &setGroups)
