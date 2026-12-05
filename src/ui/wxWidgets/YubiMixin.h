@@ -18,6 +18,14 @@
 #ifndef _YUBIMXIN_H_
 #define _YUBIMXIN_H_
 
+#if __has_include(<version>)
+#include <version>
+#endif
+#ifdef __cpp_lib_jthread // defined in version if this is supported
+// Use background polling thread to avoid blocking the main thread
+#include <atomic>
+#include <thread>
+#endif
 #include "core/StringX.h"
 class wxTimer;
 class wxWindow;
@@ -70,6 +78,10 @@ private:
   wxString m_prompt1;
   wxString m_prompt2;
   static int s_pollingInterval;
+#ifdef __cpp_lib_jthread
+  std::atomic<bool> m_yubiInserted{false};
+  std::jthread m_yubiThread;
+#endif
 };
 
 #endif /* _YUBIMXIN_H_ */

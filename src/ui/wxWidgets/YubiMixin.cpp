@@ -33,7 +33,23 @@ void YubiMixin::SetupMixin(wxEvtHandler *eventHandler, wxWindow *btn, wxWindow *
   m_prompt2 = _("Touch YubiKey's button"); // change via SetPrompt2
   m_btn = btn;
   m_status = status;
-  m_present = !IsYubiInserted(); // lie to trigger correct actions in timer even
+  m_present = !IsYubiInserted(); // lie to trigger correct actions in timer event
+#ifdef __cpp_lib_jthread
+  // Start background polling thread
+  m_yubiThread = std::jthread(
+    [this](std::stop_token stopToken) {
+      while (!stopToken.stop_requested()) {
+        const PWYubi yubi;
+        m_yubiInserted.store(yubi.IsYubiInserted());
+        auto remainingTime = std::chrono::milliseconds(GetPollingInterval());
+        while (remainingTime.count() > 0 && !stopToken.stop_requested()) {
+          auto chunk = std::min(remainingTime, std::chrono::milliseconds(100));
+          std::this_thread::sleep_for(chunk);
+          remainingTime -= chunk;
+        }
+      }
+    });
+#endif
   if (m_btn != nullptr && m_status != nullptr) {
     // Hide Yubi controls if user doesn't have one:
     m_btn->Show(yubiExists());
@@ -83,7 +99,11 @@ void YubiMixin::HandlePollingTimer()
 
   // Currently hmac check is blocking (ugh), so no need to check here
   // if a request is in-progress.
+#ifdef __cpp_lib_jthread
+  bool inserted = m_yubiInserted.load(); // Use a background polling thread to avoid blocking the main thread
+#else
   bool inserted = IsYubiInserted();
+#endif
   if (inserted != m_present) {
     m_present = inserted;
     UpdateStatus();
