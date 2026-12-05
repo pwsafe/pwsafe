@@ -616,3 +616,201 @@ TEST_F(FileV3Test, SaveMarksDBClean)
   core.Redo();
   EXPECT_TRUE(core.HasDBChanged());
 }
+
+// Exercise the core's live RUE list independently of its saved header snapshot.
+class RUEListTest : public FileV3Test,
+                    public testing::WithParamInterface<PWSfile::VERSION>
+{
+protected:
+  void SetUp() override
+  {
+    FileV3Test::SetUp();
+    core.NewFile(passphrase);
+    fullItem.SetPolicyName(_T(""));
+    item = smallItem;
+    item.CreateUUID();
+    item.SetTitle(_T("third entry"));
+    for (const CItemData *ci : {&smallItem, &fullItem, &item})
+      core.Execute(AddEntryCommand::Create(&core, *ci));
+
+    initial = {smallItem.GetUUID(), fullItem.GetUUID()};
+    changed = {fullItem.GetUUID(), smallItem.GetUUID()};
+    core.SetRUEList(initial);
+    ASSERT_EQ(PWSfile::SUCCESS, core.WriteFile(fname.c_str(), GetParam()));
+    ASSERT_FALSE(core.HasRUEListChanged());
+  }
+
+  void TearDown() override
+  {
+    FileV3Test::TearDown();
+    if (pws_os::FileExists(exportName)) {
+      EXPECT_TRUE(pws_os::DeleteAFile(exportName));
+    }
+  }
+
+  UUIDList initial, changed;
+  const stringT exportName = _T("RUE-export.dat");
+};
+
+TEST_P(RUEListTest, DetectsModifiedListsAndReverts)
+{
+  const PWSfileHeader savedHeader = core.GetHeader();
+  core.SetRUEList(initial);
+  EXPECT_FALSE(core.HasRUEListChanged());
+
+  const UUIDList modifications[] = {
+    {smallItem.GetUUID(), fullItem.GetUUID(), item.GetUUID()}, // addition
+    {smallItem.GetUUID()},                                    // removal
+    {smallItem.GetUUID(), item.GetUUID()},                    // replacement
+    changed,                                                 // reordering
+    {}                                                       // clearing
+  };
+  for (const UUIDList &rue : modifications) {
+    SCOPED_TRACE(rue.size());
+    core.SetRUEList(rue);
+    EXPECT_EQ(rue, core.GetRUEList());
+    EXPECT_TRUE(core.HasRUEListChanged());
+    EXPECT_EQ(savedHeader, core.GetHeader());
+    core.SetRUEList(initial);
+    EXPECT_FALSE(core.HasRUEListChanged());
+  }
+}
+
+TEST_P(RUEListTest, SuccessfulSaveAndReadResetBaseline)
+{
+  core.SetRUEList(changed);
+  EXPECT_TRUE(core.HasRUEListChanged());
+  ASSERT_EQ(PWSfile::SUCCESS, core.WriteFile(fname.c_str(), GetParam()));
+  EXPECT_EQ(changed, core.GetHeader().m_RUEList);
+  EXPECT_EQ(changed, core.GetRUEList());
+  EXPECT_FALSE(core.HasRUEListChanged());
+
+  PWSAuxCore reread;
+  ASSERT_EQ(PWSfile::SUCCESS, reread.ReadFile(fname.c_str(), passphrase));
+  EXPECT_EQ(GetParam(), reread.GetReadFileVersion());
+  EXPECT_EQ(changed, reread.GetRUEList());
+  EXPECT_FALSE(reread.HasRUEListChanged());
+
+  // Both the save and the read must establish the new baseline.
+  for (PWScore *pcore : {&core, static_cast<PWScore *>(&reread)}) {
+    pcore->SetRUEList(initial);
+    EXPECT_TRUE(pcore->HasRUEListChanged());
+    pcore->SetRUEList(changed);
+    EXPECT_FALSE(pcore->HasRUEListChanged());
+  }
+}
+
+TEST_P(RUEListTest, FailedOpenPreservesHeaderAndBaseline)
+{
+  const PWSfileHeader savedHeader = core.GetHeader();
+  // fname is an existing regular file, so it cannot be a directory, even as root.
+  const StringX badName = StringX(fname.c_str()) + _T("/child");
+  for (PWSfile::VERSION version :
+       {PWSfile::V17, PWSfile::V20, PWSfile::V30, PWSfile::V40}) {
+    SCOPED_TRACE(version);
+    core.SetRUEList(changed);
+    EXPECT_TRUE(core.HasRUEListChanged());
+    EXPECT_EQ(PWSfile::CANT_OPEN_FILE, core.WriteFile(badName, version, false));
+    EXPECT_EQ(savedHeader, core.GetHeader());
+    EXPECT_EQ(GetParam(), core.GetReadFileVersion());
+    EXPECT_EQ(changed, core.GetRUEList());
+    EXPECT_TRUE(core.HasRUEListChanged());
+    core.SetRUEList(initial);
+    EXPECT_FALSE(core.HasRUEListChanged());
+  }
+}
+
+TEST_P(RUEListTest, OlderExportPreservesHeaderAndBaseline)
+{
+  const PWSfileHeader savedHeader = core.GetHeader();
+  for (PWSfile::VERSION version : {PWSfile::V17, PWSfile::V20, PWSfile::V30}) {
+    if (version >= GetParam())
+      continue;
+    SCOPED_TRACE(version);
+    core.SetRUEList(changed);
+    ASSERT_EQ(PWSfile::SUCCESS, core.WriteFile(exportName.c_str(), version, false));
+    EXPECT_EQ(savedHeader, core.GetHeader());
+    EXPECT_EQ(GetParam(), core.GetReadFileVersion());
+    EXPECT_EQ(changed, core.GetRUEList());
+    EXPECT_TRUE(core.HasRUEListChanged());
+    core.SetRUEList(initial);
+    EXPECT_FALSE(core.HasRUEListChanged());
+  }
+}
+
+TEST_P(RUEListTest, LegacyFormatsAndUpgradesRespectVersionGuard)
+{
+  for (PWSfile::VERSION version : {PWSfile::V17, PWSfile::V20}) {
+    SCOPED_TRACE(version);
+    ASSERT_EQ(PWSfile::SUCCESS,
+              core.WriteFile(exportName.c_str(), PWSfile::V17, false));
+    // Establish the legacy version via a V17 read and, for V20, an upgrade.
+    PWSAuxCore legacy;
+    ASSERT_EQ(PWSfile::SUCCESS, legacy.ReadFile(exportName.c_str(), passphrase));
+    ASSERT_EQ(PWSfile::V17, legacy.GetReadFileVersion());
+    if (version == PWSfile::V20) {
+      ASSERT_EQ(PWSfile::SUCCESS, legacy.WriteFile(exportName.c_str(), version, false));
+    }
+    ASSERT_EQ(version, legacy.GetReadFileVersion());
+    EXPECT_TRUE(legacy.GetRUEList().empty());
+    EXPECT_FALSE(legacy.HasRUEListChanged());
+    const PWSfileHeader savedHeader = legacy.GetHeader();
+    ASSERT_GT(legacy.GetNumEntries(), 0u);
+    // V17 assigns new entry UUIDs on read.
+    const UUIDList legacyRUE{legacy.GetEntryIter()->first};
+    legacy.SetRUEList(legacyRUE);
+    EXPECT_FALSE(legacy.HasRUEListChanged());
+
+    const StringX badName = StringX(fname.c_str()) + _T("/child");
+    EXPECT_EQ(PWSfile::CANT_OPEN_FILE, legacy.WriteFile(badName, GetParam(), false));
+    EXPECT_EQ(savedHeader, legacy.GetHeader());
+    EXPECT_EQ(version, legacy.GetReadFileVersion());
+    EXPECT_EQ(legacyRUE, legacy.GetRUEList());
+    EXPECT_FALSE(legacy.HasRUEListChanged());
+
+    ASSERT_EQ(PWSfile::SUCCESS, legacy.WriteFile(exportName.c_str(), GetParam()));
+    EXPECT_EQ(GetParam(), legacy.GetReadFileVersion());
+    EXPECT_EQ(legacyRUE, legacy.GetHeader().m_RUEList);
+    EXPECT_FALSE(legacy.HasRUEListChanged());
+    legacy.SetRUEList({});
+    EXPECT_TRUE(legacy.HasRUEListChanged());
+    legacy.SetRUEList(legacyRUE);
+    EXPECT_FALSE(legacy.HasRUEListChanged());
+  }
+}
+
+#ifdef __linux__
+TEST_P(RUEListTest, FullDeviceWritePreservesHeaderAndBaseline)
+{
+  // Exceed stdio buffering to exercise a write error before successful Close().
+  CItemData largeItem(smallItem);
+  largeItem.SetNotes(StringX(64 * 1024, _T('x')));
+  core.Execute(EditEntryCommand::Create(&core, smallItem, largeItem));
+  const PWSfileHeader savedHeader = core.GetHeader();
+  core.SetRUEList(changed);
+  EXPECT_EQ(PWScore::FAILURE, core.WriteFile(_T("/dev/full"), GetParam(), false));
+  EXPECT_EQ(savedHeader, core.GetHeader());
+  EXPECT_EQ(GetParam(), core.GetReadFileVersion());
+  EXPECT_EQ(changed, core.GetRUEList());
+  EXPECT_TRUE(core.HasRUEListChanged());
+  core.SetRUEList(initial);
+  EXPECT_FALSE(core.HasRUEListChanged());
+}
+
+TEST_P(RUEListTest, CloseFailurePreservesHeaderAndBaseline)
+{
+  const PWSfileHeader savedHeader = core.GetHeader();
+  core.SetRUEList(changed);
+  // Writes to /dev/null succeed, but fsync in FFlushAndClose fails on Linux.
+  EXPECT_EQ(PWScore::FAILURE, core.WriteFile(_T("/dev/null"), GetParam(), false));
+  EXPECT_EQ(savedHeader, core.GetHeader());
+  EXPECT_EQ(GetParam(), core.GetReadFileVersion());
+  EXPECT_EQ(changed, core.GetRUEList());
+  EXPECT_TRUE(core.HasRUEListChanged());
+  core.SetRUEList(initial);
+  EXPECT_FALSE(core.HasRUEListChanged());
+}
+#endif
+
+INSTANTIATE_TEST_SUITE_P(FileVersions, RUEListTest,
+                        testing::Values(PWSfile::V30, PWSfile::V40));
