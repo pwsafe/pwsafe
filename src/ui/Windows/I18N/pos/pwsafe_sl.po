@@ -3628,7 +3628,7 @@ msgstr "Vnosi z iztekom gesla"
 
 #. Resource IDs: (32131 - MenuEx)
 msgid "Entries with an E&xpiry Date"
-msgstr "Vnosi z i&ztekom datumov"
+msgstr "Vnosi z datumom po&teka"
 
 #. Resource IDs: (3372)
 #, c-format
@@ -9623,7 +9623,7 @@ msgid ""
 "Show entries with a password expiry date"
 msgstr ""
 "\n"
-"Prikaži vnose z datumi poteka gesla"
+"Prikaži vnose z datumom poteka gesla"
 
 #. Resource IDs: (32140)
 msgid ""

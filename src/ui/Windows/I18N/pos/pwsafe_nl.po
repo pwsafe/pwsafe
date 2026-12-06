@@ -3666,7 +3666,7 @@ msgstr "Invoeren met verloopdatum voor het wachtwoord"
 
 #. Resource IDs: (32131 - MenuEx)
 msgid "Entries with an E&xpiry Date"
-msgstr "Invoeren met &Verlopen datums"
+msgstr "Invoeren met een &Verloopdatum"
 
 #. Resource IDs: (3372)
 #, c-format
@@ -9225,7 +9225,7 @@ msgid ""
 "Show entries with a password expiry date"
 msgstr ""
 "\n"
-"Toon invoeren met wachtwoord verval datum"
+"Toon invoeren met een wachtwoord-verloopdatum"
 
 #. Resource IDs: (32140)
 msgid ""

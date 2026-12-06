@@ -3757,7 +3757,7 @@ msgstr "Indtastninger med udløb af adgangskode"
 
 #. Resource IDs: (32131 - MenuEx)
 msgid "Entries with an E&xpiry Date"
-msgstr "Indlæg med en udløbsdato"
+msgstr "Poster med en udløbsdato"
 
 #. Resource IDs: (3372)
 #, c-format
@@ -9283,7 +9283,7 @@ msgid ""
 "Show entries with a password expiry date"
 msgstr ""
 "\n"
-"Vis poster med udløbsdatoer for adgangskode"
+"Vis poster med en udløbsdato for adgangskoden"
 
 #. Resource IDs: (32140)
 msgid ""

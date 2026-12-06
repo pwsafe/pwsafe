@@ -3756,7 +3756,7 @@ msgstr "Wpisy z wygasaniem hasła"
 
 #. Resource IDs: (32131 - MenuEx)
 msgid "Entries with an E&xpiry Date"
-msgstr "Wpisy z datami wygaśnięcia"
+msgstr "Wpisy z datą wygaśnięcia"
 
 #. Resource IDs: (3372)
 #, c-format

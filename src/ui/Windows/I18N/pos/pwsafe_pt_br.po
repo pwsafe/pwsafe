@@ -3752,7 +3752,7 @@ msgstr "Entradas com uma senha expirada"
 
 #. Resource IDs: (32131 - MenuEx)
 msgid "Entries with an E&xpiry Date"
-msgstr "Entradas com datas de e&xpiração"
+msgstr "Entradas com data de e&xpiração"
 
 #. Resource IDs: (3372)
 #, c-format
@@ -9310,7 +9310,7 @@ msgid ""
 "Show entries with a password expiry date"
 msgstr ""
 "\n"
-"Mostrar entradas com datas de expiração de senha"
+"Mostrar entradas com data de expiração de senha"
 
 #. Resource IDs: (32140)
 msgid ""

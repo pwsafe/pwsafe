@@ -3249,7 +3249,7 @@ msgstr "Niet opgeslagen veranderingen"
 
 #: ../../../ui/wxWidgets/PasswordSafeFrame.cpp:683
 msgid "Entries with an E&xpiry Date"
-msgstr "Vermeldingen met een vervaldatum"
+msgstr "Vermeldingen met een &verloopdatum"
 
 #: ../../../ui/wxWidgets/PasswordSafeFrame.cpp:684
 #, fuzzy
@@ -4127,7 +4127,7 @@ msgstr "Toon Filter -"
 
 #: ../../../ui/wxWidgets/PWFiltersPasswordDlg.cpp:221
 msgid "expiry in day(s):"
-msgstr "geldigheidsduur in dagen:"
+msgstr "binnen hoeveel dagen:"
 
 #: ../../../ui/wxWidgets/PWFiltersPasswordDlg.cpp:370
 #, fuzzy

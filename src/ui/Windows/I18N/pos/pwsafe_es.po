@@ -9301,7 +9301,7 @@ msgid ""
 "Show entries with a password expiry date"
 msgstr ""
 "\n"
-"Mostrar entradas con fecha de caducidad de contraseñas"
+"Mostrar entradas con fecha de caducidad de contraseña"
 
 #. Resource IDs: (32140)
 msgid ""
