@@ -34,6 +34,7 @@ PWSfileV1V2::~PWSfileV1V2()
 // Used to warn pre-2.0 users, and to identify the database as 2.x:
 static const StringX V2ItemName(_T(" !!!Version 2 File Format!!! Upgrade to PasswordSafe 2.0 or later"));
 static const StringX LegacyV2ItemName(_T(" !!!Version 2 File Format!!! Please upgrade to PasswordSafe 2.0 or later"));
+static const StringX ShortV2ItemName(_T("!!!Version 2 File Format!!!"));
 // Used to specify the exact version
 static const StringX VersionString(_T("2.0"));
 static const StringX AltVersionString(_T("pre-2.0"));
@@ -96,8 +97,7 @@ int PWSfileV1V2::ReadV2Header()
     // Compare to AltVersionString due to silly mistake
     // "2.0" as well as "pre-2.0" are actually 2.0. sigh.
     if ((version == VersionString || version == AltVersionString) &&
-        (name == V2ItemName || name == LegacyV2ItemName ||
-         name == _T("!!!Version 2 File Format!!!"))) {
+        (name == V2ItemName || name == LegacyV2ItemName || name == ShortV2ItemName)) {
       status = SUCCESS;
       m_hdr.m_nCurrentMajorVersion = 2;
     } else
@@ -382,59 +382,69 @@ static void ExtractURL(StringX &notesStr, StringX &outurl)
   }
 }
 
-size_t PWSfileV1V2::ReadCBC(unsigned char &type, StringX &data, uuid_array_t *uuid)
+namespace {
+
+struct LegacyFieldBuffer
 {
-  unsigned char *buffer = nullptr;
-  size_t buffer_len = 0;
-  size_t retval;
+  // PWSfile::ReadCBC transfers ownership when its output pointer starts null.
+  unsigned char *bytes = nullptr;
+  size_t length = 0;
 
-  ASSERT(m_fish != nullptr && m_IV != nullptr);
-  retval = _readcbc(m_fd, buffer, buffer_len, type,
-                    m_fish, m_IV, m_terminal);
+  LegacyFieldBuffer() = default;
+  LegacyFieldBuffer(const LegacyFieldBuffer &) = delete;
+  LegacyFieldBuffer &operator=(const LegacyFieldBuffer &) = delete;
 
-  data.clear();
-  if (buffer_len > 0) {
-    if (uuid != nullptr && type == CItemData::UUID) {
-      // V2 UUIDs are binary, not text. Leave an invalid-length UUID null.
-      if (buffer_len == sizeof(*uuid))
-        memcpy(*uuid, buffer, sizeof(*uuid));
-    } else {
-      // _readcbc allocates room beyond buffer_len, but the final encrypted
-      // block can contain random padding. Terminate before converting.
-      buffer[buffer_len] = '\0';
-      const char *src = reinterpret_cast<const char *>(buffer);
-      const size_t wcsize = pws_os::mbstowcs(nullptr, 0, src, buffer_len + 1, false);
-      if (wcsize != 0) {
-        VectorX<wchar_t> wc(wcsize);
-        if (pws_os::mbstowcs(wc.data(), wc.size(), src, buffer_len + 1, false) != 0)
-          data = wc.data();
-      }
+  ~LegacyFieldBuffer()
+  {
+    if (bytes != nullptr) {
+      trashMemory(bytes, length);
+      delete[] bytes;
     }
-    trashMemory(buffer, buffer_len);
-    delete[] buffer;
   }
-  return retval;
+};
+
+StringX DecodeLegacyText(LegacyFieldBuffer &field)
+{
+  if (field.length == 0)
+    return {};
+
+  // _readcbc allocates extra space beyond the field. Overwrite the first
+  // padding byte so the locale converter sees only the declared text.
+  field.bytes[field.length] = '\0';
+  const char *src = reinterpret_cast<const char *>(field.bytes);
+  const size_t srcLength = field.length + 1;
+  const size_t wcSize = pws_os::mbstowcs(nullptr, 0, src, srcLength, false);
+  if (wcSize != 0) {
+    VectorX<wchar_t> text(wcSize);
+    if (pws_os::mbstowcs(text.data(), text.size(), src, srcLength, false) != 0)
+      return StringX(text.data());
+  }
+
+  pws_os::Trace0(_T("PWSfileV1V2: Could not decode a legacy text field\n"));
+  return {};
 }
+
+} // namespace
 
 int PWSfileV1V2::ReadRecord(CItemData &item)
 {
   ASSERT(m_fd != nullptr);
   ASSERT(m_curversion != UNKNOWN_VERSION);
 
-  StringX tempdata;
-  bool readAnyField = false;
-  unsigned char type;
-
   switch (m_curversion) {
     case V17:
     {
-      // type is meaningless, but why write two versions of ReadCBC?
-      readAnyField |= ReadCBC(type, tempdata) > 0;
-      item.SetName(tempdata, m_defusername);
-      readAnyField |= ReadCBC(type, tempdata) > 0;
-      item.SetPassword(tempdata);
-      readAnyField |= ReadCBC(type, tempdata) > 0;
-      item.SetNotes(tempdata);
+      bool readAnyField = false;
+      // V1.7 fields are positional. Their type bytes are ignored.
+      const auto readText = [&]() {
+        unsigned char type;
+        LegacyFieldBuffer field;
+        readAnyField |= PWSfile::ReadCBC(type, field.bytes, field.length) > 0;
+        return DecodeLegacyText(field);
+      };
+      item.SetName(readText(), m_defusername);
+      item.SetPassword(readText());
+      item.SetNotes(readText());
       // No UUID, so we create one here
       item.CreateUUID();
       // No Group - currently leave empty
@@ -443,26 +453,27 @@ int PWSfileV1V2::ReadRecord(CItemData &item)
     case V20:
     {
       int emergencyExit = 255; // to avoid endless loop.
-      size_t fieldLen; // zero means end of file reached
+      size_t bytesRead; // zero means end of file reached
       bool endFound = false; // set to true when record end detected - happy end
       do {
-        uuid_array_t uuid = {};
-        fieldLen = ReadCBC(type, tempdata, &uuid);
-        if (fieldLen > 0) {
-          readAnyField = true;
+        unsigned char type;
+        LegacyFieldBuffer field;
+        bytesRead = PWSfile::ReadCBC(type, field.bytes, field.length);
+        if (bytesRead > 0) {
           switch (type) {
             case CItemData::TITLE:
-              item.SetTitle(tempdata); break;
+              item.SetTitle(DecodeLegacyText(field)); break;
             case CItemData::USER:
-              item.SetUser(tempdata); break;
+              item.SetUser(DecodeLegacyText(field)); break;
             case CItemData::PASSWORD:
-              item.SetPassword(tempdata); break;
+              item.SetPassword(DecodeLegacyText(field)); break;
             case CItemData::NOTES:
             {
+              StringX notes = DecodeLegacyText(field);
               StringX autotypeStr, URLStr;
-              ExtractAutoTypeCmd(tempdata, autotypeStr);
-              ExtractURL(tempdata, URLStr);
-              item.SetNotes(tempdata);
+              ExtractAutoTypeCmd(notes, autotypeStr);
+              ExtractURL(notes, URLStr);
+              item.SetNotes(notes);
               if (!autotypeStr.empty())
                 item.SetAutoType(autotypeStr);
               if (!URLStr.empty())
@@ -472,10 +483,17 @@ int PWSfileV1V2::ReadRecord(CItemData &item)
             case CItemData::END:
               endFound = true; break;
             case CItemData::UUID:
+            {
+              uuid_array_t uuid = {};
+              if (field.length == sizeof(uuid))
+                memcpy(uuid, field.bytes, sizeof(uuid));
+              else
+                pws_os::Trace0(_T("PWSfileV1V2: Invalid V2 UUID field length\n"));
               item.SetUUID(uuid);
               break;
+            }
             case CItemData::GROUP:
-              item.SetGroup(tempdata); break;
+              item.SetGroup(DecodeLegacyText(field)); break;
               // just silently ignore fields we don't support.
               // this is forward compatability...
             case CItemData::CTIME:
@@ -488,13 +506,13 @@ int PWSfileV1V2::ReadRecord(CItemData &item)
               break;
             case CItemData::URL:
               // not part of V2, but used by gorilla passwordsafe
-              item.SetURL(tempdata); break;
+              item.SetURL(DecodeLegacyText(field)); break;
             default:
               break;
           } // switch
-        } // if (fieldLen > 0)
-      } while (!endFound && fieldLen > 0 && --emergencyExit > 0);
-      return (readAnyField && endFound) ? SUCCESS : END_OF_FILE;
+        } // if (bytesRead > 0)
+      } while (!endFound && bytesRead > 0 && --emergencyExit > 0);
+      return endFound ? SUCCESS : END_OF_FILE;
     }
     default:
       ASSERT(0);

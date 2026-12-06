@@ -94,6 +94,26 @@ TEST_F(LegacyFileTest, V2HistoricalHeader)
   ASSERT_EQ(PWScore::SUCCESS, core.ReadFile(_T("data/w-v2.dat"), _T("w")));
   EXPECT_EQ(PWSfile::V20, core.GetReadFileVersion());
   EXPECT_EQ(4u, core.GetNumEntries());
+
+  const struct {
+    const TCHAR *uuid;
+    const TCHAR *group;
+    const TCHAR *title;
+    const TCHAR *user;
+  } entries[] = {
+    {_T("e4f4aa30a4604182a8bc81374834c79e"), _T("a.b"), _T("Entry 1"), _T("Username 1")},
+    {_T("19e4349f0cd14a4ead1fe36bb68e6ca2"), _T("a.b"), _T("Entry 2"), _T("")},
+    {_T("4647056e157b415f8c3e7c4de69e1347"), _T("a.c"), _T("Entry 3"), _T("")},
+    {_T("76de1c7fc3164caf9a0160cb24c39291"), _T(""), _T("Entry 4"), _T("Username 4")},
+  };
+  for (const auto &expected : entries) {
+    SCOPED_TRACE(expected.title);
+    const auto entry = core.Find(pws_os::CUUID(expected.uuid));
+    ASSERT_NE(core.GetEntryEndIter(), entry);
+    EXPECT_EQ(expected.group, entry->second.GetGroup());
+    EXPECT_EQ(expected.title, entry->second.GetTitle());
+    EXPECT_EQ(expected.user, entry->second.GetUser());
+  }
 }
 
 TEST_F(LegacyFileTest, V17IgnoresFieldTypeAndPadding)
@@ -104,6 +124,7 @@ TEST_F(LegacyFileTest, V17IgnoresFieldTypeAndPadding)
   EXPECT_EQ(PWSfile::V17, core.GetReadFileVersion());
   ASSERT_EQ(1u, core.GetNumEntries());
   const CItemData &entry = core.GetEntryIter()->second;
+  EXPECT_NE(pws_os::CUUID::NullUUID(), entry.GetUUID());
   EXPECT_EQ(_T("name"), entry.GetTitle());
   EXPECT_EQ(_T("pw"), entry.GetPassword());
   EXPECT_TRUE(entry.GetNotes().empty());
@@ -111,6 +132,8 @@ TEST_F(LegacyFileTest, V17IgnoresFieldTypeAndPadding)
 
 TEST_F(LegacyFileTest, V17PasswordMatchingV2Version)
 {
+  // Both passwords match V2 version markers. The ordinary entry name keeps
+  // the file classified as V1.7.
   for (const TCHAR *password : {_T("2.0"), _T("pre-2.0")}) {
     SCOPED_TRACE(password);
     CItemData entry;

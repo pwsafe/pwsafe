@@ -40,8 +40,6 @@ protected:
 
 private:
   PWSfileV1V2& operator=(const PWSfileV1V2&) = delete; // Do not implement
-  using PWSfile::ReadCBC;
-  size_t ReadCBC(unsigned char &type, StringX &data, uuid_array_t *uuid = nullptr);
   // crypto stuff for reading/writing files:
   unsigned char m_salt[SaltLength];
   unsigned char m_ipthing[BlowFish::BLOCKSIZE]; // for CBC
