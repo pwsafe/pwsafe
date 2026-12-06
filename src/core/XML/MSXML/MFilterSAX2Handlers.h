@@ -145,6 +145,7 @@ private:
 
   int m_iXMLVersion, m_iSchemaVersion;
   bool m_bEntryBeingProcessed;
+  bool m_bRootElementChecked;
   bool m_bValidation;
 
   // REQUIRED variable
