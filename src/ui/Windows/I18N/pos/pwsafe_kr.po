@@ -3675,7 +3675,7 @@ msgstr "비밀번호 만료 일자와 항목"
 
 #. Resource IDs: (32131 - MenuEx)
 msgid "Entries with an E&xpiry Date"
-msgstr "잘못된 날짜/시간 값입니다."
+msgstr "만료일이 있는 항목"
 
 #. Resource IDs: (3372)
 #, c-format
@@ -9071,7 +9071,7 @@ msgid ""
 "Show entries with a password expiry date"
 msgstr ""
 "\n"
-"항목을 비밀번호 만료 일자와 함께 표시"
+"비밀번호 만료일이 있는 항목 표시"
 
 #. Resource IDs: (32140)
 msgid ""
