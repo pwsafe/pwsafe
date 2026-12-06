@@ -56,8 +56,8 @@ std::atomic<int> YubiMixin::s_pollingInterval{YubiMixin::POLLING_INTERVAL_DEFAUL
  *
  * yk_init()/yk_release() aren't reference counted, so the lifetimes of PWYubi
  * objects in different threads mustn't overlap. s_deviceMutex ensures this.
- * Note that it may be held for a long time (by a challenge-response that the
- * user abandoned), so only the challenge-response's worker thread waits for
+ * Note that it may be held for a long time (by a challenge-response that's
+ * waiting for the user), so only the challenge-response's worker thread waits for
  * it. The others try_lock() it, and make do with the cached value if it's busy.
  */
 namespace {
@@ -116,8 +116,10 @@ namespace {
     unsigned int challengeLen = 0;
     unsigned char hmac[PWYubi::RESPLEN] = {};
     bool requested = false;
+    bool busy = false; // request refused as the YubiKey's waiting on a previous one
     PWYubi::RequestStatus status = PWYubi::ERROR;
     std::atomic<bool> done{false}; // set last by the worker; the rest is the UI's to read after that
+    std::atomic<bool> cancelled{false}; // set by the UI if the user gave up
 
     ~ChallengeResponseJob()
     {
@@ -132,12 +134,13 @@ namespace {
       std::lock_guard<std::mutex> deviceLock(s_deviceMutex);
       PWYubi yubi;
       job->requested = yubi.RequestHMacSHA1(job->challenge, job->challengeLen);
+      job->busy = !job->requested && yubi.IsBusy();
       if (job->requested) {
         do {
-          job->status = yubi.GetResponse(job->hmac); // blocks until touched or timeout
-          if (job->status == PWYubi::PENDING)
+          job->status = yubi.GetResponse(job->hmac, &job->cancelled); // blocks until touched, timeout or abort
+          if (job->status == PWYubi::PENDING && !job->cancelled.load())
             pws_os::sleep_ms(250);
-        } while (job->status == PWYubi::PENDING);
+        } while (job->status == PWYubi::PENDING && !job->cancelled.load());
       }
     }
     job->done.store(true);
@@ -397,8 +400,11 @@ bool YubiMixin::PerformChallengeResponse(wxWindow *win,
     while (!job->done.load()) {
       wxTheApp->Yield(true);
       if ((wasModal && !dlg->IsModal()) || (top != nullptr && !top->IsShown())) {
-        // Dialog was cancelled. The worker's left to finish (or time out)
-        // by itself, since the request can't be aborted.
+        // Dialog was cancelled. Tell the YubiKey to stop waiting for a touch,
+        // so that it's available again without waiting for it to time out.
+        // We don't wait for the worker, it'll finish by itself shortly.
+        job->cancelled.store(true); // before AbortRequest(), see PWYubi.h
+        PWYubi::AbortRequest();
         cancelled = true;
         break;
       }
@@ -424,6 +430,10 @@ bool YubiMixin::PerformChallengeResponse(wxWindow *win,
         m_status->SetLabel(_("Error: Bad response from YubiKey"));
       }
     }
+  } else if (job->busy) {
+    // May happen after cancelling a request, with a YubiKey that can't be told to abort.
+    m_status->SetForegroundColour(*wxRED);
+    m_status->SetLabel(_("YubiKey busy - try again when flashing stops"));
   } else {
     m_status->SetForegroundColour(*wxRED);
     m_status->SetLabel(_("Error: Unconfigured YubiKey?"));

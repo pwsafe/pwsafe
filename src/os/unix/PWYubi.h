@@ -30,10 +30,23 @@ public:
   // GetResponse returns pending until done or timeout. If ERROR returned,
   // call GetErrStr for details.
   bool RequestHMacSHA1(const unsigned char *challenge, unsigned int len);
+  // If RequestHMacSHA1 failed, was it because the YubiKey's busy, that is,
+  // still waiting to be touched for a previous request (ours or another
+  // application's)?
+  bool IsBusy() const {return m_busy;}
   enum RequestStatus {DONE, PENDING, TIMEOUT, ERROR};
   enum {RESPLEN=20, SHA1_MAX_BLOCK_SIZE=64};
 
-  RequestStatus GetResponse(unsigned char resp[RESPLEN]);
+  // GetResponse blocks while the YubiKey's waiting to be touched. To give
+  // up on it, set *cancel (if given) to true and then call AbortRequest(),
+  // in that order, from another thread. GetResponse will then return shortly.
+  RequestStatus GetResponse(unsigned char resp[RESPLEN],
+                            const std::atomic<bool> *cancel = nullptr);
+
+  // Tells the YubiKey to stop waiting for a touch, if a GetResponse is in
+  // progress in another thread. Doesn't block for long, even though GetResponse does.
+  // Best effort: not all YubiKeys comply, see the implementation for details.
+  static void AbortRequest();
 
   // if GetErrStr().empty(), then no error:
   const std::wstring &GetErrStr() const {return m_ykerrstr;}
@@ -44,6 +57,7 @@ private:
   static pthread_mutex_t s_mutex;
   mutable std::wstring m_ykerrstr;
   RequestStatus m_reqstat;
+  bool m_busy;
 };
 #endif /* __PWYUBI_H */
 //-----------------------------------------------------------------------------

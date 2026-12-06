@@ -28,7 +28,14 @@ using namespace std;
 std::atomic<bool> PWYubi::s_yubiDetected{false};
 pthread_mutex_t PWYubi::s_mutex = PTHREAD_MUTEX_INITIALIZER;
 
-PWYubi::PWYubi() : m_isInited(false), m_reqstat(ERROR)
+// The key that GetResponse is currently waiting on, if any, so that
+// AbortRequest can get at it without s_mutex, which GetResponse holds
+// all the while. Not members as we don't want to expose YK_KEY in the
+// interface (header file).
+static YK_KEY *s_pendingKey = nullptr;
+static pthread_mutex_t s_pendingMutex = PTHREAD_MUTEX_INITIALIZER; // protects s_pendingKey
+
+PWYubi::PWYubi() : m_isInited(false), m_reqstat(ERROR), m_busy(false)
 {
   pthread_mutex_lock(&s_mutex);
   m_isInited = yk_init() != 0;
@@ -179,6 +186,7 @@ bool PWYubi::RequestHMacSHA1(const unsigned char *challenge, unsigned int len)
 {
   bool retval = false;
   m_reqstat = ERROR;
+  m_busy = false;
   YK_KEY *ykey = nullptr;
   pthread_mutex_lock(&s_mutex);
   // if yk isn't init'ed, don't bother
@@ -189,6 +197,10 @@ bool PWYubi::RequestHMacSHA1(const unsigned char *challenge, unsigned int len)
   if (yk_write_to_key(ykey, SLOT_CHAL_HMAC2, challenge, len)) {
       m_reqstat = PENDING;
       retval = true;
+    } else if (yk_errno == YK_EWOULDBLOCK) {
+      // The YubiKey won't accept a new request, as it's still waiting
+      // to be touched for a previous one.
+      m_busy = true;
     }
   }
  done:
@@ -198,7 +210,8 @@ bool PWYubi::RequestHMacSHA1(const unsigned char *challenge, unsigned int len)
   return retval;
 }
 
-PWYubi::RequestStatus PWYubi::GetResponse(unsigned char resp[PWYubi::RESPLEN])
+PWYubi::RequestStatus PWYubi::GetResponse(unsigned char resp[PWYubi::RESPLEN],
+                                          const std::atomic<bool> *cancel)
 {
  YK_KEY *ykey = nullptr;
   pthread_mutex_lock(&s_mutex);
@@ -209,27 +222,61 @@ PWYubi::RequestStatus PWYubi::GetResponse(unsigned char resp[PWYubi::RESPLEN])
       m_reqstat = ERROR;
       goto done;
     }
+    // Let AbortRequest() get at the key while we're waiting for it
+    pthread_mutex_lock(&s_pendingMutex);
+    s_pendingKey = ykey;
+    pthread_mutex_unlock(&s_pendingMutex);
+
     unsigned char response[64];
     unsigned int response_len = 0;
-    if (yk_read_response_from_key(ykey, 2, YK_FLAG_MAYBLOCK,
+    if (cancel != nullptr && cancel->load()) {
+      // Cancelled before we started waiting, so AbortRequest() may have
+      // been called too early to find the key. Abort the request ourselves.
+      yk_force_key_update(ykey);
+      m_reqstat = TIMEOUT;
+    } else if (yk_read_response_from_key(ykey, 2, YK_FLAG_MAYBLOCK,
                                   response, sizeof(response),
                                   20, &response_len)) {
       memcpy(resp, response, RESPLEN);
       m_reqstat = DONE;
     } else {
-      if (yk_errno == YK_ETIMEOUT)
+      if (yk_errno == YK_ETIMEOUT || (cancel != nullptr && cancel->load()))
         m_reqstat = TIMEOUT;
       // It's unclear what's returned if the user hasn't
       // pressed the button. We'll leave the status untouched (PENDING)
       // if read failed but hasn't timed out, so that next time
       // it could possibly succeed.
     }
+
+    pthread_mutex_lock(&s_pendingMutex);
+    s_pendingKey = nullptr; // before it's closed
+    pthread_mutex_unlock(&s_pendingMutex);
   }
  done:
   if (ykey != nullptr)
     yk_close_key(ykey);
   pthread_mutex_unlock(&s_mutex);
   return m_reqstat;
+}
+
+void PWYubi::AbortRequest()
+{
+  // Deliberately without s_mutex, as that's held by the GetResponse
+  // that we're here to interrupt.
+  pthread_mutex_lock(&s_pendingMutex);
+  if (s_pendingKey != nullptr) {
+    // A dummy write makes the YubiKey stop waiting for a touch (see
+    // DUMMY_REPORT_WRITE in ykdef.h). The read in GetResponse notices
+    // that and returns as if timed out.
+    // This is reported to work with a YubiKey 5, but not all YubiKeys
+    // comply: a YubiKey NEO restarts its timeout instead, and carries on
+    // flashing until that expires. GetResponse then returns only when the
+    // YubiKey times out, and requests made in the meantime fail as busy.
+    // (What does abort a NEO is a report that starts a new frame, but
+    // that can't be sent via ykpers's public interface.)
+    yk_force_key_update(s_pendingKey);
+  }
+  pthread_mutex_unlock(&s_pendingMutex);
 }
 
 void PWYubi::report_error() const
