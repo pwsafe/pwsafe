@@ -1060,7 +1060,7 @@ msgid "Failed to open file."
 msgstr "Не удалось открыть файл."
 
 #: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:1427
-msgid "File exceeds the allowed maximum size of 4.3GB (2^32GB)."
+msgid "File exceeds the allowed maximum size of 4.3GB (2^32 Bytes)."
 msgstr "Размер файла больше максимально разрешённых 4 ГиБ (2^32 Б)"
 
 #: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:1434

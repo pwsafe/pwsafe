@@ -562,7 +562,7 @@ msgid "Failed to open file."
 msgstr "A dokumentum megnyitása sikertelen."
 
 #: ../../../ui/wxWidgets/AddEditPropSheetDlg.cpp:1163
-msgid "File exceeds the allowed maximum size of 4.3GB (2^32GB)."
+msgid "File exceeds the allowed maximum size of 4.3GB (2^32 Bytes)."
 msgstr ""
 
 #: ../../../ui/wxWidgets/AddEditPropSheetDlg.cpp:1170
