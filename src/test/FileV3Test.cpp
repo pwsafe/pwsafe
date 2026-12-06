@@ -11,7 +11,9 @@
 #include "../ui/Windows/stdafx.h"
 #endif
 
+#include "core/PWSfileV1V2.h"
 #include "core/PWSfileV3.h"
+#include "core/Util.h"
 #include "os/file.h"
 #include "core/PWScore.h"
 #include "core/PWSdirs.h"
@@ -22,6 +24,159 @@
 #include <vector>
 
 #include "gtest/gtest.h"
+
+// A legacy writer with explicit CBC padding for deterministic regression tests.
+class PaddedLegacyWriter : public PWSfileV1V2
+{
+public:
+  using PWSfileV1V2::PWSfileV1V2;
+
+  size_t WritePaddedField(unsigned char type,
+                          const unsigned char (&bytes)[BlowFish::BLOCKSIZE],
+                          size_t length)
+  {
+    const unsigned char *data = bytes;
+    const size_t n = _writecbc1st(m_fd, &data, &length, type, m_fish, m_IV);
+    return n + _writecbcRest(m_fd, bytes, sizeof(bytes), m_fish, m_IV);
+  }
+};
+
+class LegacyFileTest : public testing::Test
+{
+protected:
+  const StringX fname = _T("LegacyFileTest.dat");
+  const StringX passphrase = _T("legacy-test-passphrase");
+  // Include NUL bytes and bytes which cannot be decoded as UTF-8.
+  const uuid_array_t uuid = {
+    0x00, 0x80, 0xff, 0x01, 0x34, 0x56, 0x42, 0x11,
+    0x80, 0x82, 0x00, 0x9a, 0xbc, 0xde, 0xf0, 0x03
+  };
+
+  void TearDown() override
+  {
+    if (pws_os::FileExists(fname.c_str()))
+      EXPECT_TRUE(pws_os::DeleteAFile(fname.c_str()));
+  }
+};
+
+TEST_F(LegacyFileTest, V2PaddedFields)
+{
+  // Write a V2 format description record in the V17 layout. Both valid
+  // ASCII and invalid UTF-8 padding must be ignored, not decoded as text.
+  for (unsigned char padding : {static_cast<unsigned char>('X'), static_cast<unsigned char>(0xff)}) {
+    SCOPED_TRACE(static_cast<int>(padding));
+    PaddedLegacyWriter fw(fname, PWSfile::Write, PWSfile::V17);
+    ASSERT_EQ(PWSfile::SUCCESS, fw.Open(passphrase));
+    const unsigned char marker[BlowFish::BLOCKSIZE] = {
+      '2', '.', '0', padding, padding, padding, padding, padding
+    };
+    ASSERT_GT(fw.WriteField(0, _T("!!!Version 2 File Format!!!")), 0u);
+    ASSERT_EQ(2 * BlowFish::BLOCKSIZE, fw.WritePaddedField(CItemData::PASSWORD, marker, 3));
+    ASSERT_GT(fw.WriteField(CItemData::NOTES, _T("")), 0u);
+
+    fw.SetCurVersion(PWSfile::V20);
+    const unsigned char title[BlowFish::BLOCKSIZE] = {'T', 'i', 't', 'l', 'e', 'X', 'X', 'X'};
+    const unsigned char password[BlowFish::BLOCKSIZE] = {'p', 'w', 0xff, 0xff, 0xff, 0xff, 0xff, 0xff};
+    ASSERT_GT(fw.WriteField(CItemData::UUID, uuid, sizeof(uuid)), 0u);
+    ASSERT_EQ(2 * BlowFish::BLOCKSIZE, fw.WritePaddedField(CItemData::TITLE, title, 5));
+    ASSERT_EQ(2 * BlowFish::BLOCKSIZE, fw.WritePaddedField(CItemData::PASSWORD, password, 2));
+    ASSERT_GT(fw.WriteField(CItemData::END, _T("")), 0u);
+    ASSERT_EQ(PWSfile::SUCCESS, fw.Close());
+
+    PWSAuxCore core;
+    ASSERT_EQ(PWScore::SUCCESS, core.ReadFile(fname, passphrase));
+    EXPECT_EQ(PWSfile::V20, core.GetReadFileVersion());
+    ASSERT_EQ(1u, core.GetNumEntries());
+    const CItemData &entry = core.GetEntryIter()->second;
+    EXPECT_EQ(pws_os::CUUID(uuid), entry.GetUUID());
+    EXPECT_EQ(_T("Title"), entry.GetTitle());
+    EXPECT_EQ(_T("pw"), entry.GetPassword());
+  }
+}
+
+TEST_F(LegacyFileTest, V2RoundTrip)
+{
+  CItemData entry;
+  entry.SetUUID(pws_os::CUUID(uuid));
+  entry.SetGroup(_T("abc"));
+  entry.SetTitle(_T("12345678")); // exact block boundary
+  entry.SetPassword(_T("123456789")); // spans two blocks
+  entry.SetNotes(_T("note"));
+
+  PWSfileV1V2 fw(fname, PWSfile::Write, PWSfile::V20);
+  ASSERT_EQ(PWSfile::SUCCESS, fw.Open(passphrase));
+  ASSERT_EQ(PWSfile::SUCCESS, fw.WriteRecord(entry));
+  ASSERT_EQ(PWSfile::SUCCESS, fw.Close());
+
+  PWSAuxCore core;
+  ASSERT_EQ(PWScore::SUCCESS, core.ReadFile(fname, passphrase));
+  EXPECT_EQ(PWSfile::V20, core.GetReadFileVersion());
+  ASSERT_EQ(1u, core.GetNumEntries());
+  const CItemData &read = core.GetEntryIter()->second;
+  EXPECT_EQ(entry.GetUUID(), read.GetUUID());
+  EXPECT_EQ(entry.GetGroup(), read.GetGroup());
+  EXPECT_EQ(entry.GetTitle(), read.GetTitle());
+  EXPECT_EQ(entry.GetUser(), read.GetUser());
+  EXPECT_EQ(entry.GetPassword(), read.GetPassword());
+  EXPECT_EQ(entry.GetNotes(), read.GetNotes());
+}
+
+TEST_F(LegacyFileTest, V2HistoricalHeader)
+{
+  // Original 2004 PasswordSafeLib test fixture from commit d905b5cf9.
+  PWSAuxCore core;
+  ASSERT_EQ(PWScore::SUCCESS, core.ReadFile(_T("data/w-v2.dat"), _T("w")));
+  EXPECT_EQ(PWSfile::V20, core.GetReadFileVersion());
+  EXPECT_EQ(4u, core.GetNumEntries());
+}
+
+TEST_F(LegacyFileTest, V17IgnoresFieldTypeAndPadding)
+{
+  // The type byte was unused in V1.7; a value equal to UUID must not
+  // cause the title to be interpreted as binary.
+  PaddedLegacyWriter fw(fname, PWSfile::Write, PWSfile::V17);
+  ASSERT_EQ(PWSfile::SUCCESS, fw.Open(passphrase));
+  const unsigned char name[BlowFish::BLOCKSIZE] = {'n', 'a', 'm', 'e', 'X', 'X', 'X', 'X'};
+  const unsigned char password[BlowFish::BLOCKSIZE] = {'p', 'w', 'X', 'X', 'X', 'X', 'X', 'X'};
+  ASSERT_EQ(2 * BlowFish::BLOCKSIZE, fw.WritePaddedField(CItemData::UUID, name, 4));
+  ASSERT_EQ(2 * BlowFish::BLOCKSIZE, fw.WritePaddedField(CItemData::PASSWORD, password, 2));
+  ASSERT_GT(fw.WriteField(CItemData::NOTES, _T("")), 0u);
+  ASSERT_EQ(PWSfile::SUCCESS, fw.Close());
+
+  PWSAuxCore core;
+  ASSERT_EQ(PWScore::SUCCESS, core.ReadFile(fname, passphrase));
+  EXPECT_EQ(PWSfile::V17, core.GetReadFileVersion());
+  ASSERT_EQ(1u, core.GetNumEntries());
+  const CItemData &entry = core.GetEntryIter()->second;
+  EXPECT_EQ(_T("name"), entry.GetTitle());
+  EXPECT_EQ(_T("pw"), entry.GetPassword());
+  EXPECT_TRUE(entry.GetNotes().empty());
+}
+
+TEST_F(LegacyFileTest, V17PasswordMatchingV2Version)
+{
+  for (const TCHAR *password : {_T("2.0"), _T("pre-2.0")}) {
+    SCOPED_TRACE(password);
+    CItemData entry;
+    entry.SetName(_T("ordinary entry"), _T(""));
+    entry.SetPassword(password);
+    entry.SetNotes(_T("ordinary notes"));
+
+    PWSfileV1V2 fw(fname, PWSfile::Write, PWSfile::V17);
+    ASSERT_EQ(PWSfile::SUCCESS, fw.Open(passphrase));
+    ASSERT_EQ(PWSfile::SUCCESS, fw.WriteRecord(entry));
+    ASSERT_EQ(PWSfile::SUCCESS, fw.Close());
+
+    PWSAuxCore core;
+    ASSERT_EQ(PWScore::SUCCESS, core.ReadFile(fname, passphrase));
+    EXPECT_EQ(PWSfile::V17, core.GetReadFileVersion());
+    ASSERT_EQ(1u, core.GetNumEntries());
+    const CItemData &read = core.GetEntryIter()->second;
+    EXPECT_EQ(entry.GetTitle(), read.GetTitle());
+    EXPECT_EQ(entry.GetPassword(), read.GetPassword());
+    EXPECT_EQ(entry.GetNotes(), read.GetNotes());
+  }
+}
 
 // A fixture for factoring common code across tests
 class FileV3Test : public testing::Test

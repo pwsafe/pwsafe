@@ -33,6 +33,7 @@ PWSfileV1V2::~PWSfileV1V2()
 
 // Used to warn pre-2.0 users, and to identify the database as 2.x:
 static const StringX V2ItemName(_T(" !!!Version 2 File Format!!! Upgrade to PasswordSafe 2.0 or later"));
+static const StringX LegacyV2ItemName(_T(" !!!Version 2 File Format!!! Please upgrade to PasswordSafe 2.0 or later"));
 // Used to specify the exact version
 static const StringX VersionString(_T("2.0"));
 static const StringX AltVersionString(_T("pre-2.0"));
@@ -91,9 +92,12 @@ int PWSfileV1V2::ReadV2Header()
   m_curversion = sv;
   if (status == SUCCESS) {
     const StringX version = header.GetPassword();
+    const StringX name = header.GetName();
     // Compare to AltVersionString due to silly mistake
     // "2.0" as well as "pre-2.0" are actually 2.0. sigh.
-    if (version == VersionString || version == AltVersionString) {
+    if ((version == VersionString || version == AltVersionString) &&
+        (name == V2ItemName || name == LegacyV2ItemName ||
+         name == _T("!!!Version 2 File Format!!!"))) {
       status = SUCCESS;
       m_hdr.m_nCurrentMajorVersion = 2;
     } else
@@ -378,7 +382,7 @@ static void ExtractURL(StringX &notesStr, StringX &outurl)
   }
 }
 
-size_t PWSfileV1V2::ReadCBC(unsigned char &type, StringX &data)
+size_t PWSfileV1V2::ReadCBC(unsigned char &type, StringX &data, uuid_array_t *uuid)
 {
   unsigned char *buffer = nullptr;
   size_t buffer_len = 0;
@@ -388,31 +392,26 @@ size_t PWSfileV1V2::ReadCBC(unsigned char &type, StringX &data)
   retval = _readcbc(m_fd, buffer, buffer_len, type,
                     m_fish, m_IV, m_terminal);
 
+  data.clear();
   if (buffer_len > 0) {
-
-    //edge cases can make wc bigger than buffer, so calculate the size needed
-    size_t wcsize = pws_os::mbstowcs(nullptr, 0,
-                                     reinterpret_cast<const char *>(buffer), buffer_len) + 1;
-
-    wchar_t *wc = new wchar_t[wcsize+1];
-
-    size_t wcLen = pws_os::mbstowcs(wc, wcsize,
-                                    reinterpret_cast<const char *>(buffer),
-                                    buffer_len, false);
-    ASSERT(wcLen != 0);
-    if (wcLen < wcsize + 1)
-      wc[wcLen] = TCHAR('\0');
-    else
-      wc[wcsize] = TCHAR('\0');
-    data = wc;
-    trashMemory(wc, wcLen);
-    delete[] wc;
+    if (uuid != nullptr && type == CItemData::UUID) {
+      // V2 UUIDs are binary, not text. Leave an invalid-length UUID null.
+      if (buffer_len == sizeof(*uuid))
+        memcpy(*uuid, buffer, sizeof(*uuid));
+    } else {
+      // _readcbc allocates room beyond buffer_len, but the final encrypted
+      // block can contain random padding. Terminate before converting.
+      buffer[buffer_len] = '\0';
+      const char *src = reinterpret_cast<const char *>(buffer);
+      const size_t wcsize = pws_os::mbstowcs(nullptr, 0, src, buffer_len + 1, false);
+      if (wcsize != 0) {
+        VectorX<wchar_t> wc(wcsize);
+        if (pws_os::mbstowcs(wc.data(), wc.size(), src, buffer_len + 1, false) != 0)
+          data = wc.data();
+      }
+    }
     trashMemory(buffer, buffer_len);
     delete[] buffer;
-  } else {
-    data = _T("");
-    // no need to delete[] buffer, since _readcbc will not allocate if
-    // buffer_len is zero
   }
   return retval;
 }
@@ -447,7 +446,8 @@ int PWSfileV1V2::ReadRecord(CItemData &item)
       size_t fieldLen; // zero means end of file reached
       bool endFound = false; // set to true when record end detected - happy end
       do {
-        fieldLen = ReadCBC(type, tempdata);
+        uuid_array_t uuid = {};
+        fieldLen = ReadCBC(type, tempdata, &uuid);
         if (fieldLen > 0) {
           readAnyField = true;
           switch (type) {
@@ -472,14 +472,8 @@ int PWSfileV1V2::ReadRecord(CItemData &item)
             case CItemData::END:
               endFound = true; break;
             case CItemData::UUID:
-            {
-              LPCTSTR ptr = tempdata.c_str();
-              uuid_array_t uuid_array;
-              for (size_t i = 0; i < sizeof(uuid_array_t); i++)
-                uuid_array[i] = static_cast<unsigned char>(ptr[i]);
-              item.SetUUID(uuid_array);
+              item.SetUUID(uuid);
               break;
-            }
             case CItemData::GROUP:
               item.SetGroup(tempdata); break;
               // just silently ignore fields we don't support.
