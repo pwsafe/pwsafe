@@ -4142,7 +4142,7 @@ msgid "search"
 msgstr "&Buscar"
 
 #: ../../../ui/wxWidgets/PasswordSafeSearch.cpp:486
-msgid "found"
+msgid "searched"
 msgstr ""
 
 #: ../../../ui/wxWidgets/PasswordSafeSearch.cpp:489

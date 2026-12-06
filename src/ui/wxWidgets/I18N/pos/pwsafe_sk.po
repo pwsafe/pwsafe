@@ -3659,7 +3659,7 @@ msgid "search"
 msgstr "hľadať"
 
 #: ../../../ui/wxWidgets/PasswordSafeSearch.cpp:486
-msgid "found"
+msgid "searched"
 msgstr "prehľadané"
 
 #: ../../../ui/wxWidgets/PasswordSafeSearch.cpp:489
@@ -4375,11 +4375,11 @@ msgstr "neobsahuje"
 
 #: ../../../ui/wxWidgets/SelectionCriteria.cpp:103
 msgid "All entries"
-msgstr "Všetky položky"
+msgstr "Všetky záznamy"
 
 #: ../../../ui/wxWidgets/SelectionCriteria.cpp:105
 msgid "Entries whose "
-msgstr "Položky v ktorých "
+msgstr "Záznamy v ktorých "
 
 #: ../../../ui/wxWidgets/SelectionCriteria.cpp:107
 msgid "not "

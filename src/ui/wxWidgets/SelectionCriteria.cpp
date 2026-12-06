@@ -113,8 +113,10 @@ wxString SelectionCriteria::GetGroupSelectionDescription() const
 void SelectionCriteria::ReportAdvancedOptions(CReport* rpt, const wxString& operation, const wxString& fullPath)
 {
   wxString line = GetGroupSelectionDescription();
-  line << _(" were ") << operation << _(" with corresponding entries from \"")
-              << fullPath << wxT('"');
+  if (fullPath == wxEmptyString) // The Find operation does not involve a second file
+    line << _(" were ") << operation << wxT('.');
+  else // Compare and Sync
+    line << _(" were ") << operation << _(" with corresponding entries from \"") << fullPath << wxT('"') << wxT('.');
   rpt->WriteLine(line.c_str());
   rpt->WriteLine();
 
