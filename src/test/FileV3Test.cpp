@@ -54,8 +54,9 @@ protected:
 
   void TearDown() override
   {
-    if (pws_os::FileExists(fname.c_str()))
+    if (pws_os::FileExists(fname.c_str())) {
       EXPECT_TRUE(pws_os::DeleteAFile(fname.c_str()));
+    }
   }
 };
 
