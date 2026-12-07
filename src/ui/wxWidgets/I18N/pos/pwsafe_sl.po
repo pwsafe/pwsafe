@@ -2,26 +2,27 @@
 # Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
 # This file is distributed under the same license as the PACKAGE package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
-# 
+#
 # Translators:
 # Jadran Rudec <jrudec@gmail.com>, 2024
 # ronys, 2026
 # Procol Lacor, 2026
-# 
-#, fuzzy
+#
 msgid ""
 msgstr ""
 "Project-Id-Version: Password Safe\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-05-07 20:32+0300\n"
-"PO-Revision-Date: 2021-12-23 19:16+0000\n"
+"PO-Revision-Date: 2026-12-07 15:16-0700\n"
 "Last-Translator: Procol Lacor, 2026\n"
-"Language-Team: Slovenian (https://app.transifex.com/passwordsafe/teams/125590/sl/)\n"
+"Language-Team: Slovenian (https://app.transifex.com/passwordsafe/teams/"
+"125590/sl/)\n"
+"Language: sl\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Language: sl\n"
-"Plural-Forms: nplurals=4; plural=(n%100==1 ? 0 : n%100==2 ? 1 : n%100==3 || n%100==4 ? 2 : 3);\n"
+"Plural-Forms: nplurals=4; plural=(n%100==1 ? 0 : n%100==2 ? 1 : n%100==3 || "
+"n%100==4 ? 2 : 3);\n"
 
 #: /home/ronys/git/pwsafe/build-dbg/src/core/core_st.cpp:27
 msgid "<Not Set>"
@@ -73,8 +74,8 @@ msgstr "ne obstaja zapis z naslovom=%ls."
 #: /home/ronys/git/pwsafe/build-dbg/src/core/core_st.cpp:37
 #, c-format
 msgid ""
-"multiple entries exist with title=%ls and username=%ls or with group=%ls and"
-" title=%ls."
+"multiple entries exist with title=%ls and username=%ls or with group=%ls and "
+"title=%ls."
 msgstr ""
 "obstaja več zapisov z naslovom=%ls in uporabniškim imenom=%ls ali s "
 "skupino=%ls in naslovom=%ls."
@@ -82,8 +83,7 @@ msgstr ""
 #: /home/ronys/git/pwsafe/build-dbg/src/core/core_st.cpp:38
 #, c-format
 msgid ""
-"no entry exists with title=%ls and username=%ls or with group=%ls, "
-"title=%ls."
+"no entry exists with title=%ls and username=%ls or with group=%ls, title=%ls."
 msgstr ""
 "ne obstaja zapis z naslovom=%ls in uporabniškim imenom=%ls ali s "
 "skupino=%ls, naslov=%ls."
@@ -147,10 +147,12 @@ msgstr "Napačno geslo"
 
 #: /home/ronys/git/pwsafe/build-dbg/src/core/core_st.cpp:49
 msgid ""
-"Password implies this is an alias entry, but specifies a base entry with no title.\n"
+"Password implies this is an alias entry, but specifies a base entry with no "
+"title.\n"
 "Every entry must have a title."
 msgstr ""
-"Geslo pomeni, da je to kratko ime vnosa, vendar določa osnovni vnos brez naslova.\n"
+"Geslo pomeni, da je to kratko ime vnosa, vendar določa osnovni vnos brez "
+"naslova.\n"
 "Vsak vnos mora imeti naslov."
 
 #: /home/ronys/git/pwsafe/build-dbg/src/core/core_st.cpp:50
@@ -159,8 +161,7 @@ msgid ""
 "The referenced entry '%ls:%ls:%ls' is itself an alias or shortcut. This is "
 "not supported."
 msgstr ""
-"Sklicevan zapis '%ls:%ls:%ls' je sam vzdevek ali bližnjica. Le-to ni "
-"podprto."
+"Sklicevan zapis '%ls:%ls:%ls' je sam vzdevek ali bližnjica. Le-to ni podprto."
 
 #: /home/ronys/git/pwsafe/build-dbg/src/core/core_st.cpp:51
 msgid "before"
@@ -177,17 +178,24 @@ msgstr "med"
 
 #: /home/ronys/git/pwsafe/build-dbg/src/core/core_st.cpp:54
 msgid ""
-"Unable to create a new XML configuration file or add your settings to an existing XML configuration file.\n"
+"Unable to create a new XML configuration file or add your settings to an "
+"existing XML configuration file.\n"
 "\n"
-"All application configuration settings will be saved in your registry entry on this computer.\n"
+"All application configuration settings will be saved in your registry entry "
+"on this computer.\n"
 "\n"
-"Database related settings will be stored in the open database when it is closed, assuming it is not read-only or locked by another user."
+"Database related settings will be stored in the open database when it is "
+"closed, assuming it is not read-only or locked by another user."
 msgstr ""
-"Nove XML konfiguracijske datoteke ni mogoče ustvariti ali dodati vaše nastavitve v obstoječo XML konfiguracijsko datoteko.\n"
+"Nove XML konfiguracijske datoteke ni mogoče ustvariti ali dodati vaše "
+"nastavitve v obstoječo XML konfiguracijsko datoteko.\n"
 "\n"
-"Vsie nastavitve konfiguracije aplikacije bodo shranjene v vaš vnos registra v tem računalniku.\n"
+"Vsie nastavitve konfiguracije aplikacije bodo shranjene v vaš vnos registra "
+"v tem računalniku.\n"
 "\n"
-"Nastavitve, povezane z zbirko podatkov, bodo shranjene v odprti zbirki podatkov, ko bo ta zaprta, ob predpostavki, da ni samo-za-branje ali pa zaklenjena s strani drugega uporabnika."
+"Nastavitve, povezane z zbirko podatkov, bodo shranjene v odprti zbirki "
+"podatkov, ko bo ta zaprta, ob predpostavki, da ni samo-za-branje ali pa "
+"zaklenjena s strani drugega uporabnika."
 
 #: /home/ronys/git/pwsafe/build-dbg/src/core/core_st.cpp:55
 msgid ""
@@ -195,18 +203,20 @@ msgid ""
 "\n"
 "No application settings will be saved.\n"
 "\n"
-"Database related settings will be stored in the open database when it is closed, assuming it is not read-only or locked by another user."
+"Database related settings will be stored in the open database when it is "
+"closed, assuming it is not read-only or locked by another user."
 msgstr ""
 "Napaka - ni mogoče določiti nastavitve konfiguracije!\n"
 "\n"
 "Nastavitve aplikacije ne bodo shranjene.\n"
 "\n"
-"Nastavitve, povezane z zbirko podatkov bodo shranjene v odprti zbirki podatkov, ko bo ta zaprta, ob predpostavki, da ni samo za branje ali, da jo ni zaklenil drug uporabnik."
+"Nastavitve, povezane z zbirko podatkov bodo shranjene v odprti zbirki "
+"podatkov, ko bo ta zaprta, ob predpostavki, da ni samo za branje ali, da jo "
+"ni zaklenil drug uporabnik."
 
 #: /home/ronys/git/pwsafe/build-dbg/src/core/core_st.cpp:56
 msgid ""
-"Trouble reading stored filters (version mismatch?). Filters will be "
-"unusable."
+"Trouble reading stored filters (version mismatch?). Filters will be unusable."
 msgstr ""
 "Težave pri branju shranjenih filtrov (neujemanje različic?). Filtri bodo "
 "neuporabni."
@@ -219,15 +229,20 @@ msgstr "Ni mogoče prebrati zaklenjene omarice?"
 msgid ""
 "Unable to update your entries in the existing XML configuration file.\n"
 "\n"
-"All application configuration settings will be loaded from this file but no changes will be saved.\n"
+"All application configuration settings will be loaded from this file but no "
+"changes will be saved.\n"
 "\n"
-"Database related settings will be stored in the open database when it is closed, assuming it is not read-only or locked by another user."
+"Database related settings will be stored in the open database when it is "
+"closed, assuming it is not read-only or locked by another user."
 msgstr ""
 "Vnosov v obstoječi konfiguracijski datoteki XML ni mogoče posodobiti.\n"
 "\n"
-"Vse konfiguracijske nastavitve aplikacije bodo naložene iz te datoteke vendar, nobena sprememba ne bo shranjena.\n"
+"Vse konfiguracijske nastavitve aplikacije bodo naložene iz te datoteke "
+"vendar, nobena sprememba ne bo shranjena.\n"
 "\n"
-"Nastavitve, povezane z zbirko podatkov, bodo shranjene v odprti zbirki podatkov, ko bo ta zaprta, ob predpostavki, da ni samo-za-branje ali pa zaklenjena s strani drugega uporabnika."
+"Nastavitve, povezane z zbirko podatkov, bodo shranjene v odprti zbirki "
+"podatkov, ko bo ta zaprta, ob predpostavki, da ni samo-za-branje ali pa "
+"zaklenjena s strani drugega uporabnika."
 
 #: /home/ronys/git/pwsafe/build-dbg/src/core/core_st.cpp:59
 #, c-format
@@ -401,11 +416,13 @@ msgstr "Privzet pravilnik"
 msgid ""
 "This entry has the following %d %ls:\n"
 "%ls\n"
-"Confirm to continue (alias entry's passwords will be replaced by this entry's password)?"
+"Confirm to continue (alias entry's passwords will be replaced by this "
+"entry's password)?"
 msgstr ""
 "Ta vnos ima naslednje %d %ls:\n"
 "%ls\n"
-"Potrdite, če želite nadaljevati (kratka imena gesel vnosa bodo zamenjana z geslom tega vnosa)?"
+"Potrdite, če želite nadaljevati (kratka imena gesel vnosa bodo zamenjana z "
+"geslom tega vnosa)?"
 
 #: /home/ronys/git/pwsafe/build-dbg/src/core/core_st.cpp:92
 msgid "Delete Base Entry Confirmation"
@@ -476,8 +493,8 @@ msgstr "prazne skupine"
 #: /home/ronys/git/pwsafe/build-dbg/src/core/core_st.cpp:105
 #, c-format
 msgid ""
-"Trouble with a non-textual (e.g., time) field in record '%ls' - please check"
-" data carefully."
+"Trouble with a non-textual (e.g., time) field in record '%ls' - please check "
+"data carefully."
 msgstr ""
 "Težave z ne besedilnim poljem (npr. čas) v zapisu '%ls' - prosimo, da "
 "previdno preverite podatke."
@@ -492,10 +509,8 @@ msgid "End Report"
 msgstr "Konec poročila"
 
 #: /home/ronys/git/pwsafe/build-dbg/src/core/core_st.cpp:108
-msgid ""
-"--------------------------------------------------------------------------------"
-msgstr ""
-"--------------------------------------------------------------------------------"
+msgid "--------------------------------------------------------------------------------"
+msgstr "--------------------------------------------------------------------------------"
 
 #: /home/ronys/git/pwsafe/build-dbg/src/core/core_st.cpp:109
 #: /home/ronys/git/pwsafe/src/ui/wxWidgets/MenuFileHandlers.cpp:1140
@@ -511,11 +526,15 @@ msgstr "vnosi"
 #: /home/ronys/git/pwsafe/src/ui/wxWidgets/TreeCtrl.cpp:2770
 #, c-format
 msgid ""
-"The following entries had a policy name that already existed in this database but with different settings.\n"
-"A new named policy has been created with the current date/time (%ls) appended:%ls"
+"The following entries had a policy name that already existed in this "
+"database but with different settings.\n"
+"A new named policy has been created with the current date/time (%ls) "
+"appended:%ls"
 msgstr ""
-"Naslednji vnosi so imeli Ime pravilnika, ki je že obstajalo v tej zbirki podatkov, vendar z različnimi nastavitvami.\n"
-"Ustvarjen je bila nov Imenovan pravilnik s trenutnim datumom/časom (%ls), dodanim:%ls"
+"Naslednji vnosi so imeli Ime pravilnika, ki je že obstajalo v tej zbirki "
+"podatkov, vendar z različnimi nastavitvami.\n"
+"Ustvarjen je bila nov Imenovan pravilnik s trenutnim datumom/časom (%ls), "
+"dodanim:%ls"
 
 #: /home/ronys/git/pwsafe/build-dbg/src/core/core_st.cpp:111
 #: /home/ronys/git/pwsafe/src/ui/wxWidgets/MenuFileHandlers.cpp:1140
@@ -654,13 +673,11 @@ msgstr ""
 
 #: /home/ronys/git/pwsafe/build-dbg/src/core/core_st.cpp:141
 msgid "Current database filters have been exported to this database."
-msgstr ""
-"Trenutni filtri zbirke podatkov so bili izvoženi v to zbirko podatkov."
+msgstr "Trenutni filtri zbirke podatkov so bili izvoženi v to zbirko podatkov."
 
 #: /home/ronys/git/pwsafe/build-dbg/src/core/core_st.cpp:142
 msgid "Stored filters will be unusable until the file's restored."
-msgstr ""
-"Shranjeni filtri bodo neuporabni, dokler ne bo ta datoteka obnovljena."
+msgstr "Shranjeni filtri bodo neuporabni, dokler ne bo ta datoteka obnovljena."
 
 #: /home/ronys/git/pwsafe/build-dbg/src/core/core_st.cpp:143
 msgid "Last Access Time"
@@ -938,11 +955,13 @@ msgstr "Uvoz je preklican. Poglejte podrobno poročilo."
 
 #: /home/ronys/git/pwsafe/build-dbg/src/core/core_st.cpp:204
 msgid ""
-"The TXT or CSV file was not imported as required as entry records span multiple lines in the CSV file.\n"
+"The TXT or CSV file was not imported as required as entry records span "
+"multiple lines in the CSV file.\n"
 "\n"
 "Import aborted."
 msgstr ""
-"Datoteka TXT ali CSV ni bila uvožena kot je zahtevano, ker zapisi vnosa preklapljajo več vrstic v datoteki CSV..\n"
+"Datoteka TXT ali CSV ni bila uvožena kot je zahtevano, ker zapisi vnosa "
+"preklapljajo več vrstic v datoteki CSV..\n"
 "\n"
 "Uvoz je bil prekinjen."
 
@@ -952,8 +971,8 @@ msgid ""
 "%ls, Title=\"%ls\", User=\"%ls\" already exists in your database or in the "
 "Import file. Added imported entry with title=\"%ls\".\n"
 msgstr ""
-"%ls, Naslov=\"%ls\", Uporabnik=\"%ls\" že obstaja v vaši zbirki podatkov ali"
-" v Uvozi datoteko. Dodan je uvožen vnos z naslovom=\"%ls\".\n"
+"%ls, Naslov=\"%ls\", Uporabnik=\"%ls\" že obstaja v vaši zbirki podatkov ali "
+"v Uvozi datoteko. Dodan je uvožen vnos z naslovom=\"%ls\".\n"
 
 #: /home/ronys/git/pwsafe/build-dbg/src/core/core_st.cpp:206
 #, c-format
@@ -1020,8 +1039,8 @@ msgid ""
 "The following columns were recognised but only Group/Title, Username and "
 "Password will be processed:"
 msgstr ""
-"Naslednji stolpci so bili prepoznani, vendar bodo obdelani le "
-"Skupina/Naslov, Uporabniško ime in Geslo:"
+"Naslednji stolpci so bili prepoznani, vendar bodo obdelani le Skupina/"
+"Naslov, Uporabniško ime in Geslo:"
 
 #: /home/ronys/git/pwsafe/build-dbg/src/core/core_st.cpp:220
 #, c-format
@@ -1041,8 +1060,8 @@ msgstr ""
 
 #: /home/ronys/git/pwsafe/build-dbg/src/core/core_st.cpp:222
 msgid ""
-"Could not find the next entry's title field in the KeePass V1 TXT (should be"
-" within square brackets)."
+"Could not find the next entry's title field in the KeePass V1 TXT (should be "
+"within square brackets)."
 msgstr ""
 "Naslova polja naslednjega vnosa ni bilo mogoče v KeePass V1 TXT (mora biti "
 "znotraj oglatih oklepajev)."
@@ -1079,8 +1098,8 @@ msgstr "%ls - Uvoženo %ls"
 #: /home/ronys/git/pwsafe/build-dbg/src/core/core_st.cpp:229
 msgid ""
 "To replace passwords of existing entries, all the following columns must be "
-"present: Group/Title, Username and Password.  One or more are missing and no"
-" entries have been updated."
+"present: Group/Title, Username and Password.  One or more are missing and no "
+"entries have been updated."
 msgstr ""
 "Za zamenjavo gesel obstoječih vnosov, morajo biti prisotni vsi naslednji "
 "stolpci: Skupina/Naslov, Uporabniško ime in Geslo.  Eden ali več manjka in "
@@ -1099,8 +1118,8 @@ msgstr "%ls ima prazno %ls.\n"
 #: /home/ronys/git/pwsafe/build-dbg/src/core/core_st.cpp:232
 #, c-format
 msgid ""
-"Entry \"%ls, %ls, %ls\" has a password in the correct form for an alias, but"
-" the base entry is already an alias."
+"Entry \"%ls, %ls, %ls\" has a password in the correct form for an alias, but "
+"the base entry is already an alias."
 msgstr ""
 "Vnos \"%ls, %ls, %ls\" ima geslo v pravilni obliki za kratko ime, vendar "
 "osnovni vnos je že osnovni vnos."
@@ -1112,8 +1131,8 @@ msgstr "\tTa vnos je bil narejen iz kratkega imena povezanega osnovnega vnosa."
 #: /home/ronys/git/pwsafe/build-dbg/src/core/core_st.cpp:234
 #, c-format
 msgid ""
-"Entry \"%ls, %ls, %ls\" has a password in the correct form for an alias, but"
-" the base entry does not exist."
+"Entry \"%ls, %ls, %ls\" has a password in the correct form for an alias, but "
+"the base entry does not exist."
 msgstr ""
 "Vnos \"%ls, %ls, %ls\" ima geslo v pravilni obliki za kratko ime, vendar "
 "osnovni vnos ne obstaja."
@@ -1186,8 +1205,7 @@ msgstr "  Neveljavna vrednost stanja: %d (mora biti 0 ali 1)."
 
 #: /home/ronys/git/pwsafe/build-dbg/src/core/core_st.cpp:249
 msgid "  Invalid password length found (not a hexadecimal number)."
-msgstr ""
-"  Najdena je bila neveljavna dolžina gesla (ni šestnajstiško število)."
+msgstr "  Najdena je bila neveljavna dolžina gesla (ni šestnajstiško število)."
 
 #: /home/ronys/git/pwsafe/build-dbg/src/core/core_st.cpp:250
 msgid ""
@@ -1345,11 +1363,14 @@ msgstr "MANJKA NASLOV # %d"
 #: /home/ronys/git/pwsafe/src/ui/wxWidgets/MenuFileHandlers.cpp:1043
 #, c-format
 msgid ""
-"Can't find XML Schema Definition file (%ls) in your PasswordSafe Application Directory.\n"
+"Can't find XML Schema Definition file (%ls) in your PasswordSafe Application "
+"Directory.\n"
 "Copy it from your installation file, or re-install PasswordSafe."
 msgstr ""
-"Datoteke definicije sheme XML (%ls) ni mogoče najti v vašem imeniku aplikacije Password Safe.\n"
-"Kopirajte jo iz vaše namestitvene datoteke ali ponovno namestite Password Safe."
+"Datoteke definicije sheme XML (%ls) ni mogoče najti v vašem imeniku "
+"aplikacije Password Safe.\n"
+"Kopirajte jo iz vaše namestitvene datoteke ali ponovno namestite Password "
+"Safe."
 
 #: /home/ronys/git/pwsafe/build-dbg/src/core/core_st.cpp:277
 msgid "Can't obtain the schema version."
@@ -1570,7 +1591,7 @@ msgstr "%ls%ls%ls_Report.txt"
 #: /home/ronys/git/pwsafe/build-dbg/src/core/core_st.cpp:311
 #, c-format
 msgid "Report of %ls function started at %ls"
-msgstr "Poročilo o funkciji %ls se je začelo pri % ls"
+msgstr "Poročilo o funkciji %ls se je začelo pri %ls"
 
 #: /home/ronys/git/pwsafe/build-dbg/src/core/core_st.cpp:312
 #, c-format
@@ -1682,7 +1703,7 @@ msgid ""
 "Error in Password History for entry: »%ls»%ls»%ls»: "
 msgstr ""
 "\n"
-"Napaka v zgodovini gesla za vnos:»% ls»% ls»% ls»: "
+"Napaka v zgodovini gesel za vnos: »%ls»%ls»%ls»: "
 
 #: /home/ronys/git/pwsafe/build-dbg/src/core/core_st.cpp:329
 #, c-format
@@ -1836,7 +1857,7 @@ msgstr "Neznano"
 #: /home/ronys/git/pwsafe/src/ui/wxWidgets/PropertiesDlg.cpp:188
 #, c-format
 msgid "In Headers(%ls)/In Entries("
-msgstr "V glavah(% ls)/V vnosih("
+msgstr "V glavah(%ls)/V vnosih("
 
 #: /home/ronys/git/pwsafe/build-dbg/src/core/core_st.cpp:362
 msgid "Unknown function"
@@ -1878,8 +1899,8 @@ msgid ""
 "The following entries have passwords in the correct form for %ls, but the "
 "base entry does not exist."
 msgstr ""
-"Naslednji vnosi imajo gesla v pravilni obliki za %ls, vendar pa osnovni vnos"
-" ne obstaja."
+"Naslednji vnosi imajo gesla v pravilni obliki za %ls, vendar pa osnovni vnos "
+"ne obstaja."
 
 #: /home/ronys/git/pwsafe/build-dbg/src/core/core_st.cpp:370
 msgid "The following entries were duplicates of an existing entry."
@@ -1896,12 +1917,11 @@ msgid ""
 "The following entries had an empty Password field, which is not permitted. "
 "The password has been set to '%ls'"
 msgstr ""
-"Naslednji vnosi so imeli prazno polje Geslo, kar ni dovoljeno. Geslo je bilo"
-" nastavljeno na '%ls'"
+"Naslednji vnosi so imeli prazno polje Geslo, kar ni dovoljeno. Geslo je bilo "
+"nastavljeno na '%ls'"
 
 #: /home/ronys/git/pwsafe/build-dbg/src/core/core_st.cpp:373
-msgid ""
-"The following entries had an empty Title field, which is not permitted."
+msgid "The following entries had an empty Title field, which is not permitted."
 msgstr "Naslednji vnosi so imeli prazno polje Naslov, kar ni dovoljeno."
 
 #: /home/ronys/git/pwsafe/build-dbg/src/core/core_st.cpp:374
@@ -1986,8 +2006,7 @@ msgstr "XML %ls: vrstica %d znak %d: %ls"
 
 #: /home/ronys/git/pwsafe/build-dbg/src/core/core_st.cpp:388
 msgid ""
-"*** Invalid XML characters found - see exported XML file for more details "
-"***"
+"*** Invalid XML characters found - see exported XML file for more details ***"
 msgstr ""
 "*** Najdeni so bili nedovoljeni XML znaki - Za več podrobnosti si oglejte "
 "izvoženo XML datoteko ***"
@@ -2022,8 +2041,7 @@ msgstr ""
 msgid ""
 "Note: These preferences are only used when importing into an empty database."
 msgstr ""
-"Opomba: Te nastavitve so uporabljene samo pri uvozu v prazno zbirko "
-"podatkov."
+"Opomba: Te nastavitve so uporabljene samo pri uvozu v prazno zbirko podatkov."
 
 #: /home/ronys/git/pwsafe/build-dbg/src/core/core_st.cpp:394
 msgid "Subset of entries restricted by the following rule:"
@@ -2102,7 +2120,11 @@ msgid ""
 "%ls\n"
 "%ls\n"
 "offset approximately at %d"
-msgstr "Napaka XML: %ls %ls odmik približno pri %d"
+msgstr ""
+"Napaka XML:\n"
+"%ls\n"
+"%ls\n"
+"odmik približno pri %d"
 
 #: /home/ronys/git/pwsafe/src/core/XML/Pugi/PFileXMLProcessor.cpp:140
 #, c-format
@@ -2142,7 +2164,8 @@ msgstr "Napačna vrednost XML \"%ls\" za <%ls>"
 #: /home/ronys/git/pwsafe/src/core/XML/Pugi/PFilterXMLProcessor.cpp:117
 #, c-format
 msgid "Error in filter XML structure: excpected \"%ls\", found \"%ls\""
-msgstr "Napaka v strukturi XML filtra: pričakovano je \"%ls\", najdeno je \"%ls\""
+msgstr ""
+"Napaka v strukturi XML filtra: pričakovano je \"%ls\", najdeno je \"%ls\""
 
 #: /home/ronys/git/pwsafe/src/core/XML/Pugi/PFilterXMLProcessor.cpp:146
 msgid "Missing filtername"
@@ -2300,11 +2323,14 @@ msgstr "Ni mogoče nastaviti možnosti \"Funkcija pisanja\".\n"
 
 #: /home/ronys/git/pwsafe/src/ui/wxWidgets/AboutDlg.cpp:403
 msgid ""
-"For security, the database must be closed before connecting to the Internet.\n"
+"For security, the database must be closed before connecting to the "
+"Internet.\n"
 "Press OK to close database and continue (Changes will be saved)"
 msgstr ""
-"Zaradi varnostnih razlogov mora biti zbirka podatkov zaprta, preden vzpostavite povezavo z internetom.\n"
-"Pritisnite na Vredu, da zaprete zbirko podatkov in nadaljujete z delom (Spremembe bodo shranjene)"
+"Zaradi varnostnih razlogov mora biti zbirka podatkov zaprta, preden "
+"vzpostavite povezavo z internetom.\n"
+"Pritisnite na Vredu, da zaprete zbirko podatkov in nadaljujete z delom "
+"(Spremembe bodo shranjene)"
 
 #: /home/ronys/git/pwsafe/src/ui/wxWidgets/AboutDlg.cpp:408
 msgid "Confirm Close Dialog"
@@ -2535,14 +2561,14 @@ msgstr "Samodejen vnos (privzeti niz: %s)"
 #: /home/ronys/git/pwsafe/src/ui/wxWidgets/AddEditPropSheetDlg.cpp:647
 msgid ""
 "This field can be used to specify a command or program to be run via the "
-"'Run Command' action (via the Edit menu or right-click popup menu). Password"
-" Safe is able to pass arguments to the command such as the entry's username,"
-" password, etc."
+"'Run Command' action (via the Edit menu or right-click popup menu). Password "
+"Safe is able to pass arguments to the command such as the entry's username, "
+"password, etc."
 msgstr ""
 "To polje se lahko uporabi za določitev ukaza ali programa, ki je zagnan iz "
 "'Zaženi ukaz' dejanja (iz menija Uredi ali meni desnega klika). Password "
-"Safe lahko posreduje argument ukazu kot je na primer vnosno uporabniško ime,"
-" geslo, itd."
+"Safe lahko posreduje argument ukazu kot je na primer vnosno uporabniško ime, "
+"geslo, itd."
 
 #: /home/ronys/git/pwsafe/src/ui/wxWidgets/AddEditPropSheetDlg.cpp:650
 msgid "Double-Click Action"
@@ -2887,12 +2913,12 @@ msgstr "Izvozi prilogo"
 #: /home/ronys/git/pwsafe/src/ui/wxWidgets/AddEditPropSheetDlg.cpp:1465
 #, c-format
 msgid "%s files (*.%s;*.jpg)|*.%s;*.jpg|"
-msgstr "%s datotek (*.%s;*.jpg)l*.%s;;*.jpgl"
+msgstr "Datoteke %s (*.%s;*.jpg)|*.%s;*.jpg|"
 
 #: /home/ronys/git/pwsafe/src/ui/wxWidgets/AddEditPropSheetDlg.cpp:1470
 #, c-format
 msgid "%s files (*.%s;*.gz)|*.%s;*.gz|"
-msgstr "%s datotek (*.%s;*.gz)|xx *.%s;*.gz|"
+msgstr "Datoteke %s (*.%s;*.gz)|*.%s;*.gz|"
 
 #: /home/ronys/git/pwsafe/src/ui/wxWidgets/AddEditPropSheetDlg.cpp:1475
 #, c-format
@@ -3316,13 +3342,15 @@ msgid ""
 "\n"
 "%ls\n"
 "\n"
-"has duplicate entries with the same group/title/user combination. You can fix this by validating the database."
+"has duplicate entries with the same group/title/user combination. You can "
+"fix this by validating the database."
 msgstr ""
 "Zbirka podatkov:\n"
 "\n"
 "%ls\n"
 "\n"
-"ima podvojene vnose z isto kombinacijo skupine/naslova/uporabnika. Popravite s preverjanjem zbirke podatkov."
+"ima podvojene vnose z isto kombinacijo skupine/naslova/uporabnika. Popravite "
+"s preverjanjem zbirke podatkov."
 
 #: /home/ronys/git/pwsafe/src/ui/wxWidgets/CompareDlg.cpp:818
 #: /home/ronys/git/pwsafe/src/ui/wxWidgets/SyncWizard.cpp:672
@@ -3476,14 +3504,14 @@ msgstr "Vnos ne sme biti prazen."
 #: /home/ronys/git/pwsafe/src/ui/wxWidgets/DbSelectionPanel.cpp:70
 #: /home/ronys/git/pwsafe/src/ui/wxWidgets/PasswordSafeFrame.cpp:1460
 msgid ""
-"Password Safe Databases (*.psafe4; *.psafe3; "
-"*.dat)|*.psafe4;*.psafe3;*.dat|Password Safe Backups (*.bak)|*.bak|Password "
-"Safe Intermediate Backups (*.ibak)|*.ibak|All files (*.*; *)|*.*;*"
+"Password Safe Databases (*.psafe4; *.psafe3; *.dat)|*.psafe4;*.psafe3;*.dat|"
+"Password Safe Backups (*.bak)|*.bak|Password Safe Intermediate Backups "
+"(*.ibak)|*.ibak|All files (*.*; *)|*.*;*"
 msgstr ""
-"Password Safe zbirke podatkov (*.psafe4; *.psafe3; "
-"*.dat)|*.psafe4;*.psafe3;*.dat|Password Safe varnostne kopije "
-"(*.bak)|*.bak|Password Safe vmesne varnostne kopije (*.ibak)|*.ibak|All "
-"files (*.*; *)|*.*;*"
+"Password Safe zbirke podatkov (*.psafe4; *.psafe3; *.dat)|"
+"*.psafe4;*.psafe3;*.dat|Password Safe varnostne kopije (*.bak)|*.bak|"
+"Password Safe vmesne varnostne kopije (*.ibak)|*.ibak|All files (*.*; *)|"
+"*.*;*"
 
 #: /home/ronys/git/pwsafe/src/ui/wxWidgets/DbSelectionPanel.cpp:80
 msgid "Master Password:"
@@ -3614,18 +3642,22 @@ msgstr "Cilj je bil nazadnje spremenjen ob:"
 
 #: /home/ronys/git/pwsafe/src/ui/wxWidgets/ExportTextWarningDlg.cpp:61
 msgid ""
-"Warning! This operation will create an unprotected copy of ALL of the passwords\n"
+"Warning! This operation will create an unprotected copy of ALL of the "
+"passwords\n"
 "in the database. Deleting this copy after use is NOT sufficient."
 msgstr ""
 "Opozorilo! To opravilo bo ustvarilo nezaščiteno kopijo VSEH gesel\n"
-"v podatkovni zbiri. Brisanje kopije datoteke po končanju ni ZADOSTNO opravilo."
+"v podatkovni zbiri. Brisanje kopije datoteke po končanju ni ZADOSTNO "
+"opravilo."
 
 #: /home/ronys/git/pwsafe/src/ui/wxWidgets/ExportTextWarningDlg.cpp:63
 msgid ""
-"Do not use this option unless you understand and accept the risks. This option\n"
+"Do not use this option unless you understand and accept the risks. This "
+"option\n"
 "bypasses the security provided by this program."
 msgstr ""
-"Ne uporabljatje te možnosti razen, če razumete in prevzamete tveganje. Ta možnost\n"
+"Ne uporabljatje te možnosti razen, če razumete in prevzamete tveganje. Ta "
+"možnost\n"
 "naredi obvod pri varnostni zaščiti, ki jo zagotavlja ta program."
 
 #: /home/ronys/git/pwsafe/src/ui/wxWidgets/ExportTextWarningDlg.cpp:70
@@ -3676,8 +3708,8 @@ msgstr "Navidezna tipkovnica"
 msgid ""
 "Could not launch xvkbd.  Please make sure it's installed and in your PATH"
 msgstr ""
-"Ne morem zagnati programa xvkdb. Prosim preverite, da je program nameščen in"
-" določen v PATH spremenljivki"
+"Ne morem zagnati programa xvkdb. Prosim preverite, da je program nameščen in "
+"določen v PATH spremenljivki"
 
 #: /home/ronys/git/pwsafe/src/ui/wxWidgets/ExternalKeyboardButton.cpp:96
 #: /home/ronys/git/pwsafe/src/ui/wxWidgets/ExternalKeyboardButton.cpp:104
@@ -3689,8 +3721,8 @@ msgstr "Ne morem zagnati zunanje ekranske tipkovnice"
 #: /home/ronys/git/pwsafe/src/ui/wxWidgets/ExternalKeyboardButton.cpp:103
 msgid "Could not launch xvkbd.  Please make sure it's in your PATH"
 msgstr ""
-"Ne morem zagnati programa xvkdb. Prosim preverite, da je program nameščen in"
-" določen v PATH spremenljivki"
+"Ne morem zagnati programa xvkdb. Prosim preverite, da je program nameščen in "
+"določen v PATH spremenljivki"
 
 #: /home/ronys/git/pwsafe/src/ui/wxWidgets/ExternalKeyboardButton.cpp:108
 msgid ""
@@ -3811,7 +3843,7 @@ msgid ""
 "Text files (*.txt)|*.txt|CSV files (*.csv)|*.csv|All files (*.*; *)|*.*; *"
 msgstr ""
 "Besedilne datoteke (*.txt)|*.txt|Datoteke CSV (*.csv)|*.csv|Vse datoteke "
-"(*.*)|*.*||"
+"(*.*; *)|*.*; *"
 
 #: /home/ronys/git/pwsafe/src/ui/wxWidgets/ImportXmlDlg.cpp:31
 msgid "Import XML Settings"
@@ -3829,7 +3861,7 @@ msgstr "Izberite XML datoteko za uvoz"
 #: /home/ronys/git/pwsafe/src/ui/wxWidgets/ImportXmlDlg.cpp:51
 #: /home/ronys/git/pwsafe/src/ui/wxWidgets/ManageFiltersDlg.cpp:1045
 msgid "XML files (*.xml)|*.xml"
-msgstr "Datoteke XML (*.xml)|*.xml||"
+msgstr "Datoteke XML (*.xml)|*.xml"
 
 #: /home/ronys/git/pwsafe/src/ui/wxWidgets/ImportXmlDlg.cpp:61
 msgid "Import under Group"
@@ -4066,7 +4098,8 @@ msgid ""
 "\n"
 "Pressing Cancel stops the password from being copied."
 msgstr ""
-"Pritisk na V redu bo kopiralo geslo izbranega vnosa v odložišče. Odložišč bo varno počiščeno, ko bo program zaprt.\n"
+"Pritisk na V redu bo kopiralo geslo izbranega vnosa v odložišče. Odložišč bo "
+"varno počiščeno, ko bo program zaprt.\n"
 "\n"
 "Pritisk na Prekliči ustavi kopiranje gesla."
 
@@ -4241,7 +4274,8 @@ msgstr "Počisti"
 
 #: /home/ronys/git/pwsafe/src/ui/wxWidgets/MenuFileHandlers.cpp:350
 msgid ""
-"Unable to create intermediate backup.  Save database elsewhere or with another name?\n"
+"Unable to create intermediate backup.  Save database elsewhere or with "
+"another name?\n"
 "\n"
 "Click 'No' to exit without saving."
 msgstr ""
@@ -4265,10 +4299,15 @@ msgstr "Vmesne varnostne kopije ni mogoče ustvariti."
 #, c-format
 msgid ""
 "The original database, \"%ls\", is in pre-3.0 format. It will be unchanged.\n"
-"Your changes will be written as \"%ls\" in the new format, which is unusable by old versions of PasswordSafe. To save your changes in the old format, use the \"File->Export To-> Old (1.x or 2) format\" command."
+"Your changes will be written as \"%ls\" in the new format, which is unusable "
+"by old versions of PasswordSafe. To save your changes in the old format, use "
+"the \"File->Export To-> Old (1.x or 2) format\" command."
 msgstr ""
-"Osnovna zbirka podatkov \"%ls\", je zapisa pred-3.0 oblike, zato bo spremenjena.\n"
-"Vaše spremembe dodo zapisane kot \"%ls\" v novi obliki, ki je neprimerna za starejše različice PasswordSafe programa. Za shranjevanje v starejšo obliko uporabite zapis Datoteka->Izvoz v> Starejši (1.x or 2)\" ."
+"Osnovna zbirka podatkov \"%ls\", je zapisa pred-3.0 oblike, zato bo "
+"spremenjena.\n"
+"Vaše spremembe dodo zapisane kot \"%ls\" v novi obliki, ki je neprimerna za "
+"starejše različice PasswordSafe programa. Za shranjevanje v starejšo obliko "
+"uporabite zapis Datoteka->Izvoz v> Starejši (1.x or 2)\" ."
 
 #: /home/ronys/git/pwsafe/src/ui/wxWidgets/MenuFileHandlers.cpp:385
 #: /home/ronys/git/pwsafe/src/ui/wxWidgets/MenuFileHandlers.cpp:446
@@ -4280,13 +4319,13 @@ msgstr "Opozorilo o različici datoteke"
 msgid ""
 "The original database, '%ls', is in pre-3.0 format. The data will now be "
 "written in the new format, which is unusable by old versions of "
-"PasswordSafe. To save the data in the old format, use the 'File->Export To->"
-" Old (1.x or 2) format' command."
+"PasswordSafe. To save the data in the old format, use the 'File->Export To-> "
+"Old (1.x or 2) format' command."
 msgstr ""
 "Osnovna zbirka podatkov, '%ls', je zapisa pred-3.0 oblike. Podatki bodo "
 "sedaj zapisani v novo obliko, ki je nezdružljiva s starejšo različico "
-"programa Password Safe. Za shranjevanje podatkov v starejšo obliko uporabite"
-" 'Datoteka->Izvozi v>Starejši(1.x or 2) zapis'"
+"programa Password Safe. Za shranjevanje podatkov v starejšo obliko uporabite "
+"'Datoteka->Izvozi v>Starejši(1.x or 2) zapis'"
 
 #: /home/ronys/git/pwsafe/src/ui/wxWidgets/MenuFileHandlers.cpp:458
 msgid "Choose a name for the current (Untitled) database:"
@@ -4300,13 +4339,13 @@ msgstr "Izberite novo ime za trenutno zbirko podatkov:"
 #: /home/ronys/git/pwsafe/src/ui/wxWidgets/MenuFileHandlers.cpp:738
 msgid "Password Safe Databases (*.psafe4)|*.psafe4|All files (*.*; *)|*.*;*"
 msgstr ""
-"Podatkovne zbirke Password Safe (*.psafe4)|*.psafe4|Vse datoteke (*.*; "
-"*)|*.*;*"
+"Podatkovne zbirke Password Safe (*.psafe4)|*.psafe4|Vse datoteke (*.*; *)|"
+"*.*;*"
 
 #: /home/ronys/git/pwsafe/src/ui/wxWidgets/MenuFileHandlers.cpp:467
 msgid ""
-"Password Safe Databases (*.psafe3; *.dat)|*.psafe3;*.dat|All files (*.*; "
-"*)|*.*;*"
+"Password Safe Databases (*.psafe3; *.dat)|*.psafe3;*.dat|All files (*.*; *)|"
+"*.*;*"
 msgstr ""
 "Podatkovne zbirke Password Safe (*.psafe3; *.dat)|*.psafe3;*.dat|Vse "
 "datoteke (*.*; *)|*.*;*"
@@ -4371,8 +4410,7 @@ msgstr "Napredne možnosti izvoza XML"
 #: /home/ronys/git/pwsafe/src/ui/wxWidgets/MenuFileHandlers.cpp:730
 #: /home/ronys/git/pwsafe/src/ui/wxWidgets/MenuFileHandlers.cpp:734
 msgid "Password Safe Databases (*.dat)|*.dat|All files (*.*; *)|*.*;*"
-msgstr ""
-"Podatkovne zbirke Password Safe (*.dat)|*.dat|All files (*.*; *)|*.*;*"
+msgstr "Podatkovne zbirke Password Safe (*.dat)|*.dat|All files (*.*; *)|*.*;*"
 
 #: /home/ronys/git/pwsafe/src/ui/wxWidgets/MenuFileHandlers.cpp:749
 msgid "Name the exported database"
@@ -4380,8 +4418,7 @@ msgstr "Dodelite ime izvoženi zbirki podatkov"
 
 #: /home/ronys/git/pwsafe/src/ui/wxWidgets/MenuFileHandlers.cpp:766
 msgid "Could not figure out why PasswordSafeFrame::OnExportVx was invoked"
-msgstr ""
-"Ne morem ugotoviti, zakaj je bil zagnan PasswordSafeFrame::OnExportVx "
+msgstr "Ne morem ugotoviti, zakaj je bil zagnan PasswordSafeFrame::OnExportVx "
 
 #: /home/ronys/git/pwsafe/src/ui/wxWidgets/MenuFileHandlers.cpp:800
 msgid "You must save this database before it can be exported."
@@ -4397,11 +4434,10 @@ msgid "Export complete.  Do you wish to see a detailed report?"
 msgstr "Izvoz je končan. Želite videti podroben pregled?"
 
 #: /home/ronys/git/pwsafe/src/ui/wxWidgets/MenuFileHandlers.cpp:877
-msgid ""
-"No entries satisfied your selection criteria and so none were exported!"
+msgid "No entries satisfied your selection criteria and so none were exported!"
 msgstr ""
-"Nobeden vnos ne zadostuje vašemu merilu izbire, zato nobeden vnos ni bil bil"
-" izvožen."
+"Nobeden vnos ne zadostuje vašemu merilu izbire, zato nobeden vnos ni bil bil "
+"izvožen."
 
 #: /home/ronys/git/pwsafe/src/ui/wxWidgets/MenuFileHandlers.cpp:890
 msgid "Passkey incorrect"
@@ -4522,13 +4558,15 @@ msgid ""
 "\n"
 "%ls\n"
 "\n"
-"has duplicate entries with the same group/title/user combination. Fix by validating database."
+"has duplicate entries with the same group/title/user combination. Fix by "
+"validating database."
 msgstr ""
 "Zbirka podatkov::\n"
 "\n"
 "%ls\n"
 "\n"
-"ima podvojene vnose z isto kombinacijo skupina/naslov/uporabnik. Popravite jo s Potrjevanje zbirke podatkov."
+"ima podvojene vnose z isto kombinacijo skupina/naslov/uporabnik. Popravite "
+"jo s Potrjevanje zbirke podatkov."
 
 #: /home/ronys/git/pwsafe/src/ui/wxWidgets/MenuFileHandlers.cpp:1033
 #: /home/ronys/git/pwsafe/src/ui/wxWidgets/MenuFileHandlers.cpp:1083
@@ -4565,7 +4603,8 @@ msgid ""
 "\n"
 "%ls"
 msgstr ""
-"File: %ls passed Validation but had the following errors during import:\n"
+"Datoteka: %ls je prestala preverjanje, vendar so se med uvozom pojavile "
+"naslednje napake:\n"
 "\n"
 "%ls"
 
@@ -4720,8 +4759,8 @@ msgstr "Password Safe - <Neimenovana obnovljena varnostna kopij>"
 
 #: /home/ronys/git/pwsafe/src/ui/wxWidgets/MenuManageHandlers.cpp:408
 msgid ""
-"You have chosen not to save your changes, which will be lost. Do you wish to"
-" continue?"
+"You have chosen not to save your changes, which will be lost. Do you wish to "
+"continue?"
 msgstr ""
 "Izbrali ste, da ne shranite sprememb, ki bodo izgubljene. Ali želite "
 "nadaljevati?"
@@ -4736,11 +4775,13 @@ msgstr "Zahtevana sprememba načina ni uspela"
 
 #: /home/ronys/git/pwsafe/src/ui/wxWidgets/MenuManageHandlers.cpp:451
 msgid ""
-"The database has been changed since you opened it in R-O mode, so it is not possible to switch to R/W mode.\n"
+"The database has been changed since you opened it in R-O mode, so it is not "
+"possible to switch to R/W mode.\n"
 "\n"
 "Close the database and re-open it in R/W mode."
 msgstr ""
-"Zbirka podatkov je bila spremenjena, odkar ste jo odprli v načinu R-O, tako da jo ni mogoče preklopiti v način R/W.\n"
+"Zbirka podatkov je bila spremenjena, odkar ste jo odprli v načinu R-O, tako "
+"da jo ni mogoče preklopiti v način R/W.\n"
 "\n"
 "Zaprite zbirko podatkov in jo ponovno odprite v načinu R/W."
 
@@ -4752,11 +4793,13 @@ msgstr " [Številka procesa=%ls]"
 #: /home/ronys/git/pwsafe/src/ui/wxWidgets/MenuManageHandlers.cpp:481
 #, c-format
 msgid ""
-"Failed to switch from R-O to R/W because database is already open in R/W mode by:\n"
+"Failed to switch from R-O to R/W because database is already open in R/W "
+"mode by:\n"
 "%ls %ls\n"
 "(Only one R/W access at a time is allowed)"
 msgstr ""
-"Spodletelo spreminjanje datoteke iz samo za branje v branje in pisanje, ker je zbirka podatkov že odprta v samo za pisanje načinu z:\n"
+"Spodletelo spreminjanje datoteke iz samo za branje v branje in pisanje, ker "
+"je zbirka podatkov že odprta v samo za pisanje načinu z:\n"
 "%ls %ls\n"
 "(Samo eden hkarti lahko zaklene za branje s pisanjem)"
 
@@ -4765,8 +4808,8 @@ msgid ""
 "Failed to switch from R-O to R/W: Could not open the database. It may have "
 "been deleted or renamed or there may be a problem with its drive."
 msgstr ""
-"Ni uspel preklop iz S-B v B/P: Zbirke podatkov ni bilo mogoče odpreti. Morda"
-" je bila izbrisana ali preimenovana ali pa je morda prišlo do težave s "
+"Ni uspel preklop iz S-B v B/P: Zbirke podatkov ni bilo mogoče odpreti. Morda "
+"je bila izbrisana ali preimenovana ali pa je morda prišlo do težave s "
 "pogonom."
 
 #: /home/ronys/git/pwsafe/src/ui/wxWidgets/MenuManageHandlers.cpp:490
@@ -5134,8 +5177,7 @@ msgid "Start Password Safe at Login (Not Implemented)"
 msgstr "Zaženi Password Safe ob prijavi (Še ni podprto)"
 
 #: /home/ronys/git/pwsafe/src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:875
-msgid ""
-"There appears to be no system tray support in your current environment."
+msgid "There appears to be no system tray support in your current environment."
 msgstr "V vašem okolju zgleda ni podpore za sistemsko vrstico."
 
 #: /home/ronys/git/pwsafe/src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:880
@@ -5169,10 +5211,13 @@ msgstr "Uporabite nadomestno metodo samodejnega vtipkanja"
 #: /home/ronys/git/pwsafe/src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:921
 msgid ""
 "When set, use XTEST for AutoType instead of XSendEvent.\n"
-"XSendEvent can handle more control keys, but may be blocked by some applications."
+"XSendEvent can handle more control keys, but may be blocked by some "
+"applications."
 msgstr ""
-"Če je nastavljeno, uporabite XTEST kot samodejno vtipkanje namesto XSendEvent.\n"
-"XSendEvent zmore več nadzornih tipk, vendar je lahko blokiran s strani nekaterih aplikacij."
+"Če je nastavljeno, uporabite XTEST kot samodejno vtipkanje namesto "
+"XSendEvent.\n"
+"XSendEvent zmore več nadzornih tipk, vendar je lahko blokiran s strani "
+"nekaterih aplikacij."
 
 #: /home/ronys/git/pwsafe/src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:923
 msgid "If AutoType doesn't work, setting this may help."
@@ -5257,8 +5302,8 @@ msgid ""
 "Relative dates are in days relative to today e.g. '-1' is yesterday and '1' "
 "is tomorrow"
 msgstr ""
-"Relativni datumi so v dnevih glede na danes, npr.  '-1'  je včeraj in '1' je"
-" jutri"
+"Relativni datumi so v dnevih glede na danes, npr.  '-1'  je včeraj in '1' je "
+"jutri"
 
 #: /home/ronys/git/pwsafe/src/ui/wxWidgets/PWFiltersDateDlg.cpp:312
 #: /home/ronys/git/pwsafe/src/ui/wxWidgets/PWFiltersIntegerDlg.cpp:289
@@ -6237,10 +6282,6 @@ msgstr "Najdi naprej"
 msgid "Case Insensitive Search"
 msgstr "Iskanje ne glede velikosti črk"
 
-#: /home/ronys/git/pwsafe/src/ui/wxWidgets/PasswordSafeSearch.cpp:457
-msgid "Case Sensitive Search"
-msgstr "Iskanje, občutljivo na m/V črke"
-
 #: /home/ronys/git/pwsafe/src/ui/wxWidgets/PasswordSafeSearch.cpp:132
 #: /home/ronys/git/pwsafe/src/ui/wxWidgets/PasswordSafeSearch.cpp:394
 msgid "Advanced Find Options"
@@ -6271,8 +6312,8 @@ msgid "search"
 msgstr "išči"
 
 #: /home/ronys/git/pwsafe/src/ui/wxWidgets/PasswordSafeSearch.cpp:486
-msgid "searched"
-msgstr "poiskane"
+msgid "found"
+msgstr "najdeno"
 
 #: /home/ronys/git/pwsafe/src/ui/wxWidgets/PasswordSafeSearch.cpp:489
 msgid "(case-sensitive)"
@@ -6305,12 +6346,17 @@ msgstr "%td/%zu se ujemata"
 
 #: /home/ronys/git/pwsafe/src/ui/wxWidgets/PasswordSubsetDlg.cpp:93
 msgid ""
-"Enter positions of password characters separated by spaces, commas or semi-colons (or * for full password).\n"
-"Position 1 is the first character, 2 is the second, etc. up to N for the last character of a password of length N.\n"
-"-1 is the last character, -2 the next to last, etc. up to -N for the first password character."
+"Enter positions of password characters separated by spaces, commas or semi-"
+"colons (or * for full password).\n"
+"Position 1 is the first character, 2 is the second, etc. up to N for the "
+"last character of a password of length N.\n"
+"-1 is the last character, -2 the next to last, etc. up to -N for the first "
+"password character."
 msgstr ""
-"Vnesite položaj znakov gesla ločenega s presledki, vejicami or podpičji (ali * za celotno geslo)\n"
-"Položaj 1 j eprvi znak, 2 je drugi znak, itd vse do N za zadnji znak dolžine gesla N.\n"
+"Vnesite položaj znakov gesla ločenega s presledki, vejicami or podpičji (ali "
+"* za celotno geslo)\n"
+"Položaj 1 j eprvi znak, 2 je drugi znak, itd vse do N za zadnji znak dolžine "
+"gesla N.\n"
 "-1 je zadnji znak, -2 je predzadnji znak, itd vse do -N za prvi znak gesla."
 
 #: /home/ronys/git/pwsafe/src/ui/wxWidgets/PasswordSubsetDlg.cpp:99
@@ -6562,16 +6608,16 @@ msgstr "ali poškodovana podatkovna zbirka."
 
 #: /home/ronys/git/pwsafe/src/ui/wxWidgets/SafeCombinationEntryDlg.cpp:459
 msgid ""
-"Password Safe Databases (*.psafe4; *.psafe3; *.dat)|*.psafe4;*.psafe3;*.dat|"
-" All files (*.*; *)|*.*;*"
+"Password Safe Databases (*.psafe4; *.psafe3; *.dat)|*.psafe4;*.psafe3;*.dat| "
+"All files (*.*; *)|*.*;*"
 msgstr ""
-"Password Safe podatkovne zbirke (*.psafe4; *.psafe3; "
-"*.dat)|*.psafe4;*.psafe3;*.dat| Vse datoteke (*.*; *)|*.*;*"
+"Password Safe podatkovne zbirke (*.psafe4; *.psafe3; *.dat)|"
+"*.psafe4;*.psafe3;*.dat| Vse datoteke (*.*; *)|*.*;*"
 
 #: /home/ronys/git/pwsafe/src/ui/wxWidgets/SafeCombinationEntryDlg.cpp:504
 msgid ""
-"Password Safe Databases (*.psafe3; *.dat)|*.psafe3;*.dat| All files (*.*; "
-"*)|*.*;*"
+"Password Safe Databases (*.psafe3; *.dat)|*.psafe3;*.dat| All files (*.*; *)|"
+"*.*;*"
 msgstr ""
 "Password Safe podatkovne zbirke (*.psafe3; *.dat)|*.psafe3;*.dat| Vse "
 "datoteke (*.*; *)|*.*;*"
@@ -6597,8 +6643,7 @@ msgstr "Odkleni zbirko podatkov gesel"
 msgid ""
 "The Master Password will be used to protect the new password database file."
 msgstr ""
-"Glavno geslo bo uporabljeno za zaščito nove datoteke podatkovne zbirke "
-"gesel."
+"Glavno geslo bo uporabljeno za zaščito nove datoteke podatkovne zbirke gesel."
 
 #: /home/ronys/git/pwsafe/src/ui/wxWidgets/SafeCombinationSetupDlg.cpp:225
 msgid "Mismatching Master Password"
@@ -6832,7 +6877,8 @@ msgid ""
 "1. Two entries from different databases match if their Group, Title\n"
 "and User fields match."
 msgstr ""
-"1. Vnosa iz različnih podatkovnih zbirk se ujemata, če se ujemajo skupina, naslov\n"
+"1. Vnosa iz različnih podatkovnih zbirk se ujemata, če se ujemajo skupina, "
+"naslov\n"
 "in uporabniško ime."
 
 #: /home/ronys/git/pwsafe/src/ui/wxWidgets/SyncWizard.cpp:415
@@ -7212,11 +7258,13 @@ msgstr "Povleci in spusti"
 #: /home/ronys/git/pwsafe/src/ui/wxWidgets/TreeCtrl.cpp:2663
 #, c-format
 msgid ""
-"Dropped entry '%ls:%ls:%ls' password points to an entry that is also an alias.\n"
+"Dropped entry '%ls:%ls:%ls' password points to an entry that is also an "
+"alias.\n"
 "\n"
 "The dropped entry now references that entry's base entry."
 msgstr ""
-"Geslo spuščenega zapisa '%ls:%ls:%ls' kaže na zapis, ki je prav tako vzdevek.\n"
+"Geslo spuščenega zapisa '%ls:%ls:%ls' kaže na zapis, ki je prav tako "
+"vzdevek.\n"
 "\n"
 "Spuščen zapis se sedaj sklicuje na zapis osnovnega zapisa."
 
@@ -7356,8 +7404,8 @@ msgstr "YubiKey"
 
 #: /home/ronys/git/pwsafe/src/ui/wxWidgets/wxUtilities.cpp:379
 msgid ""
-"Running on Wayland - make sure the target application is using Xwayland. For"
-" some applications, you may need to enable the 'Use alternate AutoType "
+"Running on Wayland - make sure the target application is using Xwayland. For "
+"some applications, you may need to enable the 'Use alternate AutoType "
 "method' option in Options > System."
 msgstr ""
 "Zagnano na Wayland - prepričajte se, da je ciljna aplikacija zagnana iz "
@@ -7379,17 +7427,24 @@ msgid ""
 "An error occurred while trying to get the image data from database item.\n"
 "Therefore, the image cannot be displayed in the preview."
 msgstr ""
-"Med poskusom pridobitve slik iz vnosa zbirke podatkov se je pojavila napaka.\n"
+"Med poskusom pridobitve slik iz vnosa zbirke podatkov se je pojavila "
+"napaka.\n"
 "Zato slike ni mogoče prikazati v predogledu."
 
 #: /home/ronys/git/pwsafe/src/ui/wxWidgets/wxUtilities.cpp:606
 msgid ""
-"An error occurred while trying to load the image data into the preview area.\n"
+"An error occurred while trying to load the image data into the preview "
+"area.\n"
 "Therefore, the image cannot be displayed in the preview."
 msgstr ""
 "Pri poskusu nalaganja slik v območje predogleda je prišlo do napake. Zato "
 "slike ni mogoče prikazati v predogledu."
 
-#: /home/ronys/git/pwsafe/src/ui/wxWidgets/TreeCtrl.cpp:1022
-msgid "Number of entries: %d"
-msgstr "Število vnosov: %d"
+#~ msgid "Case Sensitive Search"
+#~ msgstr "Iskanje, občutljivo na m/V črke"
+
+#~ msgid "searched"
+#~ msgstr "poiskane"
+
+#~ msgid "Number of entries: %d"
+#~ msgstr "Število vnosov: %d"

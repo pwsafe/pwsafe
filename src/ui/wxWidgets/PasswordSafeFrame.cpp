@@ -140,11 +140,11 @@ BEGIN_EVENT_TABLE( PasswordSafeFrame, wxFrame )
   EVT_UPDATE_UI( ID_SYNCHRONIZE,        PasswordSafeFrame::OnUpdateUI                    )
   EVT_UPDATE_UI( ID_CHANGEMODE,         PasswordSafeFrame::OnUpdateUI                    )
   EVT_UPDATE_UI( wxID_PROPERTIES,       PasswordSafeFrame::OnUpdateUI                    )
-  
+
   ////////////////////////////////////////////////////////////////////////////////////////
   // Menu: "Edit"
   ////////////////////////////////////////////////////////////////////////////////////////
-  
+
   // Connect event handlers
   EVT_MENU( wxID_ADD,                   PasswordSafeFrame::OnAddClick                    )
   EVT_MENU( ID_EDIT,                    PasswordSafeFrame::OnEditClick                   )
@@ -486,7 +486,9 @@ void PasswordSafeFrame::Init()
 */
 void PasswordSafeFrame::RegisterLanguageMenuItems() {
   // Using unlocalized language names here, it will be translated in AddLanguageMenu
+  AddLanguage( ID_LANGUAGE_ARABIC,    wxLANGUAGE_ARABIC,             L"Arabic"   );  /* code: 'ar' */
   AddLanguage( ID_LANGUAGE_CHINESE,   wxLANGUAGE_CHINESE_SIMPLIFIED, L"Chinese"  );  /* code: 'zh_CN' */
+  AddLanguage( ID_LANGUAGE_CZECH,     wxLANGUAGE_CZECH,              L"Czech"    );  /* code: 'cz' */
   AddLanguage( ID_LANGUAGE_DANISH,    wxLANGUAGE_DANISH,             L"Danish"   );  /* code: 'da' */
   AddLanguage( ID_LANGUAGE_DUTCH,     wxLANGUAGE_DUTCH,              L"Dutch"    );  /* code: 'nl' */
   AddLanguage( ID_LANGUAGE_ENGLISH,   wxLANGUAGE_ENGLISH,            L"English"  );  /* code: 'en' */
@@ -499,13 +501,16 @@ void PasswordSafeFrame::RegisterLanguageMenuItems() {
 #else
   AddLanguage( ID_LANGUAGE_KOREAN,    wxLANGUAGE_KOREAN,             L"Korean"   );  /* code: 'ko' */
 #endif
+  AddLanguage( ID_LANGUAGE_LATVIAN,   wxLANGUAGE_LATVIAN,            L"Latvian"  );  /* code: 'lv' */
   AddLanguage( ID_LANGUAGE_POLISH,    wxLANGUAGE_POLISH,             L"Polish"   );  /* code: 'pl' */
+  AddLanguage( ID_LANGUAGE_PT_BR,     wxLANGUAGE_PORTUGUESE_BRAZILIAN,L"Portuguese (Brazil)"   );  /* code: 'pt_BR' */
   AddLanguage( ID_LANGUAGE_RUSSIAN,   wxLANGUAGE_RUSSIAN,            L"Russian"  );  /* code: 'ru' */
   AddLanguage( ID_LANGUAGE_SLOVAK,    wxLANGUAGE_SLOVAK,             L"Slovak"   );  /* code: 'sk' */
   AddLanguage( ID_LANGUAGE_SLOVENIAN, wxLANGUAGE_SLOVENIAN,          L"Slovenian");  /* code: 'sl' */
   AddLanguage( ID_LANGUAGE_SPANISH,   wxLANGUAGE_SPANISH,            L"Spanish"  );  /* code: 'es' */
   AddLanguage( ID_LANGUAGE_SWEDISH,   wxLANGUAGE_SWEDISH,            L"Swedish"  );  /* code: 'sv' */
-                                                             
+  AddLanguage( ID_LANGUAGE_TURKISH,   wxLANGUAGE_TURKISH,            L"Turkish"  );  /* code: 'tr' */
+
   m_selectedLanguage = ID_LANGUAGE_ENGLISH;
   wxLanguage current_language = wxGetApp().GetSelectedLanguage();
   for (auto &item : m_languages) {
@@ -675,14 +680,14 @@ void PasswordSafeFrame::CreateMenubar()
   menuView->Append(ID_LIST_VIEW, _("Flattened &List"), wxEmptyString, wxITEM_RADIO);
   menuView->Append(ID_TREE_VIEW, _("Nested &Tree"), wxEmptyString, wxITEM_RADIO);
   menuView->AppendSeparator();
-  
+
   auto menuSortTree = new wxMenu;
   menuSortTree->Append(ID_SORT_TREE_BY_GROUP, _("Sort by Group"), wxEmptyString, wxITEM_CHECK);
   menuSortTree->Append(ID_SORT_TREE_BY_NAME, _("Sort by Name"), wxEmptyString, wxITEM_CHECK);
   menuSortTree->Append(ID_SORT_TREE_BY_DATE, _("Sort by Date"), wxEmptyString, wxITEM_CHECK);
   menuView->Append(ID_SORT_TREE_MENU, _("Tree Sort"), menuSortTree);
   menuView->AppendSeparator();
-  
+
   menuView->Append(ID_SHOWHIDE_TOOLBAR, _("Toolbar &visible"), wxEmptyString, wxITEM_CHECK);
   menuView->AppendRadioItem(ID_TOOLBAR_NEW, _("&New Toolbar"));
   menuView->AppendRadioItem(ID_TOOLBAR_CLASSIC, _("&Classic Toolbar"));
@@ -696,7 +701,7 @@ void PasswordSafeFrame::CreateMenubar()
   menuSubViews->Append(ID_SHOW_ALL_EXPIRY, _("Entries with an E&xpiry Date"), wxEmptyString, wxITEM_CHECK);
   menuSubViews->Append(ID_SHOW_LAST_FIND_RESULTS, _("Last Find results"), wxEmptyString, wxITEM_CHECK);
   menuView->Append(ID_SUBVIEWSMENU, _("Subviews"), menuSubViews);
-  
+
   auto menuFilters = new wxMenu;
   menuFilters->Append(ID_EDITFILTER, _("&New/Edit Filter..."), wxEmptyString, wxITEM_NORMAL);
   m_ApplyClearFilter = menuFilters->Append(ID_APPLYFILTER, _("&Apply current"), wxEmptyString, wxITEM_NORMAL);
@@ -790,7 +795,7 @@ void PasswordSafeFrame::CreateMenubar()
 void PasswordSafeFrame::UpdateTreeSortMenu()
 {
   auto menuBar = GetMenuBar();
-  
+
   menuBar->Check(ID_SORT_TREE_BY_GROUP, IsTreeSortGroup());
   menuBar->Check(ID_SORT_TREE_BY_NAME, IsTreeSortName());
   menuBar->Check(ID_SORT_TREE_BY_DATE, IsTreeSortDate());
@@ -1310,7 +1315,7 @@ bool PasswordSafeFrame::Show(bool show)
 {
   ShowGrid(show && IsGridView());
   ShowTree(show && IsTreeView());
-  
+
   SetFocus();
 
   return wxFrame::Show(show);
@@ -1334,17 +1339,17 @@ void PasswordSafeFrame::ShowGrid(bool show)
           m_FilterManager.PassesFiltering(iter->second, m_core))
         m_grid->AddItem(iter->second, i++);
     }
-    
+
     m_grid->AutoSizeRows(); // Forces row height recalculation based on font size
     if(PWSprefs::GetInstance()->GetPref(PWSprefs::AutoAdjColWidth)) {
       m_grid->AutoSizeColumns(false);
       m_grid->Layout();
     }
-    
+
     m_grid->UpdateSorting();
 
     m_guiInfo->RestoreGridViewInfo(m_grid);
-    
+
     m_grid->SetFilterState(m_bFilterActive);
   }
   else {
@@ -1425,7 +1430,7 @@ void PasswordSafeFrame::ShowTree(bool show)
     else {
       m_guiInfo->RestoreTreeViewInfo(m_tree);
     }
-    
+
     // Only update of red colour is needed, when filter is selected, as black colour is standard
     if(m_bFilterActive)
       m_tree->SetFilterState(m_bFilterActive);
@@ -1894,7 +1899,7 @@ void PasswordSafeFrame::OnContextMenu(const CItemData* item)
       wxMenu groupEditMenu;
 
       groupEditMenu.Append(wxID_ADD, _("Add &Entry"));
-      
+
       if (IsTreeSortGroup()) {
         groupEditMenu.Append(ID_ADDGROUP, _("Add &Group"));
 
@@ -2669,7 +2674,7 @@ void PasswordSafeFrame::UpdateGUI(UpdateGUICommand::GUI_Action ga, const CUUID &
       // Handled by individual views.
     case UpdateGUICommand::GUI_REFRESH_ENTRYPASSWORD:
       // Handled by individual views.
-      
+
       // But on Filter active the GUI must be updated
       if(m_bFilterActive) {
         RebuildGUI();
@@ -3086,7 +3091,7 @@ void PasswordSafeFrame::UpdateStatusBar()
 
     text = m_bFilterActive ? wxT("[F]") : wxT("   ");
     m_statusBar->SetStatusText(text, StatusBar::Field::FILTER);
-    
+
     // Update Menu text
     if(menu != nullptr)
       menu->SetItemLabel(m_core.IsReadOnly() ? _("Change to R/W") : _("Change to R-O"));
@@ -3107,7 +3112,7 @@ void PasswordSafeFrame::UpdateStatusBar()
 void PasswordSafeFrame::UpdateMenuBar()
 {
   // Add code here for more complex update logic on menu items, otherwise use OnUpdateUI
-  
+
   // Menu Item ID_CHANGEMODE "Change R/W Mode" is updated in UpdateStatusBar(), as always synchonized with open/closed and read-mode
 }
 
@@ -3275,7 +3280,7 @@ bool PasswordSafeFrame::LoadLayoutPreferences()
   auto layoutPreferences = PWSprefs::GetInstance()->GetPrefLayout();
 
   if (layoutPreferences.empty()) {
-    // If there are no layout preferences in the configuration file 
+    // If there are no layout preferences in the configuration file
     // we continue with the default settings/behavior of wxAUI.
     return true;
   }
@@ -3308,12 +3313,12 @@ void PasswordSafeFrame::ResetFilters()
 
 /**
  Close all visible top level windows
- 
+
  @param taskChain chain to use when closing multiple dialogs
  @param flags close options
  @param onFinish if set, will be called after closing all windows
- 
- Here we have to use taskChain, because when closing multiple dialogs, 
+
+ Here we have to use taskChain, because when closing multiple dialogs,
  CallAfter is not enough to allow dialog to finish result processing and break event loop
 */
 void PasswordSafeFrame::CloseAllWindows(TimedTaskChain* taskChain, CloseFlags flags, std::function<void(bool success)> onFinish)
@@ -3337,7 +3342,7 @@ void PasswordSafeFrame::CloseAllWindows(TimedTaskChain* taskChain, CloseFlags fl
       return; // exit here without unlocking disabler
     }
   }
-  
+
   auto tlvList = GetTopLevelWindowsList();
   auto itr = tlvList.rbegin();
   const auto endItr = ((flags & CloseFlags::LEAVE_MAIN) == CloseFlags::LEAVE_MAIN) ? --tlvList.rend() : tlvList.rend();
@@ -3386,11 +3391,11 @@ void PasswordSafeFrame::CloseAllWindows(TimedTaskChain* taskChain, CloseFlags fl
   delete m_closeDisabler;
   m_closeDisabler = nullptr;
   m_pengingCloseWindow = nullptr;
-  
+
   if (vetoed && (flags & CloseFlags::HIDE_ON_VETO) == CloseFlags::HIDE_ON_VETO) {
     HideTopLevelWindows();
   }
-  
+
   if (onFinish) {
     onFinish(!vetoed);
   }

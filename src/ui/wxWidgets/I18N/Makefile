@@ -12,8 +12,7 @@ SRCS := $(wildcard $(SRC_BASE)/ui/wxWidgets/*.cpp) \
 	$(wildcard $(SRC_BASE)/os/unix/*.cpp) \
 	$(wildcard $(SRC_BASE)/os/unix/*.h)
 
-LANGS := da de es fr hu it ko_KR nl pl ru sk sl sv zh_CN
-
+LANGS := ar cs da de es fr hu it ko_KR lv nl pl pt_BR ru sk sl sv tr zh_CN
 POS := $(patsubst %,pos/pwsafe_%.po,$(LANGS))
 
 MOS := $(patsubst %,mos/%/LC_MESSAGES/pwsafe.mo,$(LANGS))
@@ -36,6 +35,7 @@ $(POT) : $(SRCS)
 	@xgettext --default-domain=$(DOMAIN) --from-code=UTF-8 --language=C++ --keyword=_ --keyword=wxTRANSLATE --output=$@ $^
 
 $(POS) : $(POT)
+	[ ! -e $@ ] && cp $^ $@ || /bin/true
 	@msgmerge --update --backup=off $@ $^
 
 
