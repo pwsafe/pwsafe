@@ -4586,10 +4586,10 @@ offset approximately at %d</seg>
     </tu>
     <tu>
       <tuv xml:lang="en-US">
-        <seg>Entries with E&amp;xpiry Dates</seg>
+        <seg>Entries with an E&amp;xpiry Date</seg>
       </tuv>
       <tuv xml:lang="ru-RU" changeid="pm_kan" changedate="20200823T120119Z" creationid="pm_kan" creationdate="20200823T120119Z">
-        <seg>Элементы с заданными &amp;датами истечения пароля</seg>
+        <seg>Элементы с заданной &amp;датой истечения пароля</seg>
       </tuv>
     </tu>
     <tu>
@@ -5338,7 +5338,7 @@ offset approximately at %d</seg>
     </tu>
     <tu>
       <tuv xml:lang="en-US">
-        <seg>File exceeds the allowed maximum size of 4.3GB (2^32GB).</seg>
+        <seg>File exceeds the allowed maximum size of 4.3GB (2^32 Bytes).</seg>
       </tuv>
       <tuv xml:lang="ru-RU" changeid="pm_kan" changedate="20200823T144235Z" creationid="pm_kan" creationdate="20200823T124334Z">
         <seg>Размер файла больше максимально разрешённых 4 ГиБ (2^32 Б)</seg>

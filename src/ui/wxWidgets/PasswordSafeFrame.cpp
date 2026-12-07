@@ -693,7 +693,7 @@ void PasswordSafeFrame::CreateMenubar()
 
   auto menuSubViews = new wxMenu;
   menuSubViews->Append(ID_SHOWHIDE_UNSAVED, _("&Unsaved Changes"), wxEmptyString, wxITEM_CHECK);
-  menuSubViews->Append(ID_SHOW_ALL_EXPIRY, _("Entries with E&xpiry Dates"), wxEmptyString, wxITEM_CHECK);
+  menuSubViews->Append(ID_SHOW_ALL_EXPIRY, _("Entries with an E&xpiry Date"), wxEmptyString, wxITEM_CHECK);
   menuSubViews->Append(ID_SHOW_LAST_FIND_RESULTS, _("Last Find results"), wxEmptyString, wxITEM_CHECK);
   menuView->Append(ID_SUBVIEWSMENU, _("Subviews"), menuSubViews);
   

@@ -3660,13 +3660,13 @@ msgstr "Invoeren die gebruik maken van Benoemde Wachtwoord Regels: "
 msgid "Entries using selected policy:"
 msgstr "Invoeren die gebruik maken van geselecteerde regels:"
 
-#. Resource IDs: (32131 - MenuEx)
-msgid "Entries with E&xpiry dates"
-msgstr "Invoeren met &Verlopen datums"
-
 #. Resource IDs: (3348)
 msgid "Entries with a password expiry"
 msgstr "Invoeren met verloopdatum voor het wachtwoord"
+
+#. Resource IDs: (32131 - MenuEx)
+msgid "Entries with an E&xpiry Date"
+msgstr "Invoeren met een &Verloopdatum"
 
 #. Resource IDs: (3372)
 #, c-format
@@ -9222,10 +9222,10 @@ msgstr ""
 #. Resource IDs: (32131)
 msgid ""
 "\n"
-"Show entries with Password Expiry dates"
+"Show entries with a password expiry date"
 msgstr ""
 "\n"
-"Toon invoeren met wachtwoord verval datum"
+"Toon invoeren met een wachtwoord-verloopdatum"
 
 #. Resource IDs: (32140)
 msgid ""

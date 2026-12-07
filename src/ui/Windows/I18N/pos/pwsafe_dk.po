@@ -9,14 +9,14 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 1900-01-01 00:00+0000\n"
-"PO-Revision-Date: 2026-09-01 19:33+0300\n"
+"PO-Revision-Date: 2026-12-05 17:37+0200\n"
 "Last-Translator: Rony Shapiro <ronys@pwsafe.org>\n"
 "Language-Team: \n"
 "Language: da\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: Poedit 3.9\n"
+"X-Generator: Poedit 3.10\n"
 
 # msgid/msgstr fields for Accelerator keys
 # Format is: "ID:xxxxxx:VACS+X" where:
@@ -3751,13 +3751,13 @@ msgstr ""
 msgid "Entries using selected policy:"
 msgstr ""
 
-#. Resource IDs: (32131 - MenuEx)
-msgid "Entries with E&xpiry dates"
-msgstr ""
-
 #. Resource IDs: (3348)
 msgid "Entries with a password expiry"
-msgstr ""
+msgstr "Indtastninger med udløb af adgangskode"
+
+#. Resource IDs: (32131 - MenuEx)
+msgid "Entries with an E&xpiry Date"
+msgstr "Poster med en udløbsdato"
 
 #. Resource IDs: (3372)
 #, c-format
@@ -9280,10 +9280,10 @@ msgstr ""
 #. Resource IDs: (32131)
 msgid ""
 "\n"
-"Show entries with Password Expiry dates"
+"Show entries with a password expiry date"
 msgstr ""
 "\n"
-"Vis poster med udløbsdatoer for adgangskode"
+"Vis poster med en udløbsdato for adgangskoden"
 
 #. Resource IDs: (32140)
 msgid ""

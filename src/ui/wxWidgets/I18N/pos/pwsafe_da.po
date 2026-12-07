@@ -715,7 +715,7 @@ msgid "Failed to open file."
 msgstr "Åbning af dokument fejlede."
 
 #: ../../../ui/wxWidgets/AddEditPropSheetDlg.cpp:1163
-msgid "File exceeds the allowed maximum size of 4.3GB (2^32GB)."
+msgid "File exceeds the allowed maximum size of 4.3GB (2^32 Bytes)."
 msgstr ""
 
 #: ../../../ui/wxWidgets/AddEditPropSheetDlg.cpp:1170
@@ -3562,7 +3562,7 @@ msgstr "Vis &Ugemte Ændringer"
 
 #: ../../../ui/wxWidgets/PasswordSafeFrame.cpp:683
 #, fuzzy
-msgid "Entries with E&xpiry Dates"
+msgid "Entries with an E&xpiry Date"
 msgstr "Adgangskode Udløbs Dato"
 
 #: ../../../ui/wxWidgets/PasswordSafeFrame.cpp:684

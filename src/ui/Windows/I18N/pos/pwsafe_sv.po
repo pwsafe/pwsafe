@@ -3925,13 +3925,13 @@ msgstr "Poster som använder namngiven lösenordspolicy: "
 msgid "Entries using selected policy:"
 msgstr "Poster som använder vald standard:"
 
-#. Resource IDs: (32131 - MenuEx)
-msgid "Entries with E&xpiry dates"
-msgstr "Poster med &utgångsdatum"
-
 #. Resource IDs: (3348)
 msgid "Entries with a password expiry"
 msgstr "Poster med utgående lösenord"
+
+#. Resource IDs: (32131 - MenuEx)
+msgid "Entries with an E&xpiry Date"
+msgstr "Poster med &utgångsdatum"
 
 #. Resource IDs: (3372)
 #, c-format
@@ -9486,7 +9486,7 @@ msgstr ""
 #. Resource IDs: (32131)
 msgid ""
 "\n"
-"Show entries with Password Expiry dates"
+"Show entries with a password expiry date"
 msgstr ""
 "\n"
 "Visa poster med lösenords utgångsdatum"

@@ -2860,8 +2860,8 @@ msgid "Failed to open file."
 msgstr "Ni uspelo odpiranje datoteke."
 
 #: /home/ronys/git/pwsafe/src/ui/wxWidgets/AddEditPropSheetDlg.cpp:1422
-msgid "File exceeds the allowed maximum size of 4.3GB (2^32GB)."
-msgstr "Datoteka presega dovoljeno največjo velikost 4,3 GB (2^32 GB)."
+msgid "File exceeds the allowed maximum size of 4.3GB (2^32 Bytes)."
+msgstr "Datoteka presega dovoljeno največjo velikost 4,3 GB (2^32 B)."
 
 #: /home/ronys/git/pwsafe/src/ui/wxWidgets/AddEditPropSheetDlg.cpp:1429
 msgid "An error occurred while reading the file."
@@ -5835,7 +5835,7 @@ msgid "&Unsaved Changes"
 msgstr "&Neshranjene spremembe"
 
 #: /home/ronys/git/pwsafe/src/ui/wxWidgets/PasswordSafeFrame.cpp:684
-msgid "Entries with E&xpiry Dates"
+msgid "Entries with an E&xpiry Date"
 msgstr "Vnosi z datumi po&teka"
 
 #: /home/ronys/git/pwsafe/src/ui/wxWidgets/PasswordSafeFrame.cpp:685

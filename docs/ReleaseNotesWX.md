@@ -12,6 +12,8 @@ PasswordSafe 1.26.2 Release ??? ?? 2026
 
 Bugs fixed in 1.26.2
 --------------------
+* [SF1639](https://sourceforge.net/p/passwordsafe/bugs/1639/) Changed View->Subviews menu item "Entries with Expiry dates" to "Entries with an Expiry Date",
+ as an entry can only have one expiry date.
 * [SF1638](https://sourceforge.net/p/passwordsafe/bugs/1638/) Fixes to Find:
    * Find now also searches attachment file name and title fields.
    * Find now also searches the entry's Symbols field.

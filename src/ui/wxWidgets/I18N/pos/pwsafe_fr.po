@@ -681,8 +681,8 @@ msgid "Failed to open file."
 msgstr "Échec lors de l'ouverture du fichier."
 
 #: ../../../ui/wxWidgets/AddEditPropSheetDlg.cpp:1163
-msgid "File exceeds the allowed maximum size of 4.3GB (2^32GB)."
-msgstr "Le fichier dépasse la taille maximale autorisée de 4,3 Go (2^32 Go)."
+msgid "File exceeds the allowed maximum size of 4.3GB (2^32 Bytes)."
+msgstr "Le fichier dépasse la taille maximale autorisée de 4,3 Go (2^32 o)."
 
 #: ../../../ui/wxWidgets/AddEditPropSheetDlg.cpp:1170
 msgid "An error occurred while reading the file."
@@ -3449,7 +3449,7 @@ msgid "&Unsaved Changes"
 msgstr "&Changements non enregistrés"
 
 #: ../../../ui/wxWidgets/PasswordSafeFrame.cpp:683
-msgid "Entries with E&xpiry Dates"
+msgid "Entries with an E&xpiry Date"
 msgstr "Entrées avec dates d'e&xpiration"
 
 #: ../../../ui/wxWidgets/PasswordSafeFrame.cpp:684

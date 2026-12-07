@@ -1424,7 +1424,7 @@ void AddEditPropSheetDlg::OnImport(wxCommandEvent& WXUNUSED(event))
   case PWScore::MAX_SIZE_EXCEEDED:
     wxMessageDialog(
       this,
-      _("File exceeds the allowed maximum size of 4.3GB (2^32GB)."), _("Import Attachment"),
+      _("File exceeds the allowed maximum size of 4.3GB (2^32 Bytes)."), _("Import Attachment"),
       wxICON_ERROR
     ).ShowModal();
     break;

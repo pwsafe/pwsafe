@@ -12,6 +12,8 @@ Bugs fixed in 3.73.1
 * [GH1963](https://github.com/pwsafe/pwsafe/issues/1963) The MSI installer now removes previous version when updating to the latest. Stored passwords and prfererence settings are preserved.
 * [GH1953](https://github.com/pwsafe/pwsafe/issues/1953) When dragging an entry with a named password policy between instances (drag & drop), the named policy is now added correctly to the receiver.
 * [GH1889](https://github.com/pwsafe/pwsafe/issues/1889) The 'Apply' button is no longer enabled when no change was made in an entry's data (regression).
+* [SF1639](https://sourceforge.net/p/passwordsafe/bugs/1639/) Changed View->Subviews menu item "Entries with Expiry dates" to "Entries with an Expiry Date",
+ as an entry can only have one expiry date.
 * [SF1638](https://sourceforge.net/p/passwordsafe/bugs/1638/) Find now also searches attachment file name and title fields.
 * [SF1637](https://sourceforge.net/p/passwordsafe/bugs/1637/) Notes no longer scroll to the bottom when an entry is opened with "Show Notes in Edit" enabled.
 

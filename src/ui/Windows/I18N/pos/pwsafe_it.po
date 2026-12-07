@@ -3636,13 +3636,13 @@ msgstr "Elementi che usano la policy password con nome: "
 msgid "Entries using selected policy:"
 msgstr "Elementi che usano la regola selezionata:"
 
-#. Resource IDs: (32131 - MenuEx)
-msgid "Entries with E&xpiry dates"
-msgstr "Elementi con data di scadenza"
-
 #. Resource IDs: (3348)
 msgid "Entries with a password expiry"
 msgstr "Voci aventi una data di scadenza per la password"
+
+#. Resource IDs: (32131 - MenuEx)
+msgid "Entries with an E&xpiry Date"
+msgstr "Elementi con data di scadenza"
 
 #. Resource IDs: (3372)
 #, c-format
@@ -9267,7 +9267,7 @@ msgstr ""
 #. Resource IDs: (32131)
 msgid ""
 "\n"
-"Show entries with Password Expiry dates"
+"Show entries with a password expiry date"
 msgstr ""
 "\n"
 "Visualizza glie lementi con date scadenza per le password"
