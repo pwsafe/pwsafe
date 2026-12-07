@@ -617,6 +617,37 @@ TEST_F(FileV3Test, SaveMarksDBClean)
   EXPECT_TRUE(core.HasDBChanged());
 }
 
+// V1.7 fields are read into a buffer that also holds the random padding of
+// their last cipher block; it must not end up in the fields.
+TEST_F(FileV3Test, LegacyFieldsKeepTheirLength)
+{
+  const stringT legacyName = _T("V17test.dat");
+  core.NewFile(passphrase);
+  for (size_t n = 1; n <= 17; n++) {
+    CItemData ci;
+    ci.CreateUUID();
+    ci.SetTitle(StringX(n, _T('t')));
+    ci.SetUser(_T("user"));
+    ci.SetPassword(StringX(n, _T('p')));
+    ci.SetNotes(StringX(n, _T('n')));
+    core.Execute(AddEntryCommand::Create(&core, ci));
+  }
+
+  ASSERT_EQ(PWSfile::SUCCESS, core.WriteFile(legacyName.c_str(), PWSfile::V17, false));
+  PWSAuxCore legacy;
+  ASSERT_EQ(PWSfile::SUCCESS, legacy.ReadFile(legacyName.c_str(), passphrase));
+  ASSERT_EQ(core.GetNumEntries(), legacy.GetNumEntries());
+  for (auto iter = legacy.GetEntryIter(); iter != legacy.GetEntryEndIter(); iter++) {
+    const CItemData &ci = iter->second;
+    const size_t n = ci.GetNotes().length();
+    EXPECT_EQ(StringX(n, _T('n')), ci.GetNotes());
+    EXPECT_EQ(StringX(n, _T('t')), ci.GetTitle());
+    EXPECT_EQ(_T("user"), ci.GetUser());
+    EXPECT_EQ(StringX(n, _T('p')), ci.GetPassword());
+  }
+  EXPECT_TRUE(pws_os::DeleteAFile(legacyName));
+}
+
 // Exercise the core's live RUE list independently of its saved header snapshot.
 class RUEListTest : public FileV3Test,
                     public testing::WithParamInterface<PWSfile::VERSION>

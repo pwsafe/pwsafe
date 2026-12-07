@@ -389,16 +389,19 @@ size_t PWSfileV1V2::ReadCBC(unsigned char &type, StringX &data)
                     m_fish, m_IV, m_terminal);
 
   if (buffer_len > 0) {
+    // buffer holds the field followed by the random padding of its last
+    // cipher block, with no null terminator. pws_os::mbstowcs() ignores
+    // srclen on Linux and macOS and reads up to a null, so convert a
+    // terminated copy.
+    VectorX<char> field(buffer, buffer + buffer_len);
+    field.push_back('\0');
 
     //edge cases can make wc bigger than buffer, so calculate the size needed
-    size_t wcsize = pws_os::mbstowcs(nullptr, 0,
-                                     reinterpret_cast<const char *>(buffer), buffer_len) + 1;
+    size_t wcsize = pws_os::mbstowcs(nullptr, 0, field.data(), size_t(-1)) + 1;
 
     wchar_t *wc = new wchar_t[wcsize+1];
 
-    size_t wcLen = pws_os::mbstowcs(wc, wcsize,
-                                    reinterpret_cast<const char *>(buffer),
-                                    buffer_len, false);
+    size_t wcLen = pws_os::mbstowcs(wc, wcsize, field.data(), size_t(-1), false);
     ASSERT(wcLen != 0);
     if (wcLen < wcsize + 1)
       wc[wcLen] = TCHAR('\0');
