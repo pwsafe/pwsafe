@@ -1,4 +1,4 @@
-[![Gitpod Ready-to-Code](https://img.shields.io/badge/Gitpod-Ready--to--Code-blue?logo=gitpod)](https://gitpod.io/#https://github.com/pwsafe/pwsafe) 
+[![Gitpod Ready-to-Code](https://img.shields.io/badge/Gitpod-Ready--to--Code-blue?logo=gitpod)](https://gitpod.io/#https://github.com/pwsafe/pwsafe)
 [![codeql analysis](https://github.com/pwsafe/pwsafe/actions/workflows/codeql-analysis.yml/badge.svg)](https://github.com/pwsafe/pwsafe/actions/workflows/codeql-analysis.yml)
 [![mac-pwsafe](https://github.com/pwsafe/pwsafe/actions/workflows/macos-latest.yml/badge.svg)](https://github.com/pwsafe/pwsafe/actions/workflows/macos-latest.yml)
 [![cmake builds](https://github.com/pwsafe/pwsafe/actions/workflows/cmake-build.yml/badge.svg)](https://github.com/pwsafe/pwsafe/actions/workflows/cmake-build.yml)
@@ -55,8 +55,8 @@ Internationalization (Non-English Support)
 Thanks to the help of volunteers from all over the world, Password Safe
 has built-in support for the following languages:
 - Arabic
-- Czech
 - Chinese
+- Czech
 - Danish
 - Dutch
 - French
@@ -64,6 +64,7 @@ has built-in support for the following languages:
 - Hungarian
 - Italian
 - Korean
+- Latvian
 - Polish
 - Portuguese (Brazilian)
 - Russian
