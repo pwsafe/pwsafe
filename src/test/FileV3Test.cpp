@@ -11,6 +11,7 @@
 #include "../ui/Windows/stdafx.h"
 #endif
 
+#include "core/PWSfileV1V2.h"
 #include "core/PWSfileV3.h"
 #include "os/file.h"
 #include "core/PWScore.h"
@@ -22,6 +23,139 @@
 #include <vector>
 
 #include "gtest/gtest.h"
+
+class LegacyFileTest : public testing::Test
+{
+protected:
+  const StringX fname = _T("LegacyFileTest.dat");
+  const StringX passphrase = _T("legacy-test-passphrase");
+  // Include NUL bytes and bytes which cannot be decoded as UTF-8.
+  const uuid_array_t uuid = {
+    0x00, 0x80, 0xff, 0x01, 0x34, 0x56, 0x42, 0x11,
+    0x80, 0x82, 0x00, 0x9a, 0xbc, 0xde, 0xf0, 0x03
+  };
+
+  void TearDown() override
+  {
+    if (pws_os::FileExists(fname.c_str())) {
+      EXPECT_TRUE(pws_os::DeleteAFile(fname.c_str()));
+    }
+  }
+};
+
+TEST_F(LegacyFileTest, V2PaddedFields)
+{
+  // The fixtures pad the V2 version marker with 'X' and 0xff, respectively.
+  // Both also have an 'X'-padded title and a 0xff-padded entry password.
+  for (const TCHAR *path : {_T("data/v2-ascii-padding.dat"), _T("data/v2-invalid-utf8-padding.dat")}) {
+    SCOPED_TRACE(path);
+    PWSAuxCore core;
+    ASSERT_EQ(PWScore::SUCCESS, core.ReadFile(path, passphrase));
+    EXPECT_EQ(PWSfile::V20, core.GetReadFileVersion());
+    ASSERT_EQ(1u, core.GetNumEntries());
+    const CItemData &entry = core.GetEntryIter()->second;
+    EXPECT_EQ(pws_os::CUUID(uuid), entry.GetUUID());
+    EXPECT_EQ(_T("Title"), entry.GetTitle());
+    EXPECT_EQ(_T("pw"), entry.GetPassword());
+  }
+}
+
+TEST_F(LegacyFileTest, V2RoundTrip)
+{
+  CItemData entry;
+  entry.SetUUID(pws_os::CUUID(uuid));
+  entry.SetGroup(_T("abc"));
+  entry.SetTitle(_T("12345678")); // exact block boundary
+  entry.SetPassword(_T("123456789")); // spans two blocks
+  entry.SetNotes(_T("note"));
+
+  PWSfileV1V2 fw(fname, PWSfile::Write, PWSfile::V20);
+  ASSERT_EQ(PWSfile::SUCCESS, fw.Open(passphrase));
+  ASSERT_EQ(PWSfile::SUCCESS, fw.WriteRecord(entry));
+  ASSERT_EQ(PWSfile::SUCCESS, fw.Close());
+
+  PWSAuxCore core;
+  ASSERT_EQ(PWScore::SUCCESS, core.ReadFile(fname, passphrase));
+  EXPECT_EQ(PWSfile::V20, core.GetReadFileVersion());
+  ASSERT_EQ(1u, core.GetNumEntries());
+  const CItemData &read = core.GetEntryIter()->second;
+  EXPECT_EQ(entry.GetUUID(), read.GetUUID());
+  EXPECT_EQ(entry.GetGroup(), read.GetGroup());
+  EXPECT_EQ(entry.GetTitle(), read.GetTitle());
+  EXPECT_EQ(entry.GetUser(), read.GetUser());
+  EXPECT_EQ(entry.GetPassword(), read.GetPassword());
+  EXPECT_EQ(entry.GetNotes(), read.GetNotes());
+}
+
+TEST_F(LegacyFileTest, V2HistoricalHeader)
+{
+  // Original 2004 PasswordSafeLib test fixture from commit d905b5cf9.
+  PWSAuxCore core;
+  ASSERT_EQ(PWScore::SUCCESS, core.ReadFile(_T("data/w-v2.dat"), _T("w")));
+  EXPECT_EQ(PWSfile::V20, core.GetReadFileVersion());
+  EXPECT_EQ(4u, core.GetNumEntries());
+
+  const struct {
+    const TCHAR *uuid;
+    const TCHAR *group;
+    const TCHAR *title;
+    const TCHAR *user;
+  } entries[] = {
+    {_T("e4f4aa30a4604182a8bc81374834c79e"), _T("a.b"), _T("Entry 1"), _T("Username 1")},
+    {_T("19e4349f0cd14a4ead1fe36bb68e6ca2"), _T("a.b"), _T("Entry 2"), _T("")},
+    {_T("4647056e157b415f8c3e7c4de69e1347"), _T("a.c"), _T("Entry 3"), _T("")},
+    {_T("76de1c7fc3164caf9a0160cb24c39291"), _T(""), _T("Entry 4"), _T("Username 4")},
+  };
+  for (const auto &expected : entries) {
+    SCOPED_TRACE(expected.title);
+    const auto entry = core.Find(pws_os::CUUID(expected.uuid));
+    ASSERT_NE(core.GetEntryEndIter(), entry);
+    EXPECT_EQ(expected.group, entry->second.GetGroup());
+    EXPECT_EQ(expected.title, entry->second.GetTitle());
+    EXPECT_EQ(expected.user, entry->second.GetUser());
+  }
+}
+
+TEST_F(LegacyFileTest, V17IgnoresFieldTypeAndPadding)
+{
+  // The fixture uses the ignored V1.7 type byte to tag its 'X'-padded name as UUID.
+  PWSAuxCore core;
+  ASSERT_EQ(PWScore::SUCCESS, core.ReadFile(_T("data/v17-padding.dat"), passphrase));
+  EXPECT_EQ(PWSfile::V17, core.GetReadFileVersion());
+  ASSERT_EQ(1u, core.GetNumEntries());
+  const CItemData &entry = core.GetEntryIter()->second;
+  EXPECT_NE(pws_os::CUUID::NullUUID(), entry.GetUUID());
+  EXPECT_EQ(_T("name"), entry.GetTitle());
+  EXPECT_EQ(_T("pw"), entry.GetPassword());
+  EXPECT_TRUE(entry.GetNotes().empty());
+}
+
+TEST_F(LegacyFileTest, V17PasswordMatchingV2Version)
+{
+  // Both passwords match V2 version markers. The ordinary entry name keeps
+  // the file classified as V1.7.
+  for (const TCHAR *password : {_T("2.0"), _T("pre-2.0")}) {
+    SCOPED_TRACE(password);
+    CItemData entry;
+    entry.SetName(_T("ordinary entry"), _T(""));
+    entry.SetPassword(password);
+    entry.SetNotes(_T("ordinary notes"));
+
+    PWSfileV1V2 fw(fname, PWSfile::Write, PWSfile::V17);
+    ASSERT_EQ(PWSfile::SUCCESS, fw.Open(passphrase));
+    ASSERT_EQ(PWSfile::SUCCESS, fw.WriteRecord(entry));
+    ASSERT_EQ(PWSfile::SUCCESS, fw.Close());
+
+    PWSAuxCore core;
+    ASSERT_EQ(PWScore::SUCCESS, core.ReadFile(fname, passphrase));
+    EXPECT_EQ(PWSfile::V17, core.GetReadFileVersion());
+    ASSERT_EQ(1u, core.GetNumEntries());
+    const CItemData &read = core.GetEntryIter()->second;
+    EXPECT_EQ(entry.GetTitle(), read.GetTitle());
+    EXPECT_EQ(entry.GetPassword(), read.GetPassword());
+    EXPECT_EQ(entry.GetNotes(), read.GetNotes());
+  }
+}
 
 // A fixture for factoring common code across tests
 class FileV3Test : public testing::Test
