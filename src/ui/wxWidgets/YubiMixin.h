@@ -21,11 +21,10 @@
 #if __has_include(<version>)
 #include <version>
 #endif
-#ifdef __cpp_lib_jthread // defined in version if this is supported
-// Use background polling thread to avoid blocking the main thread
-#include <atomic>
-#include <thread>
+#ifdef __cpp_lib_jthread // defined in <version> if supported
+#define YUBI_USE_POLLING_THREAD // For consistency and readability
 #endif
+#include <atomic>
 #include "core/StringX.h"
 class wxTimer;
 class wxWindow;
@@ -35,7 +34,7 @@ class YubiMixin
  public:
   enum {POLLING_INTERVAL_OFF = 0, POLLING_INTERVAL_MIN = 100, POLLING_INTERVAL_DEFAULT = 900, POLLING_INTERVAL_MAX = 60000}; // mSec
   YubiMixin() : m_present(false), m_pollingTimer(nullptr), m_btn(nullptr), m_status(nullptr) {}
-  ~YubiMixin() { delete m_pollingTimer; }
+  ~YubiMixin();
 
   void SetupMixin(wxEvtHandler *eventHandler, wxWindow *btn, wxWindow *status, int timerId = POLLING_TIMER_ID);
   bool yubiExists() const;
@@ -62,8 +61,8 @@ class YubiMixin
   void HandlePollingTimer(); // calls UpdateStatus() iff m_present changes
 
   static void SetPollingInterval(int value);
-  static int GetPollingInterval() { return s_pollingInterval; }
-  static bool IsPollingEnabled() { return s_pollingInterval > YubiMixin::POLLING_INTERVAL_OFF; }
+  static int GetPollingInterval() { return s_pollingInterval.load(); }
+  static bool IsPollingEnabled() { return s_pollingInterval.load() > YubiMixin::POLLING_INTERVAL_OFF; }
 
   enum { POLLING_TIMER_NONE = -1, POLLING_TIMER_ID = 83 };
 
@@ -77,11 +76,11 @@ private:
   wxWindow *m_status;
   wxString m_prompt1;
   wxString m_prompt2;
-  static int s_pollingInterval;
-#ifdef __cpp_lib_jthread
-  std::atomic<bool> m_yubiInserted{false};
-  std::jthread m_yubiThread;
-#endif
+  bool m_inRequest = false; // challenge-response in progress?
+  // Following is unused without YUBI_USE_POLLING_THREAD, but is unconditional
+  // so that the class's layout doesn't depend on it.
+  bool m_pollUser = false; // registered with the background polling thread?
+  static std::atomic<int> s_pollingInterval; // also read by the poller thread
 };
 
 #endif /* _YUBIMXIN_H_ */
