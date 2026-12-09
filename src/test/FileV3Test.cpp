@@ -19,7 +19,9 @@
 #include "core/PWSFilters.h"
 #include "core/XML/XMLDefs.h"
 #include <cstdio>
+#include <cwchar>
 #include <memory>
+#include <set>
 #include <vector>
 
 #include "gtest/gtest.h"
@@ -755,31 +757,37 @@ TEST_F(FileV3Test, SaveMarksDBClean)
 // their last cipher block; it must not end up in the fields.
 TEST_F(FileV3Test, LegacyFieldsKeepTheirLength)
 {
-  const stringT legacyName = _T("V17test.dat");
+  const size_t maxLength = 17;
   core.NewFile(passphrase);
-  for (size_t n = 1; n <= 17; n++) {
+  for (size_t n = 1; n <= maxLength; n++) {
     CItemData ci;
     ci.CreateUUID();
     ci.SetTitle(StringX(n, _T('t')));
-    ci.SetUser(_T("user"));
+    // The user field tells the length, so a garbled field can't change what's expected.
+    ci.SetUser(std::to_wstring(n).c_str());
     ci.SetPassword(StringX(n, _T('p')));
     ci.SetNotes(StringX(n, _T('n')));
     core.Execute(AddEntryCommand::Create(&core, ci));
   }
 
-  ASSERT_EQ(PWSfile::SUCCESS, core.WriteFile(legacyName.c_str(), PWSfile::V17, false));
+  ASSERT_EQ(PWSfile::SUCCESS, core.WriteFile(fname.c_str(), PWSfile::V17, false));
   PWSAuxCore legacy;
-  ASSERT_EQ(PWSfile::SUCCESS, legacy.ReadFile(legacyName.c_str(), passphrase));
+  ASSERT_EQ(PWSfile::SUCCESS, legacy.ReadFile(fname.c_str(), passphrase));
   ASSERT_EQ(core.GetNumEntries(), legacy.GetNumEntries());
+  std::set<size_t> lengths;
   for (auto iter = legacy.GetEntryIter(); iter != legacy.GetEntryEndIter(); iter++) {
     const CItemData &ci = iter->second;
-    const size_t n = ci.GetNotes().length();
-    EXPECT_EQ(StringX(n, _T('n')), ci.GetNotes());
+    const std::wstring user = ci.GetUser().c_str();
+    const size_t n = std::wcstoul(user.c_str(), nullptr, 10);
+    ASSERT_EQ(std::to_wstring(n), user);
+    lengths.insert(n);
     EXPECT_EQ(StringX(n, _T('t')), ci.GetTitle());
-    EXPECT_EQ(_T("user"), ci.GetUser());
     EXPECT_EQ(StringX(n, _T('p')), ci.GetPassword());
+    EXPECT_EQ(StringX(n, _T('n')), ci.GetNotes());
   }
-  EXPECT_TRUE(pws_os::DeleteAFile(legacyName));
+  EXPECT_EQ(maxLength, lengths.size());
+  EXPECT_EQ(1u, *lengths.begin());
+  EXPECT_EQ(maxLength, *lengths.rbegin());
 }
 
 // Exercise the core's live RUE list independently of its saved header snapshot.
