@@ -2081,6 +2081,7 @@ msgid "You must save this database before it can be exported."
 msgstr "Pred exportom musíte túto databázu uložiť."
 
 #: ../../../ui/wxWidgets/MenuFileHandlers.cpp:855
+#, c-format
 msgid "Exporting database: %ls to %ls\r\n"
 msgstr "Exportuje sa databáza: %ls do %ls\n"
 
@@ -3687,6 +3688,7 @@ msgid "1 match"
 msgstr "Nájdená 1 zhoda"
 
 #: ../../../ui/wxWidgets/PasswordSafeSearch.cpp:754
+#, c-format
 msgid "%td/%zu matches"
 msgstr "Nájdená zhoda %td z %zu."
 
@@ -6929,9 +6931,11 @@ msgstr "Databáza hesiel:"
 msgid "Database Format:"
 msgstr "Formát databázy:"
 
+#, c-format
 msgid "%ls (%ls of which is empty)"
 msgstr "%ls (%ls je prázdna)"
 
+#, c-format
 msgid "%ls (%ls of which are empty)"
 msgstr "%ls (%ls sú prázdne)"
 
@@ -6961,6 +6965,7 @@ msgid "This field can be used to specify a command or program to be run via the 
 msgstr "Toto pole možno použiť na zadanie príkazu alebo programu, ktorý sa má spustiť z menu Upraviť alebo kontextovej ponuky po kliknutí pravým tlačidlom myši. Password Safe dokáže príkazu odovzdať argumenty, ako napríklad používateľské meno alebo heslo konkrétneho záznamu."
 
 #: ../../../ui/wxWidgets/AddEditPropSheetDlg.cpp:507
+#, c-format
 msgid "Autotype (default string: %s)"
 msgstr "Automatické dopĺňanie (predvolený reťazec: %s)"
 
@@ -6998,5 +7003,6 @@ msgid "Use the 'flatpak update' command or your system's software store applicat
 msgstr "Na aktualizáciu na najnovšiu verziu použite príkaz 'flatpak update' alebo aplikáciu typu 'softvérový obchod' vo vašom systéme."
 
 #: ../../../ui/wxWidgets/TreeCtrl.cpp:1022
+#, c-format
 msgid "Number of entries: %d"
 msgstr "Počet záznamov: %d"

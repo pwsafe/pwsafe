@@ -7050,10 +7050,12 @@ msgid "Running on Wayland - make sure the target application is using Xwayland. 
 msgstr ""
 
 #: ../../../ui/wxWidgets/AddEditPropSheetDlg.cpp:507
+#, c-format
 msgid "Autotype (default string: %s)"
 msgstr "自动输入 (默认自动输入字串: %s)"
 
 #: ../../../ui/wxWidgets/TreeCtrl.cpp:1022
+#, c-format
 msgid "Number of entries: %d"
 msgstr "项目数量合计: %d"
 

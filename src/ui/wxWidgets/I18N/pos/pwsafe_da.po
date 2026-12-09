@@ -10459,10 +10459,12 @@ msgid "Running on Wayland - make sure the target application is using Xwayland. 
 msgstr ""
 
 #: ../../../ui/wxWidgets/AddEditPropSheetDlg.cpp:507
+#, c-format
 msgid "Autotype (default string: %s)"
 msgstr "Autoindsæt (standart streng: %s)"
 
 #: ../../../ui/wxWidgets/TreeCtrl.cpp:1022
+#, c-format
 msgid "Number of entries: %d"
 msgstr "Antal af poster: %d"
 
