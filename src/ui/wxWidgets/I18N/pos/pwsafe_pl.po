@@ -3127,7 +3127,7 @@ msgstr "Kopiuj URL do schowka\tCtrl+Alt+L"
 
 #: ../../../ui/wxWidgets/PasswordSafeFrame.cpp:648
 msgid "&Browse to URL\tCtrl+L"
-msgstr "Idz do URL\tCtrl+L"
+msgstr "&Idz do URL\tCtrl+L"
 
 #: ../../../ui/wxWidgets/PasswordSafeFrame.cpp:649
 msgid "Perform Auto&type\tCtrl+T"

@@ -2,12 +2,12 @@
 # Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
 # This file is distributed under the same license as the PACKAGE package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
-# 
+#
 # Translators:
 # alexis swyngedauw, 2024
 # ronys, 2026
 # logo largo <LogoLargo@outlook.fr>, 2026
-# 
+#
 #, fuzzy
 msgid ""
 msgstr ""
@@ -1320,7 +1320,9 @@ msgid ""
 "Password Safe Databases (*.psafe4; *.psafe3; "
 "*.dat)|*.psafe4;*.psafe3;*.dat|Password Safe Backups (*.bak)|*.bak|Password "
 "Safe Intermediate Backups (*.ibak)|*.ibak|All files (*.*; *)|*.*;*"
-msgstr "Bases de données Password Safe (*.psafe4 ; *.psafe3;*.dat)|*.psafe4;*.psafe3;*.dat|Sauvegardes Password Safe (*.bak)|*.bak|Sauvegardes intermédiaires Password Safe (*.ibak)|*.ibak|Tous les fichiers (*.* ; *)|*.*;*"
+msgstr "Bases de données Password Safe (*.psafe4; *.psafe3; "
+"*.dat)|*.psafe4;*.psafe3;*.dat|Sauvegardes Password Safe (*.bak)|*.bak|"
+"Sauvegardes intermédiaires Password Safe (*.ibak)|*.ibak|Tous les fichiers (*.* ; *)|*.*;*"
 
 #: ../../../ui/wxWidgets/DbSelectionPanel.cpp:80
 msgid "Master Password:"
