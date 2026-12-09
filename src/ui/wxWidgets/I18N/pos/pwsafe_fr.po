@@ -1320,11 +1320,7 @@ msgid ""
 "Password Safe Databases (*.psafe4; *.psafe3; "
 "*.dat)|*.psafe4;*.psafe3;*.dat|Password Safe Backups (*.bak)|*.bak|Password "
 "Safe Intermediate Backups (*.ibak)|*.ibak|All files (*.*; *)|*.*;*"
-msgstr ""
-"Bases de données Password Safe (*.psafe4 ; "
-"*.psafe3;*.dat)|*.psafe4;*.psafe3;*.dat|Sauvegardes Password Safe "
-"(*.bak)|*.bak|Sauvegardes intermédiaires Password Safe (*.ibak)|*.ibak|Tous "
-"les fichiers (*.* ; *)|*.* ; *"
+msgstr "Bases de données Password Safe (*.psafe4 ; *.psafe3;*.dat)|*.psafe4;*.psafe3;*.dat|Sauvegardes Password Safe (*.bak)|*.bak|Sauvegardes intermédiaires Password Safe (*.ibak)|*.ibak|Tous les fichiers (*.* ; *)|*.*;*"
 
 #: ../../../ui/wxWidgets/DbSelectionPanel.cpp:80
 msgid "Master Password:"
@@ -1555,7 +1551,7 @@ msgstr "Impossible de lancer App Paramètres MacOS"
 
 #: ../../../ui/wxWidgets/GridShortcutsValidator.cpp:638
 msgid "&Reset/Remove shortcut\tDel"
-msgstr "&Réinitialiser/Retirer Raccourci\tSup"
+msgstr "&Réinitialiser/Retirer Raccourci\tDel"
 
 #: ../../../ui/wxWidgets/GridShortcutsValidator.cpp:756
 msgid "Shortcut # "
@@ -2114,9 +2110,7 @@ msgstr "Choisir un nouveau nom pour la base de données actuelle :"
 msgid ""
 "Password Safe Databases (*.psafe3; *.dat)|*.psafe3;*.dat|All files (*.*; "
 "*)|*.*;*"
-msgstr ""
-"Bases de données Password Safe (*.psafe3 ; *.dat) | *.psafe3 ; *.dat | Tous "
-"les fichiers (*. ; *) | *.* ; *"
+msgstr "Bases de données Password Safe (*.psafe3 ; *.dat)|*.psafe3;*.dat|Tous les fichiers (*.* ; *)|*.*;*"
 
 #: ../../../ui/wxWidgets/MenuFileHandlers.cpp:471
 #, c-format
@@ -3309,15 +3303,15 @@ msgstr "&Ajouter l'entrée...\tCtrl+A"
 
 #: ../../../ui/wxWidgets/PasswordSafeFrame.cpp:621
 msgid "&View Entry...\tCtrl+Enter"
-msgstr "&Voir l'entrée...\tCtrl+Entrée"
+msgstr "&Voir l'entrée...\tCtrl+Enter"
 
 #: ../../../ui/wxWidgets/PasswordSafeFrame.cpp:624
 msgid "Edit Entry...\tCtrl+Enter"
-msgstr "Éditer l'entrée...\tCtrl+Entrée"
+msgstr "Éditer l'entrée...\tCtrl+Enter"
 
 #: ../../../ui/wxWidgets/PasswordSafeFrame.cpp:626
 msgid "&Delete Entry\tDel"
-msgstr "&Supprimer l'entrée\tSup"
+msgstr "&Supprimer l'entrée\tDel"
 
 #: ../../../ui/wxWidgets/PasswordSafeFrame.cpp:627
 msgid "Rename Entry\tF2"
@@ -3342,7 +3336,7 @@ msgstr "Ajouter un groupe"
 
 #: ../../../ui/wxWidgets/PasswordSafeFrame.cpp:636
 msgid "C&lear Clipboard\tCtrl+Del"
-msgstr "C&Effacer Presse-papiers\tCtrl+Suppr"
+msgstr "&Effacer Presse-papiers\tCtrl+Del"
 
 #: ../../../ui/wxWidgets/PasswordSafeFrame.cpp:638
 msgid "&Copy Password to Clipboard\tCtrl+C"
@@ -3878,7 +3872,7 @@ msgstr "&Trouver le suivant...\tF3"
 
 #: ../../../ui/wxWidgets/PasswordSafeSearch.cpp:241
 msgid "&Find previous...\tSHIFT+F3"
-msgstr "&Trouver précédent...\tMAJ+F3"
+msgstr "&Trouver précédent...\tSHIFT+F3"
 
 #: ../../../ui/wxWidgets/PasswordSafeSearch.cpp:429
 msgid "search"
@@ -4531,9 +4525,7 @@ msgstr ""
 msgid ""
 "Password Safe Databases (*.psafe3; *.dat)|*.psafe3;*.dat| All files (*.*; "
 "*)|*.*;*"
-msgstr ""
-"Bases de données Password Safe (*.psafe3 ; *.dat)|*.psafe3;*.dat| Tous les "
-"fichiers (*. ; *) | *.* ; *"
+msgstr "Bases de données Password Safe (*.psafe3 ; *.dat)|*.psafe3;*.dat| Tous les fichiers (*.* ; *)|*.*;*"
 
 #: ../../../ui/wxWidgets/SafeCombinationPromptDlg.cpp:126
 msgid "filename"

@@ -3065,7 +3065,7 @@ msgstr "Edytuj/Przeglądaj wpis...\tCtrl+Enter"
 
 #: ../../../ui/wxWidgets/PasswordSafeFrame.cpp:626
 msgid "&Delete Entry\tDel"
-msgstr "Usuń wpis\t&Del"
+msgstr "U&suń wpis\tDel"
 
 #: ../../../ui/wxWidgets/PasswordSafeFrame.cpp:627
 msgid "Rename Entry\tF2"
@@ -3073,7 +3073,7 @@ msgstr "Zmień nazwę wpisu\tF2"
 
 #: ../../../ui/wxWidgets/PasswordSafeFrame.cpp:628
 msgid "&Find Entry...\tCtrl+F"
-msgstr "Znajdź wpis...\tCtrl+&F"
+msgstr "&Znajdź wpis...\tCtrl+F"
 
 #: ../../../ui/wxWidgets/PasswordSafeFrame.cpp:629
 msgid "&Duplicate Entry\tCtrl+D"
@@ -3089,7 +3089,7 @@ msgstr "Dodaj grupę"
 
 #: ../../../ui/wxWidgets/PasswordSafeFrame.cpp:636
 msgid "C&lear Clipboard\tCtrl+Del"
-msgstr "Wyczyść schowek\tCtrl+De&l"
+msgstr "&Wyczyść schowek\tCtrl+Del"
 
 #: ../../../ui/wxWidgets/PasswordSafeFrame.cpp:638
 msgid "&Copy Password to Clipboard\tCtrl+C"
@@ -3127,7 +3127,7 @@ msgstr "Kopiuj URL do schowka\tCtrl+Alt+L"
 
 #: ../../../ui/wxWidgets/PasswordSafeFrame.cpp:648
 msgid "&Browse to URL\tCtrl+L"
-msgstr "Idz do URL\tCrtl+L"
+msgstr "Idz do URL\tCtrl+L"
 
 #: ../../../ui/wxWidgets/PasswordSafeFrame.cpp:649
 msgid "Perform Auto&type\tCtrl+T"
