@@ -159,6 +159,44 @@ TEST_F(LegacyFileTest, V17PasswordMatchingV2Version)
   }
 }
 
+// V1.7 fields are read into a buffer that also holds the random padding of
+// their last cipher block; it must not end up in the fields.
+TEST_F(LegacyFileTest, V17FieldLengths)
+{
+  const size_t maxLength = 17;
+  PWScore core;
+  core.NewFile(passphrase);
+  for (size_t n = 1; n <= maxLength; n++) {
+    CItemData ci;
+    ci.CreateUUID();
+    ci.SetTitle(StringX(n, _T('t')));
+    // The user field tells the length, so a garbled field can't change what's expected.
+    ci.SetUser(std::to_wstring(n).c_str());
+    ci.SetPassword(StringX(n, _T('p')));
+    ci.SetNotes(StringX(n, _T('n')));
+    core.Execute(AddEntryCommand::Create(&core, ci));
+  }
+
+  ASSERT_EQ(PWScore::SUCCESS, core.WriteFile(fname.c_str(), PWSfile::V17, false));
+  PWSAuxCore legacy;
+  ASSERT_EQ(PWScore::SUCCESS, legacy.ReadFile(fname, passphrase));
+  ASSERT_EQ(core.GetNumEntries(), legacy.GetNumEntries());
+  std::set<size_t> lengths;
+  for (auto iter = legacy.GetEntryIter(); iter != legacy.GetEntryEndIter(); iter++) {
+    const CItemData &ci = iter->second;
+    const std::wstring user = ci.GetUser().c_str();
+    const size_t n = std::wcstoul(user.c_str(), nullptr, 10);
+    ASSERT_EQ(std::to_wstring(n), user);
+    lengths.insert(n);
+    EXPECT_EQ(StringX(n, _T('t')), ci.GetTitle());
+    EXPECT_EQ(StringX(n, _T('p')), ci.GetPassword());
+    EXPECT_EQ(StringX(n, _T('n')), ci.GetNotes());
+  }
+  EXPECT_EQ(maxLength, lengths.size());
+  EXPECT_EQ(1u, *lengths.begin());
+  EXPECT_EQ(maxLength, *lengths.rbegin());
+}
+
 // A fixture for factoring common code across tests
 class FileV3Test : public testing::Test
 {
@@ -751,43 +789,6 @@ TEST_F(FileV3Test, SaveMarksDBClean)
   EXPECT_FALSE(core.HasDBChanged());
   core.Redo();
   EXPECT_TRUE(core.HasDBChanged());
-}
-
-// V1.7 fields are read into a buffer that also holds the random padding of
-// their last cipher block; it must not end up in the fields.
-TEST_F(FileV3Test, LegacyFieldsKeepTheirLength)
-{
-  const size_t maxLength = 17;
-  core.NewFile(passphrase);
-  for (size_t n = 1; n <= maxLength; n++) {
-    CItemData ci;
-    ci.CreateUUID();
-    ci.SetTitle(StringX(n, _T('t')));
-    // The user field tells the length, so a garbled field can't change what's expected.
-    ci.SetUser(std::to_wstring(n).c_str());
-    ci.SetPassword(StringX(n, _T('p')));
-    ci.SetNotes(StringX(n, _T('n')));
-    core.Execute(AddEntryCommand::Create(&core, ci));
-  }
-
-  ASSERT_EQ(PWSfile::SUCCESS, core.WriteFile(fname.c_str(), PWSfile::V17, false));
-  PWSAuxCore legacy;
-  ASSERT_EQ(PWSfile::SUCCESS, legacy.ReadFile(fname.c_str(), passphrase));
-  ASSERT_EQ(core.GetNumEntries(), legacy.GetNumEntries());
-  std::set<size_t> lengths;
-  for (auto iter = legacy.GetEntryIter(); iter != legacy.GetEntryEndIter(); iter++) {
-    const CItemData &ci = iter->second;
-    const std::wstring user = ci.GetUser().c_str();
-    const size_t n = std::wcstoul(user.c_str(), nullptr, 10);
-    ASSERT_EQ(std::to_wstring(n), user);
-    lengths.insert(n);
-    EXPECT_EQ(StringX(n, _T('t')), ci.GetTitle());
-    EXPECT_EQ(StringX(n, _T('p')), ci.GetPassword());
-    EXPECT_EQ(StringX(n, _T('n')), ci.GetNotes());
-  }
-  EXPECT_EQ(maxLength, lengths.size());
-  EXPECT_EQ(1u, *lengths.begin());
-  EXPECT_EQ(maxLength, *lengths.rbegin());
 }
 
 // Exercise the core's live RUE list independently of its saved header snapshot.
