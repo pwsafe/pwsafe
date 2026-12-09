@@ -164,23 +164,22 @@ TEST_F(LegacyFileTest, V17PasswordMatchingV2Version)
 TEST_F(LegacyFileTest, V17FieldLengths)
 {
   const size_t maxLength = 17;
-  PWScore core;
-  core.NewFile(passphrase);
+  PWSfileV1V2 fw(fname, PWSfile::Write, PWSfile::V17);
+  ASSERT_EQ(PWSfile::SUCCESS, fw.Open(passphrase));
   for (size_t n = 1; n <= maxLength; n++) {
     CItemData ci;
-    ci.CreateUUID();
     ci.SetTitle(StringX(n, _T('t')));
     // The user field tells the length, so a garbled field can't change what's expected.
     ci.SetUser(std::to_wstring(n).c_str());
     ci.SetPassword(StringX(n, _T('p')));
     ci.SetNotes(StringX(n, _T('n')));
-    core.Execute(AddEntryCommand::Create(&core, ci));
+    ASSERT_EQ(PWSfile::SUCCESS, fw.WriteRecord(ci));
   }
+  ASSERT_EQ(PWSfile::SUCCESS, fw.Close());
 
-  ASSERT_EQ(PWScore::SUCCESS, core.WriteFile(fname.c_str(), PWSfile::V17, false));
   PWSAuxCore legacy;
   ASSERT_EQ(PWScore::SUCCESS, legacy.ReadFile(fname, passphrase));
-  ASSERT_EQ(core.GetNumEntries(), legacy.GetNumEntries());
+  ASSERT_EQ(maxLength, legacy.GetNumEntries());
   std::set<size_t> lengths;
   for (auto iter = legacy.GetEntryIter(); iter != legacy.GetEntryEndIter(); iter++) {
     const CItemData &ci = iter->second;
