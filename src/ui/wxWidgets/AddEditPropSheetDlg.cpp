@@ -2609,8 +2609,14 @@ void AddEditPropSheetDlg::UpdateTotp()
   // Update the authentication code in the clipboard only
   // if copying was triggered by the user and if it changed
   if (m_UpdateTotpInClipboard && (s_LatestAuthCode != totpData.first)) {
+    // The code may already be in the clipboard, e.g., on the first timer event
+    // after the user copied it. Copying it again would needlessly update the
+    // status bar's clipboard action text.
+    const bool isCurrentAuthCodeInClipboard = Clipboard::GetInstance()->HasData(totpData.first);
     s_LatestAuthCode = totpData.first;
-    pwsafe->CopyAuthCodeToClipboard(&m_ItemTotp);
+    if (!isCurrentAuthCodeInClipboard) {
+      pwsafe->CopyAuthCodeToClipboard(&m_ItemTotp);
+    }
   }
 }
 
