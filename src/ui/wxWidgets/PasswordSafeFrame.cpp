@@ -2174,8 +2174,14 @@ void PasswordSafeFrame::OnTotpCopyAuthCodeTimer(wxTimerEvent& WXUNUSED(event))
   // Update the auth code in the clipboard
   auto totpData = GetTotpData(item);
   if (s_LatestAuthCode != totpData.first) {
+    // The code may already be in the clipboard, e.g., on the first timer event
+    // after the user copied it. Copying it again would needlessly update the
+    // status bar's clipboard action text.
+    const bool isCurrentAuthCodeInClipboard = Clipboard::GetInstance()->HasData(totpData.first);
     s_LatestAuthCode = totpData.first;
-    DoCopyAuthCode(item);
+    if (!isCurrentAuthCodeInClipboard) {
+      DoCopyAuthCode(item);
+    }
     return;
   }
 }
