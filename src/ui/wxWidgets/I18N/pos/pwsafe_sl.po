@@ -1570,7 +1570,7 @@ msgstr "%ls%ls%ls_Report.txt"
 #: /home/ronys/git/pwsafe/build-dbg/src/core/core_st.cpp:311
 #, c-format
 msgid "Report of %ls function started at %ls"
-msgstr "Poročilo o funkciji %ls se je začelo pri % ls"
+msgstr "Poročilo o funkciji %ls se je začelo pri %ls"
 
 #: /home/ronys/git/pwsafe/build-dbg/src/core/core_st.cpp:312
 #, c-format
@@ -1682,7 +1682,7 @@ msgid ""
 "Error in Password History for entry: »%ls»%ls»%ls»: "
 msgstr ""
 "\n"
-"Napaka v zgodovini gesla za vnos:»% ls»% ls»% ls»: "
+"Napaka v zgodovini gesla za vnos:»%ls»%ls»%ls»: "
 
 #: /home/ronys/git/pwsafe/build-dbg/src/core/core_st.cpp:329
 #, c-format
@@ -1836,7 +1836,7 @@ msgstr "Neznano"
 #: /home/ronys/git/pwsafe/src/ui/wxWidgets/PropertiesDlg.cpp:188
 #, c-format
 msgid "In Headers(%ls)/In Entries("
-msgstr "V glavah(% ls)/V vnosih("
+msgstr "V glavah(%ls)/V vnosih("
 
 #: /home/ronys/git/pwsafe/build-dbg/src/core/core_st.cpp:362
 msgid "Unknown function"
@@ -7391,5 +7391,6 @@ msgstr ""
 "slike ni mogoče prikazati v predogledu."
 
 #: /home/ronys/git/pwsafe/src/ui/wxWidgets/TreeCtrl.cpp:1022
+#, c-format
 msgid "Number of entries: %d"
 msgstr "Število vnosov: %d"
