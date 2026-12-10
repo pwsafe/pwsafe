@@ -3093,7 +3093,7 @@ msgstr "&Upraviť záznam...\tCtrl+Enter"
 
 #: ../../../ui/wxWidgets/PasswordSafeFrame.cpp:626
 msgid "&Delete Entry\tDel"
-msgstr "&Zmazať záznam"
+msgstr "&Zmazať záznam\tDel"
 
 #: ../../../ui/wxWidgets/PasswordSafeFrame.cpp:627
 msgid "Rename Entry\tF2"
