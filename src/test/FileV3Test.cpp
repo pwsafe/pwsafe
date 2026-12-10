@@ -19,7 +19,9 @@
 #include "core/PWSFilters.h"
 #include "core/XML/XMLDefs.h"
 #include <cstdio>
+#include <cwchar>
 #include <memory>
+#include <set>
 #include <vector>
 
 #include "gtest/gtest.h"
@@ -155,6 +157,43 @@ TEST_F(LegacyFileTest, V17PasswordMatchingV2Version)
     EXPECT_EQ(entry.GetPassword(), read.GetPassword());
     EXPECT_EQ(entry.GetNotes(), read.GetNotes());
   }
+}
+
+// V1.7 fields are read into a buffer that also holds the random padding of
+// their last cipher block; it must not end up in the fields.
+TEST_F(LegacyFileTest, V17FieldLengths)
+{
+  const size_t maxLength = 17;
+  PWSfileV1V2 fw(fname, PWSfile::Write, PWSfile::V17);
+  ASSERT_EQ(PWSfile::SUCCESS, fw.Open(passphrase));
+  for (size_t n = 1; n <= maxLength; n++) {
+    CItemData ci;
+    ci.SetTitle(StringX(n, _T('t')));
+    // The user field tells the length, so a garbled field can't change what's expected.
+    ci.SetUser(std::to_wstring(n).c_str());
+    ci.SetPassword(StringX(n, _T('p')));
+    ci.SetNotes(StringX(n, _T('n')));
+    ASSERT_EQ(PWSfile::SUCCESS, fw.WriteRecord(ci));
+  }
+  ASSERT_EQ(PWSfile::SUCCESS, fw.Close());
+
+  PWSAuxCore legacy;
+  ASSERT_EQ(PWScore::SUCCESS, legacy.ReadFile(fname, passphrase));
+  ASSERT_EQ(maxLength, legacy.GetNumEntries());
+  std::set<size_t> lengths;
+  for (auto iter = legacy.GetEntryIter(); iter != legacy.GetEntryEndIter(); iter++) {
+    const CItemData &ci = iter->second;
+    const std::wstring user = ci.GetUser().c_str();
+    const size_t n = std::wcstoul(user.c_str(), nullptr, 10);
+    ASSERT_EQ(std::to_wstring(n), user);
+    lengths.insert(n);
+    EXPECT_EQ(StringX(n, _T('t')), ci.GetTitle());
+    EXPECT_EQ(StringX(n, _T('p')), ci.GetPassword());
+    EXPECT_EQ(StringX(n, _T('n')), ci.GetNotes());
+  }
+  EXPECT_EQ(maxLength, lengths.size());
+  EXPECT_EQ(1u, *lengths.begin());
+  EXPECT_EQ(maxLength, *lengths.rbegin());
 }
 
 // A fixture for factoring common code across tests
