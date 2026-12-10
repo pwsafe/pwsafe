@@ -1093,7 +1093,7 @@ msgstr "&Zamknout"
 
 #. Resource IDs: (32150 - PopupMenuEx)
 msgid "&Manage"
-msgstr "&Spravovat"
+msgstr "S&pravovat"
 
 #. Resource IDs: (32115 - MenuEx)
 msgid "&Manage..."
@@ -1233,7 +1233,7 @@ msgstr "&Opakuj"
 
 #. Resource IDs: (1358)
 msgid "&Run Cmd:"
-msgstr "&Spusť příkaz"
+msgstr "&Spusť příkaz:"
 
 #. Resource IDs: (32077 - Menu, 32077 - MenuEx, 5656)
 msgid "&Run Command"
@@ -1283,7 +1283,7 @@ msgstr "&Velikost:"
 
 #. Resource IDs: (32141 - PopupMenuEx)
 msgid "&Subviews"
-msgstr "Zobrazit jenom"
+msgstr "&Zobrazit jenom"
 
 #. Resource IDs: (32128 - MenuEx)
 msgid "&Synchronize"
@@ -1331,7 +1331,7 @@ msgstr "&Zobrazit"
 
 #. Resource IDs: (32098 - Menu)
 msgid "&View Attachment"
-msgstr "Zobrazit přílohu"
+msgstr "Zobrazit &přílohu"
 
 #. Resource IDs: (32053 - MenuEx)
 msgid "&View Entry..."
@@ -1359,11 +1359,11 @@ msgstr "&Yubikey..."
 
 #. Resource IDs: (1298)
 msgid "&days"
-msgstr "dny"
+msgstr "&dny"
 
 #. Resource IDs: (1144)
 msgid "&last passwords"
-msgstr "poslední hesla"
+msgstr "poslední &hesla"
 
 #. Resource IDs: (8159)
 msgid "'Alt Gr' (right Alt) key"
@@ -2338,7 +2338,7 @@ msgstr "V&ymaž schránku"
 
 #. Resource IDs: (1174)
 msgid "C&opy All"
-msgstr "Zkopíruj vše"
+msgstr "Zkopíruj &vše"
 
 #. Resource IDs: (1386)
 msgid "C++ Terminate"
@@ -2572,11 +2572,11 @@ msgstr "Výběr souboru XML, který chcete importovat"
 
 #. Resource IDs: (1)
 msgid "Cl&ose"
-msgstr "Ukončit"
+msgstr "U&končit"
 
 #. Resource IDs: (1141)
 msgid "Clear &History"
-msgstr "Vymazat historii"
+msgstr "&Vymazat historii"
 
 #. Resource IDs: (8001)
 msgid "Clear Buffer"
@@ -2963,11 +2963,11 @@ msgstr "Kopíruj vše"
 
 #. Resource IDs: (32100 - Menu, 32100 - MenuEx)
 msgid "Copy Aut&h Code to Clipboard"
-msgstr "Kopíruj ověřovací kód do schránky"
+msgstr "Kopíruj o&věřovací kód do schránky"
 
 #. Resource IDs: (65535 - PopupMenu)
 msgid "Copy Custom &Field Value..."
-msgstr "Kopíruj hodnotu vlastního pole..."
+msgstr "Kopíruj &hodnotu vlastního pole..."
 
 #. Resource IDs: (32071 - Menu, 32071 - MenuEx, 5723)
 msgid "Copy Email to Clipboard"
@@ -4392,7 +4392,7 @@ msgstr "Vše rozbaleno"
 
 #. Resource IDs: (1379)
 msgid "G&o"
-msgstr "Přejít"
+msgstr "Pře&jít"
 
 #. Resource IDs: (8305)
 msgid "Gaelic"
@@ -4492,7 +4492,7 @@ msgstr "Řečtina (polytonic)"
 
 #. Resource IDs: (1350)
 msgid "Gro&up:"
-msgstr "Skupina:"
+msgstr "&Skupina:"
 
 #. Resource IDs: (3055, 5221)
 msgid "Group"
@@ -5078,7 +5078,7 @@ msgstr "Kazaština"
 
 #. Resource IDs: (65535)
 msgid "Ke&y:"
-msgstr "Klíč:"
+msgstr "&Klíč:"
 
 #. Resource IDs: (32024 - MenuEx)
 msgid "KeePass V1 CSV File..."
@@ -5094,11 +5094,11 @@ msgstr "Zanechat"
 
 #. Resource IDs: (65535)
 msgid "Key&board Shortcut"
-msgstr "Klávesová zkratka"
+msgstr "Klávesová &zkratka"
 
 #. Resource IDs: (65535)
 msgid "Key&board Shortcut:"
-msgstr "Klávesová zkratka:"
+msgstr "Klávesová &zkratka:"
 
 #. Resource IDs: (3073, 5940)
 msgid "Keyboard Shortcut"
@@ -5310,7 +5310,7 @@ msgstr "Maráthština"
 
 #. Resource IDs: (1632)
 msgid "Mask value as &password"
-msgstr "Maskovat hodnotu jako heslo"
+msgstr "&Maskovat hodnotu jako heslo"
 
 #. Resource IDs: (131)
 msgid "Master Password Entry"
@@ -6571,7 +6571,7 @@ msgstr "Ruština (psací stroj)"
 
 #. Resource IDs: (1613)
 msgid "S&how"
-msgstr "Zobrazit"
+msgstr "&Zobrazit"
 
 #. Resource IDs: (32022 - MenuEx)
 msgid "S&ynchronize..."
@@ -6821,7 +6821,7 @@ msgstr "Poslat"
 
 #. Resource IDs: (32075 - Menu, 32075 - MenuEx)
 msgid "Send &Email"
-msgstr "Odeslat e-mail"
+msgstr "Odeslat &e-mail"
 
 #. Resource IDs: (4010)
 msgid "Send Email"
@@ -6866,7 +6866,7 @@ msgstr "Nastavte index databáze tak, aby se překrýval na ikoně systémové l
 
 #. Resource IDs: (5295)
 msgid "Set Date/Time"
-msgstr "Nastavit datum/čas"
+msgstr "Datum/čas nastavení"
 
 #. Resource IDs: (144)
 msgid "Set Default Username?"
@@ -8255,7 +8255,7 @@ msgstr "Použít"
 
 #. Resource IDs: (1049)
 msgid "Use &Digits"
-msgstr "Použij číslice"
+msgstr "Použij čísli&ce"
 
 #. Resource IDs: (1070)
 msgid "Use &Hexadecimal digits only (0-9,a-f)"
@@ -8275,7 +8275,7 @@ msgstr "Použij &Symboly (např. &, %, $)"
 
 #. Resource IDs: (1048)
 msgid "Use &UPPERCASE letters"
-msgstr "Použij VELKÁ písmena"
+msgstr "Použij &VELKÁ písmena"
 
 #. Resource IDs: (1476, 1481)
 msgid "Use Named Policy"
@@ -9636,7 +9636,7 @@ msgstr "po"
 
 #. Resource IDs: (3278)
 msgid "alias"
-msgstr ""
+msgstr "alias"
 
 #. Resource IDs: (3405)
 msgid "aliases"
