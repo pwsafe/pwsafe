@@ -280,8 +280,11 @@ public:
   bool operator==(const CItemData &that) const;
   bool operator!=(const CItemData &that) const {return !operator==(that);}
 
-  // Check record for correct password history
-  bool ValidatePWHistory(); // return true if OK, false if there's a problem
+  // Validate the stored password history.
+  // Return false if validation rebuilt or cleared the field.
+  // Return true if the field was left unchanged, including when incomplete or
+  // ambiguous Unicode history was preserved.
+  bool ValidatePWHistory();
   // Check record for correct custom fields
   bool ValidateCustomFields(); // return true if OK, false if there's a problem
 

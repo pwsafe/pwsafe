@@ -492,6 +492,7 @@ private:
   wxString m_RunCommand;
   wxString m_PasswordHistory; // String as stored in CItemData
   bool m_KeepPasswordHistory;
+  bool m_ReadOnlyPasswordHistorySettings = false;
   int m_MaxPasswordHistory; // How many passwords to keep
   short m_DoubleClickAction;
   short m_ShiftDoubleClickAction;
