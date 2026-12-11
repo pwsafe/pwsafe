@@ -1137,7 +1137,7 @@ msgstr "&Nový..."
 
 #. Resource IDs: (32113 - MenuEx)
 msgid "&New/Edit Filter"
-msgstr "&Nový/uprav filtr"
+msgstr "&Nový/upravit filtr"
 
 #. Resource IDs: (2, 5438)
 msgid "&No"
@@ -1185,11 +1185,11 @@ msgstr "&Vložit"
 
 #. Resource IDs: (32010 - MenuEx, 32085 - Menu, 32085 - MenuEx, 32094 - Menu, 32094 - MenuEx)
 msgid "&Plain Text (tab separated)..."
-msgstr "&Prostý text (oddělovač = tabulátor)"
+msgstr "&Prostý text (oddělovač = tab)..."
 
 #. Resource IDs: (32016 - MenuEx)
 msgid "&Plain Text..."
-msgstr "&Prostý text"
+msgstr "&Prostý text..."
 
 #. Resource IDs: (32020 - MenuEx)
 msgid "&Properties"
@@ -1339,7 +1339,7 @@ msgstr "&Zobraz záznam..."
 
 #. Resource IDs: (5546)
 msgid "&View Report"
-msgstr "&Zobraz výstup"
+msgstr "&Zobraz zprávu"
 
 #. Resource IDs: (32126 - MenuEx)
 msgid "&Virtual Keyboard Font"
@@ -2274,7 +2274,7 @@ msgstr "Bengálština - písemná (zastaralá)"
 
 #. Resource IDs: (8006)
 msgid "BkSpc"
-msgstr "klávesa Backspace"
+msgstr "Backspace"
 
 #. Resource IDs: (8280)
 msgid "Bosnian (Cyrillic)"
@@ -2768,7 +2768,7 @@ msgstr "Porovnej vše"
 
 #. Resource IDs: (115)
 msgid "Compare Database Results"
-msgstr "Porovnej výsledky databáze"
+msgstr "Výsledky porovnání databází"
 
 #. Resource IDs: (5356)
 #, c-format
@@ -2802,15 +2802,15 @@ msgstr "Porovnávám současnou databázi s: %s"
 
 #. Resource IDs: (5427)
 msgid "Comparison"
-msgstr "Porovnání"
+msgstr "Porovnávaná"
 
 #. Resource IDs: (65535)
 msgid "Comparison Database:"
-msgstr "Porovnána databáze:"
+msgstr "Porovnávaná databáze:"
 
 #. Resource IDs: (5925)
 msgid "Comparison Entry"
-msgstr "Porovnán záznam"
+msgstr "Porovnáván záznam"
 
 #. Resource IDs: (5778)
 msgid "Completed but ...."
@@ -2859,7 +2859,7 @@ msgstr "Potvrdit zkopírování hesla do schránky"
 
 #. Resource IDs: (1019)
 msgid "Confirm deletion of items"
-msgstr "Potvrdit mazání položek"
+msgstr "Potvrdit mazání záznamů"
 
 #. Resource IDs: (5635)
 #, c-format
@@ -2995,7 +2995,7 @@ msgstr "Kopírovat hodnotu"
 
 #. Resource IDs: (32223 - Menu)
 msgid "Copy all entries to Original"
-msgstr "Kopíruj všechny záznamy do Originální"
+msgstr "Kopíruj všechny záznamy do původní"
 
 #. Resource IDs: (4003)
 msgid "Copy notes to clipboard"
@@ -3015,7 +3015,7 @@ msgstr "Kopíruj do schránky"
 
 #. Resource IDs: (32221 - Menu)
 msgid "Copy to Original"
-msgstr "Kopíruj do Originálního"
+msgstr "Kopíruj do původní"
 
 #. Resource IDs: (5642)
 msgid "Copy to database"
@@ -3286,7 +3286,7 @@ msgstr "Výchozí"
 
 #. Resource IDs: (65535)
 msgid "Default Autotype delay (mS):"
-msgstr "Výchozí zpoždění automatického zadávání v milisekundách"
+msgstr "Výchozí zpoždění v milisekundách"
 
 #. Resource IDs: (1447)
 msgid "Default Autotype string:"
@@ -3294,7 +3294,7 @@ msgstr "Výchozí řetězec automatického zadávání"
 
 #. Resource IDs: (4114)
 msgid "Default Policy"
-msgstr "Výchozí pravidla hesla"
+msgstr "Výchozí politika hesel"
 
 #. Resource IDs: (65535)
 msgid "Default Username"
@@ -3379,7 +3379,7 @@ msgstr "Dialog"
 
 #. Resource IDs: (6063)
 msgid "Discard"
-msgstr "Zrušit"
+msgstr "Zahodit"
 
 #. Resource IDs: (61869)
 #, c-format
@@ -5118,7 +5118,7 @@ msgstr "Kyrgyzština (azbuka)"
 
 #. Resource IDs: (8009)
 msgid "L Ctrl"
-msgstr "Levá klávesa Ctrl"
+msgstr "Levý Ctrl"
 
 #. Resource IDs: (3010)
 msgid "Last Access Time"
@@ -5876,7 +5876,7 @@ msgstr "Jedna nebo více hodnot bylo změněno. Chcete změny zahodit?"
 #. Resource IDs: (5428)
 #, c-format
 msgid "Only in Original: %d; Only in Comparison: %d; In both (differing): %d; In both (identical): %d"
-msgstr "Pouze v originále: %d; Pouze pro srovnání: %d; V obou (odlišných): %d; V obou (identických): %d"
+msgstr "Pouze v původní: %d; Pouze v porovnávané: %d; V obou (odlišné): %d; V obou (identické): %d"
 
 #. Resource IDs: (1595)
 msgid "Opaque"
@@ -6338,7 +6338,7 @@ msgstr "Umístit ikonu do systémové lišty"
 
 #. Resource IDs: (8010)
 msgid "R Ctrl"
-msgstr "Klávesa pravý Ctrl"
+msgstr "Pravý Ctrl"
 
 #. Resource IDs: (5028)
 msgid "R-O"
@@ -6455,7 +6455,7 @@ msgstr "Zpráva vytvořena"
 #. Resource IDs: (3253)
 #, c-format
 msgid "Report of %ls function started at %ls"
-msgstr "Zpráva %ls funkce začala v %ls"
+msgstr "Zpráva o akci %ls začala v %ls"
 
 #. Resource IDs: (5849)
 msgid "Requested mode change failed"
@@ -7841,7 +7841,7 @@ msgstr "Toto je aktuální ověřovací kód. Kliknutím na tlačítko jej zkop�
 #. Resource IDs: (5121)
 #, c-format
 msgid "This is the percentage of Window transparency. 0% means normal fully opaque and 100% is totally transparent and invisible. Values greater than 50% are not supported. Note: This only applies to the main dialog window."
-msgstr "Toto je procento průhlednosti okna. 0 % znamená normální, zcela neprůhledné a 100% je zcela průhledné a neviditelné. Hodnoty větší než 50% a nejsou podporovány. Poznámka: To platí pouze pro hlavní dialogové okno."
+msgstr "Toto je procento průhlednosti okna. 0% znamená normální, zcela neprůhledné a 100% je zcela průhledné a neviditelné. Hodnoty větší než 50% nejsou podporovány. Poznámka: To platí pouze pro hlavní dialogové okno."
 
 #. Resource IDs: (61710)
 #, c-format
@@ -7860,7 +7860,7 @@ msgstr "Cíl tohoto odkazu [%ls:%ls:%ls] není normální záznam."
 
 #. Resource IDs: (5110)
 msgid "This will allow you to migrate your settings from the configuration file in the Password Safe installation directory into a file in your own local Application Data directory at the next invocation of PasswordSafe."
-msgstr "To vám umožní migrovat nastavení z konfiguračního souboru v instalačním adresáři Password Safe do souboru ve vašem vlastním místním adresáři Application Data při dalším spuštění PasswordSafe."
+msgstr "Toto vám umožní migrovat nastavení z konfiguračního souboru v instalačním adresáři Password Safe do souboru ve vašem vlastním místním adresáři Application Data při dalším spuštění PasswordSafe."
 
 #. Resource IDs: (1071)
 msgid "This will be a shortcut to base entry:"
@@ -8415,7 +8415,7 @@ msgstr "Zobrazit záznam:   «%s» «%s» «%s»"
 
 #. Resource IDs: (1431, 157)
 msgid "View Report"
-msgstr "Zobraz výstup"
+msgstr "Zobraz zprávu"
 
 #. Resource IDs: (5502)
 msgid "View Shortcut"
@@ -9200,7 +9200,7 @@ msgid ""
 "Open Another Database"
 msgstr ""
 "\n"
-"Otevřít další databázi"
+"Otevřít jinou databázi"
 
 #. Resource IDs: (32154)
 msgid ""
@@ -9688,11 +9688,11 @@ msgstr "porovnáno"
 
 #. Resource IDs: (3416)
 msgid "conflict"
-msgstr "rozpor"
+msgstr "rozdíl"
 
 #. Resource IDs: (3417)
 msgid "conflicts"
-msgstr "rozpor"
+msgstr "rozdíly"
 
 #. Resource IDs: (3292)
 msgid "contains"
@@ -9760,7 +9760,7 @@ msgstr "prázdná skupina"
 
 #. Resource IDs: (3458)
 msgid "empty groups"
-msgstr "Prázdné skupiny"
+msgstr "prázdné skupiny"
 
 #. Resource IDs: (3290)
 msgid "ends with"
@@ -10019,11 +10019,11 @@ msgstr "ověření"
 
 #. Resource IDs: (3410)
 msgid "was"
-msgstr "co"
+msgstr "byl"
 
 #. Resource IDs: (3411)
 msgid "were"
-msgstr "bylo"
+msgstr "byli"
 
 #. Resource IDs: (1209)
 msgid "whatever"
