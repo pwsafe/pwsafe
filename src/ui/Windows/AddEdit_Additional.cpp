@@ -626,7 +626,8 @@ LRESULT CAddEdit_Additional::OnQuerySiblings(WPARAM wParam, LPARAM )
   // Have any of my fields been changed?
   switch (wParam) {
     case PP_DATA_CHANGED:
-      if (M_SavePWHistory()   != M_oldSavePWHistory()  ||
+      if (m_bClearPWHistory ||
+          M_SavePWHistory()   != M_oldSavePWHistory()  ||
           M_NumPWHistory()    != M_pwhistlist().size() ||
           (M_SavePWHistory()  == TRUE &&
            M_MaxPWHistory()   != M_oldMaxPWHistory()))
@@ -664,6 +665,7 @@ BOOL CAddEdit_Additional::OnApply()
   if (M_uicaller() == IDS_VIEWENTRY || M_protected() != 0)
     return FALSE; //CAddEdit_PropertyPage::OnApply();
 
+  const bool undecodedHistory = M_pwhistlist().hasUndecodedHistory();
   CWnd *pFocus(nullptr);
 
   UpdateData(TRUE);
@@ -740,13 +742,12 @@ BOOL CAddEdit_Additional::OnApply()
    *
    */
 
-  if (m_bClearPWHistory == TRUE) {
-    M_pwhistlist().clear();
+  if (m_bClearPWHistory) {
     M_PWHistory() = M_PWHistory().Left(5);
     m_bClearPWHistory = false;
   }
 
-  if (M_SavePWHistory() == TRUE &&
+  if (!undecodedHistory && M_SavePWHistory() == TRUE &&
       (static_cast<int>(M_MaxPWHistory()) < M_prefminPWHNumber() || static_cast<int>(M_MaxPWHistory()) > M_prefmaxPWHNumber())) {
     CGeneralMsgBox gmb;
     CString csText;
@@ -756,7 +757,9 @@ BOOL CAddEdit_Additional::OnApply()
     goto error;
   }
 
-  if (!(M_PWHistory().IsEmpty() && M_SavePWHistory() == FALSE)) {
+  // The stored record count must be preserved if the field could not be decoded.
+  if (!undecodedHistory &&
+      !(M_PWHistory().IsEmpty() && M_SavePWHistory() == FALSE)) {
     wchar_t buffer[6];
     swprintf_s(buffer, 6, L"%1x%02x%02x",
               (M_SavePWHistory() == FALSE) ? 0 : 1,
@@ -912,9 +915,16 @@ void CAddEdit_Additional::OnCheckedSavePasswordHistory()
 void CAddEdit_Additional::OnClearPWHist()
 {
   m_bClearPWHistory = true;
+  const bool undecodedHistory = M_pwhistlist().hasUndecodedHistory();
+  M_pwhistlist() = PWHistList();
   m_PWHistListCtrl.DeleteAllItems();
-  M_pwhistlist().clear();
-  NotifyChanged();
+
+  if (undecodedHistory) {
+    GetDlgItem(IDC_SAVE_PWHIST)->EnableWindow(TRUE);
+    OnCheckedSavePasswordHistory();
+  } else {
+    NotifyChanged();
+  }
 
   // Update control states
   m_PWHistListCtrl.EnableWindow(FALSE);
@@ -1085,17 +1095,17 @@ void CAddEdit_Additional::UpdatePasswordHistoryLC()
   // Update controls state
   const BOOL bEntriesPresent = m_PWHistListCtrl.GetItemCount() != 0 ? TRUE : FALSE;
 
-  // Don't enable change of PWH if an alias as passwords are now the base's.
-  if (M_original_entrytype() == CItemData::ET_ALIAS) {
+  const bool canEditHistory = M_original_entrytype() != CItemData::ET_ALIAS &&
+                              M_uicaller() != IDS_VIEWENTRY && M_protected() == 0;
+  const bool undecodedHistory = M_pwhistlist().hasUndecodedHistory();
+  if (!canEditHistory || undecodedHistory) {
     GetDlgItem(IDC_STATIC_OLDPW1)->EnableWindow(FALSE);
     GetDlgItem(IDC_MAXPWHISTORY)->EnableWindow(FALSE);
     GetDlgItem(IDC_PWHSPIN)->EnableWindow(FALSE);
     GetDlgItem(IDC_SAVE_PWHIST)->EnableWindow(FALSE);
-    GetDlgItem(IDC_STATIC_OLDPW1)->EnableWindow(FALSE);
-    GetDlgItem(IDC_CLEAR_PWHIST)->EnableWindow(FALSE);
-  } else {
-    GetDlgItem(IDC_CLEAR_PWHIST)->EnableWindow(bEntriesPresent);
   }
+  GetDlgItem(IDC_CLEAR_PWHIST)->EnableWindow(canEditHistory &&
+                                           (bEntriesPresent || undecodedHistory));
 
   // An empty SysListView32 that's been disabled paints its client white in dark mode
   // instead of its dark background. pwsafe disables this list when it has no entries

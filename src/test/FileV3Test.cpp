@@ -17,6 +17,7 @@
 #include "core/PWScore.h"
 #include "core/PWSdirs.h"
 #include "core/PWSFilters.h"
+#include "core/PWHistory.h"
 #include "core/XML/XMLDefs.h"
 #include <cstdio>
 #include <cwchar>
@@ -987,3 +988,69 @@ TEST_P(RUEListTest, CloseFailurePreservesHeaderAndBaseline)
 
 INSTANTIATE_TEST_SUITE_P(FileVersions, RUEListTest,
                         testing::Values(PWSfile::V30, PWSfile::V40));
+
+class PasswordHistoryFileTest : public FileV3Test,
+                                public testing::WithParamInterface<PWSfile::VERSION>
+{};
+
+TEST_P(PasswordHistoryFileTest, UnicodeHistorySurvivesOpenAndSave)
+{
+  const struct {
+    const wchar_t *title;
+    const wchar_t *history;
+    bool undecodable;
+    pws_os::CUUID uuid{};
+  } entries[] = {
+    {L"Scalar lengths", L"10202600000000003A\U0001f34eB600000010010FifteenMoreChars", false},
+    {L"UTF-16 lengths", L"10202600000000004A\U0001f34eB600000010010FifteenMoreChars", false},
+    {L"Incomplete history", L"10202600000000004A\U0001f34eB600000010010FifteenMoreChar", true},
+  };
+  const auto &incomplete = entries[2];
+  const StringX updatedNotes(L"An unrelated edit");
+
+  core.NewFile(passphrase);
+  for (const auto &expected : entries) {
+    CItemData ci;
+    ci.SetUUID(expected.uuid);
+    ci.SetTitle(expected.title);
+    ci.SetPassword(password);
+    ci.SetPWHistory(expected.history);
+    core.Execute(AddEntryCommand::Create(&core, ci));
+  }
+  ASSERT_EQ(PWSfile::SUCCESS, core.WriteFile(fname.c_str(), GetParam()));
+
+  for (const bool afterSave : {false, true}) {
+    SCOPED_TRACE(afterSave);
+    PWSAuxCore loaded;
+    ASSERT_EQ(PWScore::SUCCESS, loaded.ReadFile(fname.c_str(), passphrase, true));
+    EXPECT_EQ(GetParam(), loaded.GetReadFileVersion());
+    ASSERT_EQ(3u, loaded.GetNumEntries());
+
+    for (const auto &expected : entries) {
+      SCOPED_TRACE(expected.title);
+      const auto found = loaded.Find(expected.uuid);
+      ASSERT_NE(loaded.GetEntryEndIter(), found);
+      EXPECT_EQ(StringX(expected.history), found->second.GetPWHistory());
+      const PWHistList history(found->second.GetPWHistory(), PWSUtil::TMC_ASC_UNKNOWN);
+      EXPECT_EQ(expected.undecodable, history.hasUndecodedHistory());
+      if (!expected.undecodable) {
+        ASSERT_EQ(2u, history.size());
+        EXPECT_EQ(L"A\U0001f34eB", history[0].password);
+        EXPECT_EQ(L"FifteenMoreChars", history[1].password);
+      }
+    }
+
+    const CItemData &readItem = loaded.Find(incomplete.uuid)->second;
+    if (afterSave) {
+      EXPECT_EQ(updatedNotes, readItem.GetNotes());
+    } else {
+      CItemData edited(readItem);
+      edited.SetNotes(updatedNotes);
+      loaded.Execute(EditEntryCommand::Create(&loaded, readItem, edited));
+      ASSERT_EQ(PWSfile::SUCCESS, loaded.WriteFile(fname.c_str(), GetParam()));
+    }
+  }
+}
+
+INSTANTIATE_TEST_SUITE_P(FileVersions, PasswordHistoryFileTest,
+                         testing::Values(PWSfile::V30, PWSfile::V40));

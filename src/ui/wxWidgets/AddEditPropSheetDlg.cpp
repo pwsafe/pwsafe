@@ -1981,6 +1981,10 @@ void AddEditPropSheetDlg::ItemFieldsToPropSheet()
         m_AdditionalPasswordHistoryGrid->SetCellValue(row, 1, iter->password.c_str());
         row++;
       }
+
+      StringX encodedHistory;
+      m_ReadOnlyPasswordHistorySettings = pwhl.hasUndecodedHistory() ||
+                                          !pwhl.TryEncode(encodedHistory);
     } else { // empty history string
       // Get history preferences
       m_KeepPasswordHistory = prefs->GetPref(PWSprefs::SavePasswordHistory);
@@ -3682,10 +3686,12 @@ void AddEditPropSheetDlg::OnUpdateUI(wxUpdateUIEvent& event)
       }
       break;
     }
-    case ID_COMBOBOX_DBC_ACTION:
-    case ID_COMBOBOX_SDBC_ACTION:
     case ID_CHECKBOX_KEEP:
     case ID_SPINCTRL_MAX_PW_HIST:
+      event.Enable(!dbIsReadOnly && !m_ReadOnlyPasswordHistorySettings);
+      break;
+    case ID_COMBOBOX_DBC_ACTION:
+    case ID_COMBOBOX_SDBC_ACTION:
     case ID_GRID_PW_HIST:
     case ID_BUTTON_CLEAR_HIST:
     case ID_BUTTON_COPY_ALL:
@@ -4222,6 +4228,7 @@ int AddEditPropSheetDlg::GetRequiredPWLength() const
 
 void AddEditPropSheetDlg::OnClearPasswordHistory(wxCommandEvent& WXUNUSED(evt))
 {
+  m_ReadOnlyPasswordHistorySettings = false;
   m_AdditionalPasswordHistoryGrid->ClearGrid();
   if (m_AdditionalMaxPasswordHistoryCtrl->TransferDataFromWindow() && m_KeepPasswordHistory && m_MaxPasswordHistory > 0) {
     m_PasswordHistory = towxstring(PWHistList::MakePWHistoryHeader(m_KeepPasswordHistory, m_MaxPasswordHistory));
