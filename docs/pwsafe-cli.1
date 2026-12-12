@@ -17,7 +17,7 @@ pwsafe-cli \- Command-line interface for Password Safe
 .RI [ --ignore-case ]
 .RI [ --subset=<Field><OP><string>[/iI] ]
 .RI [ --fields=f1,f2,... ]
-.RI [ --delete | --update=Field1=Value1,Field2=Value2,... | --print[=field1,field2,...] ]
+.RI [ --delete | --update=Field1=Value1,Field2=Value2,... | --clear=f1,f2,... | --newpass | --print[=field1,field2,...] ]
 .RI [ --yes ]
 .RI [ --generate-totp ]
 .br
@@ -104,6 +104,14 @@ Select the fields to be considered or displayed by the operation, as applicable.
 Delete entries selected by the search or subset expression.
 .IP "--update=Field1=Value1,Field2=Value2,..."
 Update the selected entries with the specified field/value pairs.
+.IP "--clear=f1,f2,..."
+Clear the listed fields of the selected entries. Field names are those listed in the
+.B FIELD NAMES
+section.
+.IP "--newpass"
+Replace the password of each selected entry with a newly generated random one.
+The password policy named by the entry is used if it exists, otherwise the
+entry's own password policy, otherwise the default password policy.
 .IP "--print[=field1,field2,...]"
 Print matching entries. If fields are supplied, print the specified fields only.
 .IP "--yes"
