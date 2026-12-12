@@ -488,7 +488,7 @@ void PasswordSafeFrame::RegisterLanguageMenuItems() {
   // Using unlocalized language names here, it will be translated in AddLanguageMenu
   AddLanguage( ID_LANGUAGE_ARABIC,    wxLANGUAGE_ARABIC,             L"Arabic"   );  /* code: 'ar' */
   AddLanguage( ID_LANGUAGE_CHINESE,   wxLANGUAGE_CHINESE_SIMPLIFIED, L"Chinese"  );  /* code: 'zh_CN' */
-  AddLanguage( ID_LANGUAGE_CZECH,     wxLANGUAGE_CZECH,              L"Czech"    );  /* code: 'cz' */
+  AddLanguage( ID_LANGUAGE_CZECH,     wxLANGUAGE_CZECH,              L"Czech"    );  /* code: 'cs' */
   AddLanguage( ID_LANGUAGE_DANISH,    wxLANGUAGE_DANISH,             L"Danish"   );  /* code: 'da' */
   AddLanguage( ID_LANGUAGE_DUTCH,     wxLANGUAGE_DUTCH,              L"Dutch"    );  /* code: 'nl' */
   AddLanguage( ID_LANGUAGE_ENGLISH,   wxLANGUAGE_ENGLISH,            L"English"  );  /* code: 'en' */
