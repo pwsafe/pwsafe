@@ -167,6 +167,10 @@ template<class T> void Format(T &s, const TCHAR *fmt, ...)
 
   unsigned int len = pws_os::GetStringBufSize(fmt, args);
   va_end(args);//after using args we should reset list
+  if (len == 0) {
+    s.clear();
+    return;
+  }
   va_start(args, fmt);
 
   TCHAR *buffer = new TCHAR[len];
@@ -187,6 +191,10 @@ template<class T> void Format(T &s, int fmt, ...)
 
   unsigned int len = pws_os::GetStringBufSize(fmt_str.c_str(), args);
   va_end(args);//after using args we should reset list
+  if (len == 0) {
+    s.clear();
+    return;
+  }
   va_start(args, fmt);
 
   TCHAR *buffer = new TCHAR[len];
