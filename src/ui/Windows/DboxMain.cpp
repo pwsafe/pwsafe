@@ -3181,7 +3181,7 @@ void DboxMain::UpdateStatusBar()
     dc.DrawText(m_lastclipboardaction, &rectPane, DT_CALCRECT);
     m_StatusBar.GetPaneInfo(CPWStatusBar::SB_CLIPBOARDACTION, uiID, uiStyle, iWidth);
     m_StatusBar.SetPaneInfo(CPWStatusBar::SB_CLIPBOARDACTION, uiID, uiStyle, rectPane.Width());
-    m_StatusBar.SetPaneText(CPWStatusBar::SB_CLIPBOARDACTION, m_lastclipboardaction);
+    m_StatusBar.SetClipboardActionText(m_lastclipboardaction);
 
     s = m_core.HasDBChanged() ? L"*" : L" ";
     s += m_core.HaveDBPrefsChanged() ? L"\u00b0" : L" ";
@@ -3233,7 +3233,7 @@ void DboxMain::UpdateStatusBar()
 
     m_StatusBar.GetPaneInfo(CPWStatusBar::SB_CLIPBOARDACTION, uiID, uiStyle, iWidth);
     m_StatusBar.SetPaneInfo(CPWStatusBar::SB_CLIPBOARDACTION, uiID, uiStyle, rectPane.Width());
-    m_StatusBar.SetPaneText(CPWStatusBar::SB_CLIPBOARDACTION, L" ");
+    m_StatusBar.SetClipboardActionText(L" ");
 
     m_StatusBar.GetPaneInfo(CPWStatusBar::SB_MODIFIED, uiID, uiStyle, iWidth);
     m_StatusBar.SetPaneInfo(CPWStatusBar::SB_MODIFIED, uiID, uiStyle, rectPane.Width());

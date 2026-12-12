@@ -41,6 +41,12 @@ public:
   void SetFileStatus(const bool bFileOpen, const bool bFileReadOnly)
   {m_bFileOpen = bFileOpen; m_bFileReadOnly = bFileReadOnly;}
 
+  // Set the text of the clipboard action pane. If the text differs from
+  // what was last set, the pane is left blank briefly before the new text
+  // is shown, as a visual cue that something was copied.
+  // Use this instead of SetPaneText for this pane.
+  void SetClipboardActionText(const CString &csText);
+
 protected:
   //{{AFX_MSG(CPWStatusBar)
   afx_msg int OnCreate(LPCREATESTRUCT lpCreateStruct);
@@ -64,4 +70,9 @@ private:
   CPoint m_HoverSBPoint;
   int m_HoverSBnPane;
   bool m_bUseToolTips, m_bMouseInWindow, m_bFileReadOnly, m_bFileOpen;
+
+  // Clipboard action pane: timer is non-zero while the pane is blanked,
+  // waiting to show the text
+  UINT_PTR m_nFlashSBTimerID;
+  CString m_csClipboardActionText;
 };

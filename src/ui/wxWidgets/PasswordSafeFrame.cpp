@@ -2174,8 +2174,14 @@ void PasswordSafeFrame::OnTotpCopyAuthCodeTimer(wxTimerEvent& WXUNUSED(event))
   // Update the auth code in the clipboard
   auto totpData = GetTotpData(item);
   if (s_LatestAuthCode != totpData.first) {
+    // The code may already be in the clipboard, e.g., on the first timer event
+    // after the user copied it. Copying it again would needlessly update the
+    // status bar's clipboard action text.
+    const bool isCurrentAuthCodeInClipboard = Clipboard::GetInstance()->HasData(totpData.first);
     s_LatestAuthCode = totpData.first;
-    DoCopyAuthCode(item);
+    if (!isCurrentAuthCodeInClipboard) {
+      DoCopyAuthCode(item);
+    }
     return;
   }
 }
@@ -3072,7 +3078,7 @@ void PasswordSafeFrame::UpdateStatusBar()
     wxString text;
     // SB_DBLCLICK pane is set per selected entry, not here
 
-    m_statusBar->SetStatusText(m_LastClipboardAction, StatusBar::Field::CLIPBOARDACTION);
+    m_statusBar->SetClipboardActionText(m_LastClipboardAction);
 
     text  = m_core.HasDBChanged()       ? wxT("*") : wxT(" ");
     text += m_core.HaveDBPrefsChanged() ? wxT("°") : wxT(" ");
@@ -3093,7 +3099,7 @@ void PasswordSafeFrame::UpdateStatusBar()
   }
   else { // no open file
     m_statusBar->SetStatusText(PWSprefs::GetDCAdescription(-1), StatusBar::Field::DOUBLECLICK);
-    m_statusBar->SetStatusText(wxEmptyString, StatusBar::Field::CLIPBOARDACTION);
+    m_statusBar->SetClipboardActionText(wxEmptyString);
     m_statusBar->SetStatusText(wxEmptyString, StatusBar::Field::MODIFIED);
     m_statusBar->SetStatusText(wxEmptyString, StatusBar::Field::READONLY);
     m_statusBar->SetStatusText(wxEmptyString, StatusBar::Field::NUM_ENT);
