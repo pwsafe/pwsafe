@@ -40,6 +40,7 @@ mos: $(MOS)
 
 $(POT) : $(SRCS)
 	@xgettext --default-domain=$(DOMAIN) --from-code=UTF-8 --language=C++ --keyword=_ --keyword=wxTRANSLATE --output=$@ $^
+	sed -i -e 's,\.\./\.\./\.\.,src,g' $@
 
 $(POS) : $(POT)
 	@msgmerge --update --backup=off $@ $^
