@@ -660,7 +660,7 @@ of the contents.
     algorithm identifier. Its privateKey field contains a SEC 1
     ECPrivateKey with the uncompressed public key. Omit the PKCS #8
     attributes and the ECPrivateKey curve parameters.
-    https://www.rfc-editor.org/rfc/rfc5915.html#section-1
+    https://www.secg.org/sec1-v2.pdf#page=115
 
     For ML-DSA-65 and ML-DSA-87, use the seed-only OneAsymmetricKey
     form (v1) with the optional fields omitted. Use the OID for the
