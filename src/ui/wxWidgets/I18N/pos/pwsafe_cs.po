@@ -8,9 +8,9 @@ msgstr ""
 "Project-Id-Version: Password Safe\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-12 11:26-0700\n"
-"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
-"Language-Team: LANGUAGE <LL@li.org>\n"
+"PO-Revision-Date: 2026-12-13 18:22+0100\n"
+"Last-Translator: Milan Zabka <milan@zabka.top>\n"
+"Language-Team: \n"
 "Language: cs\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -34,7 +34,7 @@ msgstr "Datum sestavení:"
 
 #: src/ui/wxWidgets/AboutDlg.cpp:128
 msgid "Check"
-msgstr "Ověř"
+msgstr "Ověřte"
 
 #: src/ui/wxWidgets/AboutDlg.cpp:130
 msgid ""
@@ -43,12 +43,12 @@ msgid ""
 "The '--share=network' permission is required for this check."
 msgstr ""
 "Je vyžadován přístup k internetu: ujistěte se, že aplikace Flatpak má "
-"povolen přístup k síti.\n"
+"povolen přístup na internet.\n"
 "Pro tuto kontrolu je vyžadováno oprávnění '--share=network'."
 
 #: src/ui/wxWidgets/AboutDlg.cpp:134
 msgid " for the latest version."
-msgstr " pro nejnovější verzi."
+msgstr " nejnovější verzi."
 
 #: src/ui/wxWidgets/AboutDlg.cpp:141
 msgid "Visit the "
@@ -64,7 +64,7 @@ msgstr "."
 
 #: src/ui/wxWidgets/AboutDlg.cpp:150
 msgid "See LICENSE for open source details."
-msgstr "Pro detaily o open source se podívejte na LICENCI"
+msgstr "Pro detaily o open source se podívejte na LICENSE"
 
 #: src/ui/wxWidgets/AboutDlg.cpp:153
 msgid "Copyright (c) 2003-2026 Rony Shapiro"
@@ -108,11 +108,11 @@ msgid ""
 msgstr ""
 "Z bezpečnostních důvodů databáze musí být zavřena než se připojíte k "
 "internetu.\n"
-"Stiskněte OK pro zavření databáze a pokračování (Změny budou uloženy)"
+"Stiskněte OK pro zavření databáze a pokračování (Změny budou uloženy)."
 
 #: src/ui/wxWidgets/AboutDlg.cpp:416
 msgid "Confirm Close Dialog"
-msgstr "Potvrdit ukončovací dialog"
+msgstr "Potvrdit uzavření databáze"
 
 #: src/ui/wxWidgets/AboutDlg.cpp:485
 msgid "Trying to contact server..."
@@ -140,7 +140,7 @@ msgid ""
 "to update to the latest version."
 msgstr ""
 "K aktualizaci na nejnovější verzi použijte příkaz 'flatpak update' nebo "
-"obchod se softwarem vašeho systému."
+"obchod s aplikacemi ve vašem systému."
 
 #: src/ui/wxWidgets/AboutDlg.cpp:555
 msgid "Visit the Password Safe website to download the latest version."
@@ -251,7 +251,7 @@ msgstr "Prohlížet"
 #: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:337
 #: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:1697
 msgid "Browse + Auto Type"
-msgstr "Procházet + automatické zadávání"
+msgstr "Prohlížet + automatické zadávání"
 
 #: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:338
 #: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:1698
@@ -281,7 +281,7 @@ msgstr "Uprav/Zobraz záznam"
 #: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:343
 #: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:1703
 msgid "Execute Run command"
-msgstr "Provést příkaz Spustit"
+msgstr "Provést Spusť příkaz"
 
 #: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:344
 #: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:1704
@@ -295,7 +295,7 @@ msgstr "Obecné"
 
 #: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:367
 msgid "Additional"
-msgstr "Doplňkový"
+msgstr "Další"
 
 #: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:373
 msgid "Dates and Times"
@@ -312,11 +312,11 @@ msgstr "Příloha"
 #: src/ui/wxWidgets/PWFiltersTable.cpp:317
 #: src/ui/wxWidgets/PasswordPolicyDlg.h:70 src/core/core_st.cpp:173
 msgid "Password Policy"
-msgstr "Pravidlo tvorby hesla"
+msgstr "Pravidla tvorby hesla"
 
 #: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:404
 msgid "Set Date/Time"
-msgstr "Nastavit datum/čas"
+msgstr "Datum/čas nastavení"
 
 #: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:405
 #: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:496
@@ -359,7 +359,7 @@ msgstr "Potvrdit"
 
 #: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:536
 msgid "&Alias To..."
-msgstr "&Přezdívka pro..."
+msgstr "&Alias pro..."
 
 #: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:543
 msgid "Authentication Code"
@@ -418,7 +418,7 @@ msgstr "Smazat"
 #: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:610
 #: src/core/core_st.cpp:151
 msgid "Custom Fields"
-msgstr "Uživatelská pole"
+msgstr "Vlastní pole"
 
 #: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:640
 #, c-format
@@ -429,7 +429,7 @@ msgstr "Automatické zadávání (výchozí řetězec: %s)"
 #: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:141
 #: src/core/core_st.cpp:85 src/core/core_st.cpp:176
 msgid "Run Command"
-msgstr "Provede příkaz"
+msgstr "Spusť příkaz"
 
 #: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:652
 msgid ""
@@ -439,7 +439,7 @@ msgid ""
 "password, etc."
 msgstr ""
 "Toto pole lze použít k zadání příkazu nebo programu, který se spustí akcí "
-"'Provést příkaz' (z nabídky Úpravy nebo z místní nabídky pravého tlačítka). "
+"'Spusť příkaz' (z nabídky Úpravy nebo z místní nabídky pravého tlačítka). "
 "Password Safe může příkazu předat argumenty, jako je uživatelské jméno, "
 "heslo atd. záznamu."
 
@@ -461,13 +461,13 @@ msgid ""
 "Enter the authentication secret key. This is usually taken from the "
 "authenticator setup page."
 msgstr ""
-"Zadejte tajný ověřovací klíč. Obvykle jej najdete na stránce nastavení "
-"ověřovací aplikace."
+"Zadejte tajný klíč ověřování. Obvykle jej najdete na stránce nastavení "
+"ověřovatele."
 
 #: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:685
 #: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:2248
 msgid "Show authentication secret"
-msgstr "Zobrazit ověřovací tajemství"
+msgstr "Zobrazit ověřovací tajný klíč"
 
 #: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:694
 #: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:235
@@ -477,7 +477,7 @@ msgstr "Historie hesel"
 
 #: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:699
 msgid "Keep"
-msgstr "Zanechat"
+msgstr "Ponechat"
 
 #: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:714
 msgid "last passwords"
@@ -497,7 +497,7 @@ msgstr "Heslo vyprší"
 
 #: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:758
 msgid "On"
-msgstr "Zapnuto"
+msgstr "Dne"
 
 #: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:771
 msgid "In"
@@ -589,7 +589,7 @@ msgstr "Pravidla tvorby náhodného hesla"
 #: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:861
 #: src/ui/wxWidgets/PasswordPolicyDlg.cpp:158
 msgid "Use Named Policy"
-msgstr "Použij pojmenovanou politiku"
+msgstr "Použít vlastní politiku"
 
 #: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:876
 #: src/ui/wxWidgets/PasswordPolicyDlg.cpp:178
@@ -599,7 +599,7 @@ msgstr "Délka hesla:"
 #: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:894
 #: src/ui/wxWidgets/PasswordPolicyDlg.cpp:195
 msgid "Use lowercase letters"
-msgstr "Použij malá písmena"
+msgstr "Použít malá písmena"
 
 #: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:900
 #: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:924
@@ -622,19 +622,19 @@ msgstr ")"
 #: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:918
 #: src/ui/wxWidgets/PasswordPolicyDlg.cpp:219
 msgid "Use UPPERCASE letters"
-msgstr "Použij VELKÁ písmena (U)"
+msgstr "Použít VELKÁ písmena"
 
 #: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:942
 #: src/ui/wxWidgets/PasswordPolicyDlg.cpp:243
 #: src/core/core_st.cpp:298
 msgid "Use digits"
-msgstr "Použij číslice"
+msgstr "Použít číslice"
 
 #: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:966
 #: src/ui/wxWidgets/PasswordPolicyDlg.cpp:267
 #: src/core/core_st.cpp:300
 msgid "Use symbols"
-msgstr "Použij symboly"
+msgstr "Použít symboly"
 
 #: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:968
 #: src/ui/wxWidgets/PasswordPolicyDlg.cpp:269
@@ -724,13 +724,11 @@ msgstr "Typ média:"
 
 #: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:1072
 msgid "Creation Date:"
-msgstr "Termín vyhotovení:"
+msgstr "Datum vytvoření:"
 
 #: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:1077
 msgid "File Size:"
-msgstr ""
-"Tato zpráva se zobrazí, pokud se ověření maximální velikosti souboru "
-"nezdaří.:"
+msgstr "Velikost souboru:"
 
 #: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:1082
 msgid "File Creation Date:"
@@ -759,7 +757,7 @@ msgstr "Náhled není k dispozici kvůli chybě"
 
 #: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:1282
 msgid "No preview available - unsupported media type"
-msgstr "Náhled není k dispozici – nepodporovaný typ média"
+msgstr "Náhled není k dispozici - nepodporovaný typ média"
 
 #: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:1304
 msgid "Image Preview"
@@ -897,7 +895,7 @@ msgstr "Platnost nikdy nevyprší"
 
 #: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:1933
 msgid "[Notes hidden - click here to display]"
-msgstr "[Skrytá poznámka - klikni zde pro zobrazení]"
+msgstr "[Poznámky skryté - klikni zde pro zobrazení]"
 
 #: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:2002
 #: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:2028
@@ -905,11 +903,11 @@ msgstr "[Skrytá poznámka - klikni zde pro zobrazení]"
 #: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:4338
 #: src/core/core_st.cpp:90
 msgid "Default Policy"
-msgstr "Výchozí pravidla hesla"
+msgstr "Výchozí politika hesel"
 
 #: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:2056
 msgid "Couldn't generate password - invalid policy"
-msgstr "Nelze vygenerovat heslo – neplatná pravidla"
+msgstr "Nelze vygenerovat heslo - neplatná pravidla"
 
 #: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:2169
 #: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:2190
@@ -917,8 +915,8 @@ msgid ""
 "On changing this entry of type Shortcut Base to an Alias all Shortcut to "
 "this entry will be removed!"
 msgstr ""
-"Při změně tohoto záznamu typu Základ zkratky na přezdívku budou odstraněny "
-"všechny zkratky na tento záznam!"
+"Při změně tohoto záznamu (je typu základní záznam odkazu) na alias budou odstraněny "
+"všechny odkazy na tento záznam!"
 
 #: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:2169
 #: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:2190
@@ -932,11 +930,11 @@ msgstr "Varování"
 
 #: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:2193
 msgid "Shortcut or Alias selected, use Base entry instead"
-msgstr "Vybrána zkratka nebo přezdívka, použijte místo ní základní záznam"
+msgstr "Vybrán odkaz nebo alias, použijte místo toho základní záznam"
 
 #: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:2239
 msgid "Hide authentication secret"
-msgstr "Skrýt ověřovací tajemství"
+msgstr "Skrýt ověřovací tajný klíč"
 
 #: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:2259
 msgid "Hide authentication code"
@@ -954,7 +952,7 @@ msgstr "Zobrazit heslo"
 
 #: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:2357
 msgid "Alias:"
-msgstr "Přezdívka:"
+msgstr "Alias:"
 
 #: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:2360
 #: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:2385
@@ -972,7 +970,7 @@ msgstr "Tento záznam musí mít %ls"
 
 #: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:2434
 msgid "title"
-msgstr "titul"
+msgstr "název"
 
 #: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:2434
 msgid "password"
@@ -1007,7 +1005,7 @@ msgstr ""
 msgid ""
 "An entry or shortcut with the same Group, Title and Username already exists."
 msgstr ""
-"Záznam nebo zkratka se stejnou skupinou, názvem a uživatelským jménem již "
+"Záznam nebo odkaz se stejnou skupinou, názvem a uživatelským jménem již "
 "existuje."
 
 #: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:2513
@@ -1021,7 +1019,7 @@ msgstr "Ověřovací kód vyžaduje tajný klíč na kartě Další."
 #: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:2691
 #: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:3144
 msgid "Alias Password Error"
-msgstr "Chyba hesla přezdívky"
+msgstr "Chyba hesla aliasu"
 
 #: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:3627
 msgid "&Show"
@@ -1033,7 +1031,7 @@ msgstr "&Skryj"
 
 #: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:4138
 msgid "Total Length of policy too small"
-msgstr "Celková délka v pravidlech je příliš malá"
+msgstr "Celková délka v politice hesel je příliš malá"
 
 #: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:4151
 msgid "With password length at least one of the flags has to be set"
@@ -1077,7 +1075,7 @@ msgstr ""
 #: src/ui/wxWidgets/PropertiesDlg.cpp:488
 #: src/ui/wxWidgets/QueryCancelDlg.cpp:52
 msgid "Discard"
-msgstr "Zrušit"
+msgstr "Zahodit"
 
 #: src/ui/wxWidgets/AdvancedSelectionDlg.cpp:65
 msgid "&Restrict to a subset of entries:"
@@ -1085,7 +1083,7 @@ msgstr "&Omezit na podmnožinu záznamů:"
 
 #: src/ui/wxWidgets/AdvancedSelectionDlg.cpp:72
 msgid "&Where"
-msgstr "&kde"
+msgstr "&Kde"
 
 #: src/ui/wxWidgets/AdvancedSelectionDlg.cpp:89
 msgid "the &following text:"
@@ -1140,7 +1138,7 @@ msgstr "Shodné položky"
 
 #: src/ui/wxWidgets/CompareDlg.cpp:169
 msgid "&View Report"
-msgstr "&Zobraz výstup"
+msgstr "&Zobraz zprávu"
 
 #: src/ui/wxWidgets/CompareDlg.cpp:173
 #: src/ui/wxWidgets/PasswordSafeFrame.cpp:724
@@ -1235,7 +1233,7 @@ msgstr "&Kopírovat tento "
 
 #: src/ui/wxWidgets/CompareDlg.cpp:811
 msgid "Current safe was opened read-only"
-msgstr "Aktuální trezor byl otevřen jen pro čtení"
+msgstr "Aktuální databáze byla otevřena jen pro čtení"
 
 #: src/ui/wxWidgets/CompareDlg.cpp:818
 #, c-format
@@ -1285,7 +1283,7 @@ msgstr ""
 #: src/ui/wxWidgets/CompareDlg.cpp:922
 #, c-format
 msgid "Entries only in current database (%ls):"
-msgstr "Záznami pouze v současné databázi (%ls):"
+msgstr "Záznamy pouze v současné databázi (%ls):"
 
 #: src/ui/wxWidgets/CompareDlg.cpp:935
 #, c-format
@@ -1294,7 +1292,7 @@ msgstr "Záznamy pouze v porovnávané databázi (%ls):"
 
 #: src/ui/wxWidgets/CompareDlg.cpp:948
 msgid "Entries in both databases but with differences:"
-msgstr "Záznami v obou databázích, ale s rozdíly:"
+msgstr "Záznamy v obou databázích, ale s rozdíly:"
 
 #: src/ui/wxWidgets/CompareDlg.cpp:955
 msgid "\t\thas differences in the following fields: "
@@ -1314,12 +1312,12 @@ msgstr "Vytvoř odkaz"
 
 #: src/ui/wxWidgets/CreateShortcutDlg.cpp:176
 msgid "Enter the shortcut properties to the selected base entry."
-msgstr "Zadejte vlastnosti zkratky na vybraný základní záznam."
+msgstr "Zadejte vlastnosti odkazu na vybraný základní záznam."
 
 #: src/ui/wxWidgets/CreateShortcutDlg.cpp:179
 #: src/ui/wxWidgets/EditShortcutDlg.cpp:231
 msgid "Shortcut"
-msgstr "Zkratka"
+msgstr "Odkaz"
 
 #: src/ui/wxWidgets/CreateShortcutDlg.cpp:183
 #: src/ui/wxWidgets/CreateShortcutDlg.cpp:205
@@ -1342,7 +1340,7 @@ msgstr "Základní záznam"
 
 #: src/ui/wxWidgets/CreateShortcutDlg.cpp:348
 msgid "Shortcut to "
-msgstr "Zkratka na "
+msgstr "Odkaz na "
 
 #: src/ui/wxWidgets/CryptKeyEntryDlg.cpp:48
 msgid "Encryption"
@@ -1443,7 +1441,7 @@ msgid ""
 "Incorrect master password, not a Password Safe database,\n"
 "or a corrupt database."
 msgstr ""
-"Nesprávné hlavní heslo, nikoli databáze Password Safe,\n"
+"Nesprávné hlavní heslo, nejde o databázi Password Safe,\n"
 "nebo poškozená databáze."
 
 #: src/ui/wxWidgets/DbSelectionPanel.cpp:145
@@ -1541,7 +1539,7 @@ msgstr "Uprav odkaz"
 
 #: src/ui/wxWidgets/EditShortcutDlg.cpp:228
 msgid "Edit the shortcut properties to the selected base entry."
-msgstr "Upravte vlastnosti zkratky na vybraný základní záznam."
+msgstr "Upravte vlastnosti odkazu na vybraný základní záznam."
 
 #: src/ui/wxWidgets/EditShortcutDlg.cpp:255
 msgid "Target last changed on:"
@@ -1614,7 +1612,7 @@ msgstr "Virtuální klávesnice"
 msgid ""
 "Could not launch xvkbd.  Please make sure it's installed and in your PATH"
 msgstr ""
-"Nelze spustit xvkbd.  Ujistěte se, že je nainstalován a v proměnné PATH"
+"Nelze spustit xvkbd. Ujistěte se, že je nainstalován a v proměnné PATH"
 
 #: src/ui/wxWidgets/ExternalKeyboardButton.cpp:96
 #: src/ui/wxWidgets/ExternalKeyboardButton.cpp:104
@@ -1625,12 +1623,12 @@ msgstr "Nelze spustit externí klávesnici na obrazovce"
 
 #: src/ui/wxWidgets/ExternalKeyboardButton.cpp:103
 msgid "Could not launch xvkbd.  Please make sure it's in your PATH"
-msgstr "Nelze spustit xvkbd.  Ujistěte se, že je v proměnné PATH"
+msgstr "Nelze spustit xvkbd. Ujistěte se, že je v proměnné PATH"
 
 #: src/ui/wxWidgets/ExternalKeyboardButton.cpp:108
 msgid ""
 "Could not launch a new process for xvkbd.  Simultaneous execution disabled?"
-msgstr "Nelze spustit nový proces pro xvkbd.  Je zakázáno souběžné spouštění?"
+msgstr "Nelze spustit nový proces pro xvkbd. Je zakázáno souběžné spouštění?"
 
 #: src/ui/wxWidgets/ExternalKeyboardButton.cpp:122
 msgid ""
@@ -1662,7 +1660,7 @@ msgstr "Neplatná zkratka"
 
 #: src/ui/wxWidgets/ImportTextDlg.cpp:57
 msgid "Import Text Settings"
-msgstr "Importuj textová nastavení"
+msgstr "Nastavení importu textu"
 
 #: src/ui/wxWidgets/ImportTextDlg.cpp:88
 msgid "Import options"
@@ -1718,7 +1716,7 @@ msgstr ""
 
 #: src/ui/wxWidgets/ImportXmlDlg.cpp:31
 msgid "Import XML Settings"
-msgstr "Importuj XML nastavení"
+msgstr "Nastavení importu XML"
 
 #: src/ui/wxWidgets/ImportXmlDlg.cpp:46
 msgid "Import XML file:"
@@ -1838,7 +1836,7 @@ msgstr "Zdroj"
 #: src/ui/wxWidgets/ManageFiltersTable.cpp:350
 #: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:719
 msgid "Apply"
-msgstr "Aplikuj"
+msgstr "Použít"
 
 #: src/ui/wxWidgets/ManageFiltersTable.cpp:352
 msgid "Copy to database"
@@ -1925,11 +1923,11 @@ msgstr "Název politiky"
 
 #: src/ui/wxWidgets/ManagePasswordPoliciesDlg.cpp:254
 msgid "Use count"
-msgstr "Použij počet"
+msgstr "Počet použití"
 
 #: src/ui/wxWidgets/ManagePasswordPoliciesDlg.cpp:265
 msgid "Policy Field"
-msgstr "Pole politiky"
+msgstr "Pravidlo"
 
 #: src/ui/wxWidgets/ManagePasswordPoliciesDlg.cpp:272
 msgid "User Name"
@@ -2113,7 +2111,7 @@ msgstr "Soubory psafe3 (*.psafe3)|*.psafe3|Všechny soubory(*.*; *)|*.*;*"
 #: src/ui/wxWidgets/SafeCombinationEntryDlg.cpp:377
 #: src/ui/wxWidgets/SafeCombinationEntryDlg.cpp:536
 msgid "Lock is done by yourself"
-msgstr "Zámek jste vytvořili vy sami"
+msgstr "Zámek jste vytvořili vy sami (běží další instance aplikace?)"
 
 #: src/ui/wxWidgets/MenuFileHandlers.cpp:196
 #: src/ui/wxWidgets/MenuManageHandlers.cpp:480
@@ -2158,7 +2156,7 @@ msgid ""
 "\n"
 "Click 'No' to exit without saving."
 msgstr ""
-"Nelze vytvořit průběžnou zálohu.  Uložit databázi jinam nebo pod jiným "
+"Nelze vytvořit průběžnou zálohu. Uložit databázi jinam nebo pod jiným "
 "názvem?\n"
 "\n"
 "Klikněte na 'Ne' pro ukončení bez uložení."
@@ -2168,7 +2166,7 @@ msgid ""
 "Unable to create intermediate backup.  Do you wish to save changes to your "
 "database without it?"
 msgstr ""
-"Nelze vytvořit průběžnou zálohu.  Chcete uložit změny v databázi bez ní?"
+"Nelze vytvořit průběžnou zálohu. Chcete uložit změny v databázi bez ní?"
 
 #: src/ui/wxWidgets/MenuFileHandlers.cpp:370
 #: src/ui/wxWidgets/MenuFileHandlers.cpp:378
@@ -2299,7 +2297,7 @@ msgstr "Nelze zjistit, proč byla volána funkce PasswordSafeFrame::OnExportVx"
 
 #: src/ui/wxWidgets/MenuFileHandlers.cpp:808
 msgid "You must save this database before it can be exported."
-msgstr "Ulož před provedením exportu."
+msgstr "Uložte databázi před provedením exportu."
 
 #: src/ui/wxWidgets/MenuFileHandlers.cpp:858
 #, c-format
@@ -2308,7 +2306,7 @@ msgstr "Export databáze: %ls do %ls\r\n"
 
 #: src/ui/wxWidgets/MenuFileHandlers.cpp:874
 msgid "Export complete.  Do you wish to see a detailed report?"
-msgstr "Export dokončen.  Chcete zobrazit podrobný výpis?"
+msgstr "Export dokončen. Chcete zobrazit podrobnou zprávu?"
 
 #: src/ui/wxWidgets/MenuFileHandlers.cpp:885
 msgid "No entries satisfied your selection criteria and so none were exported!"
@@ -2324,7 +2322,7 @@ msgid ""
 "The current database was opened in read-only mode.  You cannot import into "
 "it."
 msgstr ""
-"Aktuální databáze byla otevřena jen pro čtení.  Nelze do ní importovat."
+"Aktuální databáze byla otevřena jen pro čtení. Nelze do ní importovat."
 
 #: src/ui/wxWidgets/MenuFileHandlers.cpp:912
 msgid "Import text"
@@ -2428,7 +2426,7 @@ msgstr "Úplné ale..."
 #: src/ui/wxWidgets/MenuFileHandlers.cpp:1267
 #: src/ui/wxWidgets/MenuFileHandlers.cpp:1335
 msgid "Do you wish to see a detailed report?"
-msgstr "Chcete zobrazit podrobný výpis?"
+msgstr "Chcete zobrazit podrobnou zprávu?"
 
 #: src/ui/wxWidgets/MenuFileHandlers.cpp:1040
 #: src/ui/wxWidgets/SyncWizard.cpp:676
@@ -2468,7 +2466,7 @@ msgstr ""
 
 #: src/ui/wxWidgets/MenuFileHandlers.cpp:1052
 msgid "Missing XSD File - "
-msgstr "Chybí soubor XSD – "
+msgstr "Chybí soubor XSD - "
 
 #: src/ui/wxWidgets/MenuFileHandlers.cpp:1052
 msgid " Build"
@@ -2538,7 +2536,7 @@ msgid ""
 "File: %ls was imported (entries validated %d / imported %d%ls%ls%ls). See "
 "report for details."
 msgstr ""
-"Soubor: %ls byl importován (záznamy zvalidovány %d / importovány "
+"Soubor: %ls byl importován (záznamy ověřeny %d / importovány "
 "%d%ls%ls%ls). Podívejte se na zprávu pro bližší informace."
 
 #: src/ui/wxWidgets/MenuFileHandlers.cpp:1148
@@ -2759,7 +2757,7 @@ msgstr ""
 #: src/ui/wxWidgets/MenuViewHandlers.cpp:231
 #, c-format
 msgid "View Report: %ls"
-msgstr "Zobrazit výpis: %ls"
+msgstr "Zobrazit zprávu: %ls"
 
 #: src/ui/wxWidgets/MenuViewHandlers.cpp:233
 #, c-format
@@ -2770,7 +2768,7 @@ msgstr "Soubor '%ls' nelze číst"
 #: src/ui/wxWidgets/PasswordSafeFrame.cpp:707
 #: src/ui/wxWidgets/PasswordSafeFrame.cpp:2544
 msgid "&Apply current"
-msgstr "&Nastav zvolenou"
+msgstr "&Použít aktuální"
 
 #: src/ui/wxWidgets/MenuViewHandlers.cpp:503
 #: src/ui/wxWidgets/PasswordSafeFrame.cpp:2541
@@ -2824,7 +2822,7 @@ msgstr "RRRRMMMDD_HHMMSS"
 
 #: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:126
 msgid "Incremented Number [001-999]"
-msgstr "Zvyšované číslo [001-999]"
+msgstr "Přírůstkové číslo [001-999]"
 
 #: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:133
 #: src/core/core_st.cpp:82
@@ -2900,7 +2898,7 @@ msgstr "Přechodné zálohy"
 
 #: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:328
 msgid "Create intermediate backups (.ibak) before saving"
-msgstr "Vytvoř zálohu (.ibak) před ukončením"
+msgstr "Vytvoř zálohu (.ibak) před uložením"
 
 #: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:332
 msgid "Backup Name"
@@ -2945,27 +2943,27 @@ msgstr "Aplikace vždy nahoře"
 
 #: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:432
 msgid "Show Username in Tree View"
-msgstr "Zobrazuj jméno"
+msgstr "Zobrazit jméno ve stromovém zobrazení"
 
 #: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:436
 msgid "Show Password in Tree View"
-msgstr "Zobrazuj heslo"
+msgstr "Zobrazit heslo ve stromovém zobrazení"
 
 #: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:440
 msgid "Show Password in Add && Edit"
-msgstr "Zobraz heslo ve formuláři"
+msgstr "Zobrazit heslo při úpravě záznamu"
 
 #: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:444
 msgid "Show Notes in Edit"
-msgstr "Zobraz poznámky ve form"
+msgstr "Zobrazit poznámky při úpravě záznamu"
 
 #: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:448
 msgid "Show Notes as ToolTips in Tree && List views"
-msgstr "Zobraz poznámky jako tipy v &&seznamu strom"
+msgstr "Zobrazit poznámky jako tipy v seznamu a stromu"
 
 #: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:452
 msgid "Word Wrap Notes in Add && Edit"
-msgstr "Zalom text poznámky při editaci"
+msgstr "Zalomit text poznámek při editaci"
 
 #: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:456
 msgid "Put Groups first in Tree View"
@@ -2973,15 +2971,15 @@ msgstr "Zobrazit nejdříve skupiny ve stromovém zobrazení"
 
 #: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:462
 msgid "Warn"
-msgstr "Pozor"
+msgstr "Upozornit"
 
 #: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:477
 msgid "Show Menu Separator"
-msgstr "Zobrazit oddělovač nabídky"
+msgstr "Zobrazit oddělovač na panelu nástrojů"
 
 #: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:481
 msgid "Auto-adjust column width"
-msgstr "Automaticky upravit šířku sloupců"
+msgstr "Automaticky upravit šířku sloupců v zobrazení seznamu"
 
 #: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:485
 msgid "Show Text in Toolbar"
@@ -2989,7 +2987,7 @@ msgstr "Zobrazit text na panelu nástrojů"
 
 #: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:489
 msgid "Show Alias Selection in Add && Edit"
-msgstr "Zobrazit výběr přezdívky v Přidat && Upravit"
+msgstr "Zobrazit výběr aliasu v Přidat && Upravit"
 
 #: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:493
 msgid "days before passwords expire"
@@ -3013,7 +3011,7 @@ msgstr "Počáteční stromové zobrazení"
 
 #: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:530
 msgid "Confirm deletion of items"
-msgstr "Potvrdit mazání položek"
+msgstr "Potvrdit mazání záznamů"
 
 #: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:534
 msgid "Record last access times"
@@ -3033,7 +3031,7 @@ msgstr "Akce při Shift+dvojkliku:"
 
 #: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:575
 msgid "Minimize after Autotype"
-msgstr "Minimalizovat po Automatickém zadávání"
+msgstr "Minimalizovat po automatickém zadávání"
 
 #: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:582
 msgid "Default Autotype string:"
@@ -3057,11 +3055,11 @@ msgstr "Vyzvat uživatele k nastavení výchozího uživatelského jména"
 
 #: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:611
 msgid "Alternate Browser"
-msgstr "Alternativní browser"
+msgstr "Alternativní prohlížeč"
 
 #: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:625
 msgid "Browser Command Line parameters"
-msgstr "Procházet parametry příkazové řádky"
+msgstr "Parametry příkazové řádky prohlížeče"
 
 #: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:670
 msgid "previous passwords per entry"
@@ -3073,7 +3071,7 @@ msgstr "Vypršení platnosti výchozího hesla (dny)"
 
 #: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:692
 msgid "Manage password history of current entries"
-msgstr "Spravovat historii hesel současného záznamu"
+msgstr "Spravovat historii hesel současných záznamů"
 
 #: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:695
 msgid "No change"
@@ -3093,11 +3091,11 @@ msgstr "Nastavit maximální počet uložených hesel na hodnotu uvedenou výše
 
 #: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:711
 msgid "Clear password history for ALL entries"
-msgstr "Vymaž histori hesel pro VŠECHNY záznamy"
+msgstr "Vymaž historii hesel pro VŠECHNY záznamy"
 
 #: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:715
 msgid "Apply these changes to Protected Entries (if required)."
-msgstr "Aplikuj tyto změny na chráněné záznamy (pokud potřeba)."
+msgstr "Aplikuj tyto změny na uzamčené záznamy (pokud potřeba)."
 
 #: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:738
 msgid "Clear clipboard upon minimize"
@@ -3109,11 +3107,11 @@ msgstr "Vymaž schránku před ukončením"
 
 #: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:746
 msgid "Confirm copy of password to clipboard"
-msgstr "Potvrďte kopii hesla do schránky"
+msgstr "Potvrdit zkopírování hesla do schránky"
 
 #: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:750
 msgid "'Browse to URL' copies password to clipboard"
-msgstr "'Jdi na odkaz' pro zkopírování hesla"
+msgstr "'Jdi na odkaz' zkopíruje heslo do schránky"
 
 #: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:754
 msgid "Lock password database on minimize"
@@ -3122,7 +3120,7 @@ msgstr "Zamknout databázi hesel při minimalizaci"
 #: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:758
 msgid "Lock password database on workstation lock (Not Implemented)"
 msgstr ""
-"Zamknout databázi hesel při zamknutí pracovní stanice (není implementováno)"
+"Zamknout databázi hesel při uzamčení počítače (není implementováno)"
 
 #: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:764
 msgid "Lock password database after"
@@ -3134,7 +3132,7 @@ msgstr "minut nečinnosti"
 
 #: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:784
 msgid "Unlock Difficulty:"
-msgstr "Odemknout obtížnost:"
+msgstr "Obtížnost odemčení:"
 
 #: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:792
 msgid "Standard"
@@ -3171,7 +3169,7 @@ msgstr "Zdá se, že vaše aktuální prostředí nepodporuje systémovou lištu
 
 #: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:881
 msgid "Recent Password Safe Databases"
-msgstr "Nedávné databáze trezoru hesel"
+msgstr "Nedávné databáze Password Safe"
 
 #: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:900
 msgid "databases"
@@ -3262,7 +3260,7 @@ msgstr "Hexadecimální volba je neslučitelná s ostatními volbami."
 #: src/ui/wxWidgets/PasswordPolicyDlg.cpp:464
 msgid ""
 "Hexadecimal passwords must have even length - each byte is two characters"
-msgstr "Šestnáctková hesla musí mít sudou délku – každý bajt jsou dva znaky"
+msgstr "Šestnáctková hesla musí mít sudou délku - každý bajt jsou dva znaky"
 
 #: src/ui/wxWidgets/PasswordPolicyDlg.cpp:469
 msgid ""
@@ -3282,7 +3280,7 @@ msgstr "Délka hesla je menší než suma 'alespoň' omezení"
 
 #: src/ui/wxWidgets/PasswordPolicyDlg.cpp:492
 msgid "Policy name cannot be blank"
-msgstr "Název pravidel nesmí být prázdný"
+msgstr "Název politiky nesmí být prázdný"
 
 #: src/ui/wxWidgets/PasswordPolicyDlg.cpp:497
 msgid "Policy name is already in use"
@@ -3290,11 +3288,11 @@ msgstr "Název politiky je již používán"
 
 #: src/ui/wxWidgets/PasswordPolicyDlg.cpp:502
 msgid "Default policy name is not allowed"
-msgstr "Název výchozích pravidel není povolen"
+msgstr "Název výchozí politiky není povolen"
 
 #: src/ui/wxWidgets/PasswordPolicyDlg.cpp:508
 msgid "Policy Error"
-msgstr "Chyba pravidel"
+msgstr "Chyba politiky"
 
 #: src/ui/wxWidgets/PasswordSafeFrame.cpp:568
 msgid "&New..."
@@ -3310,7 +3308,7 @@ msgstr "&Odemknout\tCtrl+I"
 
 #: src/ui/wxWidgets/PasswordSafeFrame.cpp:577
 msgid "&Lock\tCtrl+J"
-msgstr "&Zámek\tCtrl+J"
+msgstr "&Zamknout\tCtrl+J"
 
 #: src/ui/wxWidgets/PasswordSafeFrame.cpp:592
 msgid "&Recent Databases..."
@@ -3318,7 +3316,7 @@ msgstr "&Nedávné databáze..."
 
 #: src/ui/wxWidgets/PasswordSafeFrame.cpp:599
 msgid "Clear Recently Opened List"
-msgstr "Vymazat nedávno otevřený seznam"
+msgstr "Vymazat seznam nedávno otevřených"
 
 #: src/ui/wxWidgets/PasswordSafeFrame.cpp:601
 msgid "&Save..."
@@ -3339,11 +3337,11 @@ msgstr "v&2 formát..."
 
 #: src/ui/wxWidgets/PasswordSafeFrame.cpp:608
 msgid "v&4 format (EXPERIMENTAL)..."
-msgstr "formát v&4 (EXPERIMENTÁLNÍ)..."
+msgstr "Formát v&4 (EXPERIMENTÁLNÍ)..."
 
 #: src/ui/wxWidgets/PasswordSafeFrame.cpp:609
 msgid "&Plain Text (tab separated)..."
-msgstr "&Prostý text (oddělovač = tabulátor)..."
+msgstr "&Prostý text (oddělovač = tab)..."
 
 #: src/ui/wxWidgets/PasswordSafeFrame.cpp:610
 #: src/ui/wxWidgets/PasswordSafeFrame.cpp:615
@@ -3372,7 +3370,7 @@ msgstr "&Sloučit..."
 
 #: src/ui/wxWidgets/PasswordSafeFrame.cpp:620
 msgid "&Compare..."
-msgstr "&Porovnej..."
+msgstr "&Porovnat..."
 
 #: src/ui/wxWidgets/PasswordSafeFrame.cpp:621
 msgid "S&ynchronize..."
@@ -3389,7 +3387,7 @@ msgstr "&Vlastnosti"
 
 #: src/ui/wxWidgets/PasswordSafeFrame.cpp:626
 msgid "E&xit"
-msgstr "O&dejít"
+msgstr "U&končit"
 
 #: src/ui/wxWidgets/PasswordSafeFrame.cpp:627
 msgid "&File"
@@ -3455,7 +3453,7 @@ msgstr "Zobrazit heslo jako &QR kód"
 
 #: src/ui/wxWidgets/PasswordSafeFrame.cpp:659
 msgid "Copy Aut&h Code to Clipboard\tAlt+2"
-msgstr "Kopírování kódu Aut&h do schránky\tAlt+2"
+msgstr "Kopíruj o&věřovací kód do schránky\tAlt+2"
 
 #: src/ui/wxWidgets/PasswordSafeFrame.cpp:660
 msgid "Display Auth Code\tAlt+Ctrl+2"
@@ -3463,7 +3461,7 @@ msgstr "Zobrazit ověřovací kód\tAlt+Ctrl+2"
 
 #: src/ui/wxWidgets/PasswordSafeFrame.cpp:661
 msgid "Copy &Notes to Clipboard\tCtrl+G"
-msgstr "Kopíruj &Poznámku do schránky\tCtrl+G"
+msgstr "Kopíruj &poznámky do schránky\tCtrl+G"
 
 #: src/ui/wxWidgets/PasswordSafeFrame.cpp:662
 msgid "Copy URL to Clipboard\tCtrl+Alt+L"
@@ -3488,7 +3486,7 @@ msgstr "Odeslat &e-mail"
 #: src/ui/wxWidgets/PasswordSafeFrame.cpp:1956
 #: src/ui/wxWidgets/SystemTray.cpp:281
 msgid "&Run Command"
-msgstr "&Vykonej příkaz"
+msgstr "&Spusť příkaz"
 
 #: src/ui/wxWidgets/PasswordSafeFrame.cpp:667
 msgid "Perform Auto&type\tCtrl+T"
@@ -3501,7 +3499,7 @@ msgstr "Vytvoř &odkaz"
 
 #: src/ui/wxWidgets/PasswordSafeFrame.cpp:669
 msgid "Go to Base entry"
-msgstr "Běž na základní záznam"
+msgstr "Přejít na základní záznam"
 
 #: src/ui/wxWidgets/PasswordSafeFrame.cpp:680
 msgid "Flattened &List"
@@ -3551,7 +3549,7 @@ msgstr "Rozbalit vše"
 #: src/ui/wxWidgets/PasswordSafeFrame.cpp:697
 #: src/ui/wxWidgets/ToolbarButtons.h:262
 msgid "Collapse All"
-msgstr "Sbal vše"
+msgstr "Sbalit vše"
 
 #: src/ui/wxWidgets/PasswordSafeFrame.cpp:700
 msgid "&Unsaved Changes"
@@ -3567,19 +3565,19 @@ msgstr "Výsledky posledního hledání"
 
 #: src/ui/wxWidgets/PasswordSafeFrame.cpp:703
 msgid "Subviews"
-msgstr "Podpohledy"
+msgstr "Zobrazit jenom"
 
 #: src/ui/wxWidgets/PasswordSafeFrame.cpp:706
 msgid "&New/Edit Filter..."
-msgstr "&Nový/uprav filtr..."
+msgstr "&Nový/upravit filtr..."
 
 #: src/ui/wxWidgets/PasswordSafeFrame.cpp:708
 msgid "&Manage..."
-msgstr "&Organizovat..."
+msgstr "S&pravovat..."
 
 #: src/ui/wxWidgets/PasswordSafeFrame.cpp:709
 msgid "Empty Group visible in Filter"
-msgstr "Prázdná skupina viditelná ve filtru"
+msgstr "Prázdné skupiny viditelné ve filtru"
 
 #: src/ui/wxWidgets/PasswordSafeFrame.cpp:710
 msgid "&Filters"
@@ -3591,23 +3589,23 @@ msgstr "Upravit &hlavní nástrojovou lištu..."
 
 #: src/ui/wxWidgets/PasswordSafeFrame.cpp:715
 msgid "&Tree/List Font"
-msgstr "&Font stromu/seznamu"
+msgstr "&Písmo stromu/seznamu"
 
 #: src/ui/wxWidgets/PasswordSafeFrame.cpp:716
 msgid "&Add/Edit Font"
-msgstr "&Přidat/upravit písmo"
+msgstr "Písmo pro &Přidat/Upravit"
 
 #: src/ui/wxWidgets/PasswordSafeFrame.cpp:717
 msgid "&Password Font"
-msgstr "&Font hesel"
+msgstr "&Písmo hesel"
 
 #: src/ui/wxWidgets/PasswordSafeFrame.cpp:718
 msgid "&Notes Font"
-msgstr "&Notes Písmo"
+msgstr "&Písmo poznámek"
 
 #: src/ui/wxWidgets/PasswordSafeFrame.cpp:721
 msgid "Change &Font"
-msgstr "Změň &Písmo"
+msgstr "Změň &písmo"
 
 #: src/ui/wxWidgets/PasswordSafeFrame.cpp:725
 msgid "&Find"
@@ -3655,7 +3653,7 @@ msgstr "&Zkontrolovat"
 
 #: src/ui/wxWidgets/PasswordSafeFrame.cpp:736
 msgid "Reports"
-msgstr "Reporty"
+msgstr "Zprávy"
 
 #: src/ui/wxWidgets/PasswordSafeFrame.cpp:737
 msgid "&View"
@@ -3699,7 +3697,7 @@ msgstr "Nastavit a zálohovat klíče YubiKey"
 
 #: src/ui/wxWidgets/PasswordSafeFrame.cpp:758
 msgid "&Manage"
-msgstr "&Organizovat"
+msgstr "S&pravovat"
 
 #: src/ui/wxWidgets/PasswordSafeFrame.cpp:765
 msgid "Get &Help"
@@ -3730,11 +3728,11 @@ msgstr "Neznámý kód: %d"
 #: src/ui/wxWidgets/PasswordSafeFrame.cpp:1901
 #: src/ui/wxWidgets/PasswordSafeFrame.cpp:1917
 msgid "Add &Entry"
-msgstr "Přidej &Záznam"
+msgstr "Přidej &záznam"
 
 #: src/ui/wxWidgets/PasswordSafeFrame.cpp:1904
 msgid "Add &Group"
-msgstr "Přidej &Skupinu"
+msgstr "Přidej &skupinu"
 
 #: src/ui/wxWidgets/PasswordSafeFrame.cpp:1907
 msgid "&Rename Group"
@@ -3758,7 +3756,7 @@ msgstr "Zobraz podmnožinu hesel"
 
 #: src/ui/wxWidgets/PasswordSafeFrame.cpp:1930
 msgid "Copy Aut&h Code to Clipboard"
-msgstr "Kopírování kódu Aut&h do schránky"
+msgstr "Kopíruj o&věřovací kód do schránky"
 
 #: src/ui/wxWidgets/PasswordSafeFrame.cpp:1931
 #: src/ui/wxWidgets/ToolbarButtons.h:248
@@ -3767,7 +3765,7 @@ msgstr "Zobrazit ověřovací kód"
 
 #: src/ui/wxWidgets/PasswordSafeFrame.cpp:1932
 msgid "Copy &Notes to Clipboard"
-msgstr "Kopíruj &Poznámku do schránky"
+msgstr "Kopíruj &poznámky do schránky"
 
 #: src/ui/wxWidgets/PasswordSafeFrame.cpp:1933
 msgid "Copy UR&L to Clipboard"
@@ -3775,7 +3773,7 @@ msgstr "Kopíruj UR&L do schránky"
 
 #: src/ui/wxWidgets/PasswordSafeFrame.cpp:1934
 msgid "Copy email to Clipboard"
-msgstr "Kopírovat e-mail do schránky"
+msgstr "Kopíruj e-mail do schránky"
 
 #: src/ui/wxWidgets/PasswordSafeFrame.cpp:1935
 msgid "Copy Run Command to Clipboard"
@@ -3783,7 +3781,7 @@ msgstr "Kopíruj spouštěcí příkaz do schránky"
 
 #: src/ui/wxWidgets/PasswordSafeFrame.cpp:1950
 msgid "Copy Custom &Field Value..."
-msgstr "Kopírovat hodnotu vlastního &pole..."
+msgstr "Kopíruj hodnotu vlastního &pole..."
 
 #: src/ui/wxWidgets/PasswordSafeFrame.cpp:1953
 #: src/ui/wxWidgets/SystemTray.cpp:273
@@ -3813,19 +3811,19 @@ msgstr "Smazat záznam"
 
 #: src/ui/wxWidgets/PasswordSafeFrame.cpp:2008
 msgid "Goto &Shortcuts..."
-msgstr "Přejít na &zkratky..."
+msgstr "Přejít na &odkazy..."
 
 #: src/ui/wxWidgets/PasswordSafeFrame.cpp:2011
 msgid "&Go to Base entry"
-msgstr "&Běž na základní záznam"
+msgstr "&Přejít na základní záznam"
 
 #: src/ui/wxWidgets/PasswordSafeFrame.cpp:2013
 msgid "View &Base entry"
-msgstr "&Pohled Základní položka"
+msgstr "&Zobrazit základní záznam"
 
 #: src/ui/wxWidgets/PasswordSafeFrame.cpp:2016
 msgid "&Edit Base entry"
-msgstr "&Uprav základní záznam"
+msgstr "&Upravit základní záznam"
 
 #: src/ui/wxWidgets/PasswordSafeFrame.cpp:2121
 msgid "Missing authentication secret key."
@@ -3919,7 +3917,7 @@ msgstr "Historie hesel zkopírována "
 
 #: src/ui/wxWidgets/PasswordSafeFrame.cpp:3162
 msgid "Old Pswd copied "
-msgstr "Starý Pswd zkopírován "
+msgstr "Staré heslo zkopírováno "
 
 #: src/ui/wxWidgets/PasswordSafeFrame.cpp:3207
 msgid "Select Tree/List display font"
@@ -3961,7 +3959,7 @@ msgstr "Rozšířené možnosti hledání"
 
 #: src/ui/wxWidgets/PasswordSafeSearch.cpp:149
 msgid "Create report of previous Find search"
-msgstr "Zobraz výsledek předchozího hledání"
+msgstr "Zobraz zprávu z předchozího hledání"
 
 #: src/ui/wxWidgets/PasswordSafeSearch.cpp:150
 msgid "Clear Find"
@@ -3989,7 +3987,7 @@ msgstr "Hledání citlivé na velikost písmen"
 
 #: src/ui/wxWidgets/PasswordSafeSearch.cpp:499
 msgid "searched"
-msgstr "prohledáno"
+msgstr "prohledány"
 
 #: src/ui/wxWidgets/PasswordSafeSearch.cpp:515
 #: src/ui/wxWidgets/SelectionCriteria.cpp:106
@@ -4000,21 +3998,21 @@ msgstr "Všechny záznamy"
 #: src/ui/wxWidgets/SelectionCriteria.cpp:117
 #: src/ui/wxWidgets/SelectionCriteria.cpp:119
 msgid " were "
-msgstr " bylo "
+msgstr " byly "
 
 #: src/ui/wxWidgets/PasswordSafeSearch.cpp:519
 #: src/ui/wxWidgets/SelectionCriteria.cpp:130
 #, c-format
 msgid "\tThe following fields were %ls"
-msgstr "\tNásledující pole byla %ls"
+msgstr "\tNásledující pole byly %ls"
 
 #: src/ui/wxWidgets/PasswordSafeSearch.cpp:529
 msgid "(case-sensitive)"
-msgstr "(rozlišovat velikost písmen)"
+msgstr "(rozlišuje velikost písmen)"
 
 #: src/ui/wxWidgets/PasswordSafeSearch.cpp:529
 msgid "(not case-sensitive)"
-msgstr "(nerozlišovat velikost písmen)"
+msgstr "(nerozlišuje velikost písmen)"
 
 #: src/ui/wxWidgets/PasswordSafeSearch.cpp:766
 msgid "Search hit bottom, continuing at top."
@@ -4035,7 +4033,7 @@ msgstr "1 shoda"
 #: src/ui/wxWidgets/PasswordSafeSearch.cpp:809
 #, c-format
 msgid "%td/%zu matches"
-msgstr "%td/%zu shod"
+msgstr "%td/%zu shoda"
 
 #: src/ui/wxWidgets/PasswordSubsetDlg.cpp:94
 msgid ""
@@ -4062,7 +4060,7 @@ msgstr "Hodnoty:"
 
 #: src/ui/wxWidgets/PasswordSubsetDlg.cpp:125
 msgid "Copy values"
-msgstr "Kopírovat hodnoty"
+msgstr "Kopírovat hodnotu"
 
 #: src/ui/wxWidgets/PasswordSubsetDlg.cpp:291
 msgid "Invalid position"
@@ -4130,7 +4128,7 @@ msgstr "Naposled uloženo:"
 
 #: src/ui/wxWidgets/PropertiesDlg.cpp:375
 msgid "Using application:"
-msgstr "Použí aplikaci:"
+msgstr "Použitá aplikace:"
 
 #: src/ui/wxWidgets/PropertiesDlg.cpp:380
 msgid "Master Password last set on:"
@@ -4146,11 +4144,11 @@ msgstr "Neznámá pole:"
 
 #: src/ui/wxWidgets/PropertiesDlg.cpp:397
 msgid "Label:"
-msgstr "Popisek:"
+msgstr "Štítek:"
 
 #: src/ui/wxWidgets/PropertiesDlg.cpp:401
 msgid "The database label"
-msgstr "Popisek databáze"
+msgstr "Štítek databáze"
 
 #: src/ui/wxWidgets/PropertiesDlg.cpp:405
 msgid "Description:"
@@ -4162,7 +4160,7 @@ msgstr "Popis databáze"
 
 #: src/ui/wxWidgets/PWFiltersBoolDlg.cpp:71
 msgid "Display Filter Boolean Value"
-msgstr "Zobrazit logickou hodnotu filtru"
+msgstr "Filtr zobrazení - logická hodnota"
 
 #: src/ui/wxWidgets/PWFiltersBoolDlg.cpp:219
 #: src/ui/wxWidgets/PWFiltersDateDlg.cpp:271
@@ -4178,7 +4176,7 @@ msgstr "Pravidlo"
 
 #: src/ui/wxWidgets/PWFiltersDateDlg.cpp:83
 msgid "Display Filter Date Value"
-msgstr "Zobrazit hodnotu data filtru"
+msgstr "Filtr zobrazení - datum"
 
 #: src/ui/wxWidgets/PWFiltersDateDlg.cpp:278
 msgid "Absolute"
@@ -4229,7 +4227,7 @@ msgstr "Druhé číslo musí být větší než první"
 #: src/ui/wxWidgets/PWFiltersDateDlg.cpp:550
 #: src/ui/wxWidgets/PWFiltersIntegerDlg.cpp:510
 msgid "Maximum value for first number and 'Between' rule"
-msgstr "Maximální hodnot pro první číslo a pravidlo 'Mezi'"
+msgstr "Maximální hodnota pro první číslo a pravidlo 'Mezi'"
 
 #: src/ui/wxWidgets/PWFiltersDateDlg.cpp:558
 msgid "Please correct date values."
@@ -4237,7 +4235,7 @@ msgstr "Opravte prosím hodnoty data."
 
 #: src/ui/wxWidgets/PWFiltersDateDlg.cpp:558
 msgid "Second date must be later than first"
-msgstr "Druhé datim musí být po prvním"
+msgstr "Druhé datum musí být po prvním"
 
 #: src/ui/wxWidgets/PWFiltersDateDlg.cpp:568
 #: src/ui/wxWidgets/PWFiltersIntegerDlg.cpp:517
@@ -4260,7 +4258,7 @@ msgstr "Opravte hodnoty data."
 
 #: src/ui/wxWidgets/PWFiltersDCADlg.cpp:86
 msgid "Display Filter DCA Value"
-msgstr "Zobrazit hodnotu DCA filtru"
+msgstr "Filtr zobrazení - hodnota DCA"
 
 #: src/ui/wxWidgets/PWFiltersDCADlg.cpp:284 src/core/core_st.cpp:157
 msgid "DCA"
@@ -4280,7 +4278,7 @@ msgstr "Stav záznamu"
 
 #: src/ui/wxWidgets/PWFiltersEditor.cpp:93
 msgid "Unknown fields"
-msgstr "Nezmáná pole"
+msgstr "Neznámá pole"
 
 #: src/ui/wxWidgets/PWFiltersEditor.cpp:94
 msgid "Password Length"
@@ -4305,7 +4303,7 @@ msgstr "Maximální uložený počet"
 
 #: src/ui/wxWidgets/PWFiltersEditor.cpp:99
 msgid "Change Date"
-msgstr "Změň datum"
+msgstr "Datum změny"
 
 #: src/ui/wxWidgets/PWFiltersEditor.cpp:100
 msgid "Previous Passwords"
@@ -4385,7 +4383,7 @@ msgstr "A"
 
 #: src/ui/wxWidgets/PWFiltersIntegerDlg.cpp:93
 msgid "Display Filter Integer Value"
-msgstr "Zobrazit celočíselnou hodnotu filtru"
+msgstr "Filtr zobrazení - celočíselná hodnota"
 
 #: src/ui/wxWidgets/PWFiltersIntegerDlg.cpp:352
 msgid "Bytes"
@@ -4405,7 +4403,7 @@ msgstr "Opravte prosím číselné hodnoty."
 
 #: src/ui/wxWidgets/PWFiltersMediaDlg.cpp:79
 msgid "Display Filter Media Types Value"
-msgstr "Zobrazit hodnotu typů médií filtru"
+msgstr "Filtr zobrazení - typ médií"
 
 #: src/ui/wxWidgets/PWFiltersMediaDlg.cpp:280
 #: src/ui/wxWidgets/PWFiltersPasswordDlg.cpp:218
@@ -4415,11 +4413,11 @@ msgstr "Citlivý na velikost písmen"
 
 #: src/ui/wxWidgets/PWFiltersPasswordDlg.cpp:80
 msgid "Display Filter Password Value"
-msgstr "Zobrazit hodnotu hesla filtru"
+msgstr "Filtr zobrazení - hodnota hesla"
 
 #: src/ui/wxWidgets/PWFiltersPasswordDlg.cpp:222
 msgid "expiry in day(s):"
-msgstr "vypršení za dní:"
+msgstr "vypršení ve dnech:"
 
 #: src/ui/wxWidgets/PWFiltersPasswordDlg.cpp:371
 msgid "Specify text."
@@ -4431,7 +4429,7 @@ msgstr "Chybí text pro vybrané pravidlo."
 
 #: src/ui/wxWidgets/PWFiltersStatusDlg.cpp:76
 msgid "Display Filter Entry Status Value"
-msgstr "Zobrazit hodnotu stavu záznamu filtru"
+msgstr "Filtr zobrazení - stav záznamu"
 
 #: src/ui/wxWidgets/PWFiltersStatusDlg.cpp:231
 msgid "Status"
@@ -4439,7 +4437,7 @@ msgstr "Stav"
 
 #: src/ui/wxWidgets/PWFiltersStringDlg.cpp:78
 msgid "Display Filter String Value"
-msgstr "Zobrazit řetězcovou hodnotu filtru"
+msgstr "Filtr zobrazení - řetězcová hodnota"
 
 #: src/ui/wxWidgets/PWFiltersTable.cpp:118
 msgid "And/Or"
@@ -4455,7 +4453,7 @@ msgstr "Kritéria"
 
 #: src/ui/wxWidgets/PWFiltersTypeDlg.cpp:78
 msgid "Display Filter Entry Type Value"
-msgstr "Zobrazit hodnotu typu záznamu filtru"
+msgstr "Filtr zobrazení - typ záznamu"
 
 #: src/ui/wxWidgets/PWFiltersTypeDlg.cpp:233
 msgid "Type"
@@ -4489,7 +4487,7 @@ msgstr "Chybí definice nápovědy pro stránku \""
 
 #: src/ui/wxWidgets/PWSafeApp.cpp:1035
 msgid "\" of \""
-msgstr "\" z \""
+msgstr "\" na \""
 
 #: src/ui/wxWidgets/PWSafeApp.cpp:1040
 msgid "Missing help definition for window \""
@@ -4535,7 +4533,7 @@ msgstr ""
 
 #: src/ui/wxWidgets/SafeCombinationChangeDlg.cpp:137
 msgid "Old Master Password"
-msgstr "Heslo starého mistra"
+msgstr "Staré hlavné heslo"
 
 #: src/ui/wxWidgets/SafeCombinationChangeDlg.cpp:151
 msgid "New Master Password"
@@ -4619,7 +4617,7 @@ msgstr "- Je vypnutý Caps Lock?\n"
 #: src/ui/wxWidgets/SafeCombinationEntryDlg.cpp:415
 #: src/ui/wxWidgets/SafeCombinationPromptDlg.cpp:213
 msgid "- Is the language correct (if multilingual)?\n"
-msgstr "- Je nastaven správný jazyk (při více jazycích)?\n"
+msgstr "- Je nastaven správný jazyk (pokud je vícejazyčný systém)?\n"
 
 #: src/ui/wxWidgets/SafeCombinationEntryDlg.cpp:416
 #: src/ui/wxWidgets/SafeCombinationPromptDlg.cpp:214
@@ -4674,7 +4672,7 @@ msgstr "&Odemknout"
 #: src/ui/wxWidgets/SafeCombinationSetupDlg.cpp:113
 msgid ""
 "The Master Password will be used to protect the new password database file."
-msgstr "Hlavní heslo bude použito k ochraně nového databázového souboru hesla."
+msgstr "Hlavní heslo bude použito k ochraně nového databázového souboru hesel."
 
 #: src/ui/wxWidgets/SafeCombinationSetupDlg.cpp:225
 msgid "Mismatching Master Password"
@@ -4682,7 +4680,7 @@ msgstr "Neshodující se hlavní heslo"
 
 #: src/ui/wxWidgets/SafeCombinationSetupDlg.cpp:230
 msgid "Enter the key and verify it."
-msgstr "Zadejte klíč a ověřte jej."
+msgstr "Zadejte heslo a potvrďte jej."
 
 #: src/ui/wxWidgets/SafeCombinationSetupDlg.cpp:231
 msgid "Empty Master Password"
@@ -4690,11 +4688,11 @@ msgstr "Prázdné hlavní heslo"
 
 #: src/ui/wxWidgets/SafeCombinationSetupDlg.cpp:272
 msgid "Mismatching entries"
-msgstr "Neshodující se záznamy"
+msgstr "Neshodující se položky"
 
 #: src/ui/wxWidgets/SelectAliasDlg.cpp:273
 msgid "Alias name:"
-msgstr "Název přezdívky:"
+msgstr "Název aliasu:"
 
 #: src/ui/wxWidgets/SelectAliasDlg.cpp:298
 msgid "Select"
@@ -4702,11 +4700,11 @@ msgstr "Vybrat"
 
 #: src/ui/wxWidgets/SelectAliasDlg.cpp:392
 msgid "No Alias name given."
-msgstr "Nebyl zadán název přezdívky."
+msgstr "Nebyl zadán název aliasu."
 
 #: src/ui/wxWidgets/SelectAliasDlg.cpp:392
 msgid "Name the alias."
-msgstr "Pojmenujte přezdívku."
+msgstr "Pojmenujte alias."
 
 #: src/ui/wxWidgets/SelectAliasDlg.cpp:498
 #: src/ui/wxWidgets/ToolbarButtons.h:261
@@ -4798,7 +4796,7 @@ msgstr "Název filtru:"
 #: src/ui/wxWidgets/SetFiltersDlg.cpp:184
 #: src/ui/wxWidgets/SetFiltersDlg.cpp:221
 msgid "&Apply"
-msgstr "&Aplikovat"
+msgstr "&Použít"
 
 #: src/ui/wxWidgets/SetFiltersDlg.cpp:187
 msgid "OK"
@@ -4857,7 +4855,7 @@ msgstr "Slabé heslo"
 
 #: src/ui/wxWidgets/StrengthMeter.cpp:27
 msgid "Medium Password"
-msgstr "Střední heslo"
+msgstr "Středně silné heslo"
 
 #: src/ui/wxWidgets/StrengthMeter.cpp:28
 msgid "Strong Password"
@@ -4913,7 +4911,7 @@ msgid ""
 "3. Only existing entries in your database are updated.  No new entries are\n"
 "added or existing entries removed during this process."
 msgstr ""
-"3. Aktualizují se pouze existující záznamy ve vaší databázi.  Během tohoto "
+"3. Aktualizují se pouze existující záznamy ve vaší databázi. Během tohoto "
 "procesu se nepřidávají\n"
 "žádné nové záznamy ani se neodstraňují existující."
 
@@ -4960,7 +4958,7 @@ msgstr ""
 
 #: src/ui/wxWidgets/SyncWizard.cpp:529
 msgid " will be updated with corresponding entries from \""
-msgstr " bude aktualizováno odpovídajícími záznamy z \""
+msgstr " budou aktualizovány odpovídajícími záznamy z \""
 
 #: src/ui/wxWidgets/SyncWizard.cpp:536
 msgid "All fields in matching entries will be updated"
@@ -4980,7 +4978,7 @@ msgstr "Stav synchronizace"
 
 #: src/ui/wxWidgets/SyncWizard.cpp:583
 msgid "See a detailed report"
-msgstr "Zobrazit podrobný výpis"
+msgstr "Zobrazit podrobnou zprávu"
 
 #: src/ui/wxWidgets/SyncWizard.cpp:619
 msgid "Your database is being synchronized with \""
@@ -5035,15 +5033,15 @@ msgstr "Synchronizuji z databáze: %ls\n"
 
 #: src/ui/wxWidgets/SyncWizard.cpp:701
 msgid "synchronized"
-msgstr "synchronizováno"
+msgstr "synchronizovány"
 
 #: src/ui/wxWidgets/SyncWizard.cpp:791 src/core/core_st.cpp:383
 msgid "was"
-msgstr "co"
+msgstr "byl"
 
 #: src/ui/wxWidgets/SyncWizard.cpp:791 src/core/core_st.cpp:384
 msgid "were"
-msgstr "bylo"
+msgstr "byly"
 
 #: src/ui/wxWidgets/SyncWizard.cpp:792 src/core/core_st.cpp:351
 #, c-format
@@ -5065,7 +5063,7 @@ msgstr ""
 
 #: src/ui/wxWidgets/SystemTray.cpp:133
 msgid "&Lock"
-msgstr "&Zámek"
+msgstr "&Zamknout"
 
 #: src/ui/wxWidgets/SystemTray.cpp:141
 msgid "No Password Database Open"
@@ -5081,7 +5079,7 @@ msgstr "&Minimalizovat"
 
 #: src/ui/wxWidgets/SystemTray.cpp:158
 msgid "&Restore"
-msgstr "&Obnov"
+msgstr "&Obnovit"
 
 #: src/ui/wxWidgets/SystemTray.cpp:160
 msgid "Set Database &ID"
@@ -5093,7 +5091,7 @@ msgstr "V&ymaž schránku"
 
 #: src/ui/wxWidgets/SystemTray.cpp:165
 msgid "&Exit"
-msgstr "O&dejít"
+msgstr "U&končit"
 
 #: src/ui/wxWidgets/SystemTray.cpp:226
 msgid "&Clear Recent History"
@@ -5117,11 +5115,11 @@ msgstr "Kopíruj &Uživatelské jméno do schránky"
 
 #: src/ui/wxWidgets/SystemTray.cpp:258
 msgid "Copy &Notes to clipboard"
-msgstr "Kopíruj &Poznámku do schránky"
+msgstr "Kopíruj &poznámky do schránky"
 
 #: src/ui/wxWidgets/SystemTray.cpp:262
 msgid "Copy Aut&h Code to clipboard"
-msgstr "Kopírování kódu Aut&h do schránky"
+msgstr "Kopíruj o&věřovací kód do schránky"
 
 #: src/ui/wxWidgets/SystemTray.cpp:264
 msgid "Perform Auto&Type"
@@ -5133,7 +5131,7 @@ msgstr "Kopíruj URL do schránky"
 
 #: src/ui/wxWidgets/SystemTray.cpp:270
 msgid "Copy email to clipboard"
-msgstr "Kopírovat e-mail do schránky"
+msgstr "Kopíruj e-mail do schránky"
 
 #: src/ui/wxWidgets/SystemTray.cpp:278
 msgid "&Send email"
@@ -5141,7 +5139,7 @@ msgstr "&Odeslat e-mail"
 
 #: src/ui/wxWidgets/SystemTray.cpp:283
 msgid "&Delete from Recent Entry List"
-msgstr "&Smazat nedávno vložené"
+msgstr "&Smazat ze seznamu nedávných položek"
 
 #: src/ui/wxWidgets/TreeCtrl.cpp:1021
 #, c-format
@@ -5232,12 +5230,12 @@ msgstr ""
 #: src/ui/wxWidgets/TreeCtrl.cpp:2673
 #, c-format
 msgid "This alias's target [%ls:%ls:%ls] is not a normal entry."
-msgstr "Cíl této přezdívky [%ls:%ls:%ls] není normální záznam."
+msgstr "Cíl tohoto aliasu [%ls:%ls:%ls] není normální záznam."
 
 #: src/ui/wxWidgets/TreeCtrl.cpp:2690
 #, c-format
 msgid "This shortcut's target [%ls:%ls:%ls] is not a normal entry."
-msgstr "Cíl této zkratky [%ls:%ls:%ls] není normální záznam."
+msgstr "Cíl tohoto odkazu [%ls:%ls:%ls] není normální záznam."
 
 #: src/ui/wxWidgets/TreeCtrl.cpp:2773 src/core/core_st.cpp:110
 #, c-format
@@ -5249,12 +5247,12 @@ msgid ""
 msgstr ""
 "Následující záznamy měly název politiky, který již v této databázi "
 "existoval, ale s jinými nastaveními.\n"
-"Nová pojmenovaná politika vytvořena s nynějším datem/časem (%ls) jako "
+"Nová vlastní politika vytvořena s nynějším datem/časem (%ls) jako "
 "příponou:%ls"
 
 #: src/ui/wxWidgets/TreeCtrl.cpp:2776
 msgid "Entry Password Policy Changes"
-msgstr "Změna politika hesel záznamu"
+msgstr "Změny v politice hesel záznamu"
 
 #: src/ui/wxWidgets/TreeCtrl.cpp:2783
 #, c-format
@@ -5262,7 +5260,7 @@ msgid ""
 "The following alias or shortcut entries did not match to a base entry and "
 "had been converted to normal entries:%ls"
 msgstr ""
-"Následující přezdívky nebo zkratky neodpovídaly žádnému základnímu záznamu a "
+"Následující aliasy nebo odkazy neodpovídaly žádnému základnímu záznamu a "
 "byly převedeny na normální záznamy:%ls"
 
 #: src/ui/wxWidgets/TreeCtrl.cpp:2785
@@ -5271,11 +5269,11 @@ msgstr "Typ záznamu změněn"
 
 #: src/ui/wxWidgets/ViewReportDlg.cpp:34
 msgid "Report"
-msgstr "Výpis"
+msgstr "Zpráva"
 
 #: src/ui/wxWidgets/ViewReportDlg.cpp:68
 msgid "Delete report file"
-msgstr "Smazat soubor výpisu"
+msgstr "Smazat soubor zprávy"
 
 #: src/ui/wxWidgets/ViewReportDlg.cpp:72
 msgid "&Save"
@@ -5283,15 +5281,15 @@ msgstr "&Ulož"
 
 #: src/ui/wxWidgets/ViewReportDlg.cpp:73
 msgid "Save report as file"
-msgstr "Uložit výpis jako soubor"
+msgstr "Uložit zprávu jako soubor"
 
 #: src/ui/wxWidgets/ViewReportDlg.cpp:77
 msgid "Choose location to save report as file"
-msgstr "Vyberte umístění pro uložení výpisu jako souboru"
+msgstr "Vyberte umístění pro uložení zprávy do souboru"
 
 #: src/ui/wxWidgets/ViewReportDlg.cpp:82
 msgid "Copy report to clipboard"
-msgstr "Kopírovat výpis do schránky"
+msgstr "Kopírovat zprávu do schránky"
 
 #: src/ui/wxWidgets/ViewReportDlg.cpp:117
 msgid "Choose output directory"
@@ -5299,7 +5297,7 @@ msgstr "Vyberte výstupní adresář"
 
 #: src/ui/wxWidgets/ViewReportDlg.cpp:127
 msgid "Delete Report?"
-msgstr "Smazat výpis?"
+msgstr "Smazat zprávu?"
 
 #: src/ui/wxWidgets/wxUtilities.cpp:208
 msgid "Use it anyway?"
@@ -5311,7 +5309,7 @@ msgstr "Slabé hlavní heslo"
 
 #: src/ui/wxWidgets/wxUtilities.cpp:211
 msgid "Use anyway"
-msgstr "Přesto použijte"
+msgstr "Přesto použít"
 
 #: src/ui/wxWidgets/wxUtilities.cpp:216
 msgid "Try another"
@@ -5327,7 +5325,7 @@ msgid ""
 "some applications, you may need to enable the 'Use alternate AutoType "
 "method' option in Options > System."
 msgstr ""
-"Běží pod Waylandem – ujistěte se, že cílová aplikace používá Xwayland. U "
+"Běží pod Waylandem - ujistěte se, že cílová aplikace používá Xwayland. U "
 "některých aplikací může být nutné zapnout volbu 'Použít alternativní metodu "
 "automatického zadávání' v Možnosti > Systém."
 
@@ -5394,11 +5392,11 @@ msgstr "Chyba: Špatná odpověď od YubiKey"
 
 #: src/ui/wxWidgets/YubiMixin.cpp:427
 msgid "Timeout - please try again"
-msgstr "Časový limit vypršel – zkuste to znovu"
+msgstr "Časový limit vypršel - zkuste to znovu"
 
 #: src/ui/wxWidgets/YubiMixin.cpp:436
 msgid "YubiKey busy - try again when flashing stops"
-msgstr "YubiKey je zaneprázdněn – zkuste to znovu, až přestane blikat"
+msgstr "YubiKey je zaneprázdněn - zkuste to znovu, až přestane blikat"
 
 #: src/ui/wxWidgets/YubiMixin.cpp:439
 msgid "Error: Unconfigured YubiKey?"
@@ -5449,7 +5447,7 @@ msgstr "Možnosti"
 #: src/ui/wxWidgets/PasswordSafeFrame.h:62
 #: src/ui/wxWidgets/wxMessages.h:23 src/ui/wxWidgets/wxMessages.h:38
 msgid "PasswordSafe"
-msgstr "PasswordSafe"
+msgstr "Password Safe"
 
 #: src/ui/wxWidgets/PasswordSubsetDlg.h:45
 msgid "Show a subset of the Password"
@@ -5461,7 +5459,7 @@ msgstr "Vlastnosti databáze"
 
 #: src/ui/wxWidgets/PWFiltersTable.h:43
 msgid "No criteria defined"
-msgstr "Edefinována žádná kritéria"
+msgstr "Nedefinována žádná kritéria"
 
 #: src/ui/wxWidgets/SafeCombinationChangeDlg.h:56
 msgid "Change Master Password"
@@ -5481,7 +5479,7 @@ msgstr "Nastavit hlavní heslo"
 
 #: src/ui/wxWidgets/SelectAliasDlg.h:52
 msgid "Select Alias"
-msgstr "Vybrat přezdívku"
+msgstr "Vybrat alias"
 
 #: src/ui/wxWidgets/SetDatabaseIdDlg.h:25
 msgid "Set Database ID"
@@ -5497,7 +5495,7 @@ msgstr "Nastavit filtry historie hesel"
 
 #: src/ui/wxWidgets/SetFiltersDlg.h:49
 msgid "Set Password Policy Filters"
-msgstr "Nastavit filtry pravidel hesel"
+msgstr "Nastavit filtry politik hesel"
 
 #: src/ui/wxWidgets/SetFiltersDlg.h:50
 msgid "Set Attachment Filters"
@@ -5545,11 +5543,11 @@ msgstr "Uložit databázi"
 
 #: src/ui/wxWidgets/ToolbarButtons.h:245
 msgid "Copy Password to Clipboard"
-msgstr "Kopíruj heslo do schránky"
+msgstr "Kopírovat heslo do schránky"
 
 #: src/ui/wxWidgets/ToolbarButtons.h:246
 msgid "Copy Username to Clipboard"
-msgstr "Kopíruj Uživatelské jméno do schránky"
+msgstr "Kopírovat Uživatelské jméno do schránky"
 
 #: src/ui/wxWidgets/ToolbarButtons.h:247
 msgid "Auth Code"
@@ -5557,7 +5555,7 @@ msgstr "Ověřovací kód"
 
 #: src/ui/wxWidgets/ToolbarButtons.h:247
 msgid "Copy Auth Code to Clipboard"
-msgstr "Kopírování kódu Auth do schránky"
+msgstr "Kopírovat ověřovací kód do schránky"
 
 #: src/ui/wxWidgets/ToolbarButtons.h:248
 msgid "Display Auth"
@@ -5565,7 +5563,7 @@ msgstr "Zobrazit ověřovací kód"
 
 #: src/ui/wxWidgets/ToolbarButtons.h:249
 msgid "Copy Notes to Clipboard"
-msgstr "Kopíruj Poznámku do schránky"
+msgstr "Kopírovat poznámky do schránky"
 
 #: src/ui/wxWidgets/ToolbarButtons.h:250
 msgid "Clr Clipboard"
@@ -5634,7 +5632,7 @@ msgstr "po"
 
 #: src/core/core_st.cpp:32
 msgid "alias"
-msgstr "přezdívka"
+msgstr "alias"
 
 #: src/core/core_st.cpp:33
 msgid "An alias cannot refer to itself!"
@@ -5642,7 +5640,7 @@ msgstr "Alias nesmí odkazovat sám na sebe!"
 
 #: src/core/core_st.cpp:34
 msgid "aliases"
-msgstr "přezdívky"
+msgstr "aliasy"
 
 #: src/core/core_st.cpp:35
 #, c-format
@@ -5668,18 +5666,18 @@ msgstr ""
 msgid ""
 "no entry exists with title=%ls and username=%ls or with group=%ls, title=%ls."
 msgstr ""
-"záznam stímto názvem neexistuje=%ls ,jménem=%ls či skupinou=%ls, titul=%ls."
+"neexistuje záznam s tímto názvem=%ls ,jménem=%ls či skupinou=%ls, názvem=%ls."
 
 #: src/core/core_st.cpp:39
 #, c-format
 msgid "no entry exists with group=%ls, title=%ls and username=%ls."
-msgstr "nenalazena skupina=%ls, titul=%ls nebo jméno=%ls."
+msgstr "neexistuje záznam se skupinou %ls, názvem=%ls a jménem=%ls."
 
 #: src/core/core_st.cpp:40
 #, c-format
 msgid "no entry exists with group=%ls, title=%ls and empty username."
 msgstr ""
-"neexistuje záznam se skupinou %ls, názvem %ls a bez užvatelského jména."
+"neexistuje záznam se skupinou %ls, názvem %ls a bez uživatelského jména."
 
 #: src/core/core_st.cpp:41
 #, c-format
@@ -5689,7 +5687,7 @@ msgstr ""
 
 #: src/core/core_st.cpp:42
 msgid "Password implies this is an alias entry, but "
-msgstr "Heslo implikuje, že se jedná o alias záznam, ale "
+msgstr "Heslo naznačuje, že se jedná o záznam typu alias, ale "
 
 #: src/core/core_st.cpp:43
 msgid ""
@@ -5700,7 +5698,7 @@ msgstr ""
 "\n"
 "\n"
 "Vyberte Ano, pokud chcete pokračovat s tímto heslem, nebo Ne, pokud chcete "
-"heslo zrušit."
+"akci zrušit."
 
 #: src/core/core_st.cpp:46
 msgid " (at least N restrictions may be ignored)"
@@ -5708,7 +5706,7 @@ msgstr " (alespoň N omezení lze ignorovat)"
 
 #: src/core/core_st.cpp:47
 msgid "autotype:"
-msgstr "předvyplní:"
+msgstr "autotype:"
 
 #: src/core/core_st.cpp:48
 msgid "Incorrect password"
@@ -5730,7 +5728,7 @@ msgid ""
 "The referenced entry '%ls:%ls:%ls' is itself an alias or shortcut. This is "
 "not supported."
 msgstr ""
-"Odkazovaný záznam '%ls:%ls:%ls' je sám přezdívkou nebo zkratkou. To není "
+"Odkazovaný záznam '%ls:%ls:%ls' je sám aliasem nebo odkazem. To není "
 "podporováno."
 
 #: src/core/core_st.cpp:51
@@ -5771,7 +5769,7 @@ msgid ""
 "Database related settings will be stored in the open database when it is "
 "closed, assuming it is not read-only or locked by another user."
 msgstr ""
-"Chyba – nelze určit konfiguraci nastavení!\n"
+"Chyba - nelze určit konfiguraci nastavení!\n"
 "\n"
 "Žádná nastavení aplikace nebudou uložena.\n"
 "\n"
@@ -5795,7 +5793,7 @@ msgstr ""
 
 #: src/core/core_st.cpp:57
 msgid "Unable to read locker?"
-msgstr "Nelze číst z úschovny?"
+msgstr "Nelze číst zámek souboru?"
 
 #: src/core/core_st.cpp:58
 msgid ""
@@ -5825,7 +5823,7 @@ msgid ""
 msgstr ""
 "%ls\n"
 "\n"
-"Nastavení nelze použít."
+"Konfigurační soubor nelze použít."
 
 #: src/core/core_st.cpp:60
 msgid "Missing XSD File"
@@ -5838,11 +5836,11 @@ msgstr ""
 
 #: src/core/core_st.cpp:62
 msgid "(case insensitive)"
-msgstr "(citlivý na velikosta znaku)"
+msgstr "(ignorující velikost písmen)"
 
 #: src/core/core_st.cpp:63
 msgid "(case sensitive)"
-msgstr "(citlivý na velikosta znaku)"
+msgstr "(citlivý na velikost písmen)"
 
 #: src/core/core_st.cpp:64
 #, c-format
@@ -5852,9 +5850,9 @@ msgid ""
 " and:\n"
 "\t %ls\n"
 msgstr ""
-"Porovnej celou databázi:\n"
+"Porovnání je dokončeno pro aktuální databázi:\n"
 "\t %ls\n"
-" and:\n"
+" a:\n"
 "\t %ls\n"
 
 #: src/core/core_st.cpp:65
@@ -5880,11 +5878,11 @@ msgstr "C:Reg   "
 
 #: src/core/core_st.cpp:70
 msgid "conflict"
-msgstr "rozpor"
+msgstr "rozdíl"
 
 #: src/core/core_st.cpp:71
 msgid "conflicts"
-msgstr "rozpor"
+msgstr "rozdíly"
 
 #: src/core/core_st.cpp:73
 msgid "contains all of"
@@ -5914,7 +5912,7 @@ msgstr "Zobraz/edituj vybraný záznam"
 
 #: src/core/core_st.cpp:88
 msgid " (application default)"
-msgstr " (výchozí nastavení aplikace)"
+msgstr " (výchozí nastavení)"
 
 #: src/core/core_st.cpp:89
 msgid "default symbol set"
@@ -5930,7 +5928,7 @@ msgid ""
 msgstr ""
 "Tento záznam má následující %d %ls:\n"
 "%ls\n"
-"Potvrdit a pokračovat (hesla přezdívek budou nahrazena heslem tohoto "
+"Potvrdit a pokračovat (hesla aliasů tohoto záznamu budou nahrazena heslem tohoto "
 "záznamu)?"
 
 #: src/core/core_st.cpp:92
@@ -5946,7 +5944,7 @@ msgid ""
 msgstr ""
 "Tento záznam má následující %d %ls:\n"
 "%ls\n"
-"Potvrdit a pokračovat (všechny zkratky na tento záznam budou smazány)?"
+"Potvrdit a pokračovat (všechny odkazy na tento záznam budou smazány)?"
 
 #: src/core/core_st.cpp:96
 msgid "does not contain all of"
@@ -5964,12 +5962,12 @@ msgstr " Táhni # %d"
 #: src/core/core_st.cpp:101
 #, c-format
 msgid "%ls - Drag & Drop %ls"
-msgstr "%ls – přetažení %ls"
+msgstr "%ls - přetažení %ls"
 
 #: src/core/core_st.cpp:102
 #, c-format
 msgid " Duplicate # %d"
-msgstr " Duplikuj # %d"
+msgstr " Duplikát # %d"
 
 #: src/core/core_st.cpp:103
 msgid "empty group"
@@ -6002,7 +6000,7 @@ msgstr "vypršel"
 
 #: src/core/core_st.cpp:114
 msgid "Entries with a password expiry"
-msgstr "Záznamy obashující hesla s omezenou dobou platnosti"
+msgstr "Záznamy obsahující hesla s omezenou dobou platnosti"
 
 #: src/core/core_st.cpp:115
 #, c-format
@@ -6060,19 +6058,19 @@ msgstr "Proměnná musí být alfanumerická"
 
 #: src/core/core_st.cpp:128
 msgid "an alias entry"
-msgstr "přezdívka záznamu"
+msgstr "záznam typu alias"
 
 #: src/core/core_st.cpp:129
 msgid "a base entry of an alias"
-msgstr "výchozí přezdívka základního záznamu"
+msgstr "základní záznam aliasu"
 
 #: src/core/core_st.cpp:130
 msgid "  Field is too long."
-msgstr "  Pole je dlouhé"
+msgstr "  Pole je příliš dlouhé."
 
 #: src/core/core_st.cpp:131
 msgid "  Field is too short."
-msgstr "  Pole je krátké"
+msgstr "  Pole je příliš krátké."
 
 #: src/core/core_st.cpp:132
 msgid "Error: A file with this name already exists"
@@ -6120,7 +6118,7 @@ msgstr "Do této databáze byly exportovány aktuální databázové filtry."
 
 #: src/core/core_st.cpp:142
 msgid "Stored filters will be unusable until the file's restored."
-msgstr "Uchované filtry budou nepoužitelné, dokud nebude soubor obnoven"
+msgstr "Uchované filtry budou nepoužitelné, dokud nebude soubor obnoven."
 
 #: src/core/core_st.cpp:143
 msgid "Last Access Time"
@@ -6168,7 +6166,7 @@ msgstr "Typ média přílohy"
 
 #: src/core/core_st.cpp:155
 msgid "Attachment Modification Time"
-msgstr "Doba úpravy přílohy"
+msgstr "Čas úpravy přílohy"
 
 #: src/core/core_st.cpp:156
 msgid "Attachment Title"
@@ -6180,7 +6178,7 @@ msgstr "e-mail"
 
 #: src/core/core_st.cpp:160
 msgid "Group/Title"
-msgstr "SKupina/název"
+msgstr "Skupina/Název"
 
 #: src/core/core_st.cpp:161
 msgid "Keyboard Shortcut"
@@ -6200,15 +6198,15 @@ msgstr "Soukromý klíč přístupového klíče"
 
 #: src/core/core_st.cpp:166
 msgid "Passkey Relying Party ID"
-msgstr "ID spoléhající strany přístupového klíče"
+msgstr "ID domény přístupového klíče"
 
 #: src/core/core_st.cpp:167
 msgid "Passkey Sign Count"
-msgstr "Počet podpisů přístupového klíče"
+msgstr "Počet použití přístupového klíče"
 
 #: src/core/core_st.cpp:168
 msgid "Passkey User Handle"
-msgstr "Identifikátor uživatele přístupového klíče"
+msgstr "ID uživatele přístupového klíče"
 
 #: src/core/core_st.cpp:170
 msgid "Password Modified Time"
@@ -6228,7 +6226,7 @@ msgstr "Název politiky hesel"
 
 #: src/core/core_st.cpp:175
 msgid "Record Modified Time"
-msgstr "Uložit čas změny"
+msgstr "Čas změny záznamu"
 
 #: src/core/core_st.cpp:177
 msgid "Shift+DCA"
@@ -6288,11 +6286,11 @@ msgstr "v databázi"
 
 #: src/core/core_st.cpp:195
 msgid "a shortcut entry"
-msgstr "zkratka (zástupce) tohoto záznamu"
+msgstr "záznam typu odkaz"
 
 #: src/core/core_st.cpp:196
 msgid "a base entry of a shortcut"
-msgstr "výchozí zkratka základního záznamu"
+msgstr "základní záznam odkazu"
 
 #: src/core/core_st.cpp:197
 msgid "changed but not yet saved to database"
@@ -6330,7 +6328,7 @@ msgstr ""
 
 #: src/core/core_st.cpp:203
 msgid "Import aborted, see report for details."
-msgstr "Import přerušen, podrobnosti najdete v přehledu."
+msgstr "Import přerušen, podrobnosti najdete v zprávě."
 
 #: src/core/core_st.cpp:204
 msgid ""
@@ -6339,7 +6337,7 @@ msgid ""
 "\n"
 "Import aborted."
 msgstr ""
-"Soubor TXT nebo CSV nebyl importován podle potřeby, protože záznamy položek "
+"Soubor TXT nebo CSV nebyl importován podle potřeby, protože položky pro záznamy "
 "zabírají více řádků v souboru CSV.\n"
 "\n"
 "Import byl přerušen."
@@ -6407,7 +6405,7 @@ msgstr "Neplatný oddělovač polí: musí být v rozsahu ASCII."
 #: src/core/core_st.cpp:217
 #, c-format
 msgid "Entry of line %d has an invalid \"%ls\" field. It has been ignored."
-msgstr "Záznam řádky %d má nevalidní pole \"%ls\". Ignorováno."
+msgstr "Záznam na řádce %d má neplatné pole \"%ls\". Ignorováno."
 
 #: src/core/core_st.cpp:218
 msgid "The following columns will be processed: "
@@ -6452,7 +6450,7 @@ msgstr ""
 
 #: src/core/core_st.cpp:224
 msgid "No records in import file!"
-msgstr "Importovaný soubor neobsahuje záznamy."
+msgstr "Importovaný soubor neobsahuje záznamy!"
 
 #: src/core/core_st.cpp:225
 #, c-format
@@ -6467,12 +6465,12 @@ msgstr "Řádka %d přeskočena: povinné pole Název je prázdné."
 #: src/core/core_st.cpp:227
 #, c-format
 msgid " Import # %d"
-msgstr " Importovat # %d"
+msgstr " Import # %d"
 
 #: src/core/core_st.cpp:228
 #, c-format
 msgid "%ls - Imported %ls"
-msgstr "%ls – importováno %ls"
+msgstr "%ls - importováno %ls"
 
 #: src/core/core_st.cpp:229
 msgid ""
@@ -6492,7 +6490,7 @@ msgstr "%ls nenalezen. Nemohu aktualizovat heslo.\n"
 #: src/core/core_st.cpp:231
 #, c-format
 msgid "%ls has an empty %ls.\n"
-msgstr "%ls prázdný %ls.\n"
+msgstr "%ls má prázdný %ls.\n"
 
 #: src/core/core_st.cpp:232
 #, c-format
@@ -6500,7 +6498,7 @@ msgid ""
 "Entry \"%ls, %ls, %ls\" has a password in the correct form for an alias, but "
 "the base entry is already an alias."
 msgstr ""
-"Záznam \"%ls, %ls, %ls\"má heslo ve správném tvaru pro alias, ale základní "
+"Záznam \"%ls, %ls, %ls\" má heslo ve správném tvaru pro alias, ale základní "
 "záznam již je aliasem."
 
 #: src/core/core_st.cpp:233
@@ -6513,7 +6511,7 @@ msgid ""
 "Entry \"%ls, %ls, %ls\" has a password in the correct form for an alias, but "
 "the base entry does not exist."
 msgstr ""
-"Záznam \"%ls, %ls, %ls\" má heslo ve správném tvaru pro alias, ale základná "
+"Záznam \"%ls, %ls, %ls\" má heslo ve správném tvaru pro alias, ale základní "
 "záznam neexistuje."
 
 #: src/core/core_st.cpp:235
@@ -6527,12 +6525,12 @@ msgid ""
 "The %ls entry \"%ls, %ls, %ls\" doesn't point to a normal or existing %ls "
 "base entry. It cannot be imported."
 msgstr ""
-"Záznam %ls \"%ls, %ls, %ls\" neukazuje na normální existující %ls základní "
+"Záznam %ls \"%ls, %ls, %ls\" neukazuje na normální nebo existující %ls základní "
 "záznam. Nemůže být importován."
 
 #: src/core/core_st.cpp:237
 msgid "Entry import warnings"
-msgstr "Varování importu záznamu"
+msgstr "Varování při importu záznamu"
 
 #: src/core/core_st.cpp:238
 msgid "id="
@@ -6556,21 +6554,21 @@ msgstr "  Chybné datum/čas"
 
 #: src/core/core_st.cpp:243
 msgid "  Field length is incorrect."
-msgstr "  Délka řetězce není správná"
+msgstr "  Délka řetězce není správná."
 
 #: src/core/core_st.cpp:244
 msgid "Internal error: An invalid flag was specified"
-msgstr "Interní chyba: Byl specifikován neplatný příznak"
+msgstr "Interní chyba: Byl specifikován neplatný příznak."
 
 #: src/core/core_st.cpp:245
 #, c-format
 msgid "  Invalid header: '%ls' (must be 5 hexadecimal characters)."
-msgstr "  Chybná hlavička: '%ls' (smí být 5 hexadecimalních znaků)."
+msgstr "  Chybná hlavička: '%ls' (musí být 5 hexadecimalních znaků)."
 
 #: src/core/core_st.cpp:246
 #, c-format
 msgid "Invalid lock file \"%ls\"."
-msgstr "Neplatný soubor zámku \"%ls\"."
+msgstr "Neplatný zámkový soubor \"%ls\"."
 
 #: src/core/core_st.cpp:247
 #, c-format
@@ -6580,22 +6578,22 @@ msgstr "  Chybný počet uložených hesel %d."
 #: src/core/core_st.cpp:248
 #, c-format
 msgid "  Invalid status value: %d (must be either 0 or 1)."
-msgstr "  Neplatná hodnota stavu: %d (musí být 0 nebo 1)."
+msgstr "  Chybná hodnota stavu: %d (musí být 0 nebo 1)."
 
 #: src/core/core_st.cpp:249
 msgid "  Invalid password length found (not a hexadecimal number)."
-msgstr "  Chybná délka hesla - (není hexadecimální číslo)"
+msgstr "  Chybná délka hesla - (není hexadecimální číslo)."
 
 #: src/core/core_st.cpp:250
 msgid ""
 "  Invalid password length found (differs from length of following password)."
-msgstr "  Chybná délka hesla - odlišná od následujícího hesla"
+msgstr "  Chybná délka hesla - odlišná od následujícího hesla."
 
 #: src/core/core_st.cpp:251
 msgid ""
 "  Invalid field separator character found - only a single blank is allowed "
 "between fields."
-msgstr "  Chybný separátor polí - je povolena jen prázdná mezera"
+msgstr "  Chybný oddělovač polí - je povolena jen jedna mezera."
 
 #: src/core/core_st.cpp:252
 msgid "Invalid Filter schema."
@@ -6608,14 +6606,14 @@ msgstr "Schéma nemá číslo verze."
 #: src/core/core_st.cpp:254
 #, c-format
 msgid "The filter XML version (%d) is greater than the current schema (%d)."
-msgstr "Filtr XML verze (%d) je větší než současné schéma (%d)."
+msgstr "Verze filtru XML (%d) je větší než současné schéma (%d)."
 
 #: src/core/core_st.cpp:255
 #, c-format
 msgid ""
 "The filter XML version (%d) is greater than that supported by this instance "
 "of PasswordSafe (%d)."
-msgstr "Filtr XML verze (%d) je větší než verze podporovaná PasswordSafe (%d)."
+msgstr "Verze filtru XML (%d) je větší než verze podporovaná PasswordSafe (%d)."
 
 #: src/core/core_st.cpp:256
 msgid "is"
@@ -6647,8 +6645,8 @@ msgid ""
 "Entry keyboard shortcut %ls entry %ls is already allocated to entry %ls. It "
 "has been removed from the %ls entry."
 msgstr ""
-"Klávesová zkratka záznamu %ls záznam %ls je již přidělené k záznamu %ls. "
-"Byla odstraněn z %ls záznamu."
+"Klávesová zkratka %ls záznamu %ls je již přidělena k záznamu %ls. "
+"Byla odstraněna z %ls záznamu."
 
 #: src/core/core_st.cpp:263
 #, c-format
@@ -6656,7 +6654,7 @@ msgid ""
 "Entry keyboard shortcut %ls entry %ls is already allocated to the "
 "PasswordSafe application. It has been removed from the entry."
 msgstr ""
-"Klávesová zkratka záznamu %ls záznam %ls je již přidělen k aplikaci Password "
+"Klávesová zkratka %ls záznamu %ls je již přidělena k aplikaci Password "
 "Safe. Byla odstraněna z tohoto záznamu."
 
 #: src/core/core_st.cpp:264
@@ -6678,7 +6676,7 @@ msgid ""
 "The following new %ls %ls merged into this database:"
 msgstr ""
 "\n"
-"Následující nové %ls %ls sloučeno do databáze:"
+"Následující nové %ls %ls sloučeny do databáze:"
 
 #: src/core/core_st.cpp:268
 #, c-format
@@ -6687,7 +6685,7 @@ msgid ""
 "Merge completed: %d %ls added (%d %ls, %d %ls, %d %ls, %d %ls)"
 msgstr ""
 "\n"
-"Sloučení dokončeno: %d %ls přidáno (%d %ls, %d %ls, %d %ls, %d %ls)"
+"Sloučení dokončeno: %d %ls přidány (%d %ls, %d %ls, %d %ls, %d %ls)"
 
 #: src/core/core_st.cpp:269
 #, c-format
@@ -6697,7 +6695,7 @@ msgid ""
 "    Differing field(s): %ls"
 msgstr ""
 "Konfliktnní záznamy pro «%ls» «%ls» «%ls».\n"
-" Přidávám sloučený záznam jako «%ls» «%ls» «%ls».\n"
+"  Přidávám sloučený záznam jako «%ls» «%ls» «%ls».\n"
 "    Pole s rozdíly: %ls"
 
 #: src/core/core_st.cpp:270
@@ -6707,7 +6705,7 @@ msgstr "sloučeno"
 #: src/core/core_st.cpp:271
 #, c-format
 msgid "%ls - Merged %ls"
-msgstr "%ls - Spojeno %ls"
+msgstr "%ls - Sloučeno %ls"
 
 #: src/core/core_st.cpp:272
 msgid "MISSING PASSWORD"
@@ -6723,7 +6721,7 @@ msgid ""
 "\tOne or more Password Policy Names were not found in the database. The "
 "affected entries have been changed to use the database's default policy."
 msgstr ""
-"\tJedna nebo více pojmenovaných politik hesel nebylo v databázi nalezeno. "
+"\tJedna nebo více vlastních politik hesel nebylo v databázi nalezeno. "
 "Ovlivněné záznamy byly změněny a používají výchozí politiku databáze."
 
 #: src/core/core_st.cpp:275
@@ -6737,7 +6735,7 @@ msgstr "Nelze získat verzi schématu."
 
 #: src/core/core_st.cpp:278
 msgid "The filter XML version is missing."
-msgstr "Filtr XML verze chybí."
+msgstr "Verze filtru XML chybí."
 
 #: src/core/core_st.cpp:279
 #, c-format
@@ -6766,7 +6764,7 @@ msgstr ""
 
 #: src/core/core_st.cpp:284
 msgid "Cannot create lock file - no permission in directory?"
-msgstr "Nemohu zamknout soubor - žádná oprávnění v adresáři?"
+msgstr "Nelze vytvořit zámkový soubor - žádná oprávnění v adresáři?"
 
 #: src/core/core_st.cpp:285
 msgid "Internal error: Out of file handles"
@@ -6821,11 +6819,11 @@ msgstr ""
 "\n"
 "Počet varování o aliasech: %d\n"
 "\n"
-"Počet varování o zkratkách: %d\n"
+"Počet varování o odkazech: %d\n"
 "\n"
 "Počet záznamů s poli, která nemohou být plně zobrazena: %d.\n"
 "\n"
-"Doporučujeme, aby databáze nebyla uložena."
+"Doporučujeme, aby databáze byla uložena."
 
 #: src/core/core_st.cpp:292
 msgid ""
@@ -6841,11 +6839,11 @@ msgstr "Heslo je příliš krátké"
 
 #: src/core/core_st.cpp:299
 msgid "Use lowercase characters"
-msgstr "Použij malá písmena"
+msgstr "Použít malá písmena"
 
 #: src/core/core_st.cpp:301
 msgid "Use uppercase characters"
-msgstr "Použij velká písmena"
+msgstr "Použít velká písmena"
 
 #: src/core/core_st.cpp:302
 #, c-format
@@ -6859,7 +6857,7 @@ msgstr "podpole začínající na pozici %d (v poli Historie): "
 
 #: src/core/core_st.cpp:304
 msgid "  All Password History ignored."
-msgstr "  Ignoruj historii hesel"
+msgstr "  Veškerá historie hesel ignorována."
 
 #: src/core/core_st.cpp:305
 msgid "Read Error"
@@ -6883,7 +6881,7 @@ msgid ""
 "\tOne or more Password Policy Names were already in this database but had "
 "different settings. They have been renamed."
 msgstr ""
-"\tJedna nebo více pojmenovaných politik hesel již bylo v této databázi, ale "
+"\tJedna nebo více vlastních politik hesel již bylo v této databázi, ale "
 "s jiným nastavením. Byly přejmenovány."
 
 #: src/core/core_st.cpp:310
@@ -6894,12 +6892,12 @@ msgstr "%ls%ls%ls_Report.txt"
 #: src/core/core_st.cpp:311
 #, c-format
 msgid "Report of %ls function started at %ls"
-msgstr "Zpráva %ls funkce začala v %ls"
+msgstr "Zpráva o akci %ls začala v %ls"
 
 #: src/core/core_st.cpp:312
 #, c-format
 msgid "on database %ls"
-msgstr "v databázi  %ls"
+msgstr "na databázi %ls"
 
 #: src/core/core_st.cpp:313
 msgid "Compare"
@@ -6962,12 +6960,12 @@ msgstr ""
 #, c-format
 msgid "\tNo entries were found containing search string '%ls' %ls"
 msgstr ""
-"\tNebyly nalezeny žádné záznamy obsahující vyhledávací řetězec '%ls' %ls"
+"\tNebyly nalezeny žádné záznamy obsahující hledaný řetězec '%ls' %ls"
 
 #: src/core/core_st.cpp:330
 #, c-format
 msgid "\tThe following entries contain search string '%ls' %ls"
-msgstr "\tNásledující položky obsahují hledaný řetězec '%ls' %ls"
+msgstr "\tNásledující záznamy obsahují hledaný řetězec '%ls' %ls"
 
 #: src/core/core_st.cpp:331
 msgid "See Attachment filters"
@@ -6987,11 +6985,11 @@ msgstr "je nastaven"
 
 #: src/core/core_st.cpp:335
 msgid "shortcut"
-msgstr "zkratka"
+msgstr "odkaz"
 
 #: src/core/core_st.cpp:336
 msgid "shortcuts"
-msgstr "zkratky"
+msgstr "odkazy"
 
 #: src/core/core_st.cpp:337
 msgid "policy specific symbols"
@@ -6999,7 +6997,7 @@ msgstr "symboly specifické pro politiku"
 
 #: src/core/core_st.cpp:338
 msgid "Start Report"
-msgstr "Začít zprávu"
+msgstr "Začátek zprávy"
 
 #: src/core/core_st.cpp:339
 msgid "Double-Click on entry to Autotype"
@@ -7039,11 +7037,11 @@ msgstr "Dvojklikem na záznam spustit příkaz"
 
 #: src/core/core_st.cpp:348
 msgid "Double-Click on entry to Send Email"
-msgstr "Dvojitým kliknutím na položku odešlete e-mail"
+msgstr "Dvojklikem na záznam odeslat e-mail"
 
 #: src/core/core_st.cpp:349
 msgid "Double-Click on entry to View/Edit it"
-msgstr "Dvojklikem na zázanm zobrazit/editovat"
+msgstr "Dvojklikem na záznam zobrazit/editovat"
 
 #: src/core/core_st.cpp:352
 #, c-format
@@ -7104,7 +7102,7 @@ msgstr "\tJméno: %ls; Název souboru: %ls"
 #: src/core/core_st.cpp:368
 msgid ""
 "The following entries had an invalid UUID field.  This has been corrected."
-msgstr "Následující záznamy měly neplatná UUID pole. To bylo opraveno."
+msgstr "Následující záznamy měly neplatná UUID pole. Toto bylo opraveno."
 
 #: src/core/core_st.cpp:369
 #, c-format
@@ -7145,7 +7143,7 @@ msgstr "\tSkupina='%ls', Název='%ls', Uživatel='%ls' %ls"
 #: src/core/core_st.cpp:375
 #, c-format
 msgid "- Its title has been changed to:'%ls'"
-msgstr "- Titul byl změněn na: '%ls'"
+msgstr "- Název byl změněn na: '%ls'"
 
 #: src/core/core_st.cpp:376
 msgid "The following ERRORS were detected and were FIXED."
@@ -7157,7 +7155,7 @@ msgstr "Následující záznamy odkazují na chybějící přílohy."
 
 #: src/core/core_st.cpp:378
 msgid "The following attachments are not referred to by any entry."
-msgstr "Na následující přílohy neodkazuje žádná položka."
+msgstr "Na následující přílohy neodkazuje žádný záznam."
 
 #: src/core/core_st.cpp:379
 msgid "The following entries contain incomplete passkeys."
@@ -7168,7 +7166,7 @@ msgid ""
 "The following entries had an invalid Password History.  This has been "
 "rebuilt with available data.  There may be some loss of history."
 msgstr ""
-"Následující záznamy měly neplatnou historii hesel. Ta byla znovu vytvořeno z "
+"Následující záznamy měly neplatnou historii hesel. Ta byla znovu vytvořena z "
 "dostupných dat. Mohlo dojít ke ztrátě historie."
 
 #: src/core/core_st.cpp:381
@@ -7215,7 +7213,7 @@ msgstr ""
 
 #: src/core/core_st.cpp:389
 msgid "Internal error: Couldn't initialize config file XML structure"
-msgstr "Interní chyba: Nelze nainicializovat strukturu nastavení souboru XML"
+msgstr "Interní chyba: Nelze inicializovat strukturu nastavení souboru XML"
 
 #: src/core/core_st.cpp:390
 msgid ""
@@ -7267,7 +7265,7 @@ msgstr ""
 
 #: src/core/core_st.cpp:397
 msgid "import"
-msgstr "importovat"
+msgstr "import"
 
 #: src/core/core_st.cpp:398
 msgid "Unable to load configuration file"
@@ -7319,7 +7317,7 @@ msgstr ""
 "Chyba XML:\n"
 "%ls\n"
 "%ls\n"
-"posun přibližně na %d"
+"přibližně na pozici %d"
 
 #: src/core/XML/Pugi/PFileXMLProcessor.cpp:140
 #, c-format
@@ -7328,7 +7326,7 @@ msgstr "Chyba ve struktuře XML: očekáváno \"%ls\", nalezeno \"%ls\""
 
 #: src/core/XML/Pugi/PFileXMLProcessor.cpp:148
 msgid "Missing delimiter attribute in <passwordsafe>"
-msgstr "Chybí atribut delimiter v <passwordsafe>"
+msgstr "Chybí atribut oddělovače v <passwordsafe>"
 
 #: src/core/XML/Pugi/PFileXMLProcessor.cpp:167
 msgid "Processing error on XML tag \"<passwordsafe>\""
