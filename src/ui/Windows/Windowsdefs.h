@@ -89,6 +89,9 @@ Timer related values (note - all documented her but some defined only where need
 #define TIMER_EXPENT              0x0E
 // Timer event number used to to poll the YubiKey when used
 #define TIMER_YUBIKEYPOLL         0x0F
+/* Timer event number used by StatusBar to show the clipboard action pane's
+   new text after briefly blanking it.  Here for doc. only
+#define TIMER_SB_FLASH            0x10 */
 
 // Timer causing force allow screen capture bitmap blink.
 #define TIMER_FORCE_ALLOW_CAPTURE_BITMAP_BLINK 0x20    
