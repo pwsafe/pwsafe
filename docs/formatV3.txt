@@ -654,13 +654,29 @@ of the contents.
     https://www.w3.org/TR/webauthn-2/#sctn-alg-identifier
     Encode as signed (!) 32 bit little-endian value, example for ES256:
     0xf9 0xff 0xff 0xff
-    To enhance platform compatability, the application should prefer to
-    create passkeys using ES256 (if supported by the Relying Party).
+
+    The application must follow WebAuthn when selecting an algorithm
+    for a new passkey. For compatibility, it should support ES256 where
+    its security policy permits. It may also use other algorithms,
+    including post-quantum algorithms.
+    https://www.w3.org/TR/webauthn-3/#dom-publickeycredentialcreationoptions-pubkeycredparams
+
+    The application must preserve the passkey fields when saving an
+    entry with a passkey that uses an unsupported algorithm.
 
     Passkey Private Key
     https://www.w3.org/TR/webauthn-2/#credential-private-key
-    For maximum platform compatability, the private key must be encoded
-    in DER format.
+    The private key must be encoded in DER. For ES256, use PKCS #8
+    PrivateKeyInfo with id-ecPublicKey and the P-256 named curve in the
+    algorithm identifier. Its privateKey field contains a SEC 1
+    ECPrivateKey with the uncompressed public key. Omit the PKCS #8
+    attributes and the ECPrivateKey curve parameters.
+    https://www.rfc-editor.org/rfc/rfc5915.html#section-1
+
+    For ML-DSA-65 and ML-DSA-87, use the seed-only OneAsymmetricKey
+    form (v1) with the optional fields omitted. Use the OID for the
+    algorithm indicated by the Passkey Algorithm ID.
+    https://www.rfc-editor.org/rfc/rfc9881.html#section-6
 
     Passkey Sign Count, encoded as unsigned 32 bit little-endian value
     https://www.w3.org/TR/webauthn-2/#sctn-sign-counter
