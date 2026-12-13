@@ -670,7 +670,9 @@ of the contents.
     PrivateKeyInfo with id-ecPublicKey and the P-256 named curve in the
     algorithm identifier. Its privateKey field contains a SEC 1
     ECPrivateKey with the uncompressed public key. Omit the PKCS #8
-    attributes and the ECPrivateKey curve parameters.
+    attributes. The ECPrivateKey curve parameters may be omitted.
+    If present, they must specify the same P-256 OID as the outer
+    algorithm identifier.
     https://www.secg.org/sec1-v2.pdf#page=115
 
     For ML-DSA-65 and ML-DSA-87, use the seed-only OneAsymmetricKey
