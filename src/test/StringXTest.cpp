@@ -11,6 +11,7 @@
 #include "../ui/Windows/stdafx.h"
 #endif
 
+#include <cwchar>
 #include <sstream>
 
 #include "core/StringX.h"
@@ -319,6 +320,16 @@ TEST(trim, EmptyString) {
   EXPECT_EQ(Trim(s), L"");
   EXPECT_EQ(s, L"");
 }
+
+#ifdef __PWS_MACINTOSH__
+TEST(StringXTest, FormatClearsOutputOnEncodingFailure)
+{
+  StringX result(L"previous output");
+  // A surrogate code point causes a conversion error on macOS.
+  Format(result, L"%lc", static_cast<std::wint_t>(0xd800));
+  EXPECT_TRUE(result.empty());
+}
+#endif
 
 TEST(StringXTestDeathTest, testFromUTF8Length)
 {
