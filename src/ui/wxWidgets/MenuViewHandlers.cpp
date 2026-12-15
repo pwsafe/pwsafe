@@ -461,18 +461,19 @@ void PasswordSafeFrame::DoEditFilter()
           continue;
         }
       }
-    }
-    // Erase entry and add again with actual content
-    m_MapAllFilters.erase(fk);
-    m_MapAllFilters.insert(PWSFilters::Pair(fk, CurrentFilter()));
 
-    m_currentfilterpool = fk.fpool;
-    m_selectedfiltername = fk.cs_filtername.c_str();
-    
-    // If filters currently active - update and re-apply
-    if (m_bFilterActive) {
-      m_bFilterActive = CurrentFilter().IsActive();
-      ApplyFilters();
+      // Erase entry and add again with actual content
+      m_MapAllFilters.erase(fk);
+      m_MapAllFilters.insert(PWSFilters::Pair(fk, CurrentFilter()));
+
+      m_currentfilterpool = fk.fpool;
+      m_selectedfiltername = fk.cs_filtername.c_str();
+
+      // If filters currently active - update and re-apply
+      if (m_bFilterActive) {
+        m_bFilterActive = CurrentFilter().IsActive();
+        ApplyFilters();
+      }
     }
   }
 }
