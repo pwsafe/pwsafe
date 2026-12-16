@@ -669,6 +669,8 @@ of the contents.
     algorithm indicated by the Passkey Algorithm ID.
     https://www.rfc-editor.org/rfc/rfc9881.html#section-6
 
+    See Section 5 for example DER encodings.
+
     Passkey Sign Count, encoded as unsigned 32 bit little-endian value
     https://www.w3.org/TR/webauthn-2/#sctn-sign-counter
     The value stored in the database is the last-used value, so the next
@@ -827,7 +829,63 @@ subsections are reserved, and should not be used by other
 implementations of this format specification in the interest of
 interoperability.
 
-5. References:
+5. Passkey private key examples
+
+Each hex block gives the complete DER contents of the Passkey Private
+Key field (0x2e). Spaces and line breaks separate the bytes for display.
+Use these example private keys only for testing.
+
+5.1 ES256 (Passkey Algorithm ID -7)
+
+Both examples use private scalar 1 and the corresponding uncompressed
+P-256 public key.
+
+Inner curve parameters omitted (138 bytes)
+
+    30 81 87 02 01 00 30 13 06 07 2a 86 48 ce 3d 02
+    01 06 08 2a 86 48 ce 3d 03 01 07 04 6d 30 6b 02
+    01 01 04 20 00 00 00 00 00 00 00 00 00 00 00 00
+    00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+    00 00 00 01 a1 44 03 42 00 04 6b 17 d1 f2 e1 2c
+    42 47 f8 bc e6 e5 63 a4 40 f2 77 03 7d 81 2d eb
+    33 a0 f4 a1 39 45 d8 98 c2 96 4f e3 42 e2 fe 1a
+    7f 9b 8e e7 eb 4a 7c 0f 9e 16 2b ce 33 57 6b 31
+    5e ce cb b6 40 68 37 bf 51 f5
+
+Inner curve parameters set to P-256 (150 bytes)
+
+    30 81 93 02 01 00 30 13 06 07 2a 86 48 ce 3d 02
+    01 06 08 2a 86 48 ce 3d 03 01 07 04 79 30 77 02
+    01 01 04 20 00 00 00 00 00 00 00 00 00 00 00 00
+    00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+    00 00 00 01 a0 0a 06 08 2a 86 48 ce 3d 03 01 07
+    a1 44 03 42 00 04 6b 17 d1 f2 e1 2c 42 47 f8 bc
+    e6 e5 63 a4 40 f2 77 03 7d 81 2d eb 33 a0 f4 a1
+    39 45 d8 98 c2 96 4f e3 42 e2 fe 1a 7f 9b 8e e7
+    eb 4a 7c 0f 9e 16 2b ce 33 57 6b 31 5e ce cb b6
+    40 68 37 bf 51 f5
+
+5.2 ML-DSA-65 (Passkey Algorithm ID -49)
+
+Seed-only example from RFC 9881, Appendix C.1.2.1 (54 bytes).
+https://www.rfc-editor.org/rfc/rfc9881.html#appendix-C.1.2.1
+
+    30 34 02 01 00 30 0b 06 09 60 86 48 01 65 03 04
+    03 12 04 22 80 20 00 01 02 03 04 05 06 07 08 09
+    0a 0b 0c 0d 0e 0f 10 11 12 13 14 15 16 17 18 19
+    1a 1b 1c 1d 1e 1f
+
+5.3 ML-DSA-87 (Passkey Algorithm ID -50)
+
+Seed-only example from RFC 9881, Appendix C.1.3.1 (54 bytes).
+https://www.rfc-editor.org/rfc/rfc9881.html#appendix-C.1.3.1
+
+    30 34 02 01 00 30 0b 06 09 60 86 48 01 65 03 04
+    03 13 04 22 80 20 00 01 02 03 04 05 06 07 08 09
+    0a 0b 0c 0d 0e 0f 10 11 12 13 14 15 16 17 18 19
+    1a 1b 1c 1d 1e 1f
+
+6. References:
 [TWOFISH] http://www.schneier.com/paper-twofish-paper.html
 [SHA256]
 http://csrc.nist.gov/publications/fips/fips180-2/fips180-2withchangenotice.pdf
