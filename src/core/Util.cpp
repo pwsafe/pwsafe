@@ -1001,6 +1001,14 @@ bool PWSUtil::loadFile(const StringX &filename, StringXStream &stream) {
   return !bError;
 }
 
+// The Windows wide formatter uses %hs for narrow strings.
+static constexpr wchar_t LockerExceptionTraceFormat[] =
+#ifdef _WIN32
+  L"PWSUtil::GetLockerData - %ls: %hs";
+#else
+  L"PWSUtil::GetLockerData - %ls: %s";
+#endif
+
 bool PWSUtil::GetLockerData(const stringT& locker, stringT& plkUser, stringT& plkHost, int& plkPid)
 {
   // Provides characters from the beginning of str up to given delimiter
@@ -1025,10 +1033,10 @@ bool PWSUtil::GetLockerData(const stringT& locker, stringT& plkUser, stringT& pl
     plkPid = std::stoi(lockData);              // input -> "nnnnnnnn"
   }
   catch (const std::invalid_argument& ex) {
-    pws_os::Trace(L"PWSUtil::GetLockerData - Invalid argument passed to std::stoi: %ls", ex.what());
+    pws_os::Trace(LockerExceptionTraceFormat, L"Invalid argument passed to std::stoi", ex.what());
   }
   catch (const std::out_of_range& ex) {
-    pws_os::Trace(L"PWSUtil::GetLockerData - Out of Range error at std::stoi: %ls", ex.what());
+    pws_os::Trace(LockerExceptionTraceFormat, L"Out of Range error at std::stoi", ex.what());
   }
 
   if (plkUser.empty() || plkHost.empty() || plkPid < 0) {
