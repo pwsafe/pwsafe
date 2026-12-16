@@ -11,6 +11,14 @@
 #include "os/dir.h"
 #include "os/file.h"
 
+#ifdef __PWS_MACINTOSH__
+#include <cerrno>
+#include <cstdarg>
+#include <cwchar>
+
+#include "os/mac/pws_str.h"
+#endif
+
 #ifndef WIN32
 #include <fcntl.h>
 #include <unistd.h>
@@ -79,5 +87,61 @@ TEST(OSTest, testFlushAndCloseAfterFlushFailure)
   EXPECT_EQ(-1, fcntl(fileDescriptor, F_GETFD));
 
   close(pipeDescriptors[0]);
+}
+#endif
+
+#ifdef __PWS_MACINTOSH__
+namespace {
+
+int WidePrint(wchar_t *buffer, size_t size, int &error, const wchar_t *format, ...)
+{
+  va_list args;
+  va_start(args, format);
+  errno = 0;
+  const int result = std::vswprintf(buffer, size, format, args);
+  error = errno;
+  va_end(args);
+  return result;
+}
+
+unsigned int FormatBufferSize(const wchar_t *format, ...)
+{
+  va_list args;
+  va_start(args, format);
+  const unsigned int size = pws_os::GetStringBufSize(format, args);
+  va_end(args);
+  return size;
+}
+
+} // namespace
+
+TEST(OSTest, testVswprintfTruncation)
+{
+  wchar_t buffer[4] = {L'x', L'x', L'x', L'x'};
+  int error;
+  const int result = WidePrint(buffer, NumberOf(buffer), error, L"%ls", L"abcd");
+
+  EXPECT_EQ(-1, result);
+  EXPECT_EQ(EOVERFLOW, error);
+  EXPECT_EQ(L'\0', buffer[3]);
+  EXPECT_EQ(L"abc", std::wstring(buffer, 3));
+
+  buffer[3] = L'x';
+  EXPECT_EQ(3, WidePrint(buffer, NumberOf(buffer), error, L"%ls", L"xyz"));
+  EXPECT_EQ(L'\0', buffer[3]);
+  EXPECT_EQ(L"xyz", std::wstring(buffer, 3));
+}
+
+TEST(OSTest, testGetStringBufSize)
+{
+  const std::wstring text(40, L'a');
+  EXPECT_EQ(44U, FormatBufferSize(L"%ls:%d", text.c_str(), 23));
+  EXPECT_EQ(1U, FormatBufferSize(L"%ls", L""));
+}
+
+TEST(OSTest, testGetStringBufSizeOnEncodingError)
+{
+  // Use a surrogate code point to cause a conversion error on macOS.
+  EXPECT_EQ(0U, FormatBufferSize(L"%lc", static_cast<std::wint_t>(0xD800)));
 }
 #endif
