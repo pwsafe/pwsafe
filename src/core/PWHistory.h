@@ -20,7 +20,7 @@
  *
  * Each Password History Entry: 
  * %08x - time of this old password was set (time_t) 
- * %04x - length of old password (in TCHAR)
+ * %04x - length of old password (in the writer's TCHAR units)
  * %s   - old password 
  *
  * No history being kept for a record can be represented either by the lack
@@ -94,6 +94,8 @@ private:
     bool m_saveHistory;     // Saving history flag
     size_t m_maxEntries;    // Maximum number of entries to allow
     size_t m_numErr;        // Number of ill-formed entries
+    bool m_hasUndecodedHistory = false;
+    StringX m_originalHistory; // Saved when Unicode record boundaries can change
 
     void sortList();
 
@@ -106,12 +108,19 @@ public:
     PWHistList(PWHistList &) = default;
     ~PWHistList() = default;
 
-    // Convert this object to a string in the canonical DB format
+    // Encode the history field, falling back to the original if available.
     operator StringX();
+
+    // Encode the rows or copy the original undecoded field. Leave the output
+    // unchanged and return false if the rows cannot be read back unambiguously.
+    bool TryEncode(StringX &history);
 
     bool isSaving() const { return m_saveHistory; };
     size_t getMax() const { return m_maxEntries; };
     size_t getErr() const { return m_numErr; };
+
+    // The original field is retained when its record boundaries cannot be determined.
+    bool hasUndecodedHistory() const { return m_hasUndecodedHistory; };
 
     void setMax(size_t x) { m_maxEntries = x; };     // The list will be trimed, if necessary, when a StringX is generated
     void setSaving(bool b) { m_saveHistory = b; };

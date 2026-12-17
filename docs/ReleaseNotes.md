@@ -16,6 +16,11 @@ Bugs fixed in 3.74.0pre
  as an entry can only have one expiry date.
 * [SF1638](https://sourceforge.net/p/passwordsafe/bugs/1638/) Find now also searches attachment file name and title fields.
 * [SF1637](https://sourceforge.net/p/passwordsafe/bugs/1637/) Notes no longer scroll to the bottom when an entry is opened with "Show Notes in Edit" enabled.
+* Password history is now maintained correctly across platforms, e.g., between Windows and Linux implementations.
+
+New Features in 3.74.0pre
+-------------------------
+* The status bar's "copied" indication now blinks briefly when a value is copied to the clipboard, making it easier to notice.
 
 New Features in 3.74.0pre
 -------------------------

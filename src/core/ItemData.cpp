@@ -1469,7 +1469,7 @@ void CItemData::UpdatePasswordHistory()
     pwhistlist.setMax(prefs->GetPref(PWSprefs::NumPWHistoryDefault));
   }
     
-  if (!pwhistlist.isSaving())
+  if (!pwhistlist.isSaving() || pwhistlist.hasUndecodedHistory())
     return;
 
   time_t t;
@@ -1493,9 +1493,10 @@ void CItemData::UpdatePasswordHistory()
   // Now add the latest PW to the history list
   pwhistlist.addEntry(pwh_ent);
 
-  // Remove the excess and format as a StringX
-  StringX new_PWHistory = pwhistlist;
-  SetPWHistory(new_PWHistory);
+  // Keep the stored field if the updated history cannot be encoded safely.
+  StringX new_PWHistory;
+  if (pwhistlist.TryEncode(new_PWHistory))
+    SetPWHistory(new_PWHistory);
 }
 
 void CItemData::SetNotes(const StringX &notes, TCHAR delimiter)
@@ -1986,7 +1987,8 @@ bool CItemData::ValidatePWHistory()
   }
 
   PWHistList pwhistlist(pwh, PWSUtil::TMC_EXPORT_IMPORT);
-  if (pwhistlist.getErr() == 0)
+  // An incomplete or ambiguous Unicode history must survive validation unchanged.
+  if (pwhistlist.getErr() == 0 || pwhistlist.hasUndecodedHistory())
     return true;
 
   if (pwhistlist.getErr() == static_cast<size_t>(-1)) { // unrecoverable error
@@ -2006,8 +2008,8 @@ bool CItemData::ValidatePWHistory()
     pwhistlist.setMax(listnum);
 
   // Rebuild PWHistory from the data we have
-  StringX sxNewHistory = pwhistlist;
-  if (pwh != sxNewHistory) {
+  StringX sxNewHistory;
+  if (pwhistlist.TryEncode(sxNewHistory) && pwh != sxNewHistory) {
     SetPWHistory(sxNewHistory);
     return false;
   }

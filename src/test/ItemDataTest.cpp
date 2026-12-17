@@ -283,6 +283,229 @@ TEST_F(ItemDataTest, PasswordHistory)
   EXPECT_EQ(emptyHeader, PWHistList::MakePWHistoryHeader(false, 0, 0));
 }
 
+TEST_F(ItemDataTest, PasswordHistoryReadsBothUnicodeLengths)
+{
+  const StringX oldestPassword(L"A\U0001f34eB");
+  const std::vector<StringX> expectedPasswords = {
+    oldestPassword, L"FifteenMoreChars", L"two", L"three", L"four"
+  };
+  const StringX laterRecords = L"600000010010FifteenMoreChars"
+                               L"600000020003two"
+                               L"600000030005three"
+                               L"600000040004four";
+  // A, U+1F34E, and B occupy three Unicode scalars and four UTF-16 code units.
+  for (const wchar_t *firstHeader : {L"10505600000000003", L"10505600000000004"}) {
+    SCOPED_TRACE(firstHeader);
+    const StringX history = firstHeader + oldestPassword + laterRecords;
+    CItemData item(fullItem);
+    item.SetPWHistory(history);
+
+    const PWHistList decoded(item.GetPWHistory(), PWSUtil::TMC_ASC_UNKNOWN);
+    ASSERT_EQ(expectedPasswords.size(), decoded.size());
+    EXPECT_TRUE(decoded.isSaving());
+    EXPECT_EQ(5U, decoded.getMax());
+    EXPECT_EQ(0U, decoded.getErr());
+    for (size_t i = 0; i < expectedPasswords.size(); ++i) {
+      EXPECT_EQ(expectedPasswords[i], decoded[i].password);
+      EXPECT_EQ(time_t(0x60000000 + i), decoded[i].changetttdate);
+    }
+    EXPECT_TRUE(item.ValidatePWHistory());
+    EXPECT_EQ(history, item.GetPWHistory());
+
+    const StringX previousPassword(L"current-\U0001f34e!");
+    item.SetPassword(previousPassword);
+    item.SetPMTime(0x60000005);
+    item.UpdatePassword(L"new-password");
+
+    const PWHistList rotated(item.GetPWHistory(), PWSUtil::TMC_ASC_UNKNOWN);
+    ASSERT_EQ(expectedPasswords.size(), rotated.size());
+    EXPECT_EQ(0U, rotated.getErr());
+    for (size_t i = 0; i + 1 < expectedPasswords.size(); ++i)
+      EXPECT_EQ(expectedPasswords[i + 1], rotated[i].password);
+    EXPECT_EQ(previousPassword, rotated.back().password);
+    const StringX previousRecord =
+      (sizeof(wchar_t) == 2 ? L"60000005000b" : L"60000005000a") + previousPassword;
+    EXPECT_EQ(L"10505" + laterRecords + previousRecord, item.GetPWHistory());
+  }
+}
+
+TEST_F(ItemDataTest, PasswordHistoryPreservesIncompleteUnicodeData)
+{
+  const StringX oldestPassword(L"A\U0001f34eB");
+  const StringX incompleteRecords = L"600000010010FifteenMoreChars"
+                                    L"600000020003two"
+                                    L"600000030005three"
+                                    L"600000040004fou";
+  for (const wchar_t *firstHeader : {L"10505600000000003", L"10505600000000004"}) {
+    SCOPED_TRACE(firstHeader);
+    CItemData item(fullItem);
+    const StringX history = firstHeader + oldestPassword + incompleteRecords;
+    item.SetPWHistory(history);
+
+    PWHistList decoded(history, PWSUtil::TMC_ASC_UNKNOWN);
+    EXPECT_EQ(history, static_cast<StringX>(decoded));
+
+    item.ValidatePWHistory();
+    EXPECT_EQ(history, item.GetPWHistory());
+
+    item.SetPWHistory(history);
+    const StringX newPassword(L"new-password");
+    item.UpdatePassword(newPassword);
+    EXPECT_EQ(newPassword, item.GetPassword());
+    EXPECT_EQ(history, item.GetPWHistory());
+  }
+}
+
+TEST_F(ItemDataTest, PasswordHistoryPreservesAmbiguousUnicodeData)
+{
+  // Both counts parse two complete rows. The shifted header changes the
+  // second password from 0 followed by 0x1110 characters to just those characters.
+  const StringX history = L"10202600000000002\U0001f34e6666666611110" +
+                         StringX(0x1110, L'z');
+  PWHistList decoded(history, PWSUtil::TMC_ASC_UNKNOWN);
+  EXPECT_EQ(history, static_cast<StringX>(decoded));
+
+  fullItem.SetPWHistory(history);
+  fullItem.ValidatePWHistory();
+  EXPECT_EQ(history, fullItem.GetPWHistory());
+
+  const StringX newPassword(L"new-password");
+  fullItem.UpdatePassword(newPassword);
+  EXPECT_EQ(newPassword, fullItem.GetPassword());
+  EXPECT_EQ(history, fullItem.GetPWHistory());
+}
+
+TEST_F(ItemDataTest, PasswordHistoryPreservesRowsWhenOutgoingPasswordIsTooLong)
+{
+  const StringX largestPassword(0xffff, L'x');
+  const StringX oversizedPassword(0x10000, L'x');
+  fullItem.SetPWHistory(L"10301" L"600000000003one");
+  fullItem.SetPassword(largestPassword);
+  fullItem.SetPMTime(0x60000001);
+  fullItem.UpdatePassword(oversizedPassword);
+
+  const StringX stored = fullItem.GetPWHistory();
+  ASSERT_TRUE(stored == L"10302" L"600000000003one" L"60000001ffff" + largestPassword);
+
+  fullItem.UpdatePassword(L"new-password");
+  EXPECT_EQ(StringX(L"new-password"), fullItem.GetPassword());
+  EXPECT_TRUE(stored == fullItem.GetPWHistory());
+}
+
+TEST_F(ItemDataTest, PasswordHistoryRotationPreservesUnwritableRetainedRow)
+{
+  StringX password;
+  // This fits a four-digit scalar count and exceeds a four-digit UTF-16 count.
+  for (size_t i = 0; i < 0x8000; ++i)
+    password += L"\U0001f34e";
+
+  const StringX stored = L"10301" L"600000008000" + password;
+  PWHistList decoded(stored, PWSUtil::TMC_ASC_UNKNOWN);
+  ASSERT_EQ(1U, decoded.size());
+  EXPECT_EQ(0U, decoded.getErr());
+  EXPECT_TRUE(password == decoded.front().password);
+  EXPECT_TRUE(stored == static_cast<StringX>(decoded));
+
+  fullItem.SetPWHistory(stored);
+  fullItem.SetPassword(L"previous");
+  fullItem.SetPMTime(0x60000001);
+  fullItem.UpdatePassword(L"new-password");
+  EXPECT_EQ(StringX(L"new-password"), fullItem.GetPassword());
+  if (sizeof(wchar_t) == 2) {
+    EXPECT_TRUE(stored == fullItem.GetPWHistory());
+  } else {
+    EXPECT_TRUE(fullItem.GetPWHistory() ==
+                L"10302" L"600000008000" + password + L"600000010008previous");
+  }
+
+  // With a limit of one, the long row expires and rotation can proceed.
+  fullItem.SetPWHistory(L"10101" L"600000008000" + password);
+  fullItem.SetPassword(L"previous");
+  fullItem.SetPMTime(0x60000001);
+  fullItem.UpdatePassword(L"new-password");
+  EXPECT_EQ(StringX(L"10101" L"600000010008previous"), fullItem.GetPWHistory());
+}
+
+TEST_F(ItemDataTest, PasswordHistoryRotationPreservesRowsWhenOutputIsAmbiguous)
+{
+  const StringX apples(L"\U0001f34e\U0001f34e\U0001f34e\U0001f34e");
+  // The new native encoding would have two complete parses. The scalar
+  // interpretation takes four timestamp digits as part of the oldest password.
+  const bool nativeUtf16 = sizeof(wchar_t) == 2;
+  const StringX stored = L"10201" L"000000000008" + apples +
+                         (nativeUtf16 ? L"" : L"6016");
+  fullItem.SetPWHistory(stored);
+  const PWHistList history(stored, PWSUtil::TMC_ASC_UNKNOWN);
+  ASSERT_EQ(1U, history.size());
+
+  fullItem.SetPassword(nativeUtf16 ? L"0004abcd" : L"abcd");
+  fullItem.SetPMTime(nativeUtf16 ? 0x60166223 : 0x62230008);
+  fullItem.UpdatePassword(L"new-password");
+
+  EXPECT_EQ(StringX(L"new-password"), fullItem.GetPassword());
+  EXPECT_EQ(stored, fullItem.GetPWHistory());
+}
+
+TEST_F(ItemDataTest, PasswordHistoryRotationRetainsUnsignedTimestamps)
+{
+  if (sizeof(time_t) == 4)
+    GTEST_SKIP() << "This test requires time_t values above INT32_MAX";
+
+  fullItem.SetPWHistory(L"10202" L"600000000001\U0001f34e" L"800000000003one");
+  fullItem.SetPassword(L"previous");
+  fullItem.SetPMTime(static_cast<time_t>(0x80000001u));
+  fullItem.UpdatePassword(L"new-password");
+
+  const StringX stored = fullItem.GetPWHistory();
+  ASSERT_EQ(StringX(L"10202" L"800000000003one" L"800000010008previous"), stored);
+  const PWHistList history(stored, PWSUtil::TMC_ASC_UNKNOWN);
+  ASSERT_EQ(2U, history.size());
+  EXPECT_EQ(0U, history.getErr());
+  EXPECT_EQ(static_cast<time_t>(0x80000000u), history.front().changetttdate);
+  EXPECT_EQ(static_cast<time_t>(0x80000001u), history.back().changetttdate);
+  EXPECT_TRUE(fullItem.ValidatePWHistory());
+  EXPECT_EQ(stored, fullItem.GetPWHistory());
+}
+
+TEST_F(ItemDataTest, PasswordHistoryRotationPreservesRowsWhenTimestampIsTooLarge)
+{
+  if (sizeof(time_t) == 4)
+    GTEST_SKIP() << "This test requires time_t values above UINT32_MAX";
+
+  const StringX stored(L"10201" L"600000000003one");
+  fullItem.SetPWHistory(stored);
+  fullItem.SetPassword(L"previous");
+  fullItem.SetPMTime(static_cast<time_t>(0x100000000ULL));
+  fullItem.UpdatePassword(L"new-password");
+
+  EXPECT_EQ(StringX(L"new-password"), fullItem.GetPassword());
+  EXPECT_EQ(stored, fullItem.GetPWHistory());
+}
+
+TEST_F(ItemDataTest, PasswordHistoryRotationPreservesRowsWhenPasswordContainsNul)
+{
+  const StringX stored(L"10201" L"600000000003one");
+  fullItem.SetPWHistory(stored);
+  fullItem.SetPassword(StringX(L"abc\0def", 7));
+  fullItem.SetPMTime(0x60000001);
+  fullItem.UpdatePassword(L"new-password");
+
+  EXPECT_EQ(StringX(L"new-password"), fullItem.GetPassword());
+  EXPECT_EQ(stored, fullItem.GetPWHistory());
+}
+
+TEST_F(ItemDataTest, PasswordHistoryStillRepairsIncompleteAsciiData)
+{
+  fullItem.SetPWHistory(L"10303600000000003one"
+                        L"600000010003two"
+                        L"600000020005thre");
+
+  EXPECT_FALSE(fullItem.ValidatePWHistory());
+  EXPECT_EQ(StringX(L"10302600000000003one"
+                    L"600000010003two"),
+            fullItem.GetPWHistory());
+}
+
 TEST_F(ItemDataTest, UpdatePasswordExpiry)
 {
   PWSprefs* prefs = PWSprefs::GetInstance();
