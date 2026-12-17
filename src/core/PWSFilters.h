@@ -336,7 +336,7 @@ enum FilterPool {FPOOL_DATABASE = 1, FPOOL_AUTOLOAD, FPOOL_IMPORTED, FPOOL_SESSI
                  FPOOL_LAST};
 
 struct st_Filterkey {
-  FilterPool fpool;
+  FilterPool fpool = FPOOL_LAST; // FPOOL_LAST == "no pool"
   stringT cs_filtername;
 
   bool operator==(const st_Filterkey& that) const
