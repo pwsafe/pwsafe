@@ -17,6 +17,7 @@ Bugs fixed in 1.27.0pre
 * [SF1638](https://sourceforge.net/p/passwordsafe/bugs/1638/) Fixes to Find:
    * Find now also searches attachment file name and title fields.
    * Find now also searches the entry's Symbols field.
+* Password history is now maintained correctly across platforms, e.g., between Windows and Linux implementations.
 
 New Features in 1.27.0pre
 ----------------------
