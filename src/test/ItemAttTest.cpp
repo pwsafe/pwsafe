@@ -23,6 +23,8 @@
 #include "gtest/gtest.h"
 
 #include <vector>
+#include <cerrno>
+#include <system_error>
 
 using namespace std;
 
@@ -149,14 +151,24 @@ public:
     // whatever length the CONTENT field below claims.
     const unsigned char payload[16] = {0x41, 0x41, 0x41, 0x41, 0x41, 0x41, 0x41, 0x41,
                                        0x41, 0x41, 0x41, 0x41, 0x41, 0x41, 0x41, 0x41};
-    std::fwrite(payload, 1, sizeof(payload), m_fd);
-    std::fseek(m_fd, 0, SEEK_SET);
+    if (m_fd == nullptr) {
+      // tmpfile() can fail (EMFILE, unwritable or full temp dir, ...).
+      // Report it rather than handing nullptr to fwrite()/fseek(); callers
+      // must check IsOpen() before using this source, since
+      // PWSfileV4::ReadContent() reads from m_fd without a null check.
+      ADD_FAILURE() << "std::tmpfile() failed: " << std::generic_category().message(errno);
+    } else {
+      std::fwrite(payload, 1, sizeof(payload), m_fd);
+      std::fseek(m_fd, 0, SEEK_SET);
+    }
 
     m_lenBytes[0] = static_cast<unsigned char>(contentLen32 & 0xff);
     m_lenBytes[1] = static_cast<unsigned char>((contentLen32 >> 8) & 0xff);
     m_lenBytes[2] = static_cast<unsigned char>((contentLen32 >> 16) & 0xff);
     m_lenBytes[3] = static_cast<unsigned char>((contentLen32 >> 24) & 0xff);
   }
+
+  bool IsOpen() const { return m_fd != nullptr; }
 
 private:
   size_t ReadCBC(unsigned char &type, unsigned char *&data, size_t &length) override
@@ -326,6 +338,7 @@ TEST_F(ItemAttTest, LengthRegression_BorderValuesFailSafely)
   const uint32_t bad[] = {0x00000000u, 0x80000000u, 0xc0000000u, 0xfffffff5u, 0xffffffffu };
   for (uint32_t v : bad) {
     FakeV4ContentSource src(v);
+    ASSERT_TRUE(src.IsOpen());
     CItemAtt att;
     EXPECT_NE(PWSfile::SUCCESS, att.Read(&src));  // must be rejected, and must not crash
   }
@@ -336,6 +349,7 @@ TEST_F(ItemAttTest, LengthRegression_ValidPositiveLengthsStillParse)
   const uint32_t good[] = {1u, 15u, 16u, 17u, 100u, 4096u};
   for (uint32_t v : good) {
     FakeV4ContentSource src(v);
+    ASSERT_TRUE(src.IsOpen());
     CItemAtt att;
     EXPECT_EQ(PWSfile::READ_FAIL, att.Read(&src));  // truncated content -> read failure, not a crash
   }
