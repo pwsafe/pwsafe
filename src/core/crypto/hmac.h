@@ -89,6 +89,9 @@ public:
   {
     ASSERT(key != nullptr);
     ASSERT(Hash == nullptr);
+    if (IsInited()) {
+      delete Hash;
+    }
     Hash = new H; // to ensure state's cleared.
 
     if (keylen > BLOCKSIZE) {
