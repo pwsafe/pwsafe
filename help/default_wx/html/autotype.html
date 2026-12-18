@@ -47,9 +47,15 @@ for your machine.</p>
 command specified in the entry's <a href="run_command.html">Run Cmd</a> 
 field. This is a very convenient combination.</p> 
 
-<p><b>Note:</b> <i>On macOS, in order for the system to allow AutoType, <b>pwsafe</b> must be present and enabled in
-<b>System Settings > Privacy &amp; Security > Accessibility</b>.
-If you reinstall Password Safe and are not prompted to grant permission when using AutoType, remove and re-add pwsafe to the list manually (re-enabling it may not always work).</i></p>
+<p><b>Note:</b> <i>On macOS prior to 27.3, in order for the system to allow AutoType, <b>pwsafe</b> must be present and enabled in 
+<b>System Settings > Privacy &amp; Security > Accessibility</b>. 
+On 27.3 and above, the setting is <b>System Settings > Privacy &amp; Security > System &amp; App Protection Override</b>, 
+where you can add <b>pwsafe</b> and restrict control to the web browsers of your choice.
+If you reinstall Password Safe and are not prompted to grant permission when using AutoType, 
+remove and re-add <b>pwsafe</b> to the appropriate list manually. (Simply re-enabling it may not always work.)  
+Also, be aware that <b>System Settings > Keyboard > Keyboard navigation</b> 
+affects the way the <b>TAB</b> key cycles through text fields and other controls on the web page.
+Changing that setting may require adjustment to custom AutoType strings.</i></p>
 
 <p><b>Note:</b> <i>On Linux, AutoType functionality depends on the Display Server used, such as Wayland or X.Org/X11.
 Under Wayland, you may need to run the target application using the X11 backend via the Xwayland compatibility layer.
