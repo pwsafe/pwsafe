@@ -58,17 +58,22 @@ public:
   }
 
   HMAC(const HMAC &hmac) {
-    delete Hash;
-    Hash = new H;
-    *Hash = *hmac.Hash;
+    Hash = nullptr;
+    if (hmac.Hash != nullptr) {
+      Hash = new H;
+      *Hash = *hmac.Hash;
+    }
     memcpy(K, hmac.K, BLOCKSIZE);
   }
 
   HMAC &operator=(const HMAC &that) {
     if (this != &that) {
       delete Hash;
-      Hash = new H;
-      *Hash = *that.Hash;
+      Hash = nullptr;
+      if (that.Hash != nullptr) {
+        Hash = new H;
+        *Hash = *that.Hash;
+      }
       memcpy(K, that.K, BLOCKSIZE);
     }
     return *this;
