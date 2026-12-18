@@ -275,7 +275,14 @@ void PasswordSafeSearch::UpdateView()
 
 void PasswordSafeSearch::FindNext()
 {
-  if (!m_searchPointer.IsEmpty()) {
+  // If the search text or options changed since the last search, start a
+  // new search, as pressing Enter in the search box does, rather than
+  // stepping through the results of the previous search text.
+  if (IsModified() || m_criteria->IsDirty()) {
+    wxCommandEvent evt;
+    OnDoSearch(evt);
+  }
+  else if (!m_searchPointer.IsEmpty()) {
     ++m_searchPointer;
     UpdateView();
   }
@@ -283,7 +290,12 @@ void PasswordSafeSearch::FindNext()
 
 void PasswordSafeSearch::FindPrevious()
 {
-  if (!m_searchPointer.IsEmpty()) {
+  // See FindNext(): a changed search starts over at the first match.
+  if (IsModified() || m_criteria->IsDirty()) {
+    wxCommandEvent evt;
+    OnDoSearch(evt);
+  }
+  else if (!m_searchPointer.IsEmpty()) {
     --m_searchPointer;
     UpdateView();
   }
