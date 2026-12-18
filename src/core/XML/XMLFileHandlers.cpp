@@ -74,6 +74,10 @@ XMLFileHandlers::XMLFileHandlers()
 
 XMLFileHandlers::~XMLFileHandlers()
 {
+  // Only if parsing stopped within an entry, or AddXMLEntries() wasn't called
+  for (auto *entry : m_ventries)
+    delete entry;
+  delete m_cur_entry;
   delete m_cur_pwhistory_entry;
   delete m_cur_custom_field;
   m_ukhxl.clear();
@@ -161,7 +165,13 @@ bool XMLFileHandlers::ProcessStartElement(const int icurrent_element)
       if (m_bValidation)
         return false;
 
-      ASSERT(m_cur_pwhistory_entry == nullptr);
+      if (m_cur_pwhistory_entry != nullptr) {
+        // History entry within a history entry, or a previous one that
+        // wasn't within an entry - don't rely on the schema alone to prevent this
+        m_bErrors = true;
+        return false;
+      }
+
       m_cur_pwhistory_entry = new pwhistory_entry;
       m_cur_pwhistory_entry->changed = _T("");
       m_cur_pwhistory_entry->oldpassword = _T("");
@@ -170,7 +180,13 @@ bool XMLFileHandlers::ProcessStartElement(const int icurrent_element)
       if (m_bValidation)
         return false;
 
-      ASSERT(m_cur_custom_field == nullptr);
+      if (m_cur_custom_field != nullptr) {
+        // Custom field within a custom field, or a previous one that
+        // wasn't within an entry - don't rely on the schema alone to prevent this
+        m_bErrors = true;
+        return false;
+      }
+
       m_cur_custom_field = new custom_field_entry;
       m_cur_custom_field->name = _T("");
       m_cur_custom_field->value = _T("");
@@ -1091,6 +1107,7 @@ void XMLFileHandlers::AddXMLEntries()
     m_pmulticmds->Add(pcmd);
     delete cur_entry;
   }
+  m_ventries.clear(); // all deleted above
 
   Command *pcmdA = AddDependentEntriesCommand::Create(m_pXMLcore, *m_pPossible_Aliases, m_prpt,
                                                       CItemData::ET_ALIAS,

@@ -16,7 +16,8 @@
 #include "core/PWScore.h"
 #include "core/PWSFilters.h"
 #include "core/PWSdirs.h"
-#include "core/XML/XMLDefs.h"
+#include "core/XML/XMLFileHandlers.h"
+#include "core/XML/XMLFileValidation.h"
 
 #include "gtest/gtest.h"
 
@@ -421,5 +422,185 @@ TEST_F(ImportXmlTest, filter_import_rejects_undeclared_root_element)
               PWScore::XML_FAILED_VALIDATION);
     EXPECT_FALSE(errors.empty());
     EXPECT_TRUE(filters.empty());
+  }
+}
+
+namespace {
+  // Drives the parser-independent import handlers directly with element
+  // sequences the schema would reject, as the handlers mustn't rely on the schema alone
+  // to free what they allocate (run with ASan).
+  // Can't use ImportFilterXMLFile directly because it doesn't allow skipping validation.
+  class XMLFileHandlersTest : public testing::Test
+  {
+  protected:
+    class Handlers : public XMLFileHandlers
+    {
+    public:
+      Handlers()
+      {
+        // bValidation must be set to false so that ProcessStartElement doesn't return early and proceeds with
+        // the allocations that are important for the following tests
+        SetVariables(nullptr, false /* bValidation */, _T(""), _T('\0'), false,
+                     nullptr, nullptr, nullptr, nullptr);
+      }
+      using XMLFileHandlers::ProcessStartElement;
+      using XMLFileHandlers::ProcessEndElement;
+    };
+  };
+}
+
+TEST_F(XMLFileHandlersTest, AbortedImportFreesEntries)
+{
+  // Entries collected before parsing stopped, and the one being processed,
+  // belong to the handlers until AddXMLEntries() is called
+  Handlers h;
+  EXPECT_TRUE(h.ProcessStartElement(XLE_PASSWORDSAFE));
+  EXPECT_TRUE(h.ProcessStartElement(XLE_ENTRY));
+  h.ProcessEndElement(XLE_ENTRY);
+  EXPECT_TRUE(h.ProcessStartElement(XLE_ENTRY));
+  EXPECT_FALSE(h.getIfErrors());
+}
+
+TEST_F(XMLFileHandlersTest, NestedHistoryEntry)
+{
+  Handlers h;
+  EXPECT_TRUE(h.ProcessStartElement(XLE_PASSWORDSAFE));
+  EXPECT_TRUE(h.ProcessStartElement(XLE_ENTRY));
+  EXPECT_TRUE(h.ProcessStartElement(XLE_PWHISTORY));
+  EXPECT_TRUE(h.ProcessStartElement(XLE_HISTORY_ENTRY));
+  EXPECT_FALSE(h.ProcessStartElement(XLE_HISTORY_ENTRY));
+  EXPECT_TRUE(h.getIfErrors());
+}
+
+TEST_F(XMLFileHandlersTest, HistoryEntriesOutsideEntry)
+{
+  // The end of a history entry outside an entry is rejected before the
+  // history entry is freed, so the next one mustn't replace it
+  Handlers h;
+  EXPECT_TRUE(h.ProcessStartElement(XLE_PASSWORDSAFE));
+  EXPECT_TRUE(h.ProcessStartElement(XLE_HISTORY_ENTRY));
+  h.ProcessEndElement(XLE_HISTORY_ENTRY);
+  EXPECT_TRUE(h.getIfErrors());
+  EXPECT_FALSE(h.ProcessStartElement(XLE_HISTORY_ENTRY));
+}
+
+TEST_F(XMLFileHandlersTest, NestedCustomField)
+{
+  Handlers h;
+  EXPECT_TRUE(h.ProcessStartElement(XLE_PASSWORDSAFE));
+  EXPECT_TRUE(h.ProcessStartElement(XLE_ENTRY));
+  EXPECT_TRUE(h.ProcessStartElement(XLE_CUSTOM_FIELD));
+  EXPECT_FALSE(h.ProcessStartElement(XLE_CUSTOM_FIELD));
+  EXPECT_TRUE(h.getIfErrors());
+}
+
+TEST_F(XMLFileHandlersTest, CustomFieldsOutsideEntry)
+{
+  Handlers h;
+  EXPECT_TRUE(h.ProcessStartElement(XLE_PASSWORDSAFE));
+  EXPECT_TRUE(h.ProcessStartElement(XLE_CUSTOM_FIELD));
+  h.ProcessEndElement(XLE_CUSTOM_FIELD);
+  EXPECT_TRUE(h.getIfErrors());
+  EXPECT_FALSE(h.ProcessStartElement(XLE_CUSTOM_FIELD));
+}
+
+TEST_F(XMLFileHandlersTest, NestedEntry)
+{
+  Handlers h;
+  EXPECT_TRUE(h.ProcessStartElement(XLE_PASSWORDSAFE));
+  EXPECT_TRUE(h.ProcessStartElement(XLE_ENTRY));
+  EXPECT_FALSE(h.ProcessStartElement(XLE_ENTRY));
+  EXPECT_TRUE(h.getIfErrors());
+
+  // Both end tags are still seen, but there's only one entry to collect
+  h.ProcessEndElement(XLE_ENTRY);
+  h.ProcessEndElement(XLE_ENTRY);
+  EXPECT_EQ(1U, h.getVDB_Entries().size());
+  EXPECT_EQ(1, h.getNumEntries());
+}
+
+TEST_F(XMLFileHandlersTest, ConsecutiveEntries)
+{
+  Handlers h;
+  EXPECT_TRUE(h.ProcessStartElement(XLE_PASSWORDSAFE));
+  for (int i = 0; i < 2; i++) {
+    EXPECT_TRUE(h.ProcessStartElement(XLE_ENTRY));
+    h.ProcessEndElement(XLE_ENTRY);
+  }
+  EXPECT_FALSE(h.getIfErrors());
+  ASSERT_EQ(2U, h.getVDB_Entries().size());
+  EXPECT_NE(h.getVDB_Entries()[0], h.getVDB_Entries()[1]);
+}
+
+TEST_F(XMLFileHandlersTest, EntryElementsOutsideEntry)
+{
+  for (int element = XLE_GROUP; element < XLE_LAST_ELEMENT; element++) {
+    SCOPED_TRACE(element);
+
+    Handlers before;
+    EXPECT_TRUE(before.ProcessStartElement(XLE_PASSWORDSAFE));
+    before.ProcessEndElement(element);
+    EXPECT_TRUE(before.getIfErrors());
+
+    // A completed entry mustn't be modified
+    Handlers after;
+    EXPECT_TRUE(after.ProcessStartElement(XLE_PASSWORDSAFE));
+    EXPECT_TRUE(after.ProcessStartElement(XLE_ENTRY));
+    after.ProcessEndElement(XLE_ENTRY);
+    EXPECT_FALSE(after.getIfErrors());
+    after.ProcessEndElement(element);
+    EXPECT_TRUE(after.getIfErrors());
+  }
+}
+
+TEST_F(XMLFileHandlersTest, SymbolsInNamedPolicy)
+{
+  Handlers h;
+  EXPECT_TRUE(h.ProcessStartElement(XLE_PASSWORDSAFE));
+  EXPECT_TRUE(h.ProcessStartElement(XLE_POLICY));
+  h.ProcessEndElement(XLE_SYMBOLS);
+  EXPECT_FALSE(h.getIfErrors());
+}
+
+TEST_F(XMLFileHandlersTest, CustomFieldElementsOutsideCustomField)
+{
+  for (int element = XLE_CUSTOM_FIELD; element <= XLE_CUSTOM_FIELD_SENSITIVE; element++) {
+    SCOPED_TRACE(element);
+
+    Handlers inside;
+    EXPECT_TRUE(inside.ProcessStartElement(XLE_PASSWORDSAFE));
+    EXPECT_TRUE(inside.ProcessStartElement(XLE_ENTRY));
+    EXPECT_TRUE(inside.ProcessStartElement(XLE_CUSTOM_FIELD));
+    // No start element is needed for the field's children: the handlers only check
+    // that the custom field is open, and leave matching tags to the XML parser
+    inside.ProcessEndElement(element);
+    EXPECT_FALSE(inside.getIfErrors());
+
+    Handlers outside;
+    EXPECT_TRUE(outside.ProcessStartElement(XLE_PASSWORDSAFE));
+    EXPECT_TRUE(outside.ProcessStartElement(XLE_ENTRY));
+    outside.ProcessEndElement(element);
+    EXPECT_TRUE(outside.getIfErrors());
+  }
+}
+
+TEST_F(XMLFileHandlersTest, HistoryElementsOutsideHistoryEntry)
+{
+  for (int element = XLE_HISTORY_ENTRY; element <= XLE_OLDPASSWORD; element++) {
+    SCOPED_TRACE(element);
+
+    Handlers inside;
+    EXPECT_TRUE(inside.ProcessStartElement(XLE_PASSWORDSAFE));
+    EXPECT_TRUE(inside.ProcessStartElement(XLE_ENTRY));
+    EXPECT_TRUE(inside.ProcessStartElement(XLE_HISTORY_ENTRY));
+    // No start element needed, as in CustomFieldElementsOutsideCustomField
+    inside.ProcessEndElement(element);
+    EXPECT_FALSE(inside.getIfErrors());
+
+    Handlers outside;
+    EXPECT_TRUE(outside.ProcessStartElement(XLE_PASSWORDSAFE));
+    EXPECT_TRUE(outside.ProcessStartElement(XLE_ENTRY));
+    outside.ProcessEndElement(element);
+    EXPECT_TRUE(outside.getIfErrors());
   }
 }
