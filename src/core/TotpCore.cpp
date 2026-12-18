@@ -155,8 +155,6 @@ namespace PWSTotp {
   {
     uint32_t totp_auth_code;
     TOTP_Result result = GetNextTotpAuthCode(data, totp_auth_code, pBasisTimeNow, pRatioExpired);
-    // Only the result is needed; wipe the generated code. A plain assignment
-    // here is a dead store that the compiler removes, so use trashMemory().
     trashMemory(&totp_auth_code, sizeof(totp_auth_code));
     return result;
   }
