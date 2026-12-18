@@ -17,7 +17,6 @@
 #include "../Util.h"
 #include "../PWSprefs.h"
 #include "../PWScore.h"
-#include "../PWSfileV3.h"
 #include "../VerifyFormat.h"
 #include "../Command.h"
 
@@ -459,10 +458,10 @@ void XMLFileHandlers::ProcessEndElement(const int icurrent_element)
 
             // Unpick the password
             StringX sxPwdGroup, sxPwdTitle, sxPwdUser;
-            sxPwdGroup = tmp.substr(0, tmp.find_first_of(_T(";")));
+            sxPwdGroup = tmp.substr(0, tmp.find_first_of(_T(';')));
             // Skip over 'group:'
             tmp = tmp.substr(sxPwdGroup.length() + 1);
-            sxPwdTitle = tmp.substr(0, tmp.find_first_of(_T(";")));
+            sxPwdTitle = tmp.substr(0, tmp.find_first_of(_T(';')));
             // Skip over 'title:'
             sxPwdUser = tmp.substr(sxPwdTitle.length() + 1);
 
@@ -826,7 +825,7 @@ void XMLFileHandlers::AddXMLEntries()
     if (!m_ImportedPrefix.empty()) {
       sxnewgroup = m_ImportedPrefix.c_str();
       if (!cur_entry->group.empty())
-         sxnewgroup += _T(".");
+         sxnewgroup += _T('.');
     }
     sxnewgroup += cur_entry->group;
     EmptyIfOnlyWhiteSpace(sxnewgroup);
@@ -966,7 +965,7 @@ void XMLFileHandlers::AddXMLEntries()
           PWPolicy currentDB_named_st_pp;
           if (!m_pXMLcore->GetPolicyFromName(cur_entry->policyname, currentDB_named_st_pp)) {
             // Not here - make a note and clear the name
-            // As we have no information about it's settings we can't even give
+            // As we have no information about its settings we can't even give
             // this entry a specific policy
             sxMissingPolicyName = cur_entry->policyname;
             cur_entry->policyname = _T("");
@@ -1073,7 +1072,7 @@ void XMLFileHandlers::AddXMLEntries()
         m_numShortcutsRemoved++;
       }
 
-      // Check if already in use as an the PaswordSafe Application HotKey
+      // Check if already in use as the PasswordSafe Application HotKey
       if (m_pXMLcore->GetAppHotKey() == iKBShortcut) {
         // Remove it
         ci_temp.SetKBShortcut(0);

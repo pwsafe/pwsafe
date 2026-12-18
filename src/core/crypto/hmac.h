@@ -42,9 +42,9 @@ class HMAC : public HMAC_BASE
 {
 public:
   static const size_t HASH_LENGTH = HASHLEN;
-public:
+
   HMAC(const unsigned char *key, unsigned long keylen)
-    : HMAC_BASE(), Hash(nullptr)
+    : Hash(nullptr)
   {
     ASSERT(key != nullptr);
 
@@ -52,7 +52,7 @@ public:
     Init(key, keylen);
   }
 
-  HMAC() : HMAC_BASE(), Hash(nullptr)
+  HMAC() : Hash(nullptr)
   { // Init needs to be called separately
     memset(K, 0, sizeof(K));
   }
@@ -81,12 +81,11 @@ public:
 
   ~HMAC(){delete Hash;}
 
-  unsigned int GetBlockSize() const {return BLOCKSIZE;}
-  unsigned int GetHashLen() const {return HASHLEN;}
+  unsigned int GetBlockSize() const override {return BLOCKSIZE;}
+  unsigned int GetHashLen() const override {return HASHLEN;}
   bool IsInited() const {return Hash != nullptr;}
 
-  void Init(const unsigned char *key, unsigned long keylen)
-  {
+  void Init(const unsigned char *key, unsigned long keylen) override {
     ASSERT(key != nullptr);
     ASSERT(Hash == nullptr);
     if (IsInited()) {
@@ -118,11 +117,11 @@ public:
 
   void Final(unsigned char digest[HASHLEN])
   {
-    unsigned char d[HASHLEN];
     ASSERT(Hash != nullptr);
+    unsigned char d[HASHLEN];
 
     Hash->Final(d);
-    delete(Hash);
+    delete Hash;
     Hash = nullptr;
     unsigned char k_opad[BLOCKSIZE];
     for (unsigned int i = 0; i < BLOCKSIZE; i++)
