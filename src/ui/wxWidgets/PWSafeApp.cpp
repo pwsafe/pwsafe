@@ -813,6 +813,9 @@ int PWSafeApp::OnExit()
     PWSMenuShortcuts::DestroyShortcutsManager();
   }
 
+  // Before wxWidgets destroys its clipboard widget
+  Clipboard::ForgetLostOwnership();
+
 ////@begin PWSafeApp cleanup
   return wxApp::OnExit();
 ////@end PWSafeApp cleanup

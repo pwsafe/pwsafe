@@ -62,6 +62,8 @@ If it encounters errors, check your locale settings. It is known to work with:
 ## Requirements
 The packages that Password Safe depends upon are listed in Misc/setup-linux-dev-env.sh. Note that some of the package names differ between DEB and RPM distros, and some, unfortunately, between versions within a distro. The script attemps to take all this into account. Running it as root or via sudo should install all the packages needed to build Password Safe.
 
+Besides wxWidgets itself, Password Safe needs the development files of the GTK version that wxWidgets was built with (GTK 3 for current distributions: libgtk-3-dev on DEB distros, gtk3-devel on RPM distros), since some of its code calls GTK directly. cmake finds them with pkg-config and stops with an error if they are missing.
+
 ## Customization
 The easiest way to customize the build is by running cmake-gui instead of cmake from the build directory, e.g.,
 

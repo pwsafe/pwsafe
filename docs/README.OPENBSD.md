@@ -29,6 +29,7 @@ Here are the packages/tools required for building "pwsafe".
 - lang/clang38
 - textproc/xerces-c3
 - x11-toolkits/wxgtk30
+- x11/gtk+3 (or x11/gtk+2, whichever wxWidgets was built with)
 - wxWidgets-gtk3
 - libmagic
 - xerces-c
