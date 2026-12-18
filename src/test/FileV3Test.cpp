@@ -90,6 +90,32 @@ TEST_F(LegacyFileTest, V2RoundTrip)
   EXPECT_EQ(entry.GetNotes(), read.GetNotes());
 }
 
+TEST_F(LegacyFileTest, V2ReopenWithoutClose)
+{
+  // A second Open() without Close() must not leak the first cipher (run with ASan)
+  CItemData entry;
+  entry.SetUUID(pws_os::CUUID(uuid));
+  entry.SetTitle(_T("title"));
+  entry.SetPassword(_T("password"));
+
+  PWSfileV1V2 fw(fname, PWSfile::Write, PWSfile::V20);
+  ASSERT_EQ(PWSfile::SUCCESS, fw.Open(passphrase));
+  ASSERT_EQ(PWSfile::SUCCESS, fw.Open(passphrase));
+  ASSERT_EQ(PWSfile::SUCCESS, fw.WriteRecord(entry));
+  ASSERT_EQ(PWSfile::SUCCESS, fw.Close());
+
+  PWSfileV1V2 fr(fname, PWSfile::Read, PWSfile::V20);
+  ASSERT_EQ(PWSfile::SUCCESS, fr.Open(passphrase));
+  ASSERT_EQ(PWSfile::SUCCESS, fr.Open(passphrase));
+  CItemData read;
+  ASSERT_EQ(PWSfile::SUCCESS, fr.ReadRecord(read));
+  EXPECT_EQ(entry.GetUUID(), read.GetUUID());
+  EXPECT_EQ(entry.GetTitle(), read.GetTitle());
+  EXPECT_EQ(entry.GetPassword(), read.GetPassword());
+  EXPECT_EQ(PWSfile::END_OF_FILE, fr.ReadRecord(read));
+  EXPECT_EQ(PWSfile::SUCCESS, fr.Close());
+}
+
 TEST_F(LegacyFileTest, V2HistoricalHeader)
 {
   // Original 2004 PasswordSafeLib test fixture from commit d905b5cf9.
