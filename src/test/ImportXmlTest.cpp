@@ -85,6 +85,7 @@ protected:
   void importXml(const stringT &xmlFile, int expectedImports);
 
   PWScore core;
+  PWScore exportCore;
   stringT xsdFile = L"pwsafe.xsd";
   int numValidated, numImported, numSkipped, numPWHErrors, numRenamed, numNoPolicy;
   int numRenamedPolicies, numShortcutsRemoved, numEmptyGroupsImported;
@@ -111,6 +112,9 @@ void ImportXmlTest::SetUp()
 
 void ImportXmlTest::TearDown()
 {
+  // Get exportCore to delete the commands it executed
+  exportCore.ClearCommands();
+
   ASSERT_TRUE(pws_os::chdir(L".."));
 }
 
@@ -172,7 +176,6 @@ TEST_F(ImportXmlTest, export_import_custom_fields_roundtrip)
 {
   const stringT exportFile = _T("import-xml-unit-test-customfields.xml");
 
-  PWScore exportCore;
   CItemData ci;
   ci.CreateUUID();
   ci.SetGroup(_T("network"));
@@ -196,10 +199,7 @@ TEST_F(ImportXmlTest, export_import_custom_fields_roundtrip)
 
   const StringX rawFields = ci.GetCustomFieldsRaw();
 
-  Command *pcmd = AddEntryCommand::Create(&exportCore, ci);
-  ASSERT_NE(pcmd, nullptr);
-  ASSERT_EQ(exportCore.Execute(pcmd), 0);
-  delete pcmd;
+  ASSERT_EQ(exportCore.Execute(AddEntryCommand::Create(&exportCore, ci)), 0);
 
   exportXml(exportCore, exportFile, 1);
   importXml(exportFile, 1);
@@ -222,7 +222,6 @@ TEST_F(ImportXmlTest, export_import_custom_fields_special_chars_roundtrip)
 {
   const stringT exportFile = _T("import-xml-unit-test-customfields-special.xml");
 
-  PWScore exportCore;
   CItemData ci;
   ci.CreateUUID();
   ci.SetGroup(_T("network"));
@@ -240,10 +239,7 @@ TEST_F(ImportXmlTest, export_import_custom_fields_special_chars_roundtrip)
 
   const StringX rawFields = ci.GetCustomFieldsRaw();
 
-  Command *pcmd = AddEntryCommand::Create(&exportCore, ci);
-  ASSERT_NE(pcmd, nullptr);
-  ASSERT_EQ(exportCore.Execute(pcmd), 0);
-  delete pcmd;
+  ASSERT_EQ(exportCore.Execute(AddEntryCommand::Create(&exportCore, ci)), 0);
 
   exportXml(exportCore, exportFile, 1);
   importXml(exportFile, 1);
@@ -260,7 +256,6 @@ TEST_F(ImportXmlTest, export_import_custom_fields_utf8_roundtrip)
 {
   const stringT exportFile = _T("import-xml-unit-test-customfields-utf8.xml");
 
-  PWScore exportCore;
   CItemData ci;
   ci.CreateUUID();
   ci.SetGroup(_T("network"));
@@ -277,10 +272,7 @@ TEST_F(ImportXmlTest, export_import_custom_fields_utf8_roundtrip)
 
   const StringX rawFields = ci.GetCustomFieldsRaw();
 
-  Command *pcmd = AddEntryCommand::Create(&exportCore, ci);
-  ASSERT_NE(pcmd, nullptr);
-  ASSERT_EQ(exportCore.Execute(pcmd), 0);
-  delete pcmd;
+  ASSERT_EQ(exportCore.Execute(AddEntryCommand::Create(&exportCore, ci)), 0);
 
   exportXml(exportCore, exportFile, 1);
   importXml(exportFile, 1);
@@ -297,7 +289,6 @@ TEST_F(ImportXmlTest, import_custom_fields_with_sensitive_element)
 {
   const stringT exportFile = _T("import-xml-unit-test-customfields-sensitive.xml");
 
-  PWScore exportCore;
   CItemData ci;
   ci.CreateUUID();
   ci.SetGroup(_T("network"));
@@ -313,10 +304,7 @@ TEST_F(ImportXmlTest, import_custom_fields_with_sensitive_element)
   fields.push_back(cf);
   ci.SetCustomFields(fields);
 
-  Command *pcmd = AddEntryCommand::Create(&exportCore, ci);
-  ASSERT_NE(pcmd, nullptr);
-  ASSERT_EQ(exportCore.Execute(pcmd), 0);
-  delete pcmd;
+  ASSERT_EQ(exportCore.Execute(AddEntryCommand::Create(&exportCore, ci)), 0);
 
   exportXml(exportCore, exportFile, 1);
   importXml(exportFile, 1);
@@ -335,7 +323,6 @@ TEST_F(ImportXmlTest, import_custom_fields_without_sensitive_element_defaults_fa
 {
   const stringT exportFile = _T("import-xml-unit-test-customfields-no-sensitive.xml");
 
-  PWScore exportCore;
   CItemData ci;
   ci.CreateUUID();
   ci.SetGroup(_T("network"));
@@ -351,10 +338,7 @@ TEST_F(ImportXmlTest, import_custom_fields_without_sensitive_element_defaults_fa
   fields.push_back(cf);
   ci.SetCustomFields(fields);
 
-  Command *pcmd = AddEntryCommand::Create(&exportCore, ci);
-  ASSERT_NE(pcmd, nullptr);
-  ASSERT_EQ(exportCore.Execute(pcmd), 0);
-  delete pcmd;
+  ASSERT_EQ(exportCore.Execute(AddEntryCommand::Create(&exportCore, ci)), 0);
 
   exportXml(exportCore, exportFile, 1);
   removeSensitiveElement(exportFile);
