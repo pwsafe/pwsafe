@@ -63,7 +63,6 @@ void ImportTextTest::SetUp()
 
 void ImportTextTest::TearDown()
 {
-  core.ClearCommands();
   for (const auto &fname : createdFiles)
     EXPECT_TRUE(pws_os::DeleteAFile(fname));
   ASSERT_TRUE(pws_os::chdir(L".."));
@@ -456,7 +455,6 @@ TEST_F(ImportTextTest, export_import_custom_fields_roundtrip)
   Command *pcmd = AddEntryCommand::Create(&exportCore, ci);
   ASSERT_NE(pcmd, nullptr);
   ASSERT_EQ(exportCore.Execute(pcmd), 0);
-  delete pcmd;
 
   CItemData::FieldBits bsFields;
   bsFields.set();
@@ -505,7 +503,6 @@ TEST_F(ImportTextTest, export_import_custom_fields_special_chars_roundtrip)
   Command *pcmd = AddEntryCommand::Create(&exportCore, ci);
   ASSERT_NE(pcmd, nullptr);
   ASSERT_EQ(exportCore.Execute(pcmd), 0);
-  delete pcmd;
 
   CItemData::FieldBits bsFields;
   bsFields.set();
@@ -554,7 +551,6 @@ TEST_F(ImportTextTest, export_import_custom_fields_utf8_roundtrip)
   Command *pcmd = AddEntryCommand::Create(&exportCore, ci);
   ASSERT_NE(pcmd, nullptr);
   ASSERT_EQ(exportCore.Execute(pcmd), 0);
-  delete pcmd;
 
   CItemData::FieldBits bsFields;
   bsFields.set();

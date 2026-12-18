@@ -32,14 +32,7 @@ protected:
     CItemData::PASSKEY_SIGN_COUNT
   };
   void SetUp() override;
-  void TearDown() override;
 };
-
-void AliasShortcutTest::TearDown()
-{
-  // Get core to delete any existing commands
-  core.ClearCommands();
-}
 
 void AliasShortcutTest::SetUp()
 {

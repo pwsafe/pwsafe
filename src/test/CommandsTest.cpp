@@ -51,7 +51,6 @@ namespace {
 
     void TearDown() override {
       core.UnregisterObserver(&observer);
-      core.ClearCommands();
     }
 
     // Tests the full Execute/Undo/Redo cycle of a command.
@@ -1611,8 +1610,6 @@ TEST_F(CommandsTest, EmbedNamedPolicy)
   unknown.SetPolicyName(L"NoSuchPolicy");
   EXPECT_FALSE(core.EmbedNamedPolicy(unknown));
   EXPECT_TRUE(unknown.GetPWPolicy().empty());
-
-  core.ClearCommands();
 }
 
 namespace {
@@ -1739,8 +1736,6 @@ TEST_F(CommandsTest, ProcessDroppedPolicy)
     EXPECT_FALSE(ci2.IsPolicyNameSet());
     EXPECT_EQ(nPolicies, core.GetPasswordPolicies().size());
   }
-
-  core.ClearCommands();
 }
 
 TEST_F(CommandsTest, ProcessPolicyName)
@@ -1826,8 +1821,6 @@ TEST_F(CommandsTest, ProcessPolicyName)
     ASSERT_TRUE(core.GetPolicyFromName(sxClash, ours));
     EXPECT_EQ(polOurs, ours);
   }
-
-  core.ClearCommands();
 }
 
 TEST_F(CommandsTest, MergeDependentsOfIdenticalEntry)

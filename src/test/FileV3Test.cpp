@@ -290,9 +290,6 @@ void FileV3Test::SetUp()
 
 void FileV3Test::TearDown()
 {
-  // Get core to delete any existing commands
-  core.ClearCommands();
-
   // test file may or may not have been created
   if (pws_os::FileExists(fname)) {
     EXPECT_TRUE(pws_os::DeleteAFile(fname));

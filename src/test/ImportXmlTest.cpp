@@ -169,7 +169,6 @@ void ImportXmlTest::importXml(const stringT &xmlFile, int expectedImports)
   ASSERT_NE(cmd, nullptr);
 
   EXPECT_EQ(core.Execute(cmd), 0);
-  delete cmd;
 }
 
 TEST_F(ImportXmlTest, export_import_custom_fields_roundtrip)
