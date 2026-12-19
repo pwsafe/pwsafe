@@ -155,7 +155,7 @@ namespace PWSTotp {
   {
     uint32_t totp_auth_code;
     TOTP_Result result = GetNextTotpAuthCode(data, totp_auth_code, pBasisTimeNow, pRatioExpired);
-    totp_auth_code = 0xAAAAAAAA;
+    trashMemory(&totp_auth_code, sizeof(totp_auth_code));
     return result;
   }
 }
