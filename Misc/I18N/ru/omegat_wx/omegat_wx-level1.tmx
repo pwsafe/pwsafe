@@ -1,7 +1,7 @@
-<?xml version="1.0" encoding="UTF-8"?>
+<?xml version='1.0' encoding='UTF-8'?>
 <!DOCTYPE tmx SYSTEM "tmx11.dtd">
 <tmx version="1.1">
-  <header creationtool="OmegaT" o-tmf="OmegaT TMX" adminlang="EN-US" datatype="plaintext" creationtoolversion="6.0.1_0_42ef0143" segtype="sentence" srclang="en-US"/>
+  <header creationtool="OmegaT" o-tmf="OmegaT TMX" adminlang="EN-US" datatype="plaintext" creationtoolversion="6.1.1_0_9a3f59119" segtype="sentence" srclang="en-US"/>
   <body>
 <!-- Default translations -->
     <tu>
@@ -2373,6 +2373,14 @@ Unknown error</seg>
     </tu>
     <tu>
       <tuv lang="en-US">
+        <seg>Case Sensitive Search</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T131026Z" creationid="pm_kan" creationdate="20261129T131026Z">
+        <seg>Поиск с учётом регистра</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
         <seg>Change &amp;Font</seg>
       </tuv>
       <tuv lang="ru-RU">
@@ -2949,6 +2957,14 @@ offset approximately at %d</seg>
       </tuv>
       <tuv lang="ru-RU" changeid="pm_kan" changedate="20250315T093524Z" creationid="pm_kan" creationdate="20250315T093524Z">
         <seg>Копировать код &amp;аутентификации в буфер обмена	Alt+2</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>Copy Aut&amp;h Code to clipboard</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T131119Z" creationid="pm_kan" creationdate="20261129T131119Z">
+        <seg>Копировать код &amp;аутентификации в буфер обмена</seg>
       </tuv>
     </tu>
     <tu>
@@ -4586,18 +4602,18 @@ offset approximately at %d</seg>
     </tu>
     <tu>
       <tuv lang="en-US">
-        <seg>Entries with an E&amp;xpiry Date</seg>
-      </tuv>
-      <tuv lang="ru-RU" changeid="pm_kan" changedate="20200823T120119Z" creationid="pm_kan" creationdate="20200823T120119Z">
-        <seg>Элементы с заданной &amp;датой истечения пароля</seg>
-      </tuv>
-    </tu>
-    <tu>
-      <tuv lang="en-US">
         <seg>Entries with a password expiry</seg>
       </tuv>
       <tuv lang="ru-RU">
         <seg>Элементы с истекающим паролем</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>Entries with an E&amp;xpiry Date</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20200823T120119Z" creationid="pm_kan" creationdate="20200823T120119Z">
+        <seg>Элементы с заданной &amp;датой истечения пароля</seg>
       </tuv>
     </tu>
     <tu>
@@ -4821,6 +4837,14 @@ offset approximately at %d</seg>
       </tuv>
       <tuv lang="ru-RU" changeid="pm_kan" changedate="20121224T133924Z">
         <seg>Ошибка при записи файла!</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>Error:</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T130149Z" creationid="pm_kan" creationdate="20261129T130149Z">
+        <seg>Ошибка:</seg>
       </tuv>
     </tu>
     <tu>
@@ -5490,14 +5514,6 @@ offset approximately at %d</seg>
     </tu>
     <tu>
       <tuv lang="en-US">
-        <seg>Filters will be unusable.</seg>
-      </tuv>
-      <tuv lang="ru-RU" changeid="pm_kan" changedate="20121224T133721Z">
-        <seg>Фильтры будут недоступны.</seg>
-      </tuv>
-    </tu>
-    <tu>
-      <tuv lang="en-US">
         <seg>Find</seg>
       </tuv>
       <tuv lang="ru-RU">
@@ -5574,6 +5590,14 @@ offset approximately at %d</seg>
       </tuv>
       <tuv lang="ru-RU">
         <seg>Обнаружено %d известных заголовков столбцов:</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>Full X11 access may be required for this action to work properly.</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T125803Z" creationid="pm_kan" creationdate="20261129T125803Z">
+        <seg>Для корректной работы может потребоваться полный доступ к X11.</seg>
       </tuv>
     </tu>
     <tu>
@@ -5831,6 +5855,14 @@ offset approximately at %d</seg>
       </tuv>
       <tuv lang="ru-RU" changeid="pm_kan" changedate="20150418T091323Z" creationid="pm_kan" creationdate="20140705T102901Z">
         <seg>Если автонабор не␣работает, попробуйте установить этот флажок.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>If you choose No, they will be removed the next time the database is saved.</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T133312Z" creationid="pm_kan" creationdate="20261129T133312Z">
+        <seg>Иначе они будут удалены при сохранении контейнера.</seg>
       </tuv>
     </tu>
     <tu>
@@ -6692,6 +6724,14 @@ or a corrupt database.</seg>
       </tuv>
       <tuv lang="ru-RU" changeid="pm_kan" changedate="20140705T101638Z" creationid="pm_kan" creationdate="20140705T101638Z">
         <seg>Создать новый контейнер</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>Make sure the '--nosocket=fallback-x11 --socket=x11' permissions are granted to the Flatpak application (the order matters).</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T130056Z" creationid="pm_kan" creationdate="20261129T130056Z">
+        <seg>Убедитесь, что для Flatpack-приложения предоставлены разрешения «--nosocket=fallback-x11 --socket=x11» (с учётом порядка).</seg>
       </tuv>
     </tu>
     <tu>
@@ -7622,6 +7662,14 @@ Number of entries with fields that cannot be fully displayed: %d.</seg>
     </tu>
     <tu>
       <tuv lang="en-US">
+        <seg>One or more of the filters stored in this database could not be read, and will not be available.</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T131227Z" creationid="pm_kan" creationdate="20261129T131227Z">
+        <seg>Не удалось прочитать один или несколько сохранённых фильтров. Они будут недоступны.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
         <seg>One or more values have been changed.</seg>
       </tuv>
       <tuv lang="ru-RU" changeid="pm_kan" changedate="20220814T120703Z" creationid="pm_kan" creationdate="20220814T120703Z">
@@ -8340,8 +8388,8 @@ to the clipboard.</seg>
       <tuv lang="en-US">
         <seg>Project-Id-Version: 
 Report-Msgid-Bugs-To: 
-POT-Creation-Date: 2026-09-06 15:53+0300
-PO-Revision-Date: 2026-09-06 16:00+0300
+POT-Creation-Date: 2026-12-19 16:25+0300
+PO-Revision-Date: 2026-11-28 22:00+0300
 Last-Translator:
 Language-Team:
 Language: ru
@@ -8349,11 +8397,11 @@ MIME-Version: 1.0
 Content-Type: text/plain; charset=UTF-8
 Content-Transfer-Encoding: 8bit</seg>
       </tuv>
-      <tuv lang="ru-RU" changeid="pm_kan" changedate="20260906T130050Z" creationid="pm_kan" creationdate="20260906T130025Z">
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261219T132710Z" creationid="pm_kan" creationdate="20261219T132710Z">
         <seg>Project-Id-Version: 
 Report-Msgid-Bugs-To: 
-POT-Creation-Date: 2026-09-06 15:53+0300
-PO-Revision-Date: 2026-09-06 16:00+0300
+POT-Creation-Date: 2026-12-19 16:25+0300
+PO-Revision-Date: 2026-11-28 22:00+0300
 Last-Translator:
 Language-Team:
 Language: ru
@@ -10261,8 +10309,8 @@ has duplicate entries with the same group/title/user combination.</seg>
       <tuv lang="en-US">
         <seg>There was an error autotyping.</seg>
       </tuv>
-      <tuv lang="ru-RU" changeid="pm_kan" changedate="20121224T112728Z">
-        <seg>Ошибка при выполнении автонабора</seg>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T145238Z">
+        <seg>Ошибка при выполнении автонабора.</seg>
       </tuv>
     </tu>
     <tu>
@@ -10303,6 +10351,16 @@ has duplicate entries with the same group/title/user combination.</seg>
       </tuv>
       <tuv lang="ru-RU" changeid="pm_kan" changedate="20121224T135040Z">
         <seg>Они были переименованы.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>They may have been created by a newer version of Password Safe.
+
+Keep them in the database for use with that version?</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T133307Z" creationid="pm_kan" creationdate="20261129T133307Z">
+        <seg>Выберите «Да», если фильтры были созданы в более новой версии Password Safe, и вы желаете их сохранить.</seg>
       </tuv>
     </tu>
     <tu>
@@ -10537,14 +10595,6 @@ bypasses the security provided by this program.</seg>
       </tuv>
       <tuv lang="ru-RU" changeid="pm_kan" changedate="20210131T170502Z" creationid="pm_kan" creationdate="20210131T170502Z">
         <seg>Сортировка в дереве</seg>
-      </tuv>
-    </tu>
-    <tu>
-      <tuv lang="en-US">
-        <seg>Trouble reading stored filters (version mismatch?).</seg>
-      </tuv>
-      <tuv lang="ru-RU" changeid="pm_kan" changedate="20121224T133718Z">
-        <seg>Проблемы при чтении сохранённых фильтров (неверная версия?).</seg>
       </tuv>
     </tu>
     <tu>
@@ -10882,6 +10932,14 @@ and User fields match.</seg>
       </tuv>
       <tuv lang="ru-RU">
         <seg>Восстановленный контейнер с изменениями</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>Unspecified read error</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T130949Z" creationid="pm_kan" creationdate="20261129T130949Z">
+        <seg>Неопознанная ошибка чтения</seg>
       </tuv>
     </tu>
     <tu>
@@ -11548,6 +11606,14 @@ able to abort it mid-way.</seg>
     </tu>
     <tu>
       <tuv lang="en-US">
+        <seg>YubiKey busy - try again when flashing stops</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261213T145559Z" creationid="pm_kan" creationdate="20261213T145559Z">
+        <seg>YubiKey занят. Попробуйте снова после того, как он перестанет мигать</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
         <seg>YubiKey master password incorrect</seg>
       </tuv>
       <tuv lang="ru-RU" changeid="pm_kan" changedate="20240508T142526Z" creationid="pm_kan" creationdate="20240508T142526Z">
@@ -11992,14 +12058,6 @@ able to abort it mid-way.</seg>
     </tu>
     <tu>
       <tuv lang="en-US">
-        <seg>found</seg>
-      </tuv>
-      <tuv lang="ru-RU" changeid="pm_kan" changedate="20211212T145903Z" creationid="pm_kan" creationdate="20211212T145903Z">
-        <seg>найдено</seg>
-      </tuv>
-    </tu>
-    <tu>
-      <tuv lang="en-US">
         <seg>from current db</seg>
       </tuv>
       <tuv lang="ru-RU" changeid="pm_kan" changedate="20121224T110318Z">
@@ -12391,6 +12449,16 @@ able to abort it mid-way.</seg>
       </tuv>
       <tuv lang="ru-RU" changeid="pm_kan" changedate="20250823T210951Z">
         <seg>поиска</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <note>Все элементы были searched
+Следующие поля были searched</note>
+      <tuv lang="en-US">
+        <seg>searched</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261213T145200Z" creationid="pm_kan" creationdate="20261213T145200Z">
+        <seg>были использованы при поиске</seg>
       </tuv>
     </tu>
     <tu>

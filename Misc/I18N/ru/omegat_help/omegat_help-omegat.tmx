@@ -1,7 +1,7 @@
-<?xml version="1.0" encoding="UTF-8"?>
+<?xml version='1.0' encoding='UTF-8'?>
 <!DOCTYPE tmx SYSTEM "tmx11.dtd">
 <tmx version="1.1">
-  <header creationtool="OmegaT" o-tmf="OmegaT TMX" adminlang="EN-US" datatype="plaintext" creationtoolversion="6.0.1_0_42ef0143" segtype="sentence" srclang="en-US"/>
+  <header creationtool="OmegaT" o-tmf="OmegaT TMX" adminlang="EN-US" datatype="plaintext" creationtoolversion="6.1.1_0_9a3f59119" segtype="sentence" srclang="en-US"/>
   <body>
 <!-- Default translations -->
     <tu>
@@ -519,6 +519,14 @@
     </tu>
     <tu>
       <tuv lang="en-US">
+        <seg>${autotype}(\p\n) env GDK_BACKEND=x11 /usr/bin/pwsafe \UNC\path\to\database.psafe3</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T182846Z" creationid="pm_kan" creationdate="20261129T182846Z">
+        <seg>${autotype}(\p\n) env GDK_BACKEND=x11 /usr/bin/pwsafe \UNC\path\to\database.psafe3</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
         <seg>${autotype}(\p\n)"${appdir}\pwsafe.exe" \UNC\path\to\database.psafe3</seg>
       </tuv>
       <tuv lang="ru-RU" changeid="pm_kan" changedate="20140113T150356Z" creationid="pm_kan" creationdate="20140113T150356Z">
@@ -531,6 +539,14 @@
       </tuv>
       <tuv lang="ru-RU" changeid="pm_kan" changedate="20110215T191341Z">
         <seg>${a}</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>${a} open -n -a pwsafe ${dbdir}/database.psafe3</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T182603Z" creationid="pm_kan" creationdate="20261129T182603Z">
+        <seg>${a} open -n -a pwsafe ${dbdir}/database.psafe3</seg>
       </tuv>
     </tu>
     <tu>
@@ -663,6 +679,14 @@
     </tu>
     <tu>
       <tuv lang="en-US">
+        <seg>'$dbdir\/$dbname.txt'</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T180729Z" creationid="pm_kan" creationdate="20261129T180729Z">
+        <seg>'$dbdir\/$dbname.txt'</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
         <seg>'$dbdir\\$dbname.txt'</seg>
       </tuv>
       <tuv lang="ru-RU" changeid="pm_kan" changedate="20110621T200627Z">
@@ -763,6 +787,14 @@
       </tuv>
       <tuv lang="ru-RU" changeid="pm_kan" changedate="20110620T200356Z">
         <seg>(, ) {(}, {)}</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>(Simply re-enabling it may not always work.) Also, be aware that &lt;b7&gt;System Settings &gt; Keyboard &gt; Keyboard navigation&lt;/b7&gt; affects the way the &lt;b8&gt;TAB&lt;/b8&gt; key cycles through text fields and other controls on the web page.</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261219T134359Z" creationid="pm_kan" creationdate="20261219T134359Z">
+        <seg>(Выключение и повторное включение не всегда срабатывает.) Также, обратите внимание, что настройки в &lt;b7&gt;Системные настройки → Клавиатура → Клавиатурная навигация&lt;/b7&gt; влияют на то, как перемещается фокус ввода при нажатии &lt;b8&gt;TAB&lt;/b8&gt;.</seg>
       </tuv>
     </tu>
     <tu>
@@ -1768,6 +1800,22 @@
     </tu>
     <tu>
       <tuv lang="en-US">
+        <seg>&lt;b0&gt;Authentication Code&lt;/b0&gt;: One-time (TOTP) code changing every 30 seconds for two-factor authentication</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T173520Z" creationid="pm_kan" creationdate="20261129T173434Z">
+        <seg>&lt;b0&gt;Код аутентификации&lt;/b0&gt;: одноразовый TOTP-код для двухфакторной аутентификации, обновляемый раз в 30 секунд;</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>&lt;b0&gt;Authentication Secret: &lt;/b0&gt;Enter the secret key provided by the website for generating one-time (TOTP) authentication codes.</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T174227Z" creationid="pm_kan" creationdate="20261129T174227Z">
+        <seg>&lt;b0&gt;Параметры двухфакторной аутентификации:&lt;/b0&gt; укажите «секретный ключ», предоставленный сайтом, использующим одноразовые TOTP-коды.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
         <seg>&lt;b0&gt;Authenticator Secret: &lt;/b0&gt;Enter the secret key provided by the website for generating one-time (TOTP) authentication codes.</seg>
       </tuv>
       <tuv lang="ru-RU" changeid="pm_kan" changedate="20260214T134805Z" creationid="pm_kan" creationdate="20260214T134805Z">
@@ -1812,6 +1860,14 @@
       </tuv>
       <tuv lang="ru-RU" changeid="pm_kan" changedate="20260322T125952Z" creationid="pm_kan" creationdate="20260322T125952Z">
         <seg>В разделе &lt;b0&gt;Настраиваемые поля&lt;/b0&gt; можно добавить свой набор полей, связанных с данным элементом.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>&lt;b0&gt;Custom Fields&lt;/b0&gt;: User-defined named values that can be added to the entry as needed</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T173453Z" creationid="pm_kan" creationdate="20261129T173453Z">
+        <seg>&lt;b0&gt;Настраиваемые поля:&lt;/b0&gt; набор именованных значений, добавленных к этому элементу.</seg>
       </tuv>
     </tu>
     <tu>
@@ -1960,6 +2016,30 @@
     </tu>
     <tu>
       <tuv lang="en-US">
+        <seg>&lt;b0&gt;Note:&lt;/b0&gt; &lt;i1&gt;On Linux, AutoType functionality depends on the Display Server used, such as Wayland or X.Org/X11.</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T160829Z" creationid="pm_kan" creationdate="20261129T160829Z">
+        <seg>&lt;b0&gt;Примечание.&lt;/b0&gt; &lt;i1&gt;В Linux доступность автонабора зависит от используемого оконного сервера (Wayland, X.Org/X11).</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>&lt;b0&gt;Note:&lt;/b0&gt; &lt;i1&gt;On Linux, support for System Tray depends on the Display Server (such as Wayland or X.Org/X11), and the desktop environment (such as Gnome or KDE).</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T185023Z" creationid="pm_kan" creationdate="20261129T185023Z">
+        <seg>&lt;b0&gt;Примечание.&lt;/b0&gt; &lt;i1&gt;В Linux доступность области уведомлений зависит от используемого оконного сервера (Wayland, X.Org/X11) и среды рабочего стола (Gnome, KDE, ...).</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>&lt;b0&gt;Note:&lt;/b0&gt; &lt;i1&gt;On macOS prior to 27.3, in order for the system to allow AutoType, &lt;b2&gt;pwsafe&lt;/b2&gt; must be present and enabled in &lt;b3&gt;System Settings &gt; Privacy &amp; Security &gt; Accessibility&lt;/b3&gt;.</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261219T133408Z" creationid="pm_kan" creationdate="20261219T133111Z">
+        <seg> &lt;b0&gt;Примечание.&lt;/b0&gt; &lt;i1&gt;Для того, чтобы автонабор был доступен в macOS версии ниже 27.3, &lt;b2&gt;pwsafe&lt;/b2&gt; должен быть разрешён доступ в &lt;b3&gt;Системные настройки → Конфиденциальность и безопасность → Универсальный доступ&lt;/b3&gt;.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
         <seg>&lt;b0&gt;Note:&lt;/b0&gt; After configuring your YubiKey, you must change the database's password to use the YubiKey for authentication as described in &lt;a1&gt;Changing Master Passwords&lt;/a1&gt;</seg>
       </tuv>
       <tuv lang="ru-RU" changeid="pm_kan" changedate="20140113T145909Z" creationid="pm_kan" creationdate="20140113T145532Z">
@@ -2076,6 +2156,14 @@
       </tuv>
       <tuv lang="ru-RU" changeid="pm_kan" changedate="20110620T115559Z">
         <seg>&lt;b0&gt;Примечание.&lt;/b0&gt; &lt;b1&gt;&lt;u2&gt;Настоятельно рекомендуется&lt;/u2&gt;&lt;/b1&gt; делать резервные копии контейнеров как можно чаще.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>&lt;b0&gt;Note:&lt;/b0&gt; Not yet implemented on non-Windows systems.&lt;br1&gt;</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T183221Z" creationid="pm_kan" creationdate="20261129T183221Z">
+        <seg>&lt;b0&gt;Примечание.&lt;/b0&gt; Не реализовано для ОС отличных от Windows.&lt;br1&gt;</seg>
       </tuv>
     </tu>
     <tu>
@@ -2345,6 +2433,14 @@
     </tu>
     <tu>
       <tuv lang="en-US">
+        <seg>&lt;b0&gt;Password Safe&lt;/b0&gt; and the Twofish encryption algorithm it uses were originally developed and released to the public by Counterpane Labs and Bruce Schneier (author of Applied Cryptography and other books, creator of the Blowfish algorithm, and founder of Counterpane Internet Security).</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T155831Z" creationid="pm_kan" creationdate="20261129T155831Z">
+        <seg>&lt;b0&gt;Password Safe&lt;/b0&gt; и использованный в нём алгоритм шифрования Twofish разработаны и опубликованы Counterpane Labs и Брюсом Шнайером (Bruce Schneier, автор «Прикладной криптографии» и других книг, создатель алгоритма Blowfish, а также создатель и технический директор Counterpane Internet Security).</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
         <seg>&lt;b0&gt;Password Safe&lt;/b0&gt; can export (and import) the database entries to this format.</seg>
       </tuv>
       <tuv lang="ru-RU" changeid="pm_kan" changedate="20110620T153342Z">
@@ -2537,6 +2633,14 @@
     </tu>
     <tu>
       <tuv lang="en-US">
+        <seg>&lt;b0&gt;PasswordSafe&lt;/b0&gt; provides the facility to create and manage &lt;b1&gt;Named Password Policies&lt;/b1&gt; via the "Manage → Password Policies..." menu item.</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T175912Z" creationid="pm_kan" creationdate="20261129T175912Z">
+        <seg>&lt;b0&gt;PasswordSafe&lt;/b0&gt; позволяет работать с &lt;b1&gt;именованными политиками&lt;/b1&gt;. Создание и управление политиками производится через меню «Сервис→Политики создания паролей...».</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
         <seg>&lt;b0&gt;Resize:&lt;/b0&gt; Hover cursor over right boundary, left-click drag.</seg>
       </tuv>
       <tuv lang="ru-RU" changeid="pm_kan" changedate="20220814T125057Z" creationid="pm_kan" creationdate="20220814T125057Z">
@@ -2548,6 +2652,14 @@
         <seg>&lt;b0&gt;Run Cmd:&lt;/b0&gt; This field can be used to specify a command or program to be run via the 'Run Command' action (via the Edit menu, right-click popup menu or Ctrl-R).</seg>
       </tuv>
       <tuv lang="ru-RU" changeid="pm_kan" changedate="20161105T174819Z">
+        <seg>&lt;b0&gt;Выполнить:&lt;/b0&gt; данное поле используется для указания команды/программы, выполняемой при выборе пункта «Выполнить команду» (в меню «Правка» или контекстном меню) или по горячей клавише Ctrl+R.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>&lt;b0&gt;Run Command:&lt;/b0&gt; This field can be used to specify a command or program to be run via the 'Run Command' action (via the Edit menu, right-click popup menu or Ctrl-R).</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T174213Z" creationid="pm_kan" creationdate="20261129T174213Z">
         <seg>&lt;b0&gt;Выполнить:&lt;/b0&gt; данное поле используется для указания команды/программы, выполняемой при выборе пункта «Выполнить команду» (в меню «Правка» или контекстном меню) или по горячей клавише Ctrl+R.</seg>
       </tuv>
     </tu>
@@ -2926,6 +3038,14 @@
       </tuv>
       <tuv lang="ru-RU" changeid="pm_kan" changedate="20110209T162234Z">
         <seg>&lt;b3&gt;Примечание.&lt;/b3&gt; Данный метод применим только к файлам ранее зашифрованным с использованием параметра «-e».</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>&lt;b3&gt;Note&lt;/b3&gt;: If you see a "Not Implemented" message, you can still configure the application to start at login using your operating system's built-in tools.</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T185441Z" creationid="pm_kan" creationdate="20261129T185441Z">
+        <seg>&lt;b3&gt;Примечание.&lt;/b3&gt;. Дале если отображается сообщение «не реализовано», вы можете настроить автозапуск используя средства операционной системы.</seg>
       </tuv>
     </tu>
     <tu>
@@ -3690,6 +3810,14 @@
     </tu>
     <tu>
       <tuv lang="en-US">
+        <seg>A strength meter underneath the Master Password field gives a rough indication of the strength of the password.</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T162629Z" creationid="pm_kan" creationdate="20261129T162629Z">
+        <seg>Под полем для ввода пароля расположена шкала сложности, отображающая грубую оценку его надёжности.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
         <seg>A strength meter underneath the New Master Password field gives a rough indication of the strength of the password.</seg>
       </tuv>
       <tuv lang="ru-RU" changeid="pm_kan" changedate="20250629T095613Z" creationid="pm_kan" creationdate="20250629T093858Z">
@@ -4242,6 +4370,14 @@
     </tu>
     <tu>
       <tuv lang="en-US">
+        <seg>Allow multiple instances</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T190230Z" creationid="pm_kan" creationdate="20261129T190230Z">
+        <seg>Разрешить одновременный запуск нескольких копий</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
         <seg>Allow multiple instances (requires all instances to be restarted)</seg>
       </tuv>
       <tuv lang="ru-RU" changeid="pm_kan" changedate="20101105T194405Z">
@@ -4466,6 +4602,14 @@
     </tu>
     <tu>
       <tuv lang="en-US">
+        <seg>An inactive Authentication Code field indicates that no Authentication Secret has been set for this entry (see &lt;a0&gt;Additional Tab&lt;/a0&gt;).&lt;br1&gt;</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T173802Z" creationid="pm_kan" creationdate="20261129T173621Z">
+        <seg>Пустое поле кода аутентификации указывает на то, что для данного элемента не задан секретный ключ (см.␣вкладку &lt;a0&gt;Дополнительно&lt;/a0&gt;).&lt;br1&gt;</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
         <seg>And with its intuitive interface you will be up and running in minutes.</seg>
       </tuv>
       <tuv lang="ru-RU" changeid="pm_kan" changedate="20110326T123637Z">
@@ -4638,6 +4782,14 @@
       </tuv>
       <tuv lang="ru-RU" changeid="pm_kan" changedate="20140113T134719Z" creationid="pm_kan" creationdate="20140113T134719Z">
         <seg>Т. к. использование комбинации клавиш связанных с элементами контейнера не изменяет сам контейнер (в отличие от комбинаций для пунктов меню, которые могу быть назначены на удаление элемента), горячим клавишам для элементов был дан более высокий приоритет в случае конфликта.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>As in the Text Export option, you can control what entries and field to export to the XML file by pressing the Advanced... button.</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T174456Z" creationid="pm_kan" creationdate="20261129T174456Z">
+        <seg>Как и в настройках экспорта в простой текст, вы можете указать поля для экспорта и сделать отбор по содержимому нажав кнопку «Расширенные...».</seg>
       </tuv>
     </tu>
     <tu>
@@ -4818,6 +4970,14 @@
     </tu>
     <tu>
       <tuv lang="en-US">
+        <seg>Auto-adjust column width</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T164136Z" creationid="pm_kan" creationdate="20261129T164136Z">
+        <seg>Автоматически подбирать ширину столбцов</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
         <seg>AutoType</seg>
       </tuv>
       <tuv lang="ru-RU" changeid="pm_kan" changedate="20120808T205220Z">
@@ -4866,9 +5026,9 @@
     </tu>
     <tu>
       <tuv lang="en-US">
-        <seg>B", then one can specify an alias to the latter by "[Dept.</seg>
+        <seg>B", then one can specify an alias to the former by "[Dept.</seg>
       </tuv>
-      <tuv lang="ru-RU" changeid="pm_kan" changedate="20110209T161116Z">
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T151425Z" creationid="pm_kan" creationdate="20261129T151425Z">
         <seg>B», тогда первый определяется сочетанием «[Отдел</seg>
       </tuv>
     </tu>
@@ -5202,6 +5362,14 @@
     </tu>
     <tu>
       <tuv lang="en-US">
+        <seg>By default, pwsafe.cfg is kept in the "local app data" directory, that is, /home/&lt;i0&gt;username&lt;/i0&gt;/.config/pwsafe/ on Linux and /Users/&lt;i1&gt;username&lt;/i1&gt;/.pwsafe/ on macOS.</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T180151Z" creationid="pm_kan" creationdate="20261129T180151Z">
+        <seg>По умолчанию pwsafe.cfg сохраняется в каталоге локальных данных приложений. В Linux это «/home/&lt;i0&gt;имя_пользователя&lt;/i0&gt;/.config/pwsafe» и «/Users/&lt;i1&gt;имя_пользователя&lt;/i1&gt;/.pwsafe» в macOS.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
         <seg>By default, pwsafe.cfg is kept in the "local app data" directory, that is, C:\Users\&lt;c0&gt;username&lt;/c0&gt;\AppData\Local\PasswordSafe.</seg>
       </tuv>
       <tuv lang="ru-RU" changeid="pm_kan" changedate="20211212T150739Z" creationid="pm_kan" creationdate="20211212T150739Z">
@@ -5226,10 +5394,18 @@
     </tu>
     <tu>
       <tuv lang="en-US">
+        <seg>By default, the name will be "pwsafe.psafe3" and the location will be in ".config/pwsafe/" under your home directory for Linux, and in ".pwsafe/" under your home directory for macOS.</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T163933Z" creationid="pm_kan" creationdate="20261129T162547Z">
+        <seg>Имя файла по умолчанию «pwsafe.psafe3». Расположение зависит от операционной системы. В Linux — подкаталог «.config/pwsafe» домашнего каталога, в macOS — подкаталог «.pwsafe» домашнего каталога.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
         <seg>By default, the name will be "pwsafe.psafe3", and the location will be in "My Safes" under your Documents folder, for Windows, in .config/pwsafe under your home directory for Linux, and in .pwsafe under your home directory for MacOS.</seg>
       </tuv>
-      <tuv lang="ru-RU" changeid="pm_kan" changedate="20260322T122147Z" creationid="pm_kan" creationdate="20260322T122147Z">
-        <seg>Имя файла по умолчанию «pwsafe.psafe3». Расположение по умолчанию зависит от операционной системы. В  Windows это каталог «My Safes» в папке «Мои документы», в Linux — подкаталог «.config/pwsafe» домашнего каталога, в MacOS — подкаталог «.pwsafe» домашнего каталога.</seg>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T163929Z" creationid="pm_kan" creationdate="20260322T122147Z">
+        <seg>Имя файла по умолчанию «pwsafe.psafe3». Расположение по умолчанию зависит от операционной системы. В  Windows это каталог «My Safes» в папке «Мои документы», в Linux — подкаталог «.config/pwsafe» домашнего каталога, в macOS — подкаталог «.pwsafe» домашнего каталога.</seg>
       </tuv>
     </tu>
     <tu>
@@ -5446,6 +5622,14 @@
       </tuv>
       <tuv lang="ru-RU" changeid="pm_kan" changedate="20140113T114151Z" creationid="pm_kan" creationdate="20140113T114151Z">
         <seg>Изменение YubiKey</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>Changing that setting may require adjustment to custom AutoType strings.&lt;/i1&gt;</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261219T134553Z" creationid="pm_kan" creationdate="20261219T134553Z">
+        <seg>После изменения этих параметров может потребоваться правка настроек автонабора.</seg>
       </tuv>
     </tu>
     <tu>
@@ -5706,6 +5890,14 @@
     </tu>
     <tu>
       <tuv lang="en-US">
+        <seg>Clicking on it will bring up a bar displaying the current Authentication Code, as well as the time that the code will remain current.</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T173118Z" creationid="pm_kan" creationdate="20261129T173118Z">
+        <seg>При выборе данного пункта отображается панель с текущим кодом аутентификации и сроком его действия.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
         <seg>Clicking on it will bring up a window displaying the current Authentication Code, as well as an animated button indicating the time that the code will remain current.</seg>
       </tuv>
       <tuv lang="ru-RU" changeid="pm_kan" changedate="20240507T200400Z" creationid="pm_kan" creationdate="20240507T200209Z">
@@ -5743,6 +5935,14 @@
       </tuv>
       <tuv lang="ru-RU" changeid="pm_kan" changedate="20240507T202043Z" creationid="pm_kan" creationdate="20240507T202043Z">
         <seg>При нажатии на кнопку с индикатором срока действия кода двухфакторной аутентификации (&lt;i0/&gt;) текущее значение кода (шестизначное число) копируется в буфер обмена.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>Clicking on the animated button next to the "eye" will copy the current Authentication Code (6 digit value) to the clipboard.</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T173930Z" creationid="pm_kan" creationdate="20261129T173930Z">
+        <seg>При нажатии на кнопку с индикатором срока действия кода двухфакторной аутентификации справа от «значка глаза» текущее значение кода (шестизначное число) копируется в буфер обмена.</seg>
       </tuv>
     </tu>
     <tu>
@@ -5879,6 +6079,14 @@
       </tuv>
       <tuv lang="ru-RU" changeid="pm_kan" changedate="20110215T182819Z">
         <seg>ColumnWidths</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>Columns</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T191323Z" creationid="pm_kan" creationdate="20261129T191323Z">
+        <seg>Столбцы</seg>
       </tuv>
     </tu>
     <tu>
@@ -6827,6 +7035,14 @@
     </tu>
     <tu>
       <tuv lang="en-US">
+        <seg>Directory values (appdir or dbdir) do not have an ending '/'.</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T180717Z" creationid="pm_kan" creationdate="20261129T180717Z">
+        <seg>Имена каталогов (appdir или dbdir) не содержат конечного слэша («/»).</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
         <seg>Directory values (appdir or dbdir) do not have an ending '\'.</seg>
       </tuv>
       <tuv lang="ru-RU" changeid="pm_kan" changedate="20110215T190915Z">
@@ -6887,6 +7103,14 @@
       </tuv>
       <tuv lang="ru-RU" changeid="pm_kan" changedate="20101106T191041Z">
         <seg>Настройки отображения</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>Display Password as QR code</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T172448Z" creationid="pm_kan" creationdate="20261129T172448Z">
+        <seg>Показать QR-код пароля</seg>
       </tuv>
     </tu>
     <tu>
@@ -7203,6 +7427,14 @@
     </tu>
     <tu>
       <tuv lang="en-US">
+        <seg>Edit Entry</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T172434Z" creationid="pm_kan" creationdate="20261129T172434Z">
+        <seg>Редактировать элемент</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
         <seg>Edit Entry / Expand/Collapse Group</seg>
       </tuv>
       <tuv lang="ru-RU" changeid="pm_kan" changedate="20101004T182445Z">
@@ -7323,6 +7555,14 @@
     </tu>
     <tu>
       <tuv lang="en-US">
+        <seg>Edit/View selected entry</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T175306Z" creationid="pm_kan" creationdate="20261129T175306Z">
+        <seg>Редактирование/просмотр выбранного элемента</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
         <seg>Editing Existing Entries</seg>
       </tuv>
       <tuv lang="ru-RU" changeid="pm_kan" changedate="20101017T202705Z">
@@ -7375,6 +7615,22 @@
       </tuv>
       <tuv lang="ru-RU" changeid="pm_kan" changedate="20240507T201907Z" creationid="pm_kan" creationdate="20240507T201907Z">
         <seg>Активная кнопка с индикатором срока действия кода двухфакторной аутентификации</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>Enabling the "Use alternate AutoType method" option in Options &gt; System may also be required</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T182940Z" creationid="pm_kan" creationdate="20261129T182940Z">
+        <seg>Для некоторых приложений может потребоваться включение «альтернативного способа автонабора» в «Сервис→Настройки→Система».</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>Enabling the 'Use alternate AutoType method' option in Options &gt; System may also help for some applications.&lt;/i1&gt;</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T161622Z" creationid="pm_kan" creationdate="20261129T161622Z">
+        <seg>Для некоторых приложений может помочь включение «альтернативного способа автонабора» в «Сервис-&gt;Настройки...-&gt;Система».</seg>
       </tuv>
     </tu>
     <tu>
@@ -7455,6 +7711,14 @@
       </tuv>
       <tuv lang="ru-RU" changeid="pm_kan" changedate="20110620T200114Z">
         <seg>Enter {ENTER} или ~</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>Entries with an Expiry Date</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20170326T172857Z" creationid="pm_kan" creationdate="20170326T172857Z">
+        <seg>Элементы с заданной датой истечения пароля</seg>
       </tuv>
     </tu>
     <tu>
@@ -7667,14 +7931,6 @@
     </tu>
     <tu>
       <tuv lang="en-US">
-        <seg>Entries with an Expiry Date</seg>
-      </tuv>
-      <tuv lang="ru-RU" changeid="pm_kan" changedate="20170326T172857Z" creationid="pm_kan" creationdate="20170326T172857Z">
-        <seg>Элементы с заданной датой истечения пароля</seg>
-      </tuv>
-    </tu>
-    <tu>
-      <tuv lang="en-US">
         <seg>ExplorerTypeTree</seg>
       </tuv>
       <tuv lang="ru-RU" changeid="pm_kan" changedate="20110215T182608Z">
@@ -7747,6 +8003,14 @@
     </tu>
     <tu>
       <tuv lang="en-US">
+        <seg>Export to Text</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T162024Z" creationid="pm_kan" creationdate="20261129T162024Z">
+        <seg>Экспортировать в простой текст</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
         <seg>Export to Text (the whole database or a single entry)</seg>
       </tuv>
       <tuv lang="ru-RU" changeid="pm_kan" changedate="20121224T083856Z">
@@ -7759,6 +8023,14 @@
       </tuv>
       <tuv lang="ru-RU" changeid="pm_kan" changedate="20110208T213724Z">
         <seg>Экспорт в простой текст или XML</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>Export to XML</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T162027Z" creationid="pm_kan" creationdate="20261129T162027Z">
+        <seg>Экспортировать в XML</seg>
       </tuv>
     </tu>
     <tu>
@@ -8323,6 +8595,14 @@
     </tu>
     <tu>
       <tuv lang="en-US">
+        <seg>For example, use the Startup Applications tool in Linux Mint or go to Login Items in System Settings in macOS.</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T190217Z" creationid="pm_kan" creationdate="20261129T190217Z">
+        <seg>Например, «Сеансы и запуск→Автозапуск приложений» в Linux в Xfce или «Системные настройки→Основные→Объекты входа и расширения» в macOS.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
         <seg>For example:</seg>
       </tuv>
       <tuv lang="ru-RU" changeid="pm_kan" changedate="20110620T193705Z">
@@ -8787,6 +9067,14 @@
     </tu>
     <tu>
       <tuv lang="en-US">
+        <seg>Hold down the Alt key to reveal accelerators for the main menu.</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T183552Z" creationid="pm_kan" creationdate="20261129T183552Z">
+        <seg>Для отображения горячих клавиш пунктов меню нажмите клавишу Alt.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
         <seg>Holding the Shift key down when pressing F3, finds the &lt;e0&gt;previous&lt;/e0&gt; entry in the database matching your criteria rather than the &lt;e1&gt;next&lt;/e1&gt;.</seg>
       </tuv>
       <tuv lang="ru-RU" changeid="pm_kan" changedate="20140113T153021Z">
@@ -9043,6 +9331,14 @@
     </tu>
     <tu>
       <tuv lang="en-US">
+        <seg>However, you can still use the predefined keyboard shortcuts for main menu items:&lt;br0&gt;</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T183434Z" creationid="pm_kan" creationdate="20261129T183434Z">
+        <seg>Но можно использовать предустановленные комбинации для пунктов меню:&lt;br0&gt;</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
         <seg>However, you may clear the username field, as long as it is being displayed, by entering "[]" during the rename implying an empty value.</seg>
       </tuv>
       <tuv lang="ru-RU" changeid="pm_kan" changedate="20170326T184304Z" creationid="pm_kan" creationdate="20170326T184304Z">
@@ -9079,6 +9375,14 @@
       </tuv>
       <tuv lang="ru-RU" changeid="pm_kan" changedate="20110216T111233Z">
         <seg>Если указана приставка «{alt}», то ссылка передаётся браузеру без изменений (не добавляется «http://» для ссылок, в которых не указан протокол).</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>If AutoType doesn't work, setting this may help on some systems.</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T191031Z" creationid="pm_kan" creationdate="20261129T191031Z">
+        <seg>Если автонабор не работает, попробуйте установить этот флажок.</seg>
       </tuv>
     </tu>
     <tu>
@@ -9179,10 +9483,26 @@
     </tu>
     <tu>
       <tuv lang="en-US">
+        <seg>If a menu item does not have a shortcut (or you want to override shortcut for an existing item), you can add a custom one by going to Keyboard Shortcuts in System Settings.</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T184302Z" creationid="pm_kan" creationdate="20261129T184302Z">
+        <seg>Если пункт основного меню не имеет горячей клавиши (или требуется переопределить текущее щначение), её можно задать в «Системные настройки→Клавиатура→Сочетания клавиш»</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
         <seg>If a name of a new group is added to the Group field, that Group will be created.</seg>
       </tuv>
       <tuv lang="ru-RU" changeid="pm_kan" changedate="20110209T231426Z">
         <seg>Если в поле «Группа» указать новое имя, будет создана группа с таким же именем.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>If an Authentication Secret was defined for the currently selected entry, then this action is displayed.</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T172905Z" creationid="pm_kan" creationdate="20261129T172905Z">
+        <seg>Отображается, если для текущего элемента задан секретный ключ двухфакторной аутентификации.</seg>
       </tuv>
     </tu>
     <tu>
@@ -9315,6 +9635,22 @@
     </tu>
     <tu>
       <tuv lang="en-US">
+        <seg>If checked, labels for Toolbar icons are shown.</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T164548Z" creationid="pm_kan" creationdate="20261129T164525Z">
+        <seg>Если помечено, будут отображены подписи к значкам панели инструментов.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>If checked, makes columns in List view automatically adjust.</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T164326Z" creationid="pm_kan" creationdate="20261129T164326Z">
+        <seg>Если помечено, ширина столбцов в списке будет подбираться автоматически.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
         <seg>If checked, notes will be displayed by default in edit dialog.</seg>
       </tuv>
       <tuv lang="ru-RU" changeid="pm_kan" changedate="20110209T201538Z">
@@ -9335,6 +9671,14 @@
       </tuv>
       <tuv lang="ru-RU" changeid="pm_kan" changedate="20110620T123615Z">
         <seg>Если помечено, пароль будет отображаться в фигурных скобках после имени пользователя (в режиме &lt;b0&gt;древовидного списка&lt;/b0&gt;).</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>If checked, the Alias To... button is displayed on the Basic tab of the dialog window, which allows one entry to reference another entry's password instead of duplicating the same password.</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T172430Z" creationid="pm_kan" creationdate="20261129T172430Z">
+        <seg>Если помечено, на вкладке «Основные» будет доступна кнопка «Псевдоним для...», позволяющая сделать элемент псевдонимом для другого или просмотреть / изменить текущую привязку.</seg>
       </tuv>
     </tu>
     <tu>
@@ -9703,6 +10047,14 @@
       </tuv>
       <tuv lang="ru-RU" changeid="pm_kan" changedate="20170326T174238Z" creationid="pm_kan" creationdate="20170326T174238Z">
         <seg>Если элемент будет восстановлен с помощью операции отката (Ctrl+Z), он снова будет показан.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>If the alias has no key of its own, it continues to use its base's.</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T151357Z" creationid="pm_kan" creationdate="20261129T151357Z">
+        <seg>Если в псевдониме ключ не указан, будет использовано значение из исходного элемента.</seg>
       </tuv>
     </tu>
     <tu>
@@ -10101,8 +10453,16 @@
       <tuv lang="en-US">
         <seg>If you do not activate your YubiKey in the allotted time (about 15 seconds), then an error message will be displayed, and you can try again or cancel.</seg>
       </tuv>
-      <tuv lang="ru-RU" changeid="pm_kan" changedate="20140113T132328Z" creationid="pm_kan" creationdate="20140113T121432Z">
-        <seg>Если привязка не будет выполнена в течение отведённого времени (около 15-ти секунд), будет выведено сообщение об ошибке. После этого вы можете повторить попытку попытку или отменить действие.</seg>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T163225Z" creationid="pm_kan" creationdate="20140113T121432Z">
+        <seg>Если привязка не будет выполнена в течение отведённого времени (около 15-ти секунд), отобразится сообщение об ошибке. После этого вы можете повторить попытку или отменить действие.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>If you do not activate your YubiKey in the allotted time, then an error message will be displayed, and you can try again or cancel.</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T163125Z" creationid="pm_kan" creationdate="20261129T163048Z">
+        <seg>Если привязка не будет выполнена в течение отведённого времени, отобразится сообщение об ошибке. После этого вы можете повторить попытку или отменить действие.</seg>
       </tuv>
     </tu>
     <tu>
@@ -10175,6 +10535,14 @@
       </tuv>
       <tuv lang="ru-RU" changeid="pm_kan" changedate="20170814T211620Z" creationid="pm_kan" creationdate="20170814T211410Z">
         <seg>При одновременном использовании нескольких контейнеров можно задать для них временные уникальные идентификаторы (числа от 0 до 99), которые будут отображены поверх значка в области уведомлений.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>If you reinstall Password Safe and are not prompted to grant permission when using AutoType, remove and re-add &lt;b6&gt;pwsafe&lt;/b6&gt; to the appropriate list manually.</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261219T133914Z" creationid="pm_kan" creationdate="20261219T133914Z">
+        <seg>Если после переустановки Password Safe при использовании автонабора нет запроса на добавление разрешений, удалите и добавьте его заново в этом разделе.</seg>
       </tuv>
     </tu>
     <tu>
@@ -10523,6 +10891,14 @@
     </tu>
     <tu>
       <tuv lang="en-US">
+        <seg>In &lt;b0&gt;Password Safe&lt;/b0&gt;, you have the ability to switch between these languages on-the-fly via this menu item.</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T175047Z" creationid="pm_kan" creationdate="20261129T175047Z">
+        <seg>С помощью этого меню можно переключать язык программы на лету.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
         <seg>In Windows Vista and later, the pwsafe.cfg file can be found in: "&lt;c1&gt;C:\Users\&lt;username&gt;\AppData\Local\PasswordSafe&lt;/c1&gt;" but, in Windows XP, it can be found in: "&lt;c2&gt;C:\Documents and Settings\&lt;username&gt;\Application Data\PasswordSafe&lt;/c2&gt;".</seg>
       </tuv>
       <tuv lang="ru-RU" changeid="pm_kan" changedate="20170326T165718Z" creationid="pm_kan" creationdate="20170326T165718Z">
@@ -10571,10 +10947,26 @@
     </tu>
     <tu>
       <tuv lang="en-US">
+        <seg>In addition, it may be necessary to install a desktop environment extension that enables support for System Tray, then this option will be available in the application.&lt;/i1&gt;</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T185146Z" creationid="pm_kan" creationdate="20261129T185146Z">
+        <seg>В некоторых случаях для включения этого функционала может потребоваться установка расширений среды рабочего стола.&lt;/i1&gt;</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
         <seg>In addition, multiple entries may be selected in the comparison database (left-click in the second column with the Ctrl key pressed for the second and subsequent entries).</seg>
       </tuv>
       <tuv lang="ru-RU" changeid="pm_kan" changedate="20160617T174921Z" creationid="pm_kan" creationdate="20160617T174921Z">
         <seg>Кроме того, вы можете выделить несколько элементов из сравниваемого контейнера. Для пометки элемента щёлкните левой кнопкой мыши во втором столбце (для пометки второго и последующих элементов удерживайте Ctrl).</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>In addition, multiple entries may be selected in the comparison database (left-click with the Ctrl key pressed for the second and subsequent entries).</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T162333Z" creationid="pm_kan" creationdate="20261129T162333Z">
+        <seg>Кроме того, вы можете выделить несколько элементов из сравниваемого контейнера (для пометки пометки второго и последующих элементов удерживайте Ctrl).</seg>
       </tuv>
     </tu>
     <tu>
@@ -10695,6 +11087,14 @@
       </tuv>
       <tuv lang="ru-RU" changeid="pm_kan" changedate="20100919T181216Z">
         <seg>Мастер-пароль (как и любой другой) должен состоять из букв разного регистра, содержать хотя бы одну цифру или &lt;a1&gt;специальный символ&lt;/a1&gt; (например, один из тех, что расположены над цифрами на клавиатуре).</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>In general, a master password (like any password) should consist of mixed case characters with at least one number or special character (such as those found above the number keys on a keyboard).</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T155601Z" creationid="pm_kan" creationdate="20261129T155601Z">
+        <seg>Мастер-пароль (как и любой другой) должен состоять из букв разного регистра, содержать хотя бы одну цифру или специальный символ (например, один из тех, что расположены над цифрами на клавиатуре).</seg>
       </tuv>
     </tu>
     <tu>
@@ -10947,10 +11347,10 @@
     </tu>
     <tu>
       <tuv lang="en-US">
-        <seg>It can currently be found at &lt;a0&gt;http://www.microsoft.com/downloads&lt;/a0&gt;.</seg>
+        <seg>It can currently be found at &lt;a0&gt;https://www.microsoft.com/downloads&lt;/a0&gt;.</seg>
       </tuv>
-      <tuv lang="ru-RU" changeid="pm_kan" changedate="20110620T185115Z">
-        <seg>Утилиту можно загрузить с &lt;a0&gt;http://www.microsoft.com/downloads&lt;/a0&gt;.</seg>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T151545Z" creationid="pm_kan" creationdate="20261129T151545Z">
+        <seg>Утилиту можно загрузить с &lt;a0&gt;https://www.microsoft.com/downloads&lt;/a0&gt;.</seg>
       </tuv>
     </tu>
     <tu>
@@ -10987,10 +11387,10 @@
     </tu>
     <tu>
       <tuv lang="en-US">
-        <seg>It is in the form "LL" or "LL_CC", where LL = ISO 639-1 two-character Language code e.g. EN, FR, DE, HE... see &lt;a0&gt;http://www.loc.gov/standards/iso639-2/&lt;/a0&gt; and CC = ISO 3166-1 two-character Country code e.g. US, GB, FR, CA... see &lt;a1&gt; http://www.iso.org/iso/en/prods-services/iso3166ma/index.html&lt;/a1&gt;</seg>
+        <seg>It is in the form "LL" or "LL_CC", where LL = ISO 639-1 two-character Language code e.g. EN, FR, DE, HE... see &lt;a0&gt;https://www.loc.gov/standards/iso639-2/&lt;/a0&gt; and CC = ISO 3166-1 two-character Country code e.g. US, GB, FR, CA... see &lt;a1&gt; https://www.iso.org/iso-3166-country-codes.html&lt;/a1&gt;</seg>
       </tuv>
-      <tuv lang="ru-RU" changeid="pm_kan" changedate="20161105T152621Z" creationid="pm_kan" creationdate="20161105T152621Z">
-        <seg>Имеет вид «LL» или «LL_CC», где LL — двухсимвольный код языка по ISO 639-1, например, «EN», «FR», «DE», «RU», ... (см. &lt;a0&gt;http://www.loc.gov/standards/iso639-2/&lt;/a0&gt;), а CC — двухсимвольный  код страны по ISO 3166-1, например, «US», «GB», «FR», «CA», ... (см. &lt;a1&gt;http://www.iso.org/iso/en/prods-services/iso3166ma/index.html&lt;/a1&gt;)</seg>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T151824Z" creationid="pm_kan" creationdate="20261129T151824Z">
+        <seg>Имеет вид «LL» или «LL_CC», где LL — двухсимвольный код языка по ISO 639-1, например, «EN», «FR», «DE», «RU», ... (см. &lt;a0&gt;https://www.loc.gov/standards/iso639-2/&lt;/a0&gt;), а CC — двухсимвольный  код страны по ISO 3166-1, например, «US», «GB», «FR», «CA», ... (см. &lt;a1&gt;https://www.iso.org/iso-3166-country-codes.html&lt;/a1&gt;)</seg>
       </tuv>
     </tu>
     <tu>
@@ -11043,10 +11443,26 @@
     </tu>
     <tu>
       <tuv lang="en-US">
+        <seg>It operates independently of the standard Ctrl+C/Ctrl+V clipboard buffer.</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T191001Z" creationid="pm_kan" creationdate="20261129T191001Z">
+        <seg>Он работает отдельно от буфера обмена, связанного с горячими клавишами Ctrl+C / Ctrl+V.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
         <seg>It requires Microsoft Core XML Services (MSXML) V4.0 to be installed.</seg>
       </tuv>
       <tuv lang="ru-RU" changeid="pm_kan" changedate="20110620T185141Z">
         <seg>Для работы утилиты требуется Microsoft Core XML Services (MSXML) V4.0.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>It uses several Tab keystrokes to navigate the form and focus the Username field (without these, the user can manually focus the first field):</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T182216Z" creationid="pm_kan" creationdate="20261129T182040Z">
+        <seg>Для перехода к полю ввода имени пользователя в начале последовательности используется два нажатия табуляции (возможно и ручное переключение в нужное поле до начала автонабора).</seg>
       </tuv>
     </tu>
     <tu>
@@ -11483,6 +11899,14 @@
     </tu>
     <tu>
       <tuv lang="en-US">
+        <seg>Linux: This functionality depends on the Display Server in use such as X.Org/X11 or Wayland (it may be necessary to run the program with the XWayland compatibility layer enabled by setting the "GDK_BACKEND=x11" environment variable).&lt;br0&gt;</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T163639Z" creationid="pm_kan" creationdate="20261129T163639Z">
+        <seg>В Linux функционал зависит от оконного сервера. Для Wayland может потребоваться запуск целевого приложения в X11 используя прослойку Xwayland (включается переменной окружения «GDK_BACKEND=x11»).</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
         <seg>ListColumns</seg>
       </tuv>
       <tuv lang="ru-RU" changeid="pm_kan" changedate="20110215T182817Z">
@@ -11711,6 +12135,14 @@
       </tuv>
       <tuv lang="ru-RU" changeid="pm_kan" changedate="20100920T172620Z">
         <seg>Создание резервной копии</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>Make sure Manage &gt; Options &gt; System "Allow multiple instances" is checked for this to work</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T182901Z" creationid="pm_kan" creationdate="20261129T182901Z">
+        <seg>Чтобы данный пример заработал, убедитесь, что разрешён запуск нескольких экземпляров на вкладке «Сервис→Настройки→Система».</seg>
       </tuv>
     </tu>
     <tu>
@@ -12395,10 +12827,18 @@
     </tu>
     <tu>
       <tuv lang="en-US">
+        <seg>Note that if the System Tray is enabled (via the Put Icon in System Tray option on the System tab), then &lt;b2&gt;Esc&lt;/b2&gt; just closes the main window, which can be re-opened by double-clicking on the icon in the System Tray.</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T175220Z" creationid="pm_kan" creationdate="20261129T175220Z">
+        <seg>Обратите внимание, что если на вкладке «Система» активна настройка «Отображать значок в области уведомлений», то клавиша &lt;b2&gt;Esc&lt;/b2&gt; лишь скрывает окно. Его можно открыть двойным щелчком по значку в области уведомлений.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
         <seg>Note that if the System Tray is enabled (via the Put Icon in System Tray option), then &lt;b2&gt;Esc&lt;/b2&gt; just closes the main window, which can be re-opened by double-clicking on the icon in the System Tray.</seg>
       </tuv>
-      <tuv lang="ru-RU" changeid="pm_kan" changedate="20110215T155158Z">
-        <seg>Обратите внимание, что если активна настройка  «Отображать значок в области уведомлений», то клавиша &lt;b2&gt;Esc&lt;/b2&gt; лишь скрывает окно. Его можно открыто двойным щелчком по значку в области уведомлений.</seg>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T175241Z">
+        <seg>Обратите внимание, что если активна настройка «Отображать значок в области уведомлений», то клавиша &lt;b2&gt;Esc&lt;/b2&gt; лишь скрывает окно. Его можно открыть двойным щелчком по значку в области уведомлений.</seg>
       </tuv>
     </tu>
     <tu>
@@ -12471,6 +12911,14 @@
       </tuv>
       <tuv lang="ru-RU" changeid="pm_kan" changedate="20110307T092521Z">
         <seg>Обратите внимание, что состав меню зависит от того, что сейчас выбрано в списке (элемент, псевдоним или группа).</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>Note that the directory containing the pwsafe.cfg file may be hidden and Folder View properties may need to be modified in order to be able to view it.</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T180534Z" creationid="pm_kan" creationdate="20261129T180534Z">
+        <seg>Каталог с настройками может быть скрытым, и для его отображения может потребоваться изменение настроек отображения каталогов.</seg>
       </tuv>
     </tu>
     <tu>
@@ -12571,6 +13019,14 @@
     </tu>
     <tu>
       <tuv lang="en-US">
+        <seg>Note that you will be prompted for the master password the first time you double-click on the System Tray icon, &lt;b1&gt;not before&lt;/b1&gt;.&lt;br2&gt;</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T185240Z" creationid="pm_kan" creationdate="20261129T185240Z">
+        <seg>Примечание. Мастер-пароль будет запрошен только тогда, когда вы дважды щёлкнете по значку левой кнопкой.&lt;b1&gt;&lt;/b1&gt;.&lt;br2&gt;</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
         <seg>Note the list of comma separated column numbers reflect internal numbering of the fields and should not be edited manually</seg>
       </tuv>
       <tuv lang="ru-RU" changeid="pm_kan" changedate="20260906T132618Z">
@@ -12639,6 +13095,14 @@
       </tuv>
       <tuv lang="ru-RU" changeid="pm_kan" changedate="20170930T170635Z" creationid="pm_kan" creationdate="20170930T170635Z">
         <seg>Примечание. Применяется только к главному окну.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>Note: When Merging a database into the currently open database, you will not be able to restrict which fields of the entries being merged are copied.</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T192341Z" creationid="pm_kan" creationdate="20261129T192341Z">
+        <seg>При слиянии контейнера с текущим невозможно указать, какие поля элемента будут скопированы.</seg>
       </tuv>
     </tu>
     <tu>
@@ -12727,6 +13191,14 @@
       </tuv>
       <tuv lang="ru-RU" changeid="pm_kan" changedate="20110215T191544Z">
         <seg>Обратите внимание, что для того, чтобы «$dbname» было распознано как переменная, обратный слэш экранирован.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>Notice that the forward slash is escaped so that the '$dbname' is recognised as a variable.</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T180745Z" creationid="pm_kan" creationdate="20261129T180745Z">
+        <seg>Обратите внимание, что для того, чтобы «$dbname» было распознано как переменная, слэш экранирован.</seg>
       </tuv>
     </tu>
     <tu>
@@ -12875,6 +13347,70 @@
     </tu>
     <tu>
       <tuv lang="en-US">
+        <seg>On 27.3 and above, the setting is &lt;b4&gt;System Settings &gt; Privacy &amp; Security &gt; System &amp; App Protection Override&lt;/b4&gt;, where you can add &lt;b5&gt;pwsafe&lt;/b5&gt; and restrict control to the web browsers of your choice.</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261219T133750Z" creationid="pm_kan" creationdate="20261219T133600Z">
+        <seg>Для версии 27.3 и выше настройте доступ &lt;b5&gt;pwsafe&lt;/b5&gt; к используемым с ним браузерам в &lt;b4&gt;Системные настройки → Конфиденциальность и безопасность → Обход защиты системы и приложений&lt;/b4&gt;.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>On Linux with Wayland, this opens a login page in Firefox (the Snap version) and performs AutoType after 5 seconds:</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T182330Z" creationid="pm_kan" creationdate="20261129T182330Z">
+        <seg>В Linux с Wayland для открытия страницы в Firefox (Snap-версия) и выполнения автонабора через 5 секунд:</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>On Linux with Wayland, this will open a new instance of &lt;b0&gt;Password Safe&lt;/b0&gt; with the specified database (the password is autotyped):</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T182813Z" creationid="pm_kan" creationdate="20261129T182813Z">
+        <seg>Аналогично в LInux c Wayland (независиимо от того, что указано в параметрах автонабора элемента):</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>On Linux, anything that you can do in the "Run" dialog (Alt+F2) can be used here.</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T180643Z" creationid="pm_kan" creationdate="20261129T180643Z">
+        <seg>В LInux можно указать любую команду, которая может быть выполнена через диалог запуска (Alt+F2).</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>On Linux, changing Keyboard Shortcuts and setting up the Application Hot Key through Password Safe is not yet implemented.</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T183350Z" creationid="pm_kan" creationdate="20261129T183350Z">
+        <seg>Для Linux настройка комбинации клавиш и установка горячей клавиши для вызова программы не реализовано в Password Safe.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>On Linux, the following Run Command will cause to connect to remote host via RDP giving the entry's username, password and URL:</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T181020Z" creationid="pm_kan" creationdate="20261129T180951Z">
+        <seg>Для подключения к узлу из поля элемента URL по протоколу RDP через remmina с именем пользователя и пароля из текущего элемента, нужно указать в поле «Выполнить» следующее значение:</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>On Linux, this connects to a remote Shared folder via SMB using the entry's username, password and URL:</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T181754Z" creationid="pm_kan" creationdate="20261129T181527Z">
+        <seg>Аналогично, для Linux со вводом пароля через конвейер:</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>On Windows, &lt;b0&gt;Password Safe&lt;/b0&gt; allows you to define key sequences (shortcuts) that perform specific operations in the application.</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T184343Z" creationid="pm_kan" creationdate="20261129T184343Z">
+        <seg>В Windows &lt;b0&gt;Password Safe&lt;/b0&gt; позволяет задать горячие клавиши для выполнения различных действий внутри приложения.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
         <seg>On Windows, the normal substitution of environment variables (specified as %variable_name%) is performed.</seg>
       </tuv>
       <tuv lang="ru-RU" changeid="pm_kan" changedate="20110215T191557Z">
@@ -12887,6 +13423,54 @@
       </tuv>
       <tuv lang="ru-RU" changeid="pm_kan" changedate="20230122T121053Z" creationid="pm_kan" creationdate="20230122T121053Z">
         <seg>При включенном флажке «Показать пароль» старый и новый пароли будут отображены, а поле подтверждения пароля будет заблокировано за ненадобностью.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>On clicking the "Show password" symbol, the contents of the password will be visible in clear.</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T162006Z" creationid="pm_kan" creationdate="20261129T162006Z">
+        <seg>Для отображения пароля нажмите на соответствующий значок справа.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>On macOS, keyboard shortcuts are displayed on the right side of menu items in the main menu bar.</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T183857Z" creationid="pm_kan" creationdate="20261129T183857Z">
+        <seg>В maxOS горячие клавиши отображаются в основном меню справа от названий.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>On macOS, this connects to a remote Shared folder via SMB using the entry's username, password (autotyped) and URL:</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T181448Z" creationid="pm_kan" creationdate="20261129T181448Z">
+        <seg>В macOS, для подключения удалённого SMB-ресурса с узла из поля элемента URL с именем пользователя из текущего элемента и автонабором пароля, можно указать следующее значение:</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>On macOS, this launches Terminal and opens SSH connection to remote host using the entry's username and hostname (use AutoType or copy and paste the password to authenticate):</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T181300Z" creationid="pm_kan" creationdate="20261129T181013Z">
+        <seg>В macOS, для подключения в новом окне терминала к узлу из поля элемента URL по протоколу SSH с именем пользователя из текущего элемента, можно указать следующее значение (для ввода пароля используйте копирование из элемента или автонабор):</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>On macOS, this opens a login page in Safari and performs AutoType after 5 seconds to allow the page to load.</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T181953Z" creationid="pm_kan" creationdate="20261129T181909Z">
+        <seg>В macOS, для открытия web-страницы в Safari и выполнения автонабора через 5 секунд (чтобы страница успела загрузиться) можно использовать следующую команду.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>On macOS, this will open a new instance of &lt;b0&gt;Password Safe&lt;/b0&gt; with the specified database using the entry's AutoType string to unlock it (it should be set to "\p\n"; if it's empty, the global AutoType string is used):</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T182644Z" creationid="pm_kan" creationdate="20261129T182558Z">
+        <seg>В macOS, чтобы открыть указанный контейнер в новом экземпляре &lt;b0&gt;Password Safe&lt;/b0&gt; (в строке автонабора для этого элемента должно быть указано «\p\n»):</seg>
       </tuv>
     </tu>
     <tu>
@@ -12967,6 +13551,14 @@
       </tuv>
       <tuv lang="ru-RU" changeid="pm_kan" changedate="20170814T215248Z" creationid="pm_kan" creationdate="20170814T215248Z">
         <seg>Контейнер &lt;b0&gt;Password Safe&lt;/b0&gt; будет открыт сразу после активации ключа YubiKey.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>Once the menu is open, you'll see underlined letters on menu items; in some cases, you may need to press Alt again to display them.</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T183811Z" creationid="pm_kan" creationdate="20261129T183811Z">
+        <seg>Они будут подчёркнуты в названиях пунктов. В развёрнутых списках подменю для их отображения может потребоваться нажать Alt ещё раз.</seg>
       </tuv>
     </tu>
     <tu>
@@ -13131,6 +13723,14 @@
     </tu>
     <tu>
       <tuv lang="en-US">
+        <seg>Open database as read-only by default</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T190223Z" creationid="pm_kan" creationdate="20261129T190223Z">
+        <seg>По умолчанию открывать контейнер только для чтения</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
         <seg>Open database read-only by default</seg>
       </tuv>
       <tuv lang="ru-RU" changeid="pm_kan" changedate="20101105T192249Z">
@@ -13231,6 +13831,14 @@
       </tuv>
       <tuv lang="ru-RU" changeid="pm_kan" changedate="20110215T150310Z">
         <seg>Настройки</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>Or, on Linux with Wayland, you may specify a startup sequence that enables the Xwayland backend for the default browser, allowing Autotype to work (such as "env MOZ_ENABLE_WAYLAND=0 firefox" for Firefox).</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T175825Z" creationid="pm_kan" creationdate="20261129T175825Z">
+        <seg>В Linux c Wayland здесь можно указать дополнительные параметры, включающие работу через Xwayland, чтобы работал автонабор. Например, «env MOZ_ENABLE_WAYLAND=0 firefox» для Firefox.</seg>
       </tuv>
     </tu>
     <tu>
@@ -13972,6 +14580,14 @@
     </tu>
     <tu>
       <tuv lang="en-US">
+        <seg>Pressing the Advanced... button will display this Wizard page to allow you to export only some of the entries, based on the text in specified fields, and/or specify which fields are to be exported.</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T174431Z" creationid="pm_kan" creationdate="20261129T174431Z">
+        <seg>Если нажать кнопку «Расширенные...», будет доступна ещё одна страница, на которой можно задать ограничения по значению полей элемента, а также указать поля для экспорта.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
         <seg>Pressing the Alt key in the main display will show the these characters as underlined.</seg>
       </tuv>
       <tuv lang="ru-RU" changeid="pm_kan" changedate="20110215T203033Z">
@@ -13992,6 +14608,14 @@
       </tuv>
       <tuv lang="ru-RU" changeid="pm_kan" changedate="20110621T171814Z">
         <seg>Предыдущие версии &lt;b1&gt;Password Safe&lt;/b1&gt; тоже использовали реестр, но это приводило к ряду проблем:</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>Primary Selection</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T192419Z" creationid="pm_kan" creationdate="20261129T192419Z">
+        <seg>Буфер текущего выделения</seg>
       </tuv>
     </tu>
     <tu>
@@ -14444,6 +15068,22 @@
     </tu>
     <tu>
       <tuv lang="en-US">
+        <seg>Right click on an entry in the "Only in comparison database" table:</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T162230Z" creationid="pm_kan" creationdate="20261129T162230Z">
+        <seg>Щелчок правой кнопкой мыши на элементе из сравниваемого контейнера:</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>Right click on an entry in the "Only in current database" table:</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T162205Z" creationid="pm_kan" creationdate="20261129T162205Z">
+        <seg>Щелчок правой кнопкой мыши на элементе из текущего контейнера:</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
         <seg>Right click on an entry in the comparison database (second column):</seg>
       </tuv>
       <tuv lang="ru-RU" changeid="pm_kan" changedate="20120808T181338Z">
@@ -14518,8 +15158,16 @@
       <tuv lang="en-US">
         <seg>Right-click on the header row in order to access Column Picker or Reset Columns options:</seg>
       </tuv>
-      <tuv lang="ru-RU" changeid="pm_kan" changedate="20220814T130041Z" creationid="pm_kan" creationdate="20220814T130041Z">
-        <seg>Чтобы получить доступ к выборку столбцов или сбросу их настроек, щёлкните правой кнопкой по строке заголовков столбцов.</seg>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T191156Z" creationid="pm_kan" creationdate="20220814T130041Z">
+        <seg>Чтобы получить доступ к выбору столбцов или сбросу их настроек, щёлкните правой кнопкой по строке заголовков столбцов.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>Right-click on the header row in order to be able to choose Columns to show.</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T191222Z" creationid="pm_kan" creationdate="20261129T191142Z">
+        <seg>Чтобы получить доступ к выбору столбцов или сбросу их настроек, щёлкните правой кнопкой по строке заголовков столбцов.</seg>
       </tuv>
     </tu>
     <tu>
@@ -14804,10 +15452,10 @@
     </tu>
     <tu>
       <tuv lang="en-US">
-        <seg>See &lt;a0&gt; http://www.altova.com/altovaxml.html&lt;/a0&gt;.</seg>
+        <seg>See &lt;a0&gt; https://www.altova.com/altovaxml.html&lt;/a0&gt;.</seg>
       </tuv>
-      <tuv lang="ru-RU" changeid="pm_kan" changedate="20110620T185417Z">
-        <seg>См. &lt;a0&gt; http://www.altova.com/altovaxml.html&lt;/a0&gt;.</seg>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T151604Z" creationid="pm_kan" creationdate="20261129T151604Z">
+        <seg>См. &lt;a0&gt;https://www.altova.com/altovaxml.html&lt;/a0&gt;.</seg>
       </tuv>
     </tu>
     <tu>
@@ -14844,10 +15492,10 @@
     </tu>
     <tu>
       <tuv lang="en-US">
-        <seg>See &lt;a0&gt;http://saxon.sourceforge.net/&lt;/a0&gt;.</seg>
+        <seg>See &lt;a0&gt;https://saxon.sourceforge.net/&lt;/a0&gt;.</seg>
       </tuv>
-      <tuv lang="ru-RU" changeid="pm_kan" changedate="20110620T185455Z">
-        <seg>См. &lt;a0&gt;http://saxon.sourceforge.net/&lt;/a0&gt;.</seg>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T151617Z" creationid="pm_kan" creationdate="20261129T151617Z">
+        <seg>См. &lt;a0&gt;https://saxon.sourceforge.net/&lt;/a0&gt;.</seg>
       </tuv>
     </tu>
     <tu>
@@ -14876,10 +15524,10 @@
     </tu>
     <tu>
       <tuv lang="en-US">
-        <seg>See &lt;a1&gt;http://kernowforsaxon.sourceforge.net/&lt;/a1&gt;.</seg>
+        <seg>See &lt;a1&gt;https://kernowforsaxon.sourceforge.net/&lt;/a1&gt;.</seg>
       </tuv>
-      <tuv lang="ru-RU" changeid="pm_kan" changedate="20110620T185525Z">
-        <seg>См. &lt;a1&gt;http://kernowforsaxon.sourceforge.net/&lt;/a1&gt;.</seg>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T151624Z" creationid="pm_kan" creationdate="20261129T151624Z">
+        <seg>См. &lt;a1&gt;https://kernowforsaxon.sourceforge.net/&lt;/a1&gt;.</seg>
       </tuv>
     </tu>
     <tu>
@@ -15020,6 +15668,14 @@
     </tu>
     <tu>
       <tuv lang="en-US">
+        <seg>See the &lt;a3&gt;following notes&lt;/a3&gt; for more information.</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T174145Z" creationid="pm_kan" creationdate="20261129T174145Z">
+        <seg>Для получения дополнительной информации см. &lt;a3&gt;примечания&lt;/a3&gt;.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
         <seg>See the &lt;a4&gt;following notes&lt;/a4&gt; for more information.</seg>
       </tuv>
       <tuv lang="ru-RU" changeid="pm_kan" changedate="20110620T133808Z">
@@ -15088,6 +15744,22 @@
       </tuv>
       <tuv lang="ru-RU" changeid="pm_kan" changedate="20110215T145735Z">
         <seg>Выберите &lt;b0&gt;Простой текст&lt;/b0&gt;.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>Select Language</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T174953Z" creationid="pm_kan" creationdate="20261129T174953Z">
+        <seg>Выбрать язык</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>Select a different font for displaying entries in the List or Tree views, and for displaying passwords and notes in the Add and Edit Entry dialog boxes.</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T192314Z" creationid="pm_kan" creationdate="20261129T192314Z">
+        <seg>Данное подменю позволяет задать шрифт для отображения элементов в «простом» и «древовидном» списках, а также шрифт для отображения паролей в диалогах добавления и редактирования элементов.</seg>
       </tuv>
     </tu>
     <tu>
@@ -15460,6 +16132,14 @@
     </tu>
     <tu>
       <tuv lang="en-US">
+        <seg>Show Alias Selection in Add &amp; Edit</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T164555Z" creationid="pm_kan" creationdate="20261129T164555Z">
+        <seg>Показывать кнопку выбора псевдонима при добавлении и редактировании</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
         <seg>Show Dragbar</seg>
       </tuv>
       <tuv lang="ru-RU" changeid="pm_kan" changedate="20211212T155137Z">
@@ -15513,6 +16193,14 @@
       </tuv>
       <tuv lang="ru-RU" changeid="pm_kan" changedate="20180114T113405Z" creationid="pm_kan" creationdate="20180114T113405Z">
         <seg>Показать пароль</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>Show Text in Toolbar</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T164333Z" creationid="pm_kan" creationdate="20261129T164333Z">
+        <seg>Показывать подписи на панели инструментов</seg>
       </tuv>
     </tu>
     <tu>
@@ -15681,6 +16369,14 @@
       </tuv>
       <tuv lang="ru-RU" changeid="pm_kan" changedate="20101105T183808Z">
         <seg>Так как клавиша Enter используется для задания горячих клавиш, её нельзя назначить на то или иное действие.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>Since the color of the Taskbar and Notification Area varies across versions of the operating system, you can set the color of the text for the best contrast on your system.</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T191107Z" creationid="pm_kan" creationdate="20261129T191107Z">
+        <seg>Можно изменить цвет текста индикатора, чтобы улучшить его видимость для используемой версии ОС и темы оформления.</seg>
       </tuv>
     </tu>
     <tu>
@@ -16197,6 +16893,14 @@
     </tu>
     <tu>
       <tuv lang="en-US">
+        <seg>The "Activate YubiKey" text will be replaced by "Touch YubiKey's button" and you will have about 15 seconds to activate your YubiKey (by touching the flashing green light on the device).</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T163054Z" creationid="pm_kan" creationdate="20261129T163040Z">
+        <seg>Текст «Активируйте YubiKey» изменится на «Нажмите кнопку на YubiKey». У вас будет около 15-ти секунд для того, чтобы активировать YubiKey прикоснувшись к «кнопке» на устройстве (мигающий зелёный огонёк).</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
         <seg>The "Click, then activate your YubiKey" will be replaced by a progress bar indicating the remaining time you have to activate your YubiKey (by touching the flashing green light on the device).</seg>
       </tuv>
       <tuv lang="ru-RU" changeid="pm_kan" changedate="20140113T121447Z" creationid="pm_kan" creationdate="20140113T121416Z">
@@ -16325,10 +17029,26 @@
     </tu>
     <tu>
       <tuv lang="en-US">
+        <seg>The &lt;b2&gt;'Element or Tree'&lt;/b2&gt; Dragbar button behaves in a slightly different manner: Dragging it to the area on another Password Safe instance will cause Password Safe to copy (move while holding Shift) an entry or group into the database in that second instance.</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T192238Z" creationid="pm_kan" creationdate="20261129T192238Z">
+        <seg>Значок &lt;b2&gt;Элемент или дерево&lt;/b2&gt; работает иначе: перетаскивание его внутрь другого экземпляра Password Safe копирует (переносит, если удерживать Shift) выделенный элемент или группу в другой контейнер.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
         <seg>The &lt;b2&gt;-g&lt;/b2&gt; command line option (as described in &lt;a3&gt;Command Line Arguments&lt;/a3&gt;) may also be used to either specify a file name (which will be looked for in the above directories), or an absolute file path.</seg>
       </tuv>
       <tuv lang="ru-RU" changeid="pm_kan" changedate="20260614T165624Z" creationid="pm_kan" creationdate="20260614T165624Z">
         <seg>Для изменения имени файла или указания абсолютного пути можно использовать параметр командной строки &lt;b2&gt;-g&lt;/b2&gt; (см.␣&lt;a3&gt;Параметры командной строки&lt;/a3&gt;) .</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>The &lt;b3&gt;-g&lt;/b3&gt; command line option (as described in &lt;a4&gt;Command Line Arguments&lt;/a4&gt;) may also be used to either specify a file name (which will be looked for in the above directories), or an absolute file path.</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T180254Z" creationid="pm_kan" creationdate="20261129T180254Z">
+        <seg>Для изменения имени файла или указания абсолютного пути можно использовать параметр командной строки &lt;b3&gt;-g&lt;/b3&gt; (см.␣&lt;a4&gt;Параметры командной строки&lt;/a4&gt;) .</seg>
       </tuv>
     </tu>
     <tu>
@@ -16517,6 +17237,14 @@
     </tu>
     <tu>
       <tuv lang="en-US">
+        <seg>The Primary Selection is a Linux-specific clipboard feature that copies text immediately upon highlighting, allowing it to be pasted instantly by clicking the middle mouse button.</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T190908Z" creationid="pm_kan" creationdate="20261129T190908Z">
+        <seg>Буфер текущего выделения это Linux-специфичный буфер обмена, в который автоматически копируется выделенный текст. Вставка из него происходит по нажатию средней кнопки мыши.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
         <seg>The Security Tab provides access to user controlled security settings.</seg>
       </tuv>
       <tuv lang="ru-RU" changeid="pm_kan" changedate="20101105T171412Z">
@@ -16549,6 +17277,14 @@
     </tu>
     <tu>
       <tuv lang="en-US">
+        <seg>The Two Factor Authentication (TOTP) key is a special case: if an alias has its own key configured, it is used instead of the base's, allowing the same credentials to be used with different authenticators on different systems.</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T151307Z" creationid="pm_kan" creationdate="20261129T151307Z">
+        <seg>Для ключа двухфакторной аутентификации сделано исключение: если для псевдонима настроено своё значение ключа, оно будет использовано вместо значения из исходного элемента. Это позволяет использовать общие учётные данные с разными аутентификаторами.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
         <seg>The W3C standard for XML date/time fields is:</seg>
       </tuv>
       <tuv lang="ru-RU" changeid="pm_kan" changedate="20120808T202932Z">
@@ -16557,10 +17293,10 @@
     </tu>
     <tu>
       <tuv lang="en-US">
-        <seg>The XSLT files conform to V1.0 of XSLT as described in &lt;a0&gt; http://www.w3.org/TR/xslt&lt;/a0&gt; and have been tested with XML files created by KeePass V1.19b and KeePass V2.15.</seg>
+        <seg>The XSLT files conform to V1.0 of XSLT as described in &lt;a0&gt; https://www.w3.org/TR/xslt&lt;/a0&gt; and have been tested with XML files created by KeePass V1.19b and KeePass V2.15.</seg>
       </tuv>
-      <tuv lang="ru-RU" changeid="pm_kan" changedate="20110620T184050Z">
-        <seg>XSLT-файлы соответствуют стандарту XSLT V1.0, описанному на &lt;a0&gt; http://www.w3.org/TR/xslt&lt;/a0&gt;, и были проверены на файлах, созданных с помощью KeePass V1.19b и KeePass V2.15.</seg>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T151529Z" creationid="pm_kan" creationdate="20261129T151529Z">
+        <seg>XSLT-файлы соответствуют стандарту XSLT V1.0, описанному на &lt;a0&gt;https://www.w3.org/TR/xslt&lt;/a0&gt;, и были проверены на файлах, созданных с помощью KeePass V1.19b и KeePass V2.15.</seg>
       </tuv>
     </tu>
     <tu>
@@ -16569,6 +17305,14 @@
       </tuv>
       <tuv lang="ru-RU" changeid="pm_kan" changedate="20140113T143229Z" creationid="pm_kan" creationdate="20140113T143229Z">
         <seg>Будет отображён диалог настройки YubiKey.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>The Yubikey button on the Master Password window will now become active, and the text to the right of will change to "Activate YubiKey".</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T162808Z" creationid="pm_kan" creationdate="20261129T162808Z">
+        <seg>В окне «Установка пароля для контейнера» станет активной кнопка YubiKey и в поле справа появится текст «Активируйте YubiKey».</seg>
       </tuv>
     </tu>
     <tu>
@@ -16605,6 +17349,14 @@
     </tu>
     <tu>
       <tuv lang="en-US">
+        <seg>The available actions are:</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T175257Z" creationid="pm_kan" creationdate="20261129T175257Z">
+        <seg>Возможные следующие действия:</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
         <seg>The backup is encrypted using the same master password as the current database being backed up.</seg>
       </tuv>
       <tuv lang="ru-RU" changeid="pm_kan" changedate="20110207T210536Z">
@@ -16617,6 +17369,14 @@
       </tuv>
       <tuv lang="ru-RU" changeid="pm_kan" changedate="20110207T191556Z">
         <seg>Основная идея состоит в том, чтобы пароль одного элемента мог быть ссылкой на пароль другого элемента.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>The browser you specify in this field will be used when using the "Browse To URL" and "Browse To URL + Autotype" functions for a selected entry, when the entry's URL has "[alt]" before the URL, e.g., "[alt]http://www.foo.net".</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T175401Z" creationid="pm_kan" creationdate="20261129T175401Z">
+        <seg>Указанный здесь браузер будет использован при выполнении команд «Перейти по ссылке» и «Перейти по ссылке и выполнить автонабор», если в настройках элемента ссылка начинается с «[alt]», например, «[alt]http://www.foo.net».</seg>
       </tuv>
     </tu>
     <tu>
@@ -16965,18 +17725,18 @@
     </tu>
     <tu>
       <tuv lang="en-US">
-        <seg>The following KeePass V2 Auto-type special codes (see &lt;a0&gt;http://keepass.info/help/base/autotype.html&lt;/a0&gt;) are translated as follows.</seg>
+        <seg>The following KeePass V2 Auto-type special codes (see &lt;a0&gt;https://keepass.info/help/base/autotype.html&lt;/a0&gt;) are translated as follows.</seg>
       </tuv>
-      <tuv lang="ru-RU" changeid="pm_kan" changedate="20110620T195937Z">
-        <seg>Ниже описаны преобразования кодов автонабора KeePass V2 (см. &lt;a0&gt;http://keepass.info/help/base/autotype.html&lt;/a0&gt;) в коды Password Safe.</seg>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T151645Z" creationid="pm_kan" creationdate="20261129T151645Z">
+        <seg>Ниже описаны преобразования кодов автонабора KeePass V2 (см. &lt;a0&gt;https://keepass.info/help/base/autotype.html&lt;/a0&gt;) в коды Password Safe.</seg>
       </tuv>
     </tu>
     <tu>
       <tuv lang="en-US">
-        <seg>The following KeePass V2 Placeholders (see &lt;a0&gt;http://keepass.info/help/base/placeholders.html&lt;/a0&gt;) are translated as follows.</seg>
+        <seg>The following KeePass V2 Placeholders (see &lt;a0&gt;https://keepass.info/help/base/placeholders.html&lt;/a0&gt;) are translated as follows.</seg>
       </tuv>
-      <tuv lang="ru-RU" changeid="pm_kan" changedate="20110620T200737Z">
-        <seg>Ниже описаны ключевые последовательности подстановок KeePass V2 (см. &lt;a0&gt;http://keepass.info/help/base/placeholders.html&lt;/a0&gt;) в коды Password Safe.</seg>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T151714Z" creationid="pm_kan" creationdate="20261129T151714Z">
+        <seg>Ниже описаны ключевые последовательности подстановок KeePass V2 (см. &lt;a0&gt;https://keepass.info/help/base/placeholders.html&lt;/a0&gt;) в коды Password Safe.</seg>
       </tuv>
     </tu>
     <tu>
@@ -17285,9 +18045,9 @@
     </tu>
     <tu>
       <tuv lang="en-US">
-        <seg>The latest program updates, documentation, and news can be located at &lt;a3&gt;http://pwsafe.org&lt;/a3&gt;.</seg>
+        <seg>The latest program updates, documentation, and news can be located at &lt;a3&gt;https://pwsafe.org&lt;/a3&gt;.</seg>
       </tuv>
-      <tuv lang="ru-RU" changeid="pm_kan" changedate="20260322T115052Z" creationid="pm_kan" creationdate="20260322T115052Z">
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T150557Z" creationid="pm_kan" creationdate="20261129T150557Z">
         <seg>Последние обновления, документация и новости расположены на сайте &lt;a3&gt;https://pwsafe.org&lt;/a3&gt;.</seg>
       </tuv>
     </tu>
@@ -18029,6 +18789,14 @@
     </tu>
     <tu>
       <tuv lang="en-US">
+        <seg>These files may be generated by other applications, exported from a spreadsheet, or even written by hand using a simple, plain-text editor.</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T174934Z" creationid="pm_kan" creationdate="20261129T174934Z">
+        <seg>Данные файлы могут быть сформированы другими приложениями, экспортированы из таблиц, или даже составлены вручную в текстовом редакторе.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
         <seg>These files may then be used or modified by other applications.</seg>
       </tuv>
       <tuv lang="ru-RU" changeid="pm_kan" changedate="20110620T152707Z">
@@ -18077,6 +18845,14 @@
     </tu>
     <tu>
       <tuv lang="en-US">
+        <seg>They may be represented by symbols for modifier keys like Command, Option, Shift, and Control.</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T183957Z" creationid="pm_kan" creationdate="20261129T183957Z">
+        <seg>Они могут содержать символы управляющих клавиш, таких как Command, Option, Shift, и Control.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
         <seg>They must only contain alphanumeric characters or one or more of the underscore, hyphen, colon or full stop characters ("_-:.").</seg>
       </tuv>
       <tuv lang="ru-RU" changeid="pm_kan" changedate="20170326T181028Z" creationid="pm_kan" creationdate="20170326T181028Z">
@@ -18089,6 +18865,14 @@
       </tuv>
       <tuv lang="ru-RU" changeid="pm_kan" changedate="20210131T173111Z" creationid="pm_kan" creationdate="20210131T173111Z">
         <seg>Параметры отображения являются зависимыми: включить отображение паролей можно только когда выводятся имена пользователей.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>This action displays a window that allows you to scan a QR code instead of displaying the password directly.</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T172846Z" creationid="pm_kan" creationdate="20261129T172846Z">
+        <seg>При выборе данного пункта отображается окно с QR-кодом пароля.</seg>
       </tuv>
     </tu>
     <tu>
@@ -18113,6 +18897,14 @@
       </tuv>
       <tuv lang="ru-RU" changeid="pm_kan" changedate="20110216T112526Z">
         <seg>Это позволяет производить некоторые сложные действия, например, запустить программу удалённого доступа (например, &lt;a1&gt;PuTTY&lt;/a1&gt;) и передать ей имя пользователя и пароль, связанные с элементом.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>This allows you to 'program' fairly complex actions, such as invoking a remote access program and passing it the username and password associated with the entry.</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T180702Z" creationid="pm_kan" creationdate="20261129T180702Z">
+        <seg>Это позволяет производить некоторые сложные действия, например, запустить программу удалённого доступа и передать ей имя пользователя и пароль, связанные с элементом.</seg>
       </tuv>
     </tu>
     <tu>
@@ -18598,6 +19390,14 @@
     </tu>
     <tu>
       <tuv lang="en-US">
+        <seg>This is useful if you've a set of filters that you wish to share across several databases, without having to explicitly import them each time.&lt;br5&gt;</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T174859Z" creationid="pm_kan" creationdate="20261129T174859Z">
+        <seg>Это удобно, если нужно использовать некоторый набор фильтров во всех контейнерах, и нет желания загружать их вручную каждый раз.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
         <seg>This is useful to show compliance with password policies as required in some workplaces, and to revert to a previous password if a change did not take effect for some reason.</seg>
       </tuv>
       <tuv lang="ru-RU" changeid="pm_kan" changedate="20101104T183100Z">
@@ -18618,6 +19418,14 @@
       </tuv>
       <tuv lang="ru-RU" changeid="pm_kan" changedate="20240507T202859Z" creationid="pm_kan" creationdate="20240507T202859Z">
         <seg>Данный функционал может потребоваться, например, если в качестве браузера по умолчанию настроен Firefox, а связанный с элементом сайт лучше работает в Chrome.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>This is useful, for example, if your default browser is Firefox, and you wish to access a website that works best with Google Chrome.</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T175421Z" creationid="pm_kan" creationdate="20261129T175421Z">
+        <seg>Данный функционал может потребоваться, например, если в качестве браузера по умолчанию настроен Firefox, а связанный с элементом сайт лучше работает в Google Chrome.</seg>
       </tuv>
     </tu>
     <tu>
@@ -18654,6 +19462,14 @@
     </tu>
     <tu>
       <tuv lang="en-US">
+        <seg>This makes it easier to use separate databases to further organize your passwords (for example, one for work and one for home).</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T190536Z" creationid="pm_kan" creationdate="20261129T190536Z">
+        <seg>Это может упростить использоване отдельных контейнеров для различных целей, например, один для работы и другой для дома.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
         <seg>This may be keyboard dependent.</seg>
       </tuv>
       <tuv lang="ru-RU" changeid="pm_kan" changedate="20101105T183854Z">
@@ -18666,6 +19482,14 @@
       </tuv>
       <tuv lang="ru-RU" changeid="pm_kan" changedate="20260322T114719Z" creationid="pm_kan" creationdate="20260322T114719Z">
         <seg>Путь сохранения можно переопределить через переменную окружения &lt;b1&gt;PWS_PREFSDIR&lt;/b1&gt;.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>This may be overridden by setting the &lt;b2&gt;PWS_PREFSDIR&lt;/b2&gt; environment variable.</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T180219Z" creationid="pm_kan" creationdate="20261129T180219Z">
+        <seg>Путь сохранения можно переопределить через переменную окружения &lt;b2&gt;PWS_PREFSDIR&lt;/b2&gt;.</seg>
       </tuv>
     </tu>
     <tu>
@@ -19238,10 +20062,10 @@
     </tu>
     <tu>
       <tuv lang="en-US">
-        <seg>To clear the search text, click on the eraser button.</seg>
+        <seg>To clear the search text, click on the magnifying glass icon with the "-" symbol.</seg>
       </tuv>
-      <tuv lang="ru-RU" changeid="pm_kan" changedate="20110326T123251Z">
-        <seg>Для очистки поля с искомым текстом нажмите кнопку, на которой изображён ластик.</seg>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261213T151957Z" creationid="pm_kan" creationdate="20261213T151909Z">
+        <seg>Для очистки поля с искомым текстом щёлкните по значку с «лупа со знаком -». (При использовании «классических» значков отображается «ластик».)</seg>
       </tuv>
     </tu>
     <tu>
@@ -19278,6 +20102,14 @@
     </tu>
     <tu>
       <tuv lang="en-US">
+        <seg>To copy a value to the clipboard, right-click the entry, select Copy Custom Field Value from the context menu, and then select a custom field.</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T174134Z" creationid="pm_kan" creationdate="20261129T174134Z">
+        <seg>Чтобы скопировать значение в буфер обмена, выберите нужное поле в подменю «Копировать значение настраиваемого поля...» контекстного меню элемента.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
         <seg>To create a backup YubiKey</seg>
       </tuv>
       <tuv lang="ru-RU" changeid="pm_kan" changedate="20140113T145549Z" creationid="pm_kan" creationdate="20140113T145549Z">
@@ -19286,9 +20118,9 @@
     </tu>
     <tu>
       <tuv lang="en-US">
-        <seg>To create a report about your searching results, press the &lt;i0&gt; symbol.</seg>
+        <seg>To create a report about your searching results, press the &lt;i0&gt; button.</seg>
       </tuv>
-      <tuv lang="ru-RU" changeid="pm_kan" changedate="20110622T161541Z">
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261213T151807Z" creationid="pm_kan" creationdate="20261213T151807Z">
         <seg>Для создания отчёта о найденных элементах щёлкните по значку &lt;i0&gt;.</seg>
       </tuv>
     </tu>
@@ -19422,10 +20254,10 @@
     </tu>
     <tu>
       <tuv lang="en-US">
-        <seg>To perform a more advance search, such as restricting the search to a subset of entries, determine which fields to search, etc., click on the "..." icon.</seg>
+        <seg>To perform a more advanced search, such as restricting the search to a subset of entries, determine which fields to search, etc., click on the magnifying glass icon with the "+" symbol.</seg>
       </tuv>
-      <tuv lang="ru-RU" changeid="pm_kan" changedate="20110215T194246Z">
-        <seg>Если требуется указать дополнительные параметры поиска (ограничить подмножество элементов или выбрать отдельные поля элементов), щёлкните по значку  «...».</seg>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261213T151938Z" creationid="pm_kan" creationdate="20261213T151738Z">
+        <seg>Если требуется указать дополнительные параметры поиска (ограничить подмножество элементов или выбрать отдельные поля элементов), щёлкните по значку «лупа со знаком +». (При использовании «классических» значков отображается «...».)</seg>
       </tuv>
     </tu>
     <tu>
@@ -19482,6 +20314,14 @@
       </tuv>
       <tuv lang="ru-RU" changeid="pm_kan" changedate="20140113T151411Z" creationid="pm_kan" creationdate="20140113T151353Z">
         <seg>Для возврата &lt;i0&gt;всем&lt;/i0&gt; действиям комбинаций клавиш, заданных по умолчанию, нажмите на кнопку «Сбросить горячие клавиши меню».</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>To search an open Safe, press Ctrl-F (or "Edit → Find Entry...").</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T183019Z" creationid="pm_kan" creationdate="20261129T183019Z">
+        <seg>Для поиска в открытом контейнере нажмите Ctrl+F (или «Правка→Поиск элемента...»).</seg>
       </tuv>
     </tu>
     <tu>
@@ -19550,10 +20390,10 @@
     </tu>
     <tu>
       <tuv lang="en-US">
-        <seg>To toggle between case-sensitive and case-insensitive search, press on the 'AA' button, which changes to 'Aa' when the search is case-sensitive.</seg>
+        <seg>To toggle between case-sensitive and case-insensitive search, press on the 'TT' button, which changes to 'Tt' when the search is case-sensitive.</seg>
       </tuv>
-      <tuv lang="ru-RU" changeid="pm_kan" changedate="20110215T195521Z">
-        <seg>Для переключения между регистрозависимым и регистронезависимым поиском щёлкните по кнопке с надписью «AA». При переключении на регистрозависимый поиск надпись изменяется на «Aa». (При использовании «современных» значков на кнопке изображены буквы «TT».)</seg>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261213T151531Z" creationid="pm_kan" creationdate="20261213T151531Z">
+        <seg>Для переключения между регистрозависимым и регистронезависимым поиском щёлкните по кнопке с надписью «TT». При переключении на регистрозависимый поиск надпись изменяется на «Tt». (При использовании «классических» значков на кнопке изображены буквы «AA».)</seg>
       </tuv>
     </tu>
     <tu>
@@ -19674,6 +20514,14 @@
       </tuv>
       <tuv lang="ru-RU" changeid="pm_kan" changedate="20101104T105822Z">
         <seg>Ссылка</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>Under Wayland, you may need to run the target application using the X11 backend via the Xwayland compatibility layer.</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T161150Z" creationid="pm_kan" creationdate="20261129T161150Z">
+        <seg>Для Wayland может потребоваться запуск целевого приложения в X11 используя прослойку Xwayland.</seg>
       </tuv>
     </tu>
     <tu>
@@ -19806,6 +20654,14 @@
     </tu>
     <tu>
       <tuv lang="en-US">
+        <seg>Upon Startup, &lt;b2&gt;Password Safe&lt;/b2&gt; searches for a file named autoload_filters.xml in the same directory as the pwsafe.cfg file (by default it's /home/&lt;i3&gt;username&lt;/i3&gt;/.config/pwsafe/ on Linux and /Users/&lt;i4&gt;username&lt;/i4&gt;/.pwsafe/ on macOS).</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T174840Z" creationid="pm_kan" creationdate="20261129T174840Z">
+        <seg>При старте &lt;b2&gt;Password Safe&lt;/b2&gt; проверяет наличие файла autoload_filters.xml в каталоге с файлом настроек pwsafe.cfg (по умолчанию это /home/&lt;i3&gt;имя_пользователя&lt;/i3&gt;/.config/pwsafe в Linux и /Users/&lt;i4&gt;имя_пользователя&lt;/i4&gt;/.pwsafe в macOS).</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
         <seg>Use %20 for the space character.</seg>
       </tuv>
       <tuv lang="ru-RU" changeid="pm_kan" changedate="20110209T224130Z">
@@ -19846,6 +20702,14 @@
     </tu>
     <tu>
       <tuv lang="en-US">
+        <seg>Use Primary Selection for clipboard</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T190723Z" creationid="pm_kan" creationdate="20261129T190723Z">
+        <seg>Использовать «буфер текущего выделения» при копировании в буфер обмена</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
         <seg>Use a delimiter to replace the 'newline' character in a multi-line Notes field and the period ('.') if present in the Title field.</seg>
       </tuv>
       <tuv lang="ru-RU" changeid="pm_kan" changedate="20110620T162210Z">
@@ -19858,6 +20722,14 @@
       </tuv>
       <tuv lang="ru-RU" changeid="pm_kan" changedate="20260214T135829Z" creationid="pm_kan" creationdate="20260214T135518Z">
         <seg>Если ключ указан явно, скопируйте его сюда.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>Use alternate AutoType method</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T191007Z" creationid="pm_kan" creationdate="20261129T191007Z">
+        <seg>Использовать альтернативный способ автонабора</seg>
       </tuv>
     </tu>
     <tu>
@@ -20098,6 +20970,14 @@
       </tuv>
       <tuv lang="ru-RU" changeid="pm_kan" changedate="20140113T111522Z" creationid="pm_kan" creationdate="20140113T111522Z">
         <seg>Использование YubiKey</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>Using YubiKey with Password Safe</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T162658Z" creationid="pm_kan" creationdate="20261129T162658Z">
+        <seg>Использование YubiKey с Password Safe</seg>
       </tuv>
     </tu>
     <tu>
@@ -20447,6 +21327,14 @@
     </tu>
     <tu>
       <tuv lang="en-US">
+        <seg>When a filter is active, the [F] flag is shown in the Status Bar.</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T174701Z" creationid="pm_kan" creationdate="20261129T174701Z">
+        <seg>Когда фильтр активен, в строке состояния отображается [F].</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
         <seg>When a filter is active, the number of entries shown compared to the total number in the database is shown in the Status Bar and a small red and white box (&lt;i0&gt;) appears in the far right of that bar.</seg>
       </tuv>
       <tuv lang="ru-RU" changeid="pm_kan" changedate="20110622T151835Z">
@@ -20483,6 +21371,14 @@
       </tuv>
       <tuv lang="ru-RU" changeid="pm_kan" changedate="20240507T201719Z" creationid="pm_kan" creationdate="20240507T201719Z">
         <seg>В противном случае кнопка активна, а текущий код можно просмотреть нажав в поле справа:</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>When an Authentication Secret is set, the field is enabled, and the current Authentication Code may be displayed by clicking on the "eye" symbol that appears to the right of the field:</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T173835Z" creationid="pm_kan" creationdate="20261129T173753Z">
+        <seg>В противном случае поле активно, а текущий код можно просмотреть нажав на «значок глаза» справа:</seg>
       </tuv>
     </tu>
     <tu>
@@ -20588,6 +21484,14 @@
       </tuv>
       <tuv lang="ru-RU" changeid="pm_kan" changedate="20101104T193441Z">
         <seg>Если флажок установлен, будут использованы только символы, представляющие &lt;a4&gt;шестнадцатеричные цифры&lt;/a4&gt;.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>When checked, passwords will include those characters that represent hexadecimal digits only (i.e., 0-9 and a-f).</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T175959Z" creationid="pm_kan" creationdate="20261129T175959Z">
+        <seg>Если флажок установлен, будут использованы только символы, представляющие шестнадцатеричные цифры (0-9, a-f).</seg>
       </tuv>
     </tu>
     <tu>
@@ -20872,6 +21776,14 @@
     </tu>
     <tu>
       <tuv lang="en-US">
+        <seg>When you click on the Yubikey button, the "Activate YubiKey" text will be replaced by "Touch YubiKey's button" and you will have about 15 seconds to activate your YubiKey (by touching the flashing green light on the device).</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T163322Z" creationid="pm_kan" creationdate="20261129T163322Z">
+        <seg>После нажатия на кнопку текст «Активируйте YubiKey» изменится на «Нажмите кнопку на YubiKey». У вас будет около 15-ти секунд для того, чтобы активировать YubiKey прикоснувшись к «кнопке» на устройстве (мигающий зелёный огонёк).</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
         <seg>When you click on the Yubikey button, the "Click, then activate your YubiKey" will be replaced by a progress bar indicating the remaining time you have to activate your YubiKey (by touching the flashing green light on the device).</seg>
       </tuv>
       <tuv lang="ru-RU" changeid="pm_kan" changedate="20151004T163637Z" creationid="pm_kan" creationdate="20151004T163637Z">
@@ -21120,6 +22032,14 @@
     </tu>
     <tu>
       <tuv lang="en-US">
+        <seg>You can also use the "Dragbar" to drag &amp; drop an entry or group from one instance into the database of another instance.</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T191700Z" creationid="pm_kan" creationdate="20261129T190637Z">
+        <seg>Также можно перескивать элементы и группы между контейнерами используя соответствующий значок на «панели значков для перетаскивания».</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
         <seg>You can always override this for a given entry in the Add Entry or Edit/View Entry dialog boxes.</seg>
       </tuv>
       <tuv lang="ru-RU" changeid="pm_kan" changedate="20110215T160106Z">
@@ -21272,10 +22192,34 @@
     </tu>
     <tu>
       <tuv lang="en-US">
+        <seg>You may also press the Advanced... button in order to restrict which entries you export and which field of these entries you export from your current database.</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T174301Z" creationid="pm_kan" creationdate="20261129T174301Z">
+        <seg>В нём также можно задать расширенные условия отбора, позволяющие ограничить набор элементов и полей для экспорта.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>You may also restrict which entries and which fields of these entries you synchronize between the two databases.</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T174529Z" creationid="pm_kan" creationdate="20261129T174529Z">
+        <seg>В нём также можно задать расширенные условия отбора, позволяющие ограничить набор элементов и полей для синхронизации.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
         <seg>You may also select Advanced Merge Options in order to restrict which entries are merged into your current database.</seg>
       </tuv>
       <tuv lang="ru-RU" changeid="pm_kan" changedate="20250831T092103Z" creationid="pm_kan" creationdate="20250831T091311Z">
         <seg>Для слияния используется мастер.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>You may also select Advanced Options in order to restrict which entries and which fields of these entries you compare between the two databases.</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T174512Z" creationid="pm_kan" creationdate="20261129T174512Z">
+        <seg>В нём также можно задать расширенные условия отбора, позволяющие ограничить набор элементов и полей для сравнения.</seg>
       </tuv>
     </tu>
     <tu>
@@ -22464,6 +23408,14 @@
     </tu>
     <tu>
       <tuv lang="en-US">
+        <seg>env MOZ_ENABLE_WAYLAND=0 DISABLE_WAYLAND=1 firefox ${url} ${a}(\W5\u\t\p\n)</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T182342Z" creationid="pm_kan" creationdate="20261129T182342Z">
+        <seg>env MOZ_ENABLE_WAYLAND=0 DISABLE_WAYLAND=1 firefox ${url} ${a}(\W5\u\t\p\n)</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
         <seg>example1</seg>
       </tuv>
       <tuv lang="ru-RU" changeid="pm_kan" changedate="20101031T171813Z">
@@ -22552,126 +23504,6 @@
     </tu>
     <tu>
       <tuv lang="en-US">
-        <seg>http://keepass.info/help/base/autotype.html</seg>
-      </tuv>
-      <tuv lang="ru-RU" changeid="pm_kan" changedate="20110620T195841Z">
-        <seg>http://keepass.info/help/base/autotype.html</seg>
-      </tuv>
-    </tu>
-    <tu>
-      <tuv lang="en-US">
-        <seg>http://keepass.info/help/base/placeholders.html</seg>
-      </tuv>
-      <tuv lang="ru-RU" changeid="pm_kan" changedate="20110620T200508Z">
-        <seg>http://keepass.info/help/base/placeholders.html</seg>
-      </tuv>
-    </tu>
-    <tu>
-      <tuv lang="en-US">
-        <seg>http://kernowforsaxon.sourceforge.net/</seg>
-      </tuv>
-      <tuv lang="ru-RU" changeid="pm_kan" changedate="20110620T185426Z">
-        <seg>http://kernowforsaxon.sourceforge.net/</seg>
-      </tuv>
-    </tu>
-    <tu>
-      <tuv lang="en-US">
-        <seg>http://saxon.sourceforge.net/</seg>
-      </tuv>
-      <tuv lang="ru-RU" changeid="pm_kan" changedate="20110620T185425Z">
-        <seg>http://saxon.sourceforge.net/</seg>
-      </tuv>
-    </tu>
-    <tu>
-      <tuv lang="en-US">
-        <seg>http://www.altova.com/altovaxml.html</seg>
-      </tuv>
-      <tuv lang="ru-RU" changeid="pm_kan" changedate="20110620T185356Z">
-        <seg>http://www.altova.com/altovaxml.html</seg>
-      </tuv>
-    </tu>
-    <tu>
-      <tuv lang="en-US">
-        <seg>http://www.chiark.greenend.org.uk/%7Esgtatham/putty/</seg>
-      </tuv>
-      <tuv lang="ru-RU" changeid="pm_kan" changedate="20110215T185015Z">
-        <seg>http://www.chiark.greenend.org.uk/%7Esgtatham/putty/</seg>
-      </tuv>
-    </tu>
-    <tu>
-      <tuv lang="en-US">
-        <seg>http://www.iso.org/iso/en/prods-services/iso3166ma/index.html</seg>
-      </tuv>
-      <tuv lang="ru-RU" changeid="pm_kan" changedate="20110621T194851Z">
-        <seg>http://www.iso.org/iso/en/prods-services/iso3166ma/index.html</seg>
-      </tuv>
-    </tu>
-    <tu>
-      <tuv lang="en-US">
-        <seg>http://www.loc.gov/standards/iso639-2/</seg>
-      </tuv>
-      <tuv lang="ru-RU" changeid="pm_kan" changedate="20110621T194849Z">
-        <seg>http://www.loc.gov/standards/iso639-2/</seg>
-      </tuv>
-    </tu>
-    <tu>
-      <tuv lang="en-US">
-        <seg>http://www.microsoft.com/downloads/en/details.aspx?familyid=2fb55371-c94e-4373-b0e9-db4816552e41&amp;displaylang=en</seg>
-      </tuv>
-      <tuv lang="ru-RU" changeid="pm_kan" changedate="20110620T184826Z">
-        <seg>http://www.microsoft.com/downloads/en/details.aspx?familyid=2fb55371-c94e-4373-b0e9-db4816552e41&amp;displaylang=en</seg>
-      </tuv>
-    </tu>
-    <tu>
-      <tuv lang="en-US">
-        <seg>http://www.opensource.org/licenses/mit-license.html</seg>
-      </tuv>
-      <tuv lang="ru-RU" changeid="pm_kan" changedate="20120808T184429Z">
-        <seg>http://www.opensource.org/licenses/mit-license.html</seg>
-      </tuv>
-    </tu>
-    <tu>
-      <tuv lang="en-US">
-        <seg>http://www.pugixml.org</seg>
-      </tuv>
-      <tuv lang="ru-RU" changeid="pm_kan" changedate="20120808T184251Z">
-        <seg>http://www.pugixml.org</seg>
-      </tuv>
-    </tu>
-    <tu>
-      <tuv lang="en-US">
-        <seg>http://www.w3.org/TR/xslt</seg>
-      </tuv>
-      <tuv lang="ru-RU" changeid="pm_kan" changedate="20110620T183817Z">
-        <seg>http://www.w3.org/TR/xslt</seg>
-      </tuv>
-    </tu>
-    <tu>
-      <tuv lang="en-US">
-        <seg>http://www.yubico.com/</seg>
-      </tuv>
-      <tuv lang="ru-RU" changeid="pm_kan" changedate="20140113T105051Z" creationid="pm_kan" creationdate="20140113T105051Z">
-        <seg>http://www.yubico.com/</seg>
-      </tuv>
-    </tu>
-    <tu>
-      <tuv lang="en-US">
-        <seg>http://www.yubico.com/o.php?refid=87&amp;rno=1465477058</seg>
-      </tuv>
-      <tuv lang="ru-RU" changeid="pm_kan" changedate="20140113T110052Z" creationid="pm_kan" creationdate="20140113T110052Z">
-        <seg>http://www.yubico.com/o.php?refid=87&amp;rno=1465477058</seg>
-      </tuv>
-    </tu>
-    <tu>
-      <tuv lang="en-US">
-        <seg>http://www.yubico.com/yubikey</seg>
-      </tuv>
-      <tuv lang="ru-RU" changeid="pm_kan" changedate="20140113T105048Z" creationid="pm_kan" creationdate="20140113T105048Z">
-        <seg>http://www.yubico.com/yubikey</seg>
-      </tuv>
-    </tu>
-    <tu>
-      <tuv lang="en-US">
         <seg>https://github.com</seg>
       </tuv>
       <tuv lang="ru-RU" changeid="pm_kan" changedate="20260322T123131Z" creationid="pm_kan" creationdate="20260322T123131Z">
@@ -22688,6 +23520,30 @@
     </tu>
     <tu>
       <tuv lang="en-US">
+        <seg>https://keepass.info/help/base/autotype.html</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T151630Z" creationid="pm_kan" creationdate="20261129T151630Z">
+        <seg>https://keepass.info/help/base/autotype.html</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>https://keepass.info/help/base/placeholders.html</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T151648Z" creationid="pm_kan" creationdate="20261129T151648Z">
+        <seg>https://keepass.info/help/base/placeholders.html</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>https://kernowforsaxon.sourceforge.net/</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T151610Z" creationid="pm_kan" creationdate="20261129T151610Z">
+        <seg>https://kernowforsaxon.sourceforge.net/</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
         <seg>https://pwsafe.org</seg>
       </tuv>
       <tuv lang="ru-RU" changeid="pm_kan" changedate="20110207T182744Z">
@@ -22700,6 +23556,14 @@
       </tuv>
       <tuv lang="ru-RU" changeid="pm_kan" changedate="20110209T181915Z">
         <seg>https://pwsafe.org/</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>https://saxon.sourceforge.net/</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T151607Z" creationid="pm_kan" creationdate="20261129T151607Z">
+        <seg>https://saxon.sourceforge.net/</seg>
       </tuv>
     </tu>
     <tu>
@@ -22744,10 +23608,34 @@
     </tu>
     <tu>
       <tuv lang="en-US">
+        <seg>https://www.altova.com/altovaxml.html</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T151551Z" creationid="pm_kan" creationdate="20261129T151551Z">
+        <seg>https://www.altova.com/altovaxml.html</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>https://www.chiark.greenend.org.uk/%7Esgtatham/putty/</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T150526Z" creationid="pm_kan" creationdate="20261129T150526Z">
+        <seg>https://www.chiark.greenend.org.uk/%7Esgtatham/putty/</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
         <seg>https://www.dropbox.com/home</seg>
       </tuv>
       <tuv lang="ru-RU" changeid="pm_kan" changedate="20111002T143615Z">
         <seg>https://www.dropbox.com/home</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>https://www.iso.org/iso-3166-country-codes.html</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T151728Z" creationid="pm_kan" creationdate="20261129T151728Z">
+        <seg>https://www.iso.org/iso-3166-country-codes.html</seg>
       </tuv>
     </tu>
     <tu>
@@ -22760,6 +23648,22 @@
     </tu>
     <tu>
       <tuv lang="en-US">
+        <seg>https://www.loc.gov/standards/iso639-2/</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T151725Z" creationid="pm_kan" creationdate="20261129T151725Z">
+        <seg>https://www.loc.gov/standards/iso639-2/</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>https://www.microsoft.com/downloads/en/details.aspx?familyid=2fb55371-c94e-4373-b0e9-db4816552e41&amp;displaylang=en</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T151535Z" creationid="pm_kan" creationdate="20261129T151535Z">
+        <seg>https://www.microsoft.com/downloads/en/details.aspx?familyid=2fb55371-c94e-4373-b0e9-db4816552e41&amp;displaylang=en</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
         <seg>https://www.opensource.org</seg>
       </tuv>
       <tuv lang="ru-RU" changeid="pm_kan" changedate="20260322T115056Z" creationid="pm_kan" creationdate="20260322T115056Z">
@@ -22768,10 +23672,26 @@
     </tu>
     <tu>
       <tuv lang="en-US">
+        <seg>https://www.opensource.org/licenses/mit-license.html</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T151442Z" creationid="pm_kan" creationdate="20261129T151442Z">
+        <seg>https://www.opensource.org/licenses/mit-license.html</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
         <seg>https://www.pngrepo.com</seg>
       </tuv>
       <tuv lang="ru-RU" changeid="pm_kan" changedate="20200823T130045Z" creationid="pm_kan" creationdate="20200823T130045Z">
         <seg>https://www.pngrepo.com</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>https://www.pugixml.org</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T151439Z" creationid="pm_kan" creationdate="20261129T151439Z">
+        <seg>https://www.pugixml.org</seg>
       </tuv>
     </tu>
     <tu>
@@ -22796,6 +23716,38 @@
       </tuv>
       <tuv lang="ru-RU" changeid="pm_kan" changedate="20111002T143617Z">
         <seg>https://www.sugarsync.com/</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>https://www.w3.org/TR/xslt</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T151451Z" creationid="pm_kan" creationdate="20261129T151451Z">
+        <seg>https://www.w3.org/TR/xslt</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>https://www.yubico.com/</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T150606Z" creationid="pm_kan" creationdate="20261129T150606Z">
+        <seg>https://www.yubico.com/</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>https://www.yubico.com/store/</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T150608Z" creationid="pm_kan" creationdate="20261129T150608Z">
+        <seg>https://www.yubico.com/store/</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>https://www.yubico.com/yubikey</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T150603Z" creationid="pm_kan" creationdate="20261129T150603Z">
+        <seg>https://www.yubico.com/yubikey</seg>
       </tuv>
     </tu>
     <tu>
@@ -22880,6 +23832,14 @@
     </tu>
     <tu>
       <tuv lang="en-US">
+        <seg>images/about.png</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T174902Z" creationid="pm_kan" creationdate="20261129T174902Z">
+        <seg>images/about.png</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
         <seg>images/adv_txt_ex.jpg</seg>
       </tuv>
       <tuv lang="ru-RU" changeid="pm_kan" changedate="20140113T100327Z">
@@ -22888,9 +23848,25 @@
     </tu>
     <tu>
       <tuv lang="en-US">
+        <seg>images/adv_txt_ex.png</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T174906Z" creationid="pm_kan" creationdate="20261129T174906Z">
+        <seg>images/adv_txt_ex.png</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
         <seg>images/advanced_find.jpg</seg>
       </tuv>
       <tuv lang="ru-RU" changeid="pm_kan" changedate="20140113T095658Z">
+        <seg>images/advanced_find.png</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>images/advanced_find.png</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T155838Z" creationid="pm_kan" creationdate="20261129T155838Z">
         <seg>images/advanced_find.png</seg>
       </tuv>
     </tu>
@@ -22915,6 +23891,14 @@
         <seg>images/auth_code_display.jpg</seg>
       </tuv>
       <tuv lang="ru-RU" changeid="pm_kan" changedate="20240507T200128Z" creationid="pm_kan" creationdate="20240507T200128Z">
+        <seg>images/auth_code_display.png</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>images/auth_code_display.png</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T172909Z" creationid="pm_kan" creationdate="20261129T172909Z">
         <seg>images/auth_code_display.png</seg>
       </tuv>
     </tu>
@@ -22968,10 +23952,10 @@
     </tu>
     <tu>
       <tuv lang="en-US">
-        <seg>images/clogo.jpg</seg>
+        <seg>images/clogo.png</seg>
       </tuv>
-      <tuv lang="ru-RU" changeid="pm_kan" changedate="20110215T215755Z">
-        <seg>images/clogo.jpg</seg>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T150535Z" creationid="pm_kan" creationdate="20261129T150535Z">
+        <seg>images/clogo.png</seg>
       </tuv>
     </tu>
     <tu>
@@ -22984,10 +23968,34 @@
     </tu>
     <tu>
       <tuv lang="en-US">
+        <seg>images/combo_change.png</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T161639Z" creationid="pm_kan" creationdate="20261129T161639Z">
+        <seg>images/combo_change.png</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
         <seg>images/compare_results.jpg</seg>
       </tuv>
       <tuv lang="ru-RU" changeid="pm_kan" changedate="20140113T095820Z">
         <seg>images/compare_results.png</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>images/compare_results.png</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T162010Z" creationid="pm_kan" creationdate="20261129T162010Z">
+        <seg>images/compare_results.png</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>images/customize_columns.png</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T191326Z" creationid="pm_kan" creationdate="20261129T191326Z">
+        <seg>images/customize_columns.png</seg>
       </tuv>
     </tu>
     <tu>
@@ -23016,6 +24024,14 @@
     </tu>
     <tu>
       <tuv lang="en-US">
+        <seg>images/db_properties.png</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T174531Z" creationid="pm_kan" creationdate="20261129T174531Z">
+        <seg>images/db_properties.png</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
         <seg>images/default_safe_open.jpg</seg>
       </tuv>
       <tuv lang="ru-RU" changeid="pm_kan" changedate="20140113T095830Z">
@@ -23024,9 +24040,25 @@
     </tu>
     <tu>
       <tuv lang="en-US">
+        <seg>images/default_safe_open.png</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T162550Z" creationid="pm_kan" creationdate="20261129T162550Z">
+        <seg>images/default_safe_open.png</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
         <seg>images/edit_default_policy.jpg</seg>
       </tuv>
       <tuv lang="ru-RU" changeid="pm_kan" changedate="20140113T100439Z">
+        <seg>images/edit_default_policy.png</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>images/edit_default_policy.png</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T175915Z" creationid="pm_kan" creationdate="20261129T175915Z">
         <seg>images/edit_default_policy.png</seg>
       </tuv>
     </tu>
@@ -23064,9 +24096,25 @@
     </tu>
     <tu>
       <tuv lang="en-US">
+        <seg>images/edit_named_policy.png</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T175917Z" creationid="pm_kan" creationdate="20261129T175917Z">
+        <seg>images/edit_named_policy.png</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
         <seg>images/edit_protected.jpg</seg>
       </tuv>
       <tuv lang="ru-RU" changeid="pm_kan" changedate="20140113T100110Z">
+        <seg>images/edit_protected.png</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>images/edit_protected.png</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T174150Z" creationid="pm_kan" creationdate="20261129T174150Z">
         <seg>images/edit_protected.png</seg>
       </tuv>
     </tu>
@@ -23080,9 +24128,25 @@
     </tu>
     <tu>
       <tuv lang="en-US">
+        <seg>images/edit_view_entry_add.png</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T174156Z" creationid="pm_kan" creationdate="20261129T174156Z">
+        <seg>images/edit_view_entry_add.png</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
         <seg>images/edit_view_entry_att.jpg</seg>
       </tuv>
       <tuv lang="ru-RU" changeid="pm_kan" changedate="20260214T140452Z" creationid="pm_kan" creationdate="20260214T140452Z">
+        <seg>images/edit_view_entry_att.png</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>images/edit_view_entry_att.png</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T174230Z" creationid="pm_kan" creationdate="20261129T174230Z">
         <seg>images/edit_view_entry_att.png</seg>
       </tuv>
     </tu>
@@ -23096,9 +24160,25 @@
     </tu>
     <tu>
       <tuv lang="en-US">
+        <seg>images/edit_view_entry_base.png</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T173122Z" creationid="pm_kan" creationdate="20261129T173122Z">
+        <seg>images/edit_view_entry_base.png</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
         <seg>images/edit_view_entry_base2.jpg</seg>
       </tuv>
       <tuv lang="ru-RU" changeid="pm_kan" changedate="20260614T162350Z" creationid="pm_kan" creationdate="20260614T162350Z">
+        <seg>images/edit_view_entry_base2.png</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>images/edit_view_entry_base2.png</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T173128Z" creationid="pm_kan" creationdate="20261129T173128Z">
         <seg>images/edit_view_entry_base2.png</seg>
       </tuv>
     </tu>
@@ -23112,9 +24192,25 @@
     </tu>
     <tu>
       <tuv lang="en-US">
+        <seg>images/edit_view_entry_date.png</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T174233Z" creationid="pm_kan" creationdate="20261129T174233Z">
+        <seg>images/edit_view_entry_date.png</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
         <seg>images/edit_view_entry_policy.jpg</seg>
       </tuv>
       <tuv lang="ru-RU" changeid="pm_kan" changedate="20140113T100056Z">
+        <seg>images/edit_view_entry_policy.png</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>images/edit_view_entry_policy.png</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T174240Z" creationid="pm_kan" creationdate="20261129T174240Z">
         <seg>images/edit_view_entry_policy.png</seg>
       </tuv>
     </tu>
@@ -23144,9 +24240,25 @@
     </tu>
     <tu>
       <tuv lang="en-US">
+        <seg>images/expired_password_filter.png</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T174237Z" creationid="pm_kan" creationdate="20261129T174237Z">
+        <seg>images/expired_password_filter.png</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
         <seg>images/export.jpg</seg>
       </tuv>
       <tuv lang="ru-RU" changeid="pm_kan" changedate="20140113T100119Z">
+        <seg>images/export.png</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>images/export.png</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T174303Z" creationid="pm_kan" creationdate="20261129T174303Z">
         <seg>images/export.png</seg>
       </tuv>
     </tu>
@@ -23160,9 +24272,25 @@
     </tu>
     <tu>
       <tuv lang="en-US">
+        <seg>images/export_text_adv.png</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T174305Z" creationid="pm_kan" creationdate="20261129T174305Z">
+        <seg>images/export_text_adv.png</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
         <seg>images/export_xml_adv.jpg</seg>
       </tuv>
       <tuv lang="ru-RU" changeid="pm_kan" changedate="20140113T095721Z">
+        <seg>images/export_xml_adv.png</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>images/export_xml_adv.png</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T155835Z" creationid="pm_kan" creationdate="20261129T155835Z">
         <seg>images/export_xml_adv.png</seg>
       </tuv>
     </tu>
@@ -23216,6 +24344,14 @@
     </tu>
     <tu>
       <tuv lang="en-US">
+        <seg>images/filter.png</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T174537Z" creationid="pm_kan" creationdate="20261129T174537Z">
+        <seg>images/filter.png</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
         <seg>images/filter_active.jpg</seg>
       </tuv>
       <tuv lang="ru-RU" changeid="pm_kan" changedate="20140113T100815Z">
@@ -23240,6 +24376,14 @@
     </tu>
     <tu>
       <tuv lang="en-US">
+        <seg>images/filter_mng.png</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T174703Z" creationid="pm_kan" creationdate="20261129T174703Z">
+        <seg>images/filter_mng.png</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
         <seg>images/find_bar.jpg</seg>
       </tuv>
       <tuv lang="ru-RU" changeid="pm_kan" changedate="20140113T100523Z">
@@ -23248,10 +24392,10 @@
     </tu>
     <tu>
       <tuv lang="en-US">
-        <seg>images/find_report.jpg</seg>
+        <seg>images/find_report.png</seg>
       </tuv>
-      <tuv lang="ru-RU" changeid="pm_kan" changedate="20140113T100903Z">
-        <seg>images/find_report.jpg</seg>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261213T151745Z" creationid="pm_kan" creationdate="20261213T151745Z">
+        <seg>images/find_report.png</seg>
       </tuv>
     </tu>
     <tu>
@@ -23280,9 +24424,25 @@
     </tu>
     <tu>
       <tuv lang="en-US">
+        <seg>images/import.png</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T174936Z" creationid="pm_kan" creationdate="20261129T174936Z">
+        <seg>images/import.png</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
         <seg>images/last_find_filter.jpg</seg>
       </tuv>
       <tuv lang="ru-RU" changeid="pm_kan" changedate="20170326T174408Z" creationid="pm_kan" creationdate="20170326T174408Z">
+        <seg>images/last_find_filter.png</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>images/last_find_filter.png</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T192250Z" creationid="pm_kan" creationdate="20261129T192250Z">
         <seg>images/last_find_filter.png</seg>
       </tuv>
     </tu>
@@ -23312,6 +24472,14 @@
     </tu>
     <tu>
       <tuv lang="en-US">
+        <seg>images/manage_password_policies.png</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T175914Z" creationid="pm_kan" creationdate="20261129T175914Z">
+        <seg>images/manage_password_policies.png</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
         <seg>images/new_named_policy.jpg</seg>
       </tuv>
       <tuv lang="ru-RU" changeid="pm_kan" changedate="20140113T100447Z">
@@ -23320,9 +24488,25 @@
     </tu>
     <tu>
       <tuv lang="en-US">
+        <seg>images/new_named_policy.png</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T175916Z" creationid="pm_kan" creationdate="20261129T175916Z">
+        <seg>images/new_named_policy.png</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
         <seg>images/new_safe.jpg</seg>
       </tuv>
       <tuv lang="ru-RU" changeid="pm_kan" changedate="20140113T095909Z">
+        <seg>images/new_safe.png</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>images/new_safe.png</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T162552Z" creationid="pm_kan" creationdate="20261129T162552Z">
         <seg>images/new_safe.png</seg>
       </tuv>
     </tu>
@@ -23368,9 +24552,25 @@
     </tu>
     <tu>
       <tuv lang="en-US">
+        <seg>images/options/backups_tab.png</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T161637Z" creationid="pm_kan" creationdate="20261129T161637Z">
+        <seg>images/options/backups_tab.png</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
         <seg>images/options/display_tab.jpg</seg>
       </tuv>
       <tuv lang="ru-RU" changeid="pm_kan" changedate="20140113T095929Z">
+        <seg>images/options/display_tab.png</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>images/options/display_tab.png</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T164034Z" creationid="pm_kan" creationdate="20261129T164034Z">
         <seg>images/options/display_tab.png</seg>
       </tuv>
     </tu>
@@ -23384,9 +24584,25 @@
     </tu>
     <tu>
       <tuv lang="en-US">
+        <seg>images/options/misc_tab.png</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T175050Z" creationid="pm_kan" creationdate="20261129T175050Z">
+        <seg>images/options/misc_tab.png</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
         <seg>images/options/password_history_tab.jpg</seg>
       </tuv>
       <tuv lang="ru-RU" changeid="pm_kan" changedate="20140113T100459Z">
+        <seg>images/options/password_history_tab.png</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>images/options/password_history_tab.png</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T175919Z" creationid="pm_kan" creationdate="20261129T175919Z">
         <seg>images/options/password_history_tab.png</seg>
       </tuv>
     </tu>
@@ -23400,6 +24616,14 @@
     </tu>
     <tu>
       <tuv lang="en-US">
+        <seg>images/options/security_tab.png</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T183025Z" creationid="pm_kan" creationdate="20261129T183025Z">
+        <seg>images/options/security_tab.png</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
         <seg>images/options/shortcuts_tab.jpg</seg>
       </tuv>
       <tuv lang="ru-RU" changeid="pm_kan" changedate="20140113T100540Z">
@@ -23408,9 +24632,25 @@
     </tu>
     <tu>
       <tuv lang="en-US">
+        <seg>images/options/shortcuts_tab.png</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T183228Z" creationid="pm_kan" creationdate="20261129T183228Z">
+        <seg>images/options/shortcuts_tab.png</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
         <seg>images/options/system_tab.jpg</seg>
       </tuv>
       <tuv lang="ru-RU" changeid="pm_kan" changedate="20140113T100546Z">
+        <seg>images/options/system_tab.png</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>images/options/system_tab.png</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T184347Z" creationid="pm_kan" creationdate="20261129T184347Z">
         <seg>images/options/system_tab.png</seg>
       </tuv>
     </tu>
@@ -24184,6 +25424,14 @@
     </tu>
     <tu>
       <tuv lang="en-US">
+        <seg>images/tree_view.png</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T192317Z" creationid="pm_kan" creationdate="20261129T192317Z">
+        <seg>images/tree_view.png</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
         <seg>images/tree_view_change.jpg</seg>
       </tuv>
       <tuv lang="ru-RU" changeid="pm_kan" changedate="20140113T100610Z">
@@ -24192,9 +25440,25 @@
     </tu>
     <tu>
       <tuv lang="en-US">
+        <seg>images/tree_view_change.png</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T192241Z" creationid="pm_kan" creationdate="20261129T192241Z">
+        <seg>images/tree_view_change.png</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
         <seg>images/tree_view_change_only.jpg</seg>
       </tuv>
       <tuv lang="ru-RU" changeid="pm_kan" changedate="20140113T100616Z">
+        <seg>images/tree_view_change_only.png</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>images/tree_view_change_only.png</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T192247Z" creationid="pm_kan" creationdate="20261129T192247Z">
         <seg>images/tree_view_change_only.png</seg>
       </tuv>
     </tu>
@@ -24224,6 +25488,14 @@
     </tu>
     <tu>
       <tuv lang="en-US">
+        <seg>images/view_report.png</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T174533Z" creationid="pm_kan" creationdate="20261129T174533Z">
+        <seg>images/view_report.png</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
         <seg>images/view_reports_menu.jpg</seg>
       </tuv>
       <tuv lang="ru-RU" changeid="pm_kan" changedate="20140113T100628Z">
@@ -24235,6 +25507,14 @@
         <seg>images/virtual_keyboard.jpg</seg>
       </tuv>
       <tuv lang="ru-RU" changeid="pm_kan" changedate="20140113T095922Z">
+        <seg>images/virtual_keyboard.png</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>images/virtual_keyboard.png</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T163918Z" creationid="pm_kan" creationdate="20261129T163918Z">
         <seg>images/virtual_keyboard.png</seg>
       </tuv>
     </tu>
@@ -24256,9 +25536,25 @@
     </tu>
     <tu>
       <tuv lang="en-US">
+        <seg>images/weakpassword.png</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T155608Z" creationid="pm_kan" creationdate="20261129T155608Z">
+        <seg>images/weakpassword.png</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
         <seg>images/yubi_config.jpg</seg>
       </tuv>
       <tuv lang="ru-RU" changeid="pm_kan" changedate="20140113T123533Z" creationid="pm_kan" creationdate="20140113T123533Z">
+        <seg>images/yubi_config.png</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>images/yubi_config.png</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T174946Z" creationid="pm_kan" creationdate="20261129T174946Z">
         <seg>images/yubi_config.png</seg>
       </tuv>
     </tu>
@@ -24316,6 +25612,14 @@
       </tuv>
       <tuv lang="ru-RU" changeid="pm_kan" changedate="20101105T191023Z">
         <seg>заблокирован</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>macOS: Virtual keyboard support must be enabled in System Settings under Accessibility &gt; Keyboard &gt; Accessibility Keyboard.</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T163836Z" creationid="pm_kan" creationdate="20261129T163836Z">
+        <seg>В macOS поддержка виртуальной клавиатуры должна быть включена в Универсальный доступ → Клавиатура → Экранная клавиатура.</seg>
       </tuv>
     </tu>
     <tu>
@@ -24432,6 +25736,30 @@
     </tu>
     <tu>
       <tuv lang="en-US">
+        <seg>open -a safari ${url} ${a}(\W5\t\t\u\t\p\n)</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T182047Z" creationid="pm_kan" creationdate="20261129T182047Z">
+        <seg>open -a safari ${url} ${a}(\W5\t\t\u\t\p\n)</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>open smb://${user}@${url}/sharename ${a}(\p\n)</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T181457Z" creationid="pm_kan" creationdate="20261129T181457Z">
+        <seg>open smb://${user}@${url}/sharename ${a}(\p\n)</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>open ssh://${user}@${url}</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T181150Z" creationid="pm_kan" creationdate="20261129T181150Z">
+        <seg>open ssh://${user}@${url}</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
         <seg>p &lt;s0&gt;or&lt;/s0&gt; password</seg>
       </tuv>
       <tuv lang="ru-RU" changeid="pm_kan" changedate="20140113T122650Z">
@@ -24496,6 +25824,14 @@
     </tu>
     <tu>
       <tuv lang="en-US">
+        <seg>remmina -c rdp://${user}:${password}@${url}</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T180953Z" creationid="pm_kan" creationdate="20261129T180953Z">
+        <seg>remmina -c rdp://${user}:${password}@${url}</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
         <seg>run_command.html</seg>
       </tuv>
       <tuv lang="ru-RU" changeid="pm_kan" changedate="20110209T204328Z">
@@ -24524,6 +25860,14 @@
       </tuv>
       <tuv lang="ru-RU" changeid="pm_kan" changedate="20110215T150327Z">
         <seg>security_tab.html</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>sh -c 'echo "${p}" | gio mount smb://WORKGROUP\\;${user}@${url}; gio open smb://WORKGROUP\\;${user}@${url}'</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T181551Z" creationid="pm_kan" creationdate="20261129T181551Z">
+        <seg>sh -c 'echo "${p}" | gio mount smb://WORKGROUP\\;${user}@${url}; gio open smb://WORKGROUP\\;${user}@${url}'</seg>
       </tuv>
     </tu>
     <tu>
@@ -24941,6 +26285,28 @@
         <seg>Synchronize</seg>
       </tuv>
       <tuv lang="ru-RU" changeid="pm_kan" changedate="20120808T180616Z">
+        <seg>Синхронизация</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="file">pwsafe.hhk</prop>
+      <prop type="prev">File Menu</prop>
+      <prop type="next">File Menu</prop>
+      <tuv lang="en-US">
+        <seg>Compare</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20200823T133829Z" creationid="pm_kan" creationdate="20200823T133829Z">
+        <seg>Сравнение</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="file">pwsafe.hhk</prop>
+      <prop type="prev">Compare Results</prop>
+      <prop type="next">File Menu</prop>
+      <tuv lang="en-US">
+        <seg>Synchronize</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20200823T133847Z" creationid="pm_kan" creationdate="20200823T133847Z">
         <seg>Синхронизация</seg>
       </tuv>
     </tu>

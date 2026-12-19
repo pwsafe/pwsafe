@@ -3,15 +3,19 @@
 # This file is distributed under the same license as the PACKAGE package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 #
-#, fuzzy
+# Translators:
+# ronys, 2025
+# Dmitr Y, 2025
+
 msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 1900-01-01 00:00+0000\n"
-"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
-"Language-Team: LANGUAGE <LL@li.org>\n"
+"POT-Creation-Date: 2026-12-19 19:00+0300\n"
+"PO-Revision-Date: 2026-12-19 19:00+0300\n"
+"Last-Translator:\n"
+"Language-Team:\n"
+"Language: ru\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
@@ -29,20 +33,6 @@ msgstr ""
 # ONLY Accelerator Keys with corresponding alphanumeric characters can be
 # updated i.e. function keys (F2), special keys (Delete, HoMe) etc. will not.
 
-# ONLY change the msgstr field. Do NOT change any other.
-# If you do not want to change an Accelerator Key, copy msgid to msgstr
-
-# msgid/msgstr fields for Accelerator keys
-# Format is: "ID:xxxxxx:VACS+X" where:
-#    ID:xxxxx = the menu ID corresponding to the accelerator
-#    V = Virtual key (or blank if not used) - nearly always set!
-#    A = Alt key     (or blank if not used)
-#    C = Ctrl key    (or blank if not used)
-#    S = Shift key   (or blank if not used)
-#    X = upper case character
-# e.g. "V CS+Q" == Ctrl + Shift + 'Q'
-# ONLY Accelerator Keys with corresponding alphanumeric characters can be
-# updated i.e. function keys (F2), special keys (Delete, HoMe) etc. will not.
 # ONLY change the msgstr field. Do NOT change any other.
 # If you do not want to change an Accelerator Key, copy msgid to msgstr
 # поля msgid/msgstr для горячих клавиш
@@ -92,6 +82,7 @@ msgstr ""
 # passkey - ключ доступа
 # click - щелчок
 # Help - справка
+
 #. Resource IDs: (3263)
 msgid "  All Password History ignored."
 msgstr "  Вся история паролей проигнорирована."
@@ -3560,7 +3551,6 @@ msgstr "Элементы, использующие выбранную полит
 #. Resource IDs: (3348)
 msgid "Entries with a password expiry"
 msgstr "Элементы с истекающим паролем"
-
 #. Resource IDs: (32131 - MenuEx)
 msgid "Entries with an E&xpiry Date"
 msgstr "Элементы с заданной &датой истечения пароля"
@@ -5348,7 +5338,7 @@ msgstr "Нет открытых контейнеров для сравнения
 #. Resource IDs: (5737)
 #, c-format
 msgid "No entries satisfied your selection criteria, so none can be %s!"
-msgstr "Нет элементов, удовлетворяющих условиям фильтра %s!"
+msgstr "Нет элементов, удовлетворяющих условиям фильтра!"
 
 #. Resource IDs: (5736)
 msgid "No entries selected"
@@ -5626,7 +5616,7 @@ msgstr "Были найдены один или несколько автома�
 
 #. Resource IDs: (3317)
 msgid "One or more of the filters stored in this database could not be read, and will not be available. They may have been created by a newer version of Password Safe.\n\nKeep them in the database for use with that version?\nIf you choose No, they will be removed the next time the database is saved."
-msgstr ""
+msgstr "Не удалось прочитать один или несколько сохранённых фильтров. Они будут недоступны.\n\nВыберите «Да», если фильтры были созданы в более новой версии Password Safe, и вы желаете их сохранить.\nИначе они будут удалены при сохранении контейнера."
 
 #. Resource IDs: (5732)
 msgid "One or more preferences have been changed. Are you sure you wish to cancel?"
