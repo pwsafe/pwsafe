@@ -2924,7 +2924,7 @@ msgstr "Настраиваемые поля"
 
 #. Resource IDs: (6074)
 msgid "Custom Value copied "
-msgstr "Значение настраиваемого поля скопировано"
+msgstr "Значение настраиваемого поля скопировано "
 
 #. Resource IDs: (32155 - MenuEx)
 msgid "Customize &Main Toolbar"
@@ -5612,7 +5612,7 @@ msgstr "Одна или несколько политик создания па�
 # AFX_IDS_AUTOSAVE_RECOVERY_ASK_1
 #. Resource IDs: (62180)
 msgid "One or more auto-saved documents were found."
-msgstr "Были найдены один или несколько автоматически сохранённых документов."
+msgstr "Найдены один или несколько автоматически сохранённых документов."
 
 #. Resource IDs: (3317)
 msgid "One or more of the filters stored in this database could not be read, and will not be available. They may have been created by a newer version of Password Safe.\n\nKeep them in the database for use with that version?\nIf you choose No, they will be removed the next time the database is saved."
@@ -5746,7 +5746,7 @@ msgstr "Пароль"
 
 #. Resource IDs: (65535)
 msgid "Passphrase character count:"
-msgstr "Количество символов в пароле:"
+msgstr "Символов в пароле:"
 
 #. Resource IDs: (3005, 5224)
 msgid "Password"
@@ -5924,7 +5924,7 @@ msgstr "Password&Safe..."
 #. Resource IDs: (5715)
 #, c-format
 msgid "PasswordSafe V%d.%d.%d (Build %s) has had an error."
-msgstr "В Password Safe V%d.%d.%d (Сборка %s) обнаружена ошибка."
+msgstr "В Password Safe %d.%d.%d (сборка %s) обнаружена ошибка."
 
 #. Resource IDs: (5959)
 msgid "PasswordSafe..."
@@ -5955,7 +5955,7 @@ msgstr "Простой текст (разделитель — табуляция
 # урезано, вирт. клавиатура
 #. Resource IDs: (8101)
 msgid "Play sound on key press"
-msgstr "Озвучить нажатия"
+msgstr "Озвучивать нажатия"
 
 #. Resource IDs: (5395)
 msgid "Please choose a name for the new database"
@@ -5968,7 +5968,7 @@ msgstr "Введите ключ для шифрования или расшиф�
 # урезано
 #. Resource IDs: (1504)
 msgid "Please enter the master password for the NEW database to contain exported entry/entries."
-msgstr "Укажите пароль для НОВОГО контейнера, в который будет произведён экспорт"
+msgstr "Укажите пароль для НОВОГО контейнера, в который будет выполнен экспорт"
 
 #. Resource IDs: (5879)
 msgid "Policy Name"
@@ -6142,7 +6142,7 @@ msgstr "Недавние"
 
 #. Resource IDs: (1096)
 msgid "Recent Databases on File Menu rather than as a sub-menu."
-msgstr "Отображать недавние контейнеры в меню Файл, а не в подменю"
+msgstr "Отображать недавние контейнеры в меню «Файл», а не в подменю"
 
 #. Resource IDs: (1095)
 msgid "Recent Password Safe Databases"
@@ -6247,7 +6247,7 @@ msgstr "Сброс"
 # урезано
 #. Resource IDs: (1368)
 msgid "Reset All Program Shortcuts"
-msgstr "Сброс гор. клав. меню"
+msgstr "Сброс всех клавиш меню"
 
 #. Resource IDs: (32215 - Menu)
 msgid "Reset Column Width"
@@ -6344,7 +6344,7 @@ msgstr "&Показать"
 
 #. Resource IDs: (32022 - MenuEx)
 msgid "S&ynchronize..."
-msgstr "Синх&ронизировать..."
+msgstr "Синхронизиров&ать..."
 
 #. Resource IDs: (3059)
 #, c-format
@@ -6359,7 +6359,7 @@ msgstr "Ошибка разбора SAX Parse60 0x%08X при выполнени
 
 #. Resource IDs: (1205)
 msgid "Same as database's"
-msgstr "Такой же как у контейнера"
+msgstr "Такой же, как у контейнера"
 
 # вид дерева
 #. Resource IDs: (1178)
@@ -6823,7 +6823,7 @@ msgstr "Показать совпадающие поля (неизвестные
 # урезано, в диалоге вирт. клавиатуры
 #. Resource IDs: (8104)
 msgid "Show tooltips"
-msgstr "Отображать подсказки"
+msgstr "Показывать подсказки"
 
 #. Resource IDs: (5755)
 msgid "Shutdown, Restart or Logoff in progress"
