@@ -57,6 +57,7 @@ XMLFileHandlers::XMLFileHandlers()
   m_iErrorCode = 0;
 
   m_bheader = false;
+  m_bPolicyBeingProcessed = false;
   m_bDatabaseHeaderErrors = false;
   m_bRecordHeaderErrors = false;
   m_bErrors = false;
