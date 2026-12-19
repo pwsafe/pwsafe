@@ -2887,17 +2887,17 @@ msgstr "Izvozi prilogo"
 #: /home/ronys/git/pwsafe/src/ui/wxWidgets/AddEditPropSheetDlg.cpp:1465
 #, c-format
 msgid "%s files (*.%s;*.jpg)|*.%s;*.jpg|"
-msgstr "%s datotek (*.%s;*.jpg)l*.%s;;*.jpgl"
+msgstr "%s datotek (*.%s;*.jpg)|*.%s;*.jpg|"
 
 #: /home/ronys/git/pwsafe/src/ui/wxWidgets/AddEditPropSheetDlg.cpp:1470
 #, c-format
 msgid "%s files (*.%s;*.gz)|*.%s;*.gz|"
-msgstr "%s datotek (*.%s;*.gz)|xx *.%s;*.gz|"
+msgstr "%s datotek (*.%s;*.gz)|*.%s;*.gz|"
 
 #: /home/ronys/git/pwsafe/src/ui/wxWidgets/AddEditPropSheetDlg.cpp:1475
 #, c-format
 msgid "%s files (*.%s)|*.%s|"
-msgstr "%s datotek (.%s)|*.%s|"
+msgstr "%s datotek (*.%s)|*.%s|"
 
 #: /home/ronys/git/pwsafe/src/ui/wxWidgets/AddEditPropSheetDlg.cpp:1504
 msgid "Failed to allocate required memory to export attachment data."
@@ -3809,9 +3809,7 @@ msgstr "Uvoz besedilne datoteke:"
 #: /home/ronys/git/pwsafe/src/ui/wxWidgets/ImportTextDlg.cpp:188
 msgid ""
 "Text files (*.txt)|*.txt|CSV files (*.csv)|*.csv|All files (*.*; *)|*.*; *"
-msgstr ""
-"Besedilne datoteke (*.txt)|*.txt|Datoteke CSV (*.csv)|*.csv|Vse datoteke "
-"(*.*)|*.*||"
+msgstr "Besedilne datoteke (*.txt)|*.txt|Datoteke CSV (*.csv)|*.csv|Vse datoteke (*.*; *)|*.*; *"
 
 #: /home/ronys/git/pwsafe/src/ui/wxWidgets/ImportXmlDlg.cpp:31
 msgid "Import XML Settings"
@@ -3829,7 +3827,7 @@ msgstr "Izberite XML datoteko za uvoz"
 #: /home/ronys/git/pwsafe/src/ui/wxWidgets/ImportXmlDlg.cpp:51
 #: /home/ronys/git/pwsafe/src/ui/wxWidgets/ManageFiltersDlg.cpp:1045
 msgid "XML files (*.xml)|*.xml"
-msgstr "Datoteke XML (*.xml)|*.xml||"
+msgstr "Datoteke XML (*.xml)|*.xml"
 
 #: /home/ronys/git/pwsafe/src/ui/wxWidgets/ImportXmlDlg.cpp:61
 msgid "Import under Group"

@@ -1326,7 +1326,7 @@ msgstr ""
 
 #: ../../../ui/wxWidgets/GridShortcutsValidator.cpp:638
 msgid "&Reset/Remove shortcut\tDel"
-msgstr "&Ripristinare/Rimuovere scorciatoia\tCanc"
+msgstr "&Ripristinare/Rimuovere scorciatoia\tDel"
 
 #: ../../../ui/wxWidgets/GridShortcutsValidator.cpp:756
 msgid "Shortcut # "
@@ -2924,7 +2924,7 @@ msgstr "Modifica/&Visualizza Voce...\tCtrl+Enter"
 
 #: ../../../ui/wxWidgets/PasswordSafeFrame.cpp:626
 msgid "&Delete Entry\tDel"
-msgstr "&Cancella Voce\tCanc"
+msgstr "&Cancella Voce\tDel"
 
 #: ../../../ui/wxWidgets/PasswordSafeFrame.cpp:627
 msgid "Rename Entry\tF2"
@@ -2949,7 +2949,7 @@ msgstr "Aggiungi Gruppo"
 
 #: ../../../ui/wxWidgets/PasswordSafeFrame.cpp:636
 msgid "C&lear Clipboard\tCtrl+Del"
-msgstr "&Svuota Appunti\tCtrl+Canc"
+msgstr "&Svuota Appunti\tCtrl+Del"
 
 #: ../../../ui/wxWidgets/PasswordSafeFrame.cpp:638
 msgid "&Copy Password to Clipboard\tCtrl+C"
@@ -4134,7 +4134,7 @@ msgstr "Database Password Safe (*.psafe3; *.dat)|*.psafe3;*.dat| Tutti i file (*
 
 #: ../../../ui/wxWidgets/SafeCombinationEntryDlg.cpp:504
 msgid "Password Safe Databases (*.psafe3; *.dat)|*.psafe3;*.dat| All files (*.*; *)|*.*;*"
-msgstr "Database Password Safe (*.psafe3; *.dat)|*.psafe3;*.dat| Tutti i file (*.*; *)|"
+msgstr "Database Password Safe (*.psafe3; *.dat)|*.psafe3;*.dat| Tutti i file (*.*; *)|*.*;*"
 
 #: ../../../ui/wxWidgets/SafeCombinationPromptDlg.cpp:126
 msgid "filename"
