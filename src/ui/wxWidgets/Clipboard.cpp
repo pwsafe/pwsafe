@@ -46,7 +46,30 @@
 
 #include "wxUtilities.h"
 
+#if defined(__WXGTK__)
+#include <gtk/gtk.h>
+#endif
+
 #if defined(__UNIX__) && !defined(__WXOSX__)
+#include <atomic>
+
+namespace {
+// True while the data object we gave to wxTheClipboard still exists, i.e.
+// while we still own the clipboard. wxGTK deletes that object when another
+// application takes the clipboard (GTK's selection-clear, which on Wayland
+// comes from the compositor cancelling our data source, with or without
+// keyboard focus), as well as when we clear or replace it ourselves.
+// A plain flag rather than a Clipboard member: the destructor may run while
+// ClearCBData() holds m_clipboardMutex, and after Clipboard is deleted.
+std::atomic<bool> s_ownClipboardData{false};
+
+class OwnedTextDataObject : public wxTextDataObjectEx {
+public:
+  explicit OwnedTextDataObject(const wxString &text) : wxTextDataObjectEx(text) {}
+  ~OwnedTextDataObject() override { s_ownClipboardData = false; }
+};
+} // namespace
+
 const char *KDEClipboardSecretMarkerValue = "secret";
 
 class KDEClipboardSecretMarkerObject : public wxDataObjectSimple
@@ -89,6 +112,50 @@ void Clipboard::DeleteInstance()
   self = nullptr;
 }
 
+/**
+ * Call at exit, before wxWidgets destroys wxTheClipboard.
+ *
+ * wxGTK's "selection_clear_event" handler returns TRUE, so GTK's own
+ * handler never runs when another application takes the clipboard, and
+ * GTK keeps listing wx's clipboard widget as the owner. Destroying that
+ * widget then "releases" the selection: on X11, including XWayland, that
+ * sets the selection owner to None, which empties the clipboard another
+ * application now owns.
+ *
+ * For each top-level widget that GTK may list as owning a selection it
+ * no longer owns, run GTK's default "selection_clear_event" handler,
+ * which only drops GTK's record. A selection we still own is left for
+ * GTK to release as usual.
+ */
+void Clipboard::ForgetLostOwnership()
+{
+#if defined(__WXGTK__)
+  GdkDisplay *display = gdk_display_get_default();
+  if (display == nullptr)
+    return;
+
+  GList *toplevels = gtk_window_list_toplevels();
+  for (GdkAtom selection : {GDK_SELECTION_CLIPBOARD, GDK_SELECTION_PRIMARY}) {
+    // On X11 this can be GDK's wrapper for another client's window
+    GdkWindow *owner = gdk_selection_owner_get_for_display(display, selection);
+
+    GdkEventSelection event = {};
+    event.type = GDK_SELECTION_CLEAR;
+    event.selection = selection;
+    event.time = GDK_CURRENT_TIME;
+    for (GList *l = toplevels; l != nullptr; l = l->next) {
+      GtkWidget *widget = GTK_WIDGET(l->data);
+      if (owner != nullptr && gtk_widget_get_window(widget) == owner)
+        continue; // still owns it
+      GtkWidgetClass *widgetClass = GTK_WIDGET_GET_CLASS(widget);
+      if (widgetClass->selection_clear_event != nullptr)
+        widgetClass->selection_clear_event(widget, &event);
+    }
+  }
+  g_list_free(toplevels);
+#endif
+}
+
 Clipboard::Clipboard(): m_set(false)
 {
   memset(m_digest, 0, sizeof(m_digest));
@@ -110,12 +177,17 @@ bool Clipboard::SetData(const StringX &data)
     // Copying composite object is currently not working as expected on Wayland
     if (wxUtilities::WhatWindowSystem() == wxUtilities::X11) {
       wxDataObjectComposite *dataObjectComposite = new wxDataObjectComposite();
-      dataObjectComposite->Add(new wxTextDataObjectEx(data.c_str()), true);
+      dataObjectComposite->Add(new OwnedTextDataObject(data.c_str()), true);
       dataObjectComposite->Add(new KDEClipboardSecretMarkerObject(), false);
       res = wxTheClipboard->SetData(dataObjectComposite);
     } else {
-      res = wxTheClipboard->SetData(new wxTextDataObjectEx(data.c_str()));
+      res = wxTheClipboard->SetData(new OwnedTextDataObject(data.c_str()));
     }
+#if defined(__WXGTK__)
+    // Set after SetData(): wx deletes our previous data object first.
+    if (res)
+      s_ownClipboardData = true;
+#endif
 #else
     res = wxTheClipboard->SetData(new wxTextDataObjectEx(data.c_str()));
 #endif
@@ -161,6 +233,27 @@ bool Clipboard::ClearCBData()
 {
   wxMutexLocker clip(m_clipboardMutex);
 
+#if defined(__WXGTK__)
+  // s_ownClipboardData tells us, without a round trip, whether we still own
+  // the clipboard. Only call Clear() if we do: on Wayland
+  // wxClipboard::Clear() empties the clipboard whoever owns it, because
+  // gtk_selection_clear_targets() announces a new, empty data source.
+  if (m_set) {
+    if (!s_ownClipboardData) {
+      // Another application has taken the clipboard; nothing of ours to clear.
+      memset(m_digest, 0, SHA256::HASHLEN);
+      m_set = false;
+      pws_os::Trace0(L"Clipboard no longer ours. Nothing to clear.\n");
+    }
+    else if (wxTheClipboard->Open()) {
+      wxTheClipboard->Clear();
+      wxTheClipboard->Close();
+      memset(m_digest, 0, SHA256::HASHLEN);
+      m_set = false;
+      pws_os::Trace0(L"Cleared our data from clipboard.\n");
+    }
+  }
+#else
   if (m_set && wxTheClipboard->Open()) {
     wxTextDataObject obj;
     if (wxTheClipboard->IsSupported(wxDF_UNICODETEXT) && wxTheClipboard->GetData(obj)) {
@@ -187,6 +280,7 @@ bool Clipboard::ClearCBData()
     }
     wxTheClipboard->Close();
   }
+#endif
   return !m_set;
 }
 

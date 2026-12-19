@@ -15,9 +15,11 @@ Here are the packages/tools required for building "pwsafe".
 - devel/git
 - devel/gmake
 - devel/googletest
+- devel/pkgconf
 - graphics/libqrencode
 - misc/libuuid
 - lang/llvm19
+- x11-toolkits/gtk30
 - x11-toolkits/wx32-gtk3
 - textproc/xerces-c3
 - security/ykpers
