@@ -9,8 +9,7 @@
 #
 # Parent CMakeLists.txt already called find_package(Gettext)
 
-set (LANGS "da" "de" "es" "fr" "hu" "it" "ko_KR" "nl" "pl" "ru" "sk" "sl" "sv" "zh_CN")
-
+set (LANGS "ar" "cs" "da" "de" "es" "fr" "hu" "it" "ko_KR" "lv" "nl" "pl" "pt_BR" "ru" "sk" "sl" "sv" "tr" "zh_CN")
 
 # In general, globbing the source file's not recommended for cmake,
 # as it breaks the regeneration functionality. This is moot for the
