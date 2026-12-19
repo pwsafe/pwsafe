@@ -7,8 +7,8 @@ https://pwsafe.org/. Details about changes to older releases may be found in the
 
 In the following, SFxxxx refers to Bug Reports, Feature Requests and Service Requests in PasswordSafe SourceForge Project tickets, and GHxxxx refers to issues in the PasswordSafe GitHub project.
 
-PasswordSafe 1.27.0pre Release ??? ?? 2026
-=======================================
+PasswordSafe 1.27.0pre Release December 19 2026
+===============================================
 
 Bugs fixed in 1.27.0pre
 --------------------
@@ -23,9 +23,6 @@ New Features in 1.27.0pre
 ----------------------
 * The status bar's "copied" indication now blinks briefly when a value is copied to the clipboard, making it easier to notice.
 
-New Features in 1.27.0pre
-----------------------
-* The status bar's "copied" indication now blinks briefly when a value is copied to the clipboard, making it easier to notice.
 
 PasswordSafe 1.26.1 Release November 10 2026
 ============================================
