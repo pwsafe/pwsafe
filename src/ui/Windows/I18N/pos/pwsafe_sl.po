@@ -174,7 +174,7 @@ msgstr " 'Naslov'"
 
 #. Resource IDs: (5396)
 msgid " 'Two Factor Key'"
-msgstr "'Dvo faktorksi ključ'"
+msgstr " 'Dvo-faktorski ključ'"
 
 #. Resource IDs: (5366)
 msgid " 'URL'"
@@ -194,11 +194,11 @@ msgstr " 'simboli'"
 
 #. Resource IDs: (4105)
 msgid " (EasyVision Symbols)"
-msgstr "(Simboli EasyVision)"
+msgstr " (Simboli EasyVision)"
 
 #. Resource IDs: (4106)
 msgid " (Pronounceable Symbols)"
-msgstr "(Izgovorljivi simboli)"
+msgstr " (Izgovorljivi simboli)"
 
 #. Resource IDs: (4011)
 msgid " (application default)"
@@ -206,7 +206,7 @@ msgstr " (privzeto za aplikacijo)"
 
 #. Resource IDs: (4115)
 msgid " (at least N restrictions may be ignored)"
-msgstr "(najmanj N omejitev se lahko prezre)"
+msgstr " (najmanj N omejitev se lahko prezre)"
 
 #. Resource IDs: (5781)
 #, c-format
@@ -334,7 +334,7 @@ msgstr "%1 ni bilo najdeno."
 #. Resource IDs: (61744)
 #, c-format
 msgid "%1: %2\nContinue running script?"
-msgstr "%1: %2 Nadaljujem izvajanje skript?"
+msgstr "%1: %2\nNadaljujem izvajanje skript?"
 
 #. Resource IDs: (61729)
 #, c-format
@@ -553,7 +553,7 @@ msgstr "%s\n\nNeznana napaka"
 
 #. Resource IDs: (5728)
 msgid "&Abort"
-msgstr "&Vizitka"
+msgstr "&Prekini"
 
 #. Resource IDs: (32202 - Menu, 32202 - MenuEx)
 msgid "&About Password Safe..."
@@ -1029,7 +1029,7 @@ msgstr "&zadnja gesla"
 
 #. Resource IDs: (8159)
 msgid "'Alt Gr' (right Alt) key"
-msgstr " 'Alt Gr' (desna tipka Alt)"
+msgstr "'Alt Gr' (desna tipka Alt)"
 
 #. Resource IDs: (1444)
 msgid "'Browse to URL' copies password to clipboard"
@@ -1270,7 +1270,7 @@ msgstr "29"
 
 #. Resource IDs: (6105)
 msgid "2FA copied "
-msgstr "2FA je kopirana"
+msgstr "2FA je kopirana "
 
 #. Resource IDs: (8023)
 msgid "3"
@@ -1439,7 +1439,7 @@ msgstr "Skrito geslo je treba vnesti tudi v polje Potrdi geslo. Če ni skrito, P
 
 #. Resource IDs: (5861)
 msgid "A red and white indicator means that a filter is active\n(if showing, double click to clear filter)"
-msgstr "Rdeč in bel indikator kaže na to, da je filter aktiven (če prikazuje, dvojni klik za brisanje filtra)"
+msgstr "Rdeč in bel indikator kaže na to, da je filter aktiven\n(če prikazuje, dvojni klik za brisanje filtra)"
 
 #. Resource IDs: (61474)
 msgid "A required resource was unavailable."
@@ -1764,7 +1764,7 @@ msgstr "Poskušana nepodprta operacija."
 #. Resource IDs: (61870, 61875)
 #, c-format
 msgid "Attempted to access %1 past its end."
-msgstr "Poskušan dostop do% 1 mimo njegovega konca."
+msgstr "Poskušan dostop do %1 mimo njegovega konca."
 
 #. Resource IDs: (61876)
 #, c-format
@@ -1826,7 +1826,7 @@ msgstr "Samodejno vtipkanje"
 
 #. Resource IDs: (5677)
 msgid "Autotype copied "
-msgstr "Samodejno vtipkanje je kopirano"
+msgstr "Samodejno vtipkanje je kopirano "
 
 #. Resource IDs: (65535)
 msgid "Available Fields:"
@@ -2555,7 +2555,7 @@ msgstr "Kopiraj URL v odložišče"
 
 #. Resource IDs: (6077)
 msgid "Copy Value"
-msgstr "Vrednost kopije"
+msgstr "Kopiraj vrednost"
 
 #. Resource IDs: (32223 - Menu)
 msgid "Copy all entries to Original"
@@ -2810,7 +2810,7 @@ msgstr "Zbirka podatkov je samo za branje. Žal ni možno shranjevanje nastavite
 
 #. Resource IDs: (5859)
 msgid "Database mode: read-only (R-O) or read/write (R/W)\n(Doubleclick to toggle mode)"
-msgstr "Način zbirke podatkov: samo za branje (S-B) ali branje/pisanje (B/P) (Dvoklik za preklop načina)"
+msgstr "Način zbirke podatkov: samo za branje (S-B) ali branje/pisanje (B/P)\n(Dvoklik za preklop načina)"
 
 #. Resource IDs: (1200)
 msgid "Database name"
@@ -3134,7 +3134,7 @@ msgstr "Manjka eno ali oboje stolpcev:Skupina/Naslov in Geslo. Ni uvoženih zapi
 
 #. Resource IDs: (5718)
 msgid "Email copied "
-msgstr "E-pošta je kopirana"
+msgstr "E-pošta je kopirana "
 
 #. Resource IDs: (3261)
 #, c-format
@@ -4027,7 +4027,7 @@ msgstr "Skrij ikono v programski vrstici (Vroča tipka MORA biti aktivna)"
 
 #. Resource IDs: (6075)
 msgid "Hide Value"
-msgstr "Vrednost skrivanja"
+msgstr "Skrij vrednost"
 
 #. Resource IDs: (1397)
 msgid "Highlight changed entries"
@@ -4374,7 +4374,7 @@ msgstr "Uvoženo %d %s"
 #. Resource IDs: (3383)
 #, c-format
 msgid "In Headers(%ls)/In Entries("
-msgstr "V glavah(% ls)/V vnosih("
+msgstr "V glavah(%ls)/V vnosih("
 
 #. Resource IDs: (5595)
 msgid "Inactive"
@@ -4667,7 +4667,7 @@ msgstr "Ločilo vrstice v polju Opombe:"
 
 #. Resource IDs: (1152, 5912)
 msgid "List"
-msgstr "SeznamUredi seznam vnosov"
+msgstr "Seznam"
 
 #. Resource IDs: (34200 - Menu)
 msgid "List entries using this policy"
@@ -4703,7 +4703,7 @@ msgstr "Zakleni"
 
 #. Resource IDs: (65535)
 msgid "Lock password database "
-msgstr "Zakleni zbirko podatkov gesel"
+msgstr "Zakleni zbirko podatkov gesel "
 
 #. Resource IDs: (5113)
 msgid "Locking clears the memory but excludes undo and redo information that can still be used on unlocking of the database."
@@ -5275,7 +5275,7 @@ msgstr "Najden je bil eden ali več samodejno shranjenih dokumentov."
 
 #. Resource IDs: (3317)
 msgid "One or more of the filters stored in this database could not be read, and will not be available. They may have been created by a newer version of Password Safe.\n\nKeep them in the database for use with that version?\nIf you choose No, they will be removed the next time the database is saved."
-msgstr ""
+msgstr "Enega ali več filtrov, shranjenih v tej zbirki podatkov, ni bilo mogoče prebrati, zato ne bodo na voljo. Morda so bili ustvarjeni z novejšo različico Password Safe.\n\nAli jih želite obdržati v zbirki podatkov za uporabo s tisto različico?\nČe izberete Ne, bodo odstranjeni ob naslednjem shranjevanju zbirke podatkov."
 
 #. Resource IDs: (5732)
 msgid "One or more preferences have been changed. Are you sure you wish to cancel?"
@@ -5544,7 +5544,7 @@ msgstr "Dolžina gesla"
 
 #. Resource IDs: (5511)
 msgid "Password length is less than sum of 'at least' constraints"
-msgstr "Dolžina gesla je manjša od vsote 'vsaj' omejitve "
+msgstr "Dolžina gesla je manjša od vsote 'vsaj' omejitve"
 
 #. Resource IDs: (5293)
 #, c-format
@@ -5566,7 +5566,7 @@ msgstr "Password &Safe..."
 #. Resource IDs: (5715)
 #, c-format
 msgid "PasswordSafe V%d.%d.%d (Build %s) has had an error."
-msgstr "Password Safe različica %d.% d.% d (Izgradnja %s) je imel napako."
+msgstr "Password Safe različica %d.%d.%d (Izgradnja %s) je imel napako."
 
 #. Resource IDs: (5959)
 msgid "PasswordSafe..."
@@ -5853,7 +5853,7 @@ msgstr "Poročilo je ustvarjeno"
 #. Resource IDs: (3253)
 #, c-format
 msgid "Report of %ls function started at %ls"
-msgstr "Poročilo o funkciji %ls se je začelo pri % ls"
+msgstr "Poročilo o funkciji %ls se je začelo pri %ls"
 
 #. Resource IDs: (5849)
 msgid "Requested mode change failed"
@@ -5931,7 +5931,7 @@ msgstr "Romunščina (standardna)"
 #. Resource IDs: (5567)
 #, c-format
 msgid "Row %d is incomplete. Both Field and Criteria must be set."
-msgstr "Vrstica %d je končana. Oba Polje in Kriterij morata biti določena."
+msgstr "Vrstica %d je nepopolna. Oba Polje in Kriterij morata biti določena."
 
 #. Resource IDs: (5614)
 msgid "Row number"
@@ -6205,7 +6205,7 @@ msgstr "Srbščina (cirilica)"
 
 #. Resource IDs: (8271)
 msgid "Serbian (Latin)"
-msgstr "MadÅ¾arska (US)"
+msgstr "Srbščina (latinica)"
 
 #. Resource IDs: (8261)
 msgid "Sesotho sa Leboa"
@@ -6399,7 +6399,7 @@ msgstr "Prikaži uporabniško ime v drevesnem prikazu"
 
 #. Resource IDs: (6076)
 msgid "Show Value"
-msgstr "Show Value"
+msgstr "Prikaži vrednost"
 
 #. Resource IDs: (34106)
 msgid "Show Virtual Keyboard"
@@ -6479,7 +6479,7 @@ msgstr "Žal - vaša zahtevana vroča tipka je že uporabljena.\n\nTa funkcija j
 
 #. Resource IDs: (5712)
 msgid "Sorry but PasswordSafe has had a problem.\n\nMinimal diagnostic information has been written to file: \n\n\t'"
-msgstr "Žal, vendar je Password Safe imel težavo.\n\nNajmanjši diagnostični podatki so bili zapisani v datoteko:"
+msgstr "Žal, vendar je Password Safe imel težavo.\n\nNajmanjši diagnostični podatki so bili zapisani v datoteko: \n\n\t'"
 
 #. Resource IDs: (5507)
 msgid "Sorry, 'pronounceable' and 'easy-to-read' are not supported together"
@@ -6808,7 +6808,7 @@ msgstr "Zbirka podatkov:\n%s\n\nje očitno uporabljena z:\n%s%s.\n\nOdprem zbirk
 #. Resource IDs: (5235)
 #, c-format
 msgid "The database:\n%s\n\nis apparently being used by:\n%s%s.\n\nOpen the database for Read-Only, Read-Write, or Exit?\n\nNote: Choose \"Read-Write\" only if you are certain that the file isn't being used by anyone else,\nincluding another copy of Password Safe running on your machine."
-msgstr "Zbirka podatkov:\n%s\n\nje očitno bila uporabljena z:\n%s %s.\n\nOdprem zbirko podatkov za Samo-za-branje, Branje in pisanje ali zapustim??\n\nOpomba: Izberite \"Samo-za-branje\" le, če ste prepričani, da datoteke ne uporablja noben drug,\nvključno z drugo delujočo kopijo Safe Safe v vašem računalniku."
+msgstr "Zbirka podatkov:\n%s\n\nje očitno bila uporabljena z:\n%s%s.\n\nOdprem zbirko podatkov za Samo-za-branje, Branje in pisanje ali zapustim?\n\nOpomba: Izberite \"Branje-Pisanje\" le, če ste prepričani, da datoteke ne uporablja noben drug,\nvključno z drugo delujočo kopijo Password Safe v vašem računalniku."
 
 #. Resource IDs: (5775)
 #, c-format
@@ -7088,7 +7088,7 @@ msgstr "Odstotek prosojnosti okna.  0 % pomeni normalno povsem neprosojno in 100
 #. Resource IDs: (61710)
 #, c-format
 msgid "This program is linked to the missing export %Ts in the file %Ts. This machine may have an incompatible version of %Ts."
-msgstr "Ta program je povezan z manjkajočim izvozom% Ts v datoteko %Ts. Ta naprava ima morda nezdružljivo različico %Ts."
+msgstr "Ta program je povezan z manjkajočim izvozom %Ts v datoteko %Ts. Ta naprava ima morda nezdružljivo različico %Ts."
 
 #. Resource IDs: (61709)
 #, c-format
@@ -7957,7 +7957,7 @@ msgstr "\nE-pošta: "
 #. Resource IDs: (3052)
 #, c-format
 msgid "\nError in Password History for entry: »%ls»%ls»%ls»: "
-msgstr "\nNapaka v zgodovini gesla za vnos:»% ls»% ls»% ls»: "
+msgstr "\nNapaka v zgodovini gesla za vnos: »%ls»%ls»%ls»: "
 
 #. Resource IDs: (32109)
 msgid "\nExpand All"
