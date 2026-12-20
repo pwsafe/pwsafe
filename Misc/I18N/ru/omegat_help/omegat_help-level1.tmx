@@ -14806,8 +14806,8 @@
       <tuv lang="en-US">
         <seg>Recent Databases on File Menu rather than as a sub-menu</seg>
       </tuv>
-      <tuv lang="ru-RU" changeid="pm_kan" changedate="20190819T163837Z">
-        <seg>Отображать недавние контейнеры в меню Файл, а не в подменю</seg>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261220T165748Z">
+        <seg>Отображать недавние контейнеры в меню «Файл», а не в подменю</seg>
       </tuv>
     </tu>
     <tu>
@@ -20312,8 +20312,8 @@
       <tuv lang="en-US">
         <seg>To revert all shortcuts to their default values, click on 'Reset All Program Shortcuts'.</seg>
       </tuv>
-      <tuv lang="ru-RU" changeid="pm_kan" changedate="20140113T151411Z" creationid="pm_kan" creationdate="20140113T151353Z">
-        <seg>Для возврата всем действиям комбинаций клавиш, заданных по умолчанию, нажмите на кнопку «Сбросить горячие клавиши меню».</seg>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261220T165827Z" creationid="pm_kan" creationdate="20140113T151353Z">
+        <seg>Для возврата всем действиям комбинаций клавиш, заданных по умолчанию, нажмите на кнопку «Сброс всех клавиш меню».</seg>
       </tuv>
     </tu>
     <tu>
