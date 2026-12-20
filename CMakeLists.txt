@@ -107,6 +107,23 @@ if (NOT WIN32 OR WX_WINDOWS)
   find_package(wxWidgets COMPONENTS adv aui base core html REQUIRED)
   include(${wxWidgets_USE_FILE})
 
+  if (NOT WIN32 AND NOT APPLE)
+    # Some of the wxWidgets UI calls GTK directly, so it needs the
+    # development files of the GTK version wxWidgets was built with.
+    execute_process(COMMAND ${wxWidgets_CONFIG_EXECUTABLE} --query-toolkit
+                    OUTPUT_VARIABLE PWS_WX_TOOLKIT
+                    OUTPUT_STRIP_TRAILING_WHITESPACE)
+    if (PWS_WX_TOOLKIT STREQUAL "gtk3")
+      set(PWS_GTK_MODULE gtk+-3.0)
+    elseif (PWS_WX_TOOLKIT STREQUAL "gtk2")
+      set(PWS_GTK_MODULE gtk+-2.0)
+    endif ()
+    if (PWS_GTK_MODULE)
+      find_package(PkgConfig REQUIRED)
+      pkg_check_modules(GTK REQUIRED ${PWS_GTK_MODULE})
+    endif ()
+  endif ()
+
   if (NOT NO_VERCHECK)
     find_package(OpenSSL REQUIRED)
     include_directories(${OPENSSL_INCLUDE_DIR})
@@ -366,6 +383,10 @@ else ()
     target_link_libraries(pwsafe qrencode  ${CMAKE_REQUIRED_LIBRARIES})
   endif (NOT NO_QR)
   target_link_libraries(pwsafe ${wxWidgets_LIBRARIES} uuid Xtst X11 ${CURL_LIBS} ${MAGIC_LIBRARIES} ${CMAKE_REQUIRED_LIBRARIES})
+  if (PWS_GTK_MODULE)
+    target_include_directories(pwsafe SYSTEM PRIVATE ${GTK_INCLUDE_DIRS})
+    target_link_libraries(pwsafe ${GTK_LIBRARIES})
+  endif ()
 endif()
 
 # Installation stuff (for 'make install', but mainly for 'make package')

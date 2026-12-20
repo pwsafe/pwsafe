@@ -31,6 +31,7 @@ public:
 #if defined(__X__) || defined(__WXGTK__)
   void UsePrimarySelection(bool primary, bool clearOnChange=true);
 #endif
+  static void ForgetLostOwnership();
 private:
   Clipboard();
   ~Clipboard() {}

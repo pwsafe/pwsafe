@@ -108,6 +108,7 @@ mock "$@" install \
     dpkg \
     gcc-c++ \
     git \
+    gtk3-devel \
     libXt-devel \
     libXtst-devel \
     libcurl-devel \

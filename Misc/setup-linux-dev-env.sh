@@ -88,7 +88,7 @@ case "$DISTRO" in
         fi
         apt-get install -qy cmake fakeroot g++ gettext git libgtest-dev \
             libcurl4-openssl-dev libqrencode-dev  libssl-dev libuuid1 \
-            $LIBWXDEV libxerces-c-dev libxt-dev libxtst-dev \
+            $LIBWXDEV libgtk-3-dev libxerces-c-dev libxt-dev libxtst-dev \
             libykpers-1-dev libyubikey-dev make pkg-config uuid-dev zip \
             libmagic-dev ninja-build
         # dpkg-sig is nice-to-have, not available on debian testing?
@@ -102,18 +102,18 @@ case "$DISTRO" in
             LIBWXBASE="wxBase-devel"
             LIBWXGTK="wxGTK-devel"
         fi
-        dnf -y install cmake file-devel gcc-c++ git gtest-devel libXt-devel libXtst-devel \
+        dnf -y install cmake file-devel gcc-c++ git gtest-devel gtk3-devel libXt-devel libXtst-devel \
         libcurl-devel libuuid-devel libyubikey-devel ninja-build \
         make openssl-devel rpmdevtools rpm-sign $LIBWXBASE $LIBWXGTK xerces-c-devel \
         ykpers-devel qrencode-devel
     ;;
     arch|manjarolinux)
-        pacman -S --noconfirm base-devel cmake file git libxt ninja qrencode wxwidgets-gtk3 \
+        pacman -S --noconfirm base-devel cmake file git gtk3 libxt ninja qrencode wxwidgets-gtk3 \
         xerces-c yubikey-personalization zip
     ;;
     opensuse*)
         zypper --non-interactive install cmake file-devel fakeroot gcc-c++ \
-        gettext-tools git gtest libcurl-devel libmagic1 libopenssl-devel \
+        gettext-tools git gtest gtk3-devel libcurl-devel libmagic1 libopenssl-devel \
         libuuid-devel libxerces-c-devel libXt-devel libXtst-devel libykpers-devel \
         libyubikey-devel make ninja qrencode-devel rpmdevtools wxWidgets-3_2-devel zip
     ;;
