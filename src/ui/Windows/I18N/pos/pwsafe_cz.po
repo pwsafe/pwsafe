@@ -6,12 +6,13 @@
 #, fuzzy
 msgid ""
 msgstr ""
-"Project-Id-Version: PACKAGE VERSION\n"
+"Project-Id-Version: Password Safe\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 1900-01-01 00:00+0000\n"
-"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
-"Language-Team: LANGUAGE <LL@li.org>\n"
+"PO-Revision-Date: 2026-12-20 08:20+0200\n"
+"Last-Translator: Milan Zabka <milan@zabka.top>\n"
+"Language-Team: \n"
+"Language: cs\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
@@ -333,32 +334,32 @@ msgstr ""
 # If you do not want to change an Accelerator Key, copy msgid to msgstr
 #. Resource IDs: (3263)
 msgid "  All Password History ignored."
-msgstr "  Ignoruj historii hesel"
+msgstr "  Veškerá historie hesel ignorována."
 
 #. Resource IDs: (3040)
 msgid "  Field is too long."
-msgstr "  Pole je dlouhé"
+msgstr "  Pole je dlouhé."
 
 #. Resource IDs: (3039)
 msgid "  Field is too short."
-msgstr "  Pole je krátké"
+msgstr "  Pole je krátké."
 
 #. Resource IDs: (3069)
 msgid "  Field length is incorrect."
-msgstr " Délka řetězce není správná"
+msgstr " Délka pole není správná."
 
 #. Resource IDs: (3037)
 msgid "  Invalid date/time value."
-msgstr " Chybné datum/čas"
+msgstr " Chybné datum/čas."
 
 #. Resource IDs: (3041)
 msgid "  Invalid field separator character found - only a single blank is allowed between fields."
-msgstr " Chybný separátor polí - je povolena jen prázdná mezera"
+msgstr " Chybný oddělovač polí - je povolena jen jedna mezera."
 
 #. Resource IDs: (3034)
 #, c-format
 msgid "  Invalid header: '%ls' (must be 5 hexadecimal characters)."
-msgstr " Chybná hlavička: '%ls' (smí být 5 hexadecimalních znaků)."
+msgstr " Chybná hlavička: '%ls' (musí být 5 hexadecimalních znaků)."
 
 #. Resource IDs: (3036)
 #, c-format
@@ -367,16 +368,16 @@ msgstr "Chybný počet uložených hesel %d."
 
 #. Resource IDs: (3070)
 msgid "  Invalid password length found (differs from length of following password)."
-msgstr "  Chybná délka hesla - odlišná od následujícího hesla"
+msgstr "  Chybná délka hesla - odlišná od následujícího hesla."
 
 #. Resource IDs: (3038)
 msgid "  Invalid password length found (not a hexadecimal number)."
-msgstr "  Chybná délka hesla - (není hexadecimální číslo)"
+msgstr "  Chybná délka hesla - (není hexadecimální číslo)."
 
 #. Resource IDs: (3035)
 #, c-format
 msgid "  Invalid status value: %d (must be either 0 or 1)."
-msgstr "  Invalid status value: %d (must be either 0 or 1)."
+msgstr "  Chybná hodnota stavu: %d (musí být 0 nebo 1)."
 
 #. Resource IDs: (5367)
 msgid " 'AutoType'"
@@ -416,7 +417,7 @@ msgstr " 'Poznámky'"
 
 #. Resource IDs: (5691)
 msgid " 'Password Expiry Time Interval'"
-msgstr " 'Perioda vypršení hesla'"
+msgstr " 'Interval vypršení hesla'"
 
 #. Resource IDs: (5371)
 msgid " 'Password Expiry Time'"
@@ -432,7 +433,7 @@ msgstr " 'Čas modifikace hesla'"
 
 #. Resource IDs: (5509)
 msgid " 'Password Policy'"
-msgstr " 'Politika tvorby hesla'"
+msgstr " 'Politika tvorby hesel'"
 
 #. Resource IDs: (5364)
 msgid " 'Password'"
@@ -448,7 +449,7 @@ msgstr " 'Čas úpravy záznamu'"
 
 #. Resource IDs: (5655)
 msgid " 'Run Command'"
-msgstr " 'Spusť příkaz'"
+msgstr " 'Spustit příkaz'"
 
 #. Resource IDs: (5874)
 msgid " 'Shift+DCA'"
@@ -472,7 +473,7 @@ msgstr " 'Uživatel'"
 
 #. Resource IDs: (5864)
 msgid " 'protected'"
-msgstr " 'chráněno'"
+msgstr " 'zamčeno'"
 
 #. Resource IDs: (5843)
 msgid " 'symbols'"
@@ -541,7 +542,7 @@ msgstr " [Proces ID=%ls]"
 
 #. Resource IDs: (5651)
 msgid "! Edit externally"
-msgstr "! uprav externě"
+msgstr "! Upravit externě"
 
 #. Resource IDs: (5877)
 #, c-format
@@ -574,7 +575,7 @@ msgstr "#jméno"
 
 #. Resource IDs: (1256)
 msgid "#unkflds"
-msgstr "#unkflds"
+msgstr "#neznámé"
 
 #. Resource IDs: (1255)
 msgid "#uuid"
@@ -665,7 +666,7 @@ msgstr "%d položek"
 #. Resource IDs: (5275)
 #, c-format
 msgid "%d of %d matches."
-msgstr "%d z %d odpovídá."
+msgstr "%d z %d se shoduje."
 
 #. Resource IDs: (5609)
 #, c-format
@@ -725,7 +726,7 @@ msgstr "%ls, Název=\"%ls\", Uživatel=\"%ls\" existuje v databázi nebo importo
 #. Resource IDs: (3032)
 #, c-format
 msgid "%ls\n\nThe configuration file will not be used."
-msgstr "%ls\n\nNastavení nelze použít."
+msgstr "%ls\n\nKonfigurační soubor nelze použít."
 
 #. Resource IDs: (5878)
 #, c-format
@@ -760,7 +761,7 @@ msgstr "%s Buď zkuste uložit databázi s jiným jménem nebo ukončete bez ulo
 #. Resource IDs: (5318)
 #, c-format
 msgid "%s \n\nCan't open file. Please choose another."
-msgstr "%s \n\nSoubor nelze otevřít. Vyber jiný."
+msgstr "%s \n\nSoubor nelze otevřít. Vyberte jiný."
 
 #. Resource IDs: (5865)
 #, c-format
@@ -851,7 +852,7 @@ msgstr "&Přidat"
 
 #. Resource IDs: (32051 - Menu, 32051 - MenuEx)
 msgid "&Add Entry..."
-msgstr "&Přidej záznam..."
+msgstr "&Přidat záznam..."
 
 #. Resource IDs: (32139 - MenuEx)
 msgid "&Add/Edit Font"
@@ -859,7 +860,7 @@ msgstr "Písmo pro &Přidat/Upravit"
 
 #. Resource IDs: (1026, 1306)
 msgid "&Apply"
-msgstr "&Aplikovat"
+msgstr "&Použít"
 
 #. Resource IDs: (32114 - MenuEx)
 msgid "&Apply current"
@@ -867,11 +868,11 @@ msgstr "&Použít aktuální"
 
 #. Resource IDs: (1357)
 msgid "&Autotype:"
-msgstr "&Automatické zadávání:"
+msgstr "&Autotype řetězec:"
 
 #. Resource IDs: (32072 - Menu, 32072 - MenuEx, 5297)
 msgid "&Browse to URL"
-msgstr "&Jdi na odkaz"
+msgstr "&Otevřít adresu"
 
 #. Resource IDs: (32151 - MenuEx)
 msgid "&Change Master Password..."
@@ -883,7 +884,7 @@ msgstr "&Tradiční vzhled lišty"
 
 #. Resource IDs: (32252 - Menu)
 msgid "&Clear Recent History"
-msgstr "&Vymaž historii"
+msgstr "&Vymazat historii"
 
 #. Resource IDs: (32008 - MenuEx)
 msgid "&Clear Recently Opened List"
@@ -891,7 +892,7 @@ msgstr "&Vymazat seznam nedávno otevřených"
 
 #. Resource IDs: (5606)
 msgid "&Clear current"
-msgstr "&Vymazat aktuální"
+msgstr "&Zrušit aktuální"
 
 #. Resource IDs: (2, 32004 - Menu, 32004 - MenuEx)
 msgid "&Close"
@@ -931,7 +932,7 @@ msgstr "&Smazat skupinu"
 
 #. Resource IDs: (5302)
 msgid "&Delete from Recent Entry List"
-msgstr "&Smazat nedávno vložené"
+msgstr "&Smazat ze seznamu nedávných položek"
 
 #. Resource IDs: (1015, 1038)
 msgid "&Don't ask me again"
@@ -943,11 +944,11 @@ msgstr "&Nepřipomínej znovu"
 
 #. Resource IDs: (65535)
 msgid "&Double-Click Action:"
-msgstr "Dvojklik:"
+msgstr "Akce po &dvojkliku:"
 
 #. Resource IDs: (65535)
 msgid "&Double-Click\nAction:"
-msgstr "Dvojklik:"
+msgstr "Akce po &dvojkliku:"
 
 #. Resource IDs: (32107 - MenuEx)
 msgid "&Dragbar visible"
@@ -955,11 +956,11 @@ msgstr "&Přetahovací lišta viditelná"
 
 #. Resource IDs: (32063 - Menu, 32063 - MenuEx)
 msgid "&Duplicate Entry"
-msgstr "&Duplikuj záznam"
+msgstr "&Duplikovat záznam"
 
 #. Resource IDs: (32087 - Menu)
 msgid "&Duplicate Group"
-msgstr "&Duplikuj skupinu"
+msgstr "&Duplikovat skupinu"
 
 #. Resource IDs: (1356)
 msgid "&E-mail:"
@@ -971,7 +972,7 @@ msgstr "&Upravit"
 
 #. Resource IDs: (32082 - Menu, 32082 - MenuEx)
 msgid "&Edit Base entry"
-msgstr "&Uprav základní záznam"
+msgstr "&Upravit základní záznam"
 
 #. Resource IDs: (1346)
 msgid "&Export"
@@ -1003,7 +1004,7 @@ msgstr "&Font:"
 
 #. Resource IDs: (1025)
 msgid "&Generate"
-msgstr "&Generuj"
+msgstr "&Generovat"
 
 #. Resource IDs: (32079 - Menu, 32079 - MenuEx)
 msgid "&Go to Base entry"
@@ -1015,7 +1016,7 @@ msgstr "&Nápověda"
 
 #. Resource IDs: (5246, 61457)
 msgid "&Hide"
-msgstr "&Skryj"
+msgstr "&Skrýt"
 
 #. Resource IDs: (5730)
 msgid "&Ignore"
@@ -1175,7 +1176,7 @@ msgstr "&Resetovat"
 
 #. Resource IDs: (32254 - Menu)
 msgid "&Restore"
-msgstr "&Obnov"
+msgstr "&Obnovit"
 
 #. Resource IDs: (5729)
 msgid "&Retry"
@@ -1183,15 +1184,15 @@ msgstr "&Opakuj"
 
 #. Resource IDs: (1358)
 msgid "&Run Cmd:"
-msgstr "&Spusť příkaz:"
+msgstr "&Spustit příkaz:"
 
 #. Resource IDs: (32077 - Menu, 32077 - MenuEx, 5656)
 msgid "&Run Command"
-msgstr "&Spusť příkaz"
+msgstr "&Spustit příkaz"
 
 #. Resource IDs: (32005 - MenuEx)
 msgid "&Save"
-msgstr "&Ulož"
+msgstr "&Uložit"
 
 #. Resource IDs: (1)
 msgid "&Save to Disk"
@@ -1203,7 +1204,7 @@ msgstr "&Hledej"
 
 #. Resource IDs: (1404)
 msgid "&Select"
-msgstr "&Vyber"
+msgstr "&Vybrat"
 
 #. Resource IDs: (5722)
 msgid "&Send Email"
@@ -1215,15 +1216,15 @@ msgstr "&Nastav aktuální"
 
 #. Resource IDs: (65535)
 msgid "&Shift Double-Click Action:"
-msgstr ""
+msgstr "Akce po dvojkliku se S&hift:"
 
 #. Resource IDs: (65535)
 msgid "&Shift Double-Click\nAction:"
-msgstr ""
+msgstr "Akce po dvojkliku\n se S&hift:"
 
 #. Resource IDs: (1014, 5245)
 msgid "&Show"
-msgstr "&Zobraz"
+msgstr "&Zobrazit"
 
 #. Resource IDs: (1090)
 msgid "&Size:"
@@ -1263,7 +1264,7 @@ msgstr "Neuložené změny"
 
 #. Resource IDs: (1352, 65535)
 msgid "&Username:"
-msgstr "&Uživatelské jméno:"
+msgstr "&Jméno:"
 
 #. Resource IDs: (32125 - MenuEx)
 msgid "&Validate"
@@ -1283,11 +1284,11 @@ msgstr "Zobrazit &přílohu"
 
 #. Resource IDs: (32053 - MenuEx)
 msgid "&View Entry..."
-msgstr "&Zobraz záznam..."
+msgstr "&Zobrazit záznam..."
 
 #. Resource IDs: (5546)
 msgid "&View Report"
-msgstr "&Zobraz zprávu"
+msgstr "&Zobrazit zprávu"
 
 #. Resource IDs: (32126 - MenuEx)
 msgid "&Virtual Keyboard Font"
@@ -1319,15 +1320,15 @@ msgstr "'Kombinace Alt Gr' (pravý Alt) "
 
 #. Resource IDs: (1444)
 msgid "'Browse to URL' copies password to clipboard"
-msgstr "'Jdi na odkaz' zkopíruje heslo do schránky"
+msgstr "'Otevřít adresu' zkopíruje heslo do schránky"
 
 #. Resource IDs: (5645)
 msgid "'Clear Clipboard on Minimize' and Double Click Action 'Copy Password and Minimize' conflict. Change one or both."
-msgstr "\"Vymazat schránku při minimalizaci\" a dvojklik akce \"Kopírovat heslo a minimalizovat\" konflikt. Změňte jedno nebo obě."
+msgstr "'Vymazat schránku při minimalizaci' a akce po dvojkliku 'Kopírovat heslo a minimalizovat' jsou v konfliktu. Změňte jedno nebo obě."
 
 #. Resource IDs: (5714)
 msgid "'\n\nIf you would like to report this error, please reply 'Yes' below and upload this file to your Bug Report. If you reply 'No', the file will be deleted.\n\nThe diagnostic information in this file does not include any of your personal data nor any information from the database open at the time of the error.\n\nHowever, if you prefer (and the problem is repeatable with a test database), you may send us that minidump file as well as the test database.\n\nThank you for your help to improve PasswordSafe."
-msgstr "'\n\nCcete-li ohlásit chybu, stiskněte  'Ano' a odešlete report do hlášení. Při stisku 'Ne', bude soubor smazán.\n\nDiagnostické informace v tomto souboru neobsahují žádná osobní data ani informace z databáze otevřené v době, kdy došlo k chybě.\n\nJestliže se problém opakuje i s testovací databází, můžete seslat výpis paměti minidump a testovací databázi.\n\nDěkujeme za pomoc při zlepšování Password Safe."
+msgstr "'\n\nChcete-li ohlásit chybu, stiskněte 'Ano' a odešlete report do hlášení. Při stisku 'Ne', bude soubor smazán.\n\nDiagnostické informace v tomto souboru neobsahují žádná osobní data ani informace z databáze otevřené v době, kdy došlo k chybě.\n\nJestliže se problém opakuje i s testovací databází, můžete seslat výpis paměti minidump a testovací databázi.\n\nDěkujeme za pomoc při zlepšování Password Safe."
 
 #. Resource IDs: (65535)
 msgid "(Also used to replace periods in Title field)"
@@ -1335,7 +1336,7 @@ msgstr "(Také používáno k nahrazování teček v poli Název)"
 
 #. Resource IDs: (65535)
 msgid "(Double-click an entry to edit it. Entries in italics are protected and need to be unprotected first.)"
-msgstr "(Poklepáním na záznam ji upravíte. Záznamy psané kurzívou jsou zamknuté a musí být nejprve nechráněné.)"
+msgstr "(Poklepáním na záznam ji upravíte. Záznamy psané kurzívou jsou uzamčené a je třeba je nejprve odemknout.)"
 
 #. Resource IDs: (5957)
 msgid "(Empty)"
@@ -1343,11 +1344,11 @@ msgstr "(Prázdný)"
 
 #. Resource IDs: (1097)
 msgid "(Requires a restart of PasswordSafe to take effect.)"
-msgstr "(Vyžaduje restart programu.)"
+msgstr "(vyžaduje restart programu)"
 
 #. Resource IDs: (65535)
 msgid "(Restart of PasswordSafe required to enable.)"
-msgstr "(K povolení je nutné restartovat PasswordSafe.)"
+msgstr "(K aktivaci je nutné restartovat Password Safe)"
 
 #. Resource IDs: (1285, 1287, 1289, 1291)
 msgid "(at least"
@@ -1355,11 +1356,11 @@ msgstr "(minimálně"
 
 #. Resource IDs: (3310, 5524)
 msgid "(case insensitive)"
-msgstr "(citlivý na velikosta znaku)"
+msgstr "(ignorující velikost písmen)"
 
 #. Resource IDs: (3311, 5525)
 msgid "(case sensitive)"
-msgstr "(citlivý na velikost znaku)"
+msgstr "(citlivý na velikost písmen)"
 
 #. Resource IDs: (6070, 6080, 6090)
 msgid "(state error)"
@@ -1384,7 +1385,7 @@ msgstr "- Název byl změněn na: '%ls'"
 
 #. Resource IDs: (8200)
 msgid "- Physical -"
-msgstr "- Fyzický -"
+msgstr "- Fyzická -"
 
 #. Resource IDs: (3257)
 msgid "--------------------------------------------------------------------------------"
@@ -1460,15 +1461,15 @@ msgstr "10"
 
 #. Resource IDs: (8081, 8167)
 msgid "101 Keys"
-msgstr "101 Kláves"
+msgstr "101 kláves"
 
 #. Resource IDs: (8082, 8168)
 msgid "102 Keys"
-msgstr "102 Kláves"
+msgstr "102 kláves"
 
 #. Resource IDs: (8083, 8169)
 msgid "106 Keys"
-msgstr "106 Kláves"
+msgstr "106 kláves"
 
 #. Resource IDs: (8040)
 msgid "11"
@@ -1725,7 +1726,7 @@ msgstr "Skryté heslo je také třeba zadat do pole Potvrď heslo. Pokud není s
 
 #. Resource IDs: (5861)
 msgid "A red and white indicator means that a filter is active\n(if showing, double click to clear filter)"
-msgstr "Červená a bílá indikace znamená, že filtr je aktivní \n(pro deaktivaci použij dvouklik)"
+msgstr "Červená a bílá indikace znamená, že filtr je aktivní\n(pro vypnutí použij dvouklik)"
 
 #. Resource IDs: (61474)
 msgid "A required resource was unavailable."
@@ -1758,23 +1759,23 @@ msgstr "Aktivní"
 
 #. Resource IDs: (32051 - Menu)
 msgid "Add &Entry"
-msgstr "Přidej &záznam"
+msgstr "Přidat &záznam"
 
 #. Resource IDs: (32064 - Menu)
 msgid "Add &Group"
-msgstr "Přidej &skupinu"
+msgstr "Přidat &skupinu"
 
 #. Resource IDs: (5698)
 msgid "Add Entry"
-msgstr "Přidej záznam"
+msgstr "Přidat záznam"
 
 #. Resource IDs: (32064 - MenuEx)
 msgid "Add Group"
-msgstr "Přidej skupinu"
+msgstr "Přidat skupinu"
 
 #. Resource IDs: (5914)
 msgid "Add a New Database Named Password Policy"
-msgstr "Stanov politiku tvorby hesla pro databázi"
+msgstr "Přidat novou vlastní politiku hesel"
 
 #. Resource IDs: (466, 504)
 msgid "Additional"
@@ -1874,7 +1875,7 @@ msgstr "Všechny soubory (*.*)|*.*||"
 
 #. Resource IDs: (1333)
 msgid "Allow multiple instances (requires all instances to be restarted)"
-msgstr "Povolit více spuštěných instancí programu (vyžaduje restart programu)"
+msgstr "Povolit více spuštěných instancí programu (vyžaduje restart)"
 
 #. Resource IDs: (3504)
 msgid "Allowed characters are a-z, 2-7, space and dash"
@@ -1922,7 +1923,7 @@ msgstr "Alias nesmí odkazovat sám na sebe!"
 
 #. Resource IDs: (5251)
 msgid "An entry or shortcut with the same Group, Title and Username already exists."
-msgstr "Záznam nebo odkaz se stejnou skupinou, názvem a uživatelským jménem již existuje."
+msgstr "Záznam nebo zástupce se stejnou skupinou, názvem a uživatelským jménem již existuje."
 
 #. Resource IDs: (6107)
 msgid "An error occurred obtaining the authentication code."
@@ -1969,11 +1970,11 @@ msgstr "Výchozí nastavení aplikace (%s)"
 
 #. Resource IDs: (1216, 5644)
 msgid "Apply"
-msgstr "Aplikuj"
+msgstr "Použít"
 
 #. Resource IDs: (1489)
 msgid "Apply these changes to Protected Entries (if required)."
-msgstr "Aplikuj tyto změny na chráněné záznamy (pokud potřeba)."
+msgstr "Použít tyto změny na uzamčené záznamy (pokud je potřeba)"
 
 #. Resource IDs: (8201)
 msgid "Arabic (101)"
@@ -2001,7 +2002,7 @@ msgstr "Vzhledem k tomu, že znak dvojitých uvozovek slouží k ohraničení ce
 
 #. Resource IDs: (5292)
 msgid "At least one type of character (lowercase, uppercase, digits,\nsymbols, hexadecimal) must be permitted."
-msgstr "Musí být povolen alespoň jeden znak z následujících: malá a valká písmena, číslice,symbol, hexadecimalní znak."
+msgstr "Musí být povolen alespoň jeden znak z následujících: malá a velká písmena, číslice, symboly, hexadecimalní znak."
 
 #. Resource IDs: (538, 539, 5986)
 msgid "Attachment"
@@ -2200,23 +2201,23 @@ msgstr "Prohlížet"
 
 #. Resource IDs: (4001)
 msgid "Browse to URL"
-msgstr "Jdi na adresu"
+msgstr "Otevřít adresu"
 
 #. Resource IDs: (32073 - Menu, 5666)
 msgid "Browse to URL + &AutoType"
-msgstr "Jdi na adresu + &Automaticky zadej"
+msgstr "Otevřít adresu + &Automaticky zadej"
 
 #. Resource IDs: (32073 - MenuEx)
 msgid "Browse to URL + AutoType"
-msgstr "Jdi na adresu + Automaticky zadej"
+msgstr "Otevřít adresu + Automaticky zadej"
 
 #. Resource IDs: (4008)
 msgid "Browse to URL + Autotype"
-msgstr "Jdi na adresu + Automaticky zadej"
+msgstr "Otevřít adresu + Automaticky zadej"
 
 #. Resource IDs: (32074 - Menu, 32074 - MenuEx, 5679)
 msgid "Browse to URL w/Alt Browser"
-msgstr "Přejít na adresu URL s prohlížečem Alt"
+msgstr "Otevřít adresu URL s alt. prohlížečem"
 
 #. Resource IDs: (65535)
 msgid "Browser Command Line parameters:"
@@ -2248,7 +2249,7 @@ msgstr "Bytů"
 
 #. Resource IDs: (32065 - Menu, 32065 - MenuEx)
 msgid "C&lear Clipboard"
-msgstr "V&ymaž schránku"
+msgstr "V&ymazat schránku"
 
 #. Resource IDs: (1174)
 msgid "C&opy All"
@@ -2290,7 +2291,7 @@ msgstr "Může upozornit pouze mezi %d a %d dny před vypršením hesla"
 #. Resource IDs: (3345)
 #, c-format
 msgid "Can't find XML Schema Definition file (%ls) in your PasswordSafe Application Directory.\nCopy it from your installation file, or re-install PasswordSafe."
-msgstr "Nelze najít soubor definice schématu XML (%ls) v adresáři aplikace PasswordSafe.\nZkopírujte jej z instalačního souboru nebo znovu nainstalujte aplikaci PasswordSafe."
+msgstr "Nelze najít soubor definice schématu XML (%ls) v adresáři aplikace Password Safe.\nZkopírujte jej z instalačního souboru nebo znovu nainstalujte aplikaci Password Safe."
 
 #. Resource IDs: (3320)
 msgid "Can't obtain the schema version."
@@ -2323,7 +2324,7 @@ msgstr "Nemůže být větší než %d"
 
 #. Resource IDs: (3019)
 msgid "Cannot create lock file - no permission in directory?"
-msgstr "Nemohu zamknout soubor - žádná oprávnění v adresáři?"
+msgstr "Nelze vytvořit zámkový soubor - žádná oprávnění v adresáři?"
 
 #. Resource IDs: (5866)
 msgid "Cannot create missing directories in path to the export file."
@@ -2363,19 +2364,19 @@ msgstr "Hledání citlivé na velikost písmen"
 
 #. Resource IDs: (5846)
 msgid "Chan&ge to R-O"
-msgstr "&Změň na R-O"
+msgstr "&Změnit na R-O"
 
 #. Resource IDs: (5845)
 msgid "Chan&ge to R/W"
-msgstr "&Změň na R/W"
+msgstr "&Změnit na R/W"
 
 #. Resource IDs: (32116 - PopupMenuEx)
 msgid "Change &Font"
-msgstr "Změň &písmo"
+msgstr "Změnit &písmo"
 
 #. Resource IDs: (32158 - PopupMenuEx)
 msgid "Change &Language"
-msgstr "Změň &jazyk"
+msgstr "Změnit &jazyk"
 
 #. Resource IDs: (5579)
 msgid "Change Date"
@@ -2400,15 +2401,15 @@ msgstr "Změnit stav od posledního uložení:\n* označuje, že databáze byla 
 
 #. Resource IDs: (5913)
 msgid "Change/View Database Default Password Policy"
-msgstr "Změň/zobraz výchozí politiku hesel"
+msgstr "Změnit/zobrazit výchozí politiku hesel"
 
 #. Resource IDs: (5915)
 msgid "Change/View a Database Named Password Policy"
-msgstr "Změň/zobraz vlastní politiku hesel"
+msgstr "Změnit/zobrazit vlastní politiku hesel"
 
 #. Resource IDs: (5881)
 msgid "Change/View selected Named Password Policy or the database default policy"
-msgstr "Změň/zobraz vybranou vlastní politiku hesel nebo výchozí politiku hesel"
+msgstr "Změnit/zobrazit vybranou vlastní politiku hesel nebo výchozí politiku hesel"
 
 #. Resource IDs: (1187)
 msgid "Changes to existing entries will be applied on pressing OK."
@@ -2416,7 +2417,7 @@ msgstr "Změny budou na existující záznamy aplikovány při stisku OK."
 
 #. Resource IDs: (5120)
 msgid "Changing the password of an alias will break the link to its base entry."
-msgstr "Změna hesla aliasu přeruší odkaz na jeho základní záznam."
+msgstr "Změna hesla aliasu přeruší propojení na jeho základní záznam."
 
 #. Resource IDs: (3359)
 msgid "Characters present between end of index ']' and '}'"
@@ -2424,7 +2425,7 @@ msgstr "Znaky přítomné mezi koncem indexu ']' a '}'"
 
 #. Resource IDs: (62178)
 msgid "Check"
-msgstr "Ověř"
+msgstr "Ověřte"
 
 #. Resource IDs: (8325)
 msgid "Chinese Bopomofo"
@@ -2488,15 +2489,15 @@ msgstr "Vyprázdni zásobník"
 
 #. Resource IDs: (145)
 msgid "Clear Clipboard"
-msgstr "Vyprázdni schránku"
+msgstr "Vymazat schránku"
 
 #. Resource IDs: (32302 - MenuEx)
 msgid "Clear Find"
-msgstr "Vymaž hledání"
+msgstr "Vymazat hledání"
 
 #. Resource IDs: (1141)
 msgid "Clear History"
-msgstr "Vymaž historii"
+msgstr "Vymazat historii"
 
 #. Resource IDs: (6032)
 msgid "Clear Recent Safe list"
@@ -2504,15 +2505,15 @@ msgstr "Vymaž seznam nedávných databází"
 
 #. Resource IDs: (1062)
 msgid "Clear clipboard upon exit"
-msgstr "Vymaž schránku před ukončením"
+msgstr "Vymazat schránku před ukončením aplikace"
 
 #. Resource IDs: (1061)
 msgid "Clear clipboard upon minimize"
-msgstr "Vymaž schránku při minimalizaci"
+msgstr "Vymazat schránku při minimalizaci"
 
 #. Resource IDs: (1488)
 msgid "Clear password history for ALL entries"
-msgstr "Vymaž histori hesel pro VŠECHNY záznamy"
+msgstr "Vymazat historii hesel pro VŠECHNY záznamy"
 
 #. Resource IDs: (1457, 6000)
 msgid "Click button, then touch your YubiKey"
@@ -2568,7 +2569,7 @@ msgstr "Klikni pro rozbalení a zkopírování do schránky, Ctrl+klik kopíruj 
 
 #. Resource IDs: (5669)
 msgid "Click to go to link, Ctrl+Click to go and Autotype"
-msgstr "Klikni pro přechod na odkaz, Ctrl-klik pro přechod a automatické zadání."
+msgstr "Klikni pro přechod na adresu, Ctrl-klik pro přechod a automatické zadání."
 
 #. Resource IDs: (5616)
 msgid "Click to insert a new row below"
@@ -2640,7 +2641,7 @@ msgstr "Zavři"
 
 #. Resource IDs: (32301 - MenuEx)
 msgid "Close Find Bar"
-msgstr "Zavři hledání"
+msgstr "Zavřít lištu hledání"
 
 #. Resource IDs: (32110 - MenuEx)
 msgid "Collapse All"
@@ -2668,7 +2669,7 @@ msgstr "Porovnej"
 
 #. Resource IDs: (5358)
 msgid "Compare Complete"
-msgstr "Porovnej vše"
+msgstr "Porovnání je dokončeno"
 
 #. Resource IDs: (115)
 msgid "Compare Database Results"
@@ -2681,7 +2682,7 @@ msgstr "Porovnání je dokončeno pro aktuální databázi:\n\t %ls\n a:\n\t %ls
 
 #. Resource IDs: (32092 - Menu, 32092 - MenuEx)
 msgid "Compare entries..."
-msgstr "Porovnej záznamy..."
+msgstr "Porovnat záznamy..."
 
 #. Resource IDs: (32019 - MenuEx)
 msgid "Compare..."
@@ -2739,7 +2740,7 @@ msgstr "Stav konfigurace"
 
 #. Resource IDs: (5469)
 msgid "Confirm Close Dialog"
-msgstr "Potvrdit ukončovací dialog"
+msgstr "Potvrdit uzavření databáze"
 
 #. Resource IDs: (1021)
 msgid "Confirm copy of password to clipboard"
@@ -2779,7 +2780,7 @@ msgstr "Potvrdit synchronizaci těchto záznamů z %s do %s?\n\nVybraná pole bu
 
 #. Resource IDs: (5287)
 msgid "Confirm to delete the current user's PasswordSafe configuration from the Windows registry.\n\n"
-msgstr "Potvrďte, že chcete odstranit konfiguraci PasswordSafe aktuálního uživatele z registru Windows.\n\n"
+msgstr "Potvrďte, že chcete odstranit konfiguraci Password Safe aktuálního uživatele z registru Windows.\n\n"
 
 #. Resource IDs: (1505, 65535)
 msgid "Confirmation:"
@@ -2809,7 +2810,7 @@ msgstr "Kopíruj &Uživatelské jméno do schránky"
 
 #. Resource IDs: (1174)
 msgid "Copy All"
-msgstr "Kopíruj vše"
+msgstr "Zkopírovat vše"
 
 #. Resource IDs: (32100 - Menu, 32100 - MenuEx)
 msgid "Copy Aut&h Code to Clipboard"
@@ -2917,7 +2918,7 @@ msgstr "Nemohu uložit databázi, proveď manuálně."
 
 #. Resource IDs: (32078 - Menu, 32078 - MenuEx)
 msgid "Create &Shortcut"
-msgstr "Vytvoř &odkaz"
+msgstr "Vytvořit &zástupce..."
 
 #. Resource IDs: (3044)
 #, c-format
@@ -2926,19 +2927,19 @@ msgstr "Vytvořit SchemaCache60 Error 0x%08X během %ls."
 
 #. Resource IDs: (117, 32272 - Menu)
 msgid "Create Shortcut"
-msgstr "Vytvoř odkaz"
+msgstr "Vytvořit zástupce"
 
 #. Resource IDs: (5880)
 msgid "Create a new Password Policy"
-msgstr "Vytvoř nová pravidla pro tvorbu hesla"
+msgstr "Vytvořit nová pravidla pro tvorbu hesla"
 
 #. Resource IDs: (1199)
 msgid "Create intermediate backups (.ibak) before saving"
-msgstr "Vytvoř zálohu (.ibak) před ukončením"
+msgstr "Vytvořit zálohu (.ibak) před uložením"
 
 #. Resource IDs: (32308 - MenuEx)
 msgid "Create report of previous Find search"
-msgstr "Zobraz výsledek předchozího hledání"
+msgstr "Zobrazit zprávu z předchozího hledání"
 
 #. Resource IDs: (5227)
 msgid "Created"
@@ -3027,11 +3028,11 @@ msgstr "Vlastní hodnota zkopírována "
 
 #. Resource IDs: (32155 - MenuEx)
 msgid "Customize &Main Toolbar"
-msgstr "Upravit &hlavní nástrojovou lištu"
+msgstr "Upravit &nástrojovou lištu"
 
 #. Resource IDs: (32155 - Menu)
 msgid "Customize Main Toolbar"
-msgstr "Upravit hlavní nástrojovou lištu"
+msgstr "Upravit nástrojovou lištu"
 
 #. Resource IDs: (8203)
 msgid "Czech"
@@ -3149,7 +3150,7 @@ msgstr "Výchozí počet uložených hesel v historii musí být mezi %d a %d."
 
 #. Resource IDs: (1447)
 msgid "Default password expiration (days)"
-msgstr "Vypršení platnosti výchozího hesla (dny)"
+msgstr "Výchozí platnost hesla (dny)"
 
 #. Resource IDs: (65535)
 msgid "Default:"
@@ -3227,7 +3228,7 @@ msgstr "Vznikla vyjímka: %1"
 
 #. Resource IDs: (138, 1599, 506)
 msgid "Display"
-msgstr "Zobraz"
+msgstr "Vzhled"
 
 #. Resource IDs: (32099 - Menu, 32099 - MenuEx)
 msgid "Display Auth Code"
@@ -3247,7 +3248,7 @@ msgstr "Zobrazení nastavení zásad nebo vypsání záznamů využívající ty
 
 #. Resource IDs: (32067 - Menu, 32067 - MenuEx)
 msgid "Display subset of Password"
-msgstr "Zobraz podmnožinu hesla"
+msgstr "Zobrazit část hesla"
 
 #. Resource IDs: (62182)
 msgid "Do you want to recover these auto-saved documents?"
@@ -3281,15 +3282,15 @@ msgstr "Neobnovovat automaticky ukládané dokumenty\nPoužít poslední ručně
 
 #. Resource IDs: (5953)
 msgid "Double click an entry to Edit/View it."
-msgstr "Dvojklikem na záznam editovat/zobrazit"
+msgstr "Dvojklikem na záznam upravit/zobrazit"
 
 #. Resource IDs: (5738, 65535)
 msgid "Double-Click Action"
-msgstr "Dvojklik"
+msgstr "Akce po dvojkliku"
 
 #. Resource IDs: (65535)
 msgid "Double-Click Action:"
-msgstr "Dvojklik:"
+msgstr "Akce po dvojkliku:"
 
 #. Resource IDs: (4021)
 msgid "Double-Click on entry to Autotype"
@@ -3297,11 +3298,11 @@ msgstr "Dvojklikem na záznam začít automatické zadávání"
 
 #. Resource IDs: (4022)
 msgid "Double-Click on entry to Browse to URL"
-msgstr "Dvojklikem na záznam jít na stránku"
+msgstr "Dvojklikem na záznam jít na adresu"
 
 #. Resource IDs: (4030)
 msgid "Double-Click on entry to Browse to URL + Autotype"
-msgstr "Dvojklikem na záznam jít na stránku a začít automatické zadávání"
+msgstr "Dvojklikem na záznam jít na adresu a začít automatické zadávání"
 
 #. Resource IDs: (4023)
 msgid "Double-Click on entry to Copy Notes"
@@ -3325,19 +3326,19 @@ msgstr "Dvojklikem na záznam spustit příkaz"
 
 #. Resource IDs: (4032)
 msgid "Double-Click on entry to Send Email"
-msgstr "Dvojklikem na záznam odešlete e-mail"
+msgstr "Dvojklikem na záznam odeslat e-mail"
 
 #. Resource IDs: (4026)
 msgid "Double-Click on entry to View/Edit it"
-msgstr "Dvojklikem na záznam zobrazit/editovat"
+msgstr "Dvojklikem na záznam zobrazit/upravit"
 
 #. Resource IDs: (5910)
 msgid "Double-click an entry to Edit/View it"
-msgstr "Dvojklikem na záznam editovat/zobrazit"
+msgstr "Dvojklikem na záznam upravit/zobrazit"
 
 #. Resource IDs: (5855)
 msgid "Doubleclick action for current entry"
-msgstr "Akce na dvojklik pro současný záznam"
+msgstr "Akce po dvojkliku pro současný záznam"
 
 #. Resource IDs: (5697)
 #, c-format
@@ -3383,32 +3384,32 @@ msgstr ""
 
 #. Resource IDs: (4111)
 msgid "Easyvision characters"
-msgstr "Znaky easyvision"
+msgstr "Znaky Easyvision"
 
 #. Resource IDs: (32050)
 msgid "Edit"
-msgstr "Editovat"
+msgstr "Upravit"
 
 #. Resource IDs: (32220 - Menu)
 msgid "Edit Entry"
-msgstr "Uprav záznam"
+msgstr "Upravit záznam"
 
 #. Resource IDs: (32052 - MenuEx)
 msgid "Edit Entry..."
-msgstr "Uprav záznam..."
+msgstr "Upravit záznam..."
 
 #. Resource IDs: (5699)
 #, c-format
 msgid "Edit Entry:   «%s» «%s» «%s»"
-msgstr "Uprav záznam:   «%s» «%s» «%s»"
+msgstr "Upravit záznam:   «%s» «%s» «%s»"
 
 #. Resource IDs: (122)
 msgid "Edit Shortcut"
-msgstr "Uprav odkaz"
+msgstr "Upravit zástupce"
 
 #. Resource IDs: (32052 - Menu)
 msgid "Edit/&View Entry..."
-msgstr "Uprav/&Zobraz záznam..."
+msgstr "Upravit/&Zobrazit záznam..."
 
 #. Resource IDs: (65535)
 msgid "Editor Command Line parameters:"
@@ -3553,7 +3554,7 @@ msgstr "Zadejte hlavní heslo pro odemknutí databáze hesel:"
 
 #. Resource IDs: (6101)
 msgid "Enter the authentication secret key. This usually taken from the authenticator setup page."
-msgstr "Zadejte tajný klíč ověřování. To je obvykle převzato ze stránky nastavení ověřovatele."
+msgstr "Zadejte tajný klíč ověřování. Obvykle jej najdete na stránce nastavení ověřovatele."
 
 #. Resource IDs: (65535)
 msgid "Enter the current master password, followed by a new one. \r\nType the new one again to confirm it."
@@ -3604,7 +3605,7 @@ msgstr "Záznamy obsahující hesla s omezenou dobou platnosti"
 #. Resource IDs: (3372)
 #, c-format
 msgid "Entry %ls%d with Group=\"%ls\", Title=\"%ls\", User=\"%ls\""
-msgstr "Záznam %ls%d se skupinou=\"%ls\", názvem=\"%ls\", uživatelem=\"%ls\"="
+msgstr "Záznam %ls%d se skupinou=\"%ls\", názvem=\"%ls\", uživatelem=\"%ls\""
 
 #. Resource IDs: (522)
 msgid "Entry Comparison"
@@ -3658,7 +3659,7 @@ msgstr "Klávesová zkratka záznamu musí obsahovat klávesu Alt nebo Ctrl.\n\n
 #. Resource IDs: (3266)
 #, c-format
 msgid "Entry of line %d has an invalid \"%ls\" field. It has been ignored."
-msgstr "Záznam na řádce %d má nevalidní pole \"%ls\". Ignorováno."
+msgstr "Záznam na řádce %d má neplatné pole \"%ls\". Ignorováno."
 
 #. Resource IDs: (3264)
 #, c-format
@@ -3752,7 +3753,7 @@ msgstr "Například:"
 
 #. Resource IDs: (1601)
 msgid "Exclude from clipboard history"
-msgstr "Vyloučení z historie schránky"
+msgstr "Vyloučit z historie schránky"
 
 #. Resource IDs: (1603)
 msgid "Exclude from screen capture"
@@ -3788,7 +3789,7 @@ msgstr "Export &Text"
 
 #. Resource IDs: (32009 - PopupMenuEx)
 msgid "Export &To"
-msgstr "&Export do"
+msgstr "&Exportuj do"
 
 #. Resource IDs: (32130 - MenuEx)
 msgid "Export &XML"
@@ -4104,7 +4105,7 @@ msgstr "První znak názvu proměnné musí být písmeno"
 
 #. Resource IDs: (32102 - MenuEx)
 msgid "Flattened &List"
-msgstr "Zp&loštělý seznam"
+msgstr "P&lochý seznam"
 
 #. Resource IDs: (148)
 msgid "Font"
@@ -4149,23 +4150,23 @@ msgstr "Galština"
 
 #. Resource IDs: (1025, 1467)
 msgid "Generate"
-msgstr "Vytvoř"
+msgstr "Vytvořit"
 
 #. Resource IDs: (32157 - MenuEx)
 msgid "Generate &Password"
-msgstr "Vytvoř &heslo"
+msgstr "Vytvořit &heslo"
 
 #. Resource IDs: (1052)
 msgid "Generate &Pronounceable passwords"
-msgstr "Vytvoř dobře vyslovitelná hesla"
+msgstr "Vytvořit dobře vyslovitelná hesla"
 
 #. Resource IDs: (5743)
 msgid "Generate Password"
-msgstr "Vytvoř heslo"
+msgstr "Vytvořit heslo"
 
 #. Resource IDs: (5916)
 msgid "Generate Password using selected Password Policy"
-msgstr "Vytvoř heslo podle pravidel tvorby hesla"
+msgstr "Vytvořit heslo podle pravidel tvorby hesla"
 
 #. Resource IDs: (8241)
 msgid "Georgian"
@@ -4197,19 +4198,19 @@ msgstr "Daná cesta je adresář nebo soubor je pouze pro čtení"
 
 #. Resource IDs: (5667)
 msgid "Go "
-msgstr "Jdi"
+msgstr "Přejít"
 
 #. Resource IDs: (65535 - PopupMenu)
 msgid "Go to Aliases..."
-msgstr "Přejít na Aliasy..."
+msgstr "Přejít na aliasy..."
 
 #. Resource IDs: (6052)
 msgid "Go to Shortcuts..."
-msgstr "Přejít na odkazy..."
+msgstr "Přejít na zástupce..."
 
 #. Resource IDs: (5668)
 msgid "Go+"
-msgstr "Jdi+"
+msgstr "Přejít+"
 
 #. Resource IDs: (8206)
 msgid "Greek"
@@ -4257,7 +4258,7 @@ msgstr "Skupina zkopírována"
 
 #. Resource IDs: (3003, 5220)
 msgid "Group/Title"
-msgstr "Skupina/název"
+msgstr "Skupina/Název"
 
 #. Resource IDs: (65535)
 msgid "Group:"
@@ -4309,7 +4310,7 @@ msgstr "Skrýt Password Safe před snímáním obrazovky a souvisejícími aplik
 
 #. Resource IDs: (1426)
 msgid "Hide System Tray icon (Hot Key MUST be active)"
-msgstr "Schovat ikonu na liště (Klávesová zkratka MUSÍ být aktivní)"
+msgstr "Schovat ikonu na liště (klávesová zkratka MUSÍ být aktivní)"
 
 #. Resource IDs: (6075)
 msgid "Hide Value"
@@ -4574,7 +4575,7 @@ msgstr "Ignorovat všechny záložní soubory a pokračovat se současně vybran
 
 #. Resource IDs: (32014 - PopupMenuEx)
 msgid "Import &From"
-msgstr "&Importuj ze"
+msgstr "&Importuj z"
 
 #. Resource IDs: (32122 - MenuEx)
 msgid "Import &Text"
@@ -4606,7 +4607,7 @@ msgstr "Importuj &text"
 
 #. Resource IDs: (125)
 msgid "Import Text Settings"
-msgstr "Importuj textová nastavení"
+msgstr "Nastavení importu textu"
 
 #. Resource IDs: (5479)
 msgid "Import Text failed"
@@ -4618,7 +4619,7 @@ msgstr ""
 
 #. Resource IDs: (126)
 msgid "Import XML Settings"
-msgstr "Importuj XML nastavení"
+msgstr "Nastavení importu XML"
 
 #. Resource IDs: (5440)
 msgid "Import XML failed"
@@ -4727,7 +4728,7 @@ msgstr "Vložte svůj YubiKey"
 
 #. Resource IDs: (61706)
 msgid "Insufficient memory to perform operation."
-msgstr "Nedostatek paměti pro provedení operace"
+msgstr "Nedostatek paměti pro provedení operace."
 
 #. Resource IDs: (65535)
 msgid "Intermediate Backups"
@@ -4735,7 +4736,7 @@ msgstr "Přechodné zálohy"
 
 #. Resource IDs: (61704)
 msgid "Internal application error."
-msgstr "Interní chyba aplikace"
+msgstr "Interní chyba aplikace."
 
 #. Resource IDs: (3241)
 msgid "Internal error. Import failed. No records imported."
@@ -4743,11 +4744,11 @@ msgstr "Interní chyba. Import selhal. Žádné záznamy nebyly importovány."
 
 #. Resource IDs: (3249)
 msgid "Internal error: An invalid flag was specified"
-msgstr "Interní chyba: Byl specifikován neplatný příznak"
+msgstr "Interní chyba: Byl specifikován neplatný příznak."
 
 #. Resource IDs: (3327)
 msgid "Internal error: Couldn't initialize config file XML structure"
-msgstr "Interní chyba: Nelze nainicializovat strukturu nastavení souboru XML"
+msgstr "Interní chyba: Nelze inicializovat strukturu nastavení souboru XML"
 
 #. Resource IDs: (3022)
 msgid "Internal error: Invalid oflag or pmode argument"
@@ -4829,7 +4830,7 @@ msgstr "KeePass V1 TXT soubor..."
 
 #. Resource IDs: (1143)
 msgid "Keep"
-msgstr "Zanechat"
+msgstr "Ponechat"
 
 #. Resource IDs: (65535)
 msgid "Key&board Shortcut"
@@ -4917,11 +4918,11 @@ msgstr "Levá klávesa Ctrl"
 
 #. Resource IDs: (5682)
 msgid "Left click 'Shortcut Key' value to change or right click it to reset or remove it. After selecting the shortcut key combination, press Enter to set it.\n\nThe 'Menu item' text will be red if the shortcut differs from its default value."
-msgstr ""
+msgstr "Kliknutím levým tlačítkem na hodnotu 'Klávesová zkratka' ji můžete změnit; kliknutím pravým tlačítkem ji můžete obnovit na výchozí hodnotu nebo odstranit. Po výběru kombinace kláves ji potvrďte stisknutím klávesy Enter.\n\nPokud se zkratka liší od své výchozí hodnoty, text v poli 'Položka menu' bude zobrazen červeně."
 
 #. Resource IDs: (5291)
 msgid "Length of passwords generated in hexadecimal format must be even\nas each byte is two hexadecimal digits."
-msgstr "Délka hesel vygenerovaných v hexadecimálním formátu musí být sudá\n,jelikož každý byte představuje dvě hexadecimální čísla."
+msgstr "Délka hesel vygenerovaných v hexadecimálním formátu musí být sudá,\njelikož každý byte představuje dvě hexadecimální čísla."
 
 #. Resource IDs: (6118)
 msgid "Light"
@@ -4965,7 +4966,7 @@ msgstr "Seznam aliasů:"
 
 #. Resource IDs: (6045)
 msgid "List of shortcuts:"
-msgstr "Seznam odkazů:"
+msgstr "Seznam zástupců:"
 
 #. Resource IDs: (1012, 1257, 1303, 1347, 1477, 1478)
 msgid "List1"
@@ -5014,7 +5015,7 @@ msgstr "Knihovna pro poštu je neplatná."
 
 #. Resource IDs: (32152 - MenuEx)
 msgid "Make Backup"
-msgstr "Vytvoř zálohu"
+msgstr "Vytvořit zálohu"
 
 #. Resource IDs: (32150)
 msgid "Manage"
@@ -5046,7 +5047,7 @@ msgstr "&Maskovat hodnotu jako heslo"
 
 #. Resource IDs: (131)
 msgid "Master Password Entry"
-msgstr "Zadání hlavního hesla"
+msgstr "Zadejte hlavní heslo"
 
 #. Resource IDs: (133)
 msgid "Master Password Setup"
@@ -5075,7 +5076,7 @@ msgstr "Maximum"
 #. Resource IDs: (5392)
 #, c-format
 msgid "Maximum number of backups kept using incremented number suffix\nmust be between %d and %d."
-msgstr "Maximální počet uchovávaných záloh, které používají postupně se zvyšující číselnou příponu, \nmusí být mezi %d a %d."
+msgstr "Maximální počet uchovávaných záloh, které používají postupně se zvyšující číselnou příponu,\nmusí být mezi %d a %d."
 
 #. Resource IDs: (5407)
 #, c-format
@@ -5104,7 +5105,7 @@ msgstr "Typ média:"
 
 #. Resource IDs: (5124)
 msgid "Medium Password"
-msgstr "Střední heslo"
+msgstr "Středně silné heslo"
 
 #. Resource IDs: (5680)
 msgid "Menu Item"
@@ -5238,7 +5239,7 @@ msgstr "Vlastní politika"
 
 #. Resource IDs: (32103 - MenuEx)
 msgid "Nested &Tree"
-msgstr "Zobraz jako vnořený s&trom"
+msgstr "Zobrazit jako s&trom"
 
 #. Resource IDs: (5241)
 msgid "Never"
@@ -5343,11 +5344,11 @@ msgstr "Není vybrána žádná funkce pro vaše omezení."
 
 #. Resource IDs: (5600)
 msgid "No items matched your filter"
-msgstr "Žádná položka neodpovídá vašim filtrům"
+msgstr "Vašemu filtru neodpovídají žádné položky"
 
 #. Resource IDs: (5273)
 msgid "No matches found."
-msgstr "Nenalezena shoda."
+msgstr "Nenalezena žádná shoda."
 
 #. Resource IDs: (5270)
 msgid "No object selected for basing your restrictions."
@@ -5355,7 +5356,7 @@ msgstr "Žádný objekt nevybrán pro vaše omezení."
 
 #. Resource IDs: (3258)
 msgid "No records in import file!"
-msgstr "Importovaný soubor neobsahuje záznamy."
+msgstr "Importovaný soubor neobsahuje záznamy!"
 
 #. Resource IDs: (5488)
 msgid "No reports exist in the same directory as the current database."
@@ -5485,7 +5486,7 @@ msgstr "Počet záznamů v databázi"
 #. Resource IDs: (3026)
 #, c-format
 msgid "Number of entries processed: %d\n\nNumber of invalid UUIDs fixed: %d\n\nNumber of duplicate UUIDs fixed: %d\n\nNumber of non-unique Group/Title/User fixed: %d\n\nNumber of Password Histories fixed: %d\n\nNumber of Alias warnings issued: %d\n\nNumber of Shortcut warnings issued: %d\n\nNumber of entries with fields that cannot be fully displayed: %d.\n\nRecommend that the database is now saved."
-msgstr "Počet zpracovaných záznamů: %d\n\nPočet opravených neplatných UUID: %d\n\nPočet opravených duplicitních UUID: %d\n\nPočet opravených neunikátních Skupina/Název/Uživatel: %d\n\nPočet opravených historií hesel: %d\n\nPočet varování o aliasech: %d\n\nPočet varování o odkazech: %d\n\nPočet záznamů s poli, která nemohou být plně zobrazena: %d.\n\nDoporučujeme, aby databáze byla uložena."
+msgstr "Počet zpracovaných záznamů: %d\n\nPočet opravených neplatných UUID: %d\n\nPočet opravených duplicitních UUID: %d\n\nPočet opravených neunikátních Skupina/Název/Uživatel: %d\n\nPočet opravených historií hesel: %d\n\nPočet varování o aliasech: %d\n\nPočet varování o zástupcích: %d\n\nPočet záznamů s poli, která nemohou být plně zobrazena: %d.\n\nDoporučujeme, aby databáze byla uložena."
 
 #. Resource IDs: (5383)
 #, c-format
@@ -5561,7 +5562,7 @@ msgstr "Jeden nebo více automaticky uložených bylo nalezeno."
 
 #. Resource IDs: (3317)
 msgid "One or more of the filters stored in this database could not be read, and will not be available. They may have been created by a newer version of Password Safe.\n\nKeep them in the database for use with that version?\nIf you choose No, they will be removed the next time the database is saved."
-msgstr ""
+msgstr "Jeden nebo více filtrů uložených v této databázi se nepodařilo načíst, a proto nebudou k dispozici. Je možné, že byly vytvořeny novější verzí programu Password Safe.\n\nChcete je v databázi ponechat pro použití s danou verzí?\nPokud zvolíte Ne, budou při příštím uložení databáze odstraněny."
 
 #. Resource IDs: (5732)
 msgid "One or more preferences have been changed. Are you sure you wish to cancel?"
@@ -5940,7 +5941,7 @@ msgstr "Stiskněte pro smazání všech přidaných znaků."
 
 #. Resource IDs: (65535)
 msgid "Pressing OK will copy the password of the selected item to the clipboard. The clipboard will be securely cleared when Password Safe is closed.\n\nPressing Cancel stops the password from being copied."
-msgstr "Stisknutím tlačítka OK zkopírujete heslo vybrané položky do schránky. Po zavření Password Safe bude schránka bezpečně vymazána.\n\nStisknutím tlačítka Storno zastavíte kopírování hesla."
+msgstr "Stisknutím tlačítka OK zkopírujete heslo vybrané položky do schránky. Po zavření Password Safe bude schránka bezpečně vymazána.\n\nStisknutím tlačítka Zrušit zastavíte kopírování hesla."
 
 #. Resource IDs: (1517)
 msgid "Preview Unavailable"
@@ -5997,7 +5998,7 @@ msgstr "Zamknout všechny záznamy"
 
 #. Resource IDs: (32088 - Menu, 32088 - MenuEx)
 msgid "Protect Entry"
-msgstr "Zamkni záznam"
+msgstr "Zamknout záznam"
 
 #. Resource IDs: (3066, 5801)
 msgid "Protected"
@@ -6062,7 +6063,7 @@ msgstr "Nedávné"
 
 #. Resource IDs: (1096)
 msgid "Recent Databases on File Menu rather than as a sub-menu."
-msgstr "Nedávné databáze v menu Soubor místo podmenu."
+msgstr "Nedávné databáze v menu Soubor místo podmenu"
 
 #. Resource IDs: (1095)
 msgid "Recent Password Safe Databases"
@@ -6110,27 +6111,27 @@ msgstr "Odstranit"
 
 #. Resource IDs: (1188)
 msgid "Remove PasswordSafe configuration from Registry"
-msgstr "Vymaž konfigurační záznamy z registru Windows "
+msgstr "Vymazat konfigurační záznamy z registru Windows"
 
 #. Resource IDs: (5111)
 msgid "Remove all saved passwords for entries and stop saving password change history in all entries."
-msgstr "Odstraňte všechna uložená hesla pro záznamy a zastavte ukládání historie změn hesel ve všech záznamech."
+msgstr "Odstranit všechna uložená hesla pro záznamy a zastavit ukládání historie změn hesel ve všech záznamech."
 
 #. Resource IDs: (32291 - Menu)
 msgid "Remove this shortcut"
-msgstr "Vymaž tuto zkratku"
+msgstr "Vymazat tuto zkratku"
 
 #. Resource IDs: (32058 - MenuEx)
 msgid "Rename"
-msgstr "Přejmenuj"
+msgstr "Přejmenovat"
 
 #. Resource IDs: (32060 - Menu, 32060 - MenuEx)
 msgid "Rename Entry"
-msgstr "Přejmenuj záznam"
+msgstr "Přejmenovat záznam"
 
 #. Resource IDs: (32059 - Menu, 32059 - MenuEx)
 msgid "Rename Group"
-msgstr "Přejmenuj skupinu"
+msgstr "Přejmenovat skupinu"
 
 #. Resource IDs: (5540)
 msgid "Report created"
@@ -6176,7 +6177,7 @@ msgstr "Resetovat tuto zkratku"
 
 #. Resource IDs: (32153 - MenuEx)
 msgid "Restore from Backup..."
-msgstr "Obnov ze zálohy..."
+msgstr "Obnovit ze zálohy..."
 
 #. Resource IDs: (1158)
 msgid "Restrict to a subset of entries:"
@@ -6196,7 +6197,7 @@ msgstr "Kliknutím pravým tlačítkem myši na vlastní zásady pro hesla zobra
 
 #. Resource IDs: (65535)
 msgid "Right-click on the 'Y' in either of the first 2 columns for additional functions"
-msgstr "Klepni pravým tlačítkem na 'Y' v kterémkoliv z prvních dvou sloupců pro další možnosti"
+msgstr "Kliknutím pravým tlačítkem na 'Y' v kterémkoliv z prvních dvou sloupců pro další možnosti"
 
 #. Resource IDs: (5117)
 msgid "Right-click on the Notes field to access additional functionality."
@@ -6233,7 +6234,7 @@ msgstr "Pravidlo:"
 
 #. Resource IDs: (3063, 4009, 5654)
 msgid "Run Command"
-msgstr "Spusť příkaz"
+msgstr "Spustit příkaz"
 
 #. Resource IDs: (5678)
 msgid "RunCmd copied "
@@ -6267,11 +6268,11 @@ msgstr "SAX Parse60 chyba 0x%08X během %ls."
 
 #. Resource IDs: (1205)
 msgid "Same as database's"
-msgstr "Stejné jako u databáze"
+msgstr "Stejný jako u databáze"
 
 #. Resource IDs: (1178)
 msgid "Same as when last saved"
-msgstr "Zobraz stejně jako při ukončení"
+msgstr "Zobrazit stejně jako při posledním nastavení"
 
 #. Resource IDs: (8316)
 msgid "Sami Extended Finland-Sweden"
@@ -6291,15 +6292,15 @@ msgstr "Ukázkový text nemůže být prázdný"
 
 #. Resource IDs: (1137, 6064)
 msgid "Save"
-msgstr "Ulož"
+msgstr "Uložit"
 
 #. Resource IDs: (32006 - MenuEx)
 msgid "Save &As..."
-msgstr "&Ulož jako..."
+msgstr "&Uložit jako..."
 
 #. Resource IDs: (5797, 61441)
 msgid "Save As"
-msgstr "Ulož jako"
+msgstr "Uložit jako"
 
 #. Resource IDs: (5309)
 msgid "Save Error"
@@ -6349,7 +6350,7 @@ msgstr "Ochrana snímání obrazovky je vypnutá."
 
 #. Resource IDs: (6068, 6071)
 msgid "Screen capture protection is on."
-msgstr "Ochrana snímků obrazovky je zapnutá."
+msgstr "Ochrana snímání obrazovky je zapnutá."
 
 #. Resource IDs: (6067)
 msgid "Screen capture protection: unexpected system error"
@@ -6370,7 +6371,7 @@ msgstr "Druhé číslo musí být větší než první"
 
 #. Resource IDs: (142, 1599)
 msgid "Security"
-msgstr "Bezpečnost"
+msgstr "Zabezpečení"
 
 #. Resource IDs: (3407)
 msgid "See Attachment filters"
@@ -6378,7 +6379,7 @@ msgstr "Viz Filtry příloh"
 
 #. Resource IDs: (65535)
 msgid "See LICENSE for open source details."
-msgstr "Pro detaily o open source se podívejte na LICENCI"
+msgstr "Pro detaily o open source se podívejte na LICENSE."
 
 #. Resource IDs: (3315)
 msgid "See Password History filters"
@@ -6415,7 +6416,7 @@ msgstr "Vybrat umístění přechodných záloh"
 
 #. Resource IDs: (65535)
 msgid "Select Locked Text Color:"
-msgstr "Vyberte uzamčenou barvu textu:"
+msgstr "Vyberte barvu textu v zamčeném stavu:"
 
 #. Resource IDs: (5384)
 msgid "Select Program"
@@ -6427,7 +6428,7 @@ msgstr "Vybrat typ testovacího výpisu"
 
 #. Resource IDs: (65535)
 msgid "Select Unlocked Text Color:"
-msgstr "Vyberte odemčenou barvu textu:"
+msgstr "Vyberte barvu textu v odemčeném stavu:"
 
 #. Resource IDs: (61717)
 msgid "Select a button."
@@ -6435,7 +6436,7 @@ msgstr "Vybrat tlačítko."
 
 #. Resource IDs: (5487)
 msgid "Select a report to view."
-msgstr "Vyberte sestavu, kterou chcete zobrazit."
+msgstr "Vyberte zprávu, kterou chcete zobrazit."
 
 #. Resource IDs: (5431)
 msgid "Select all entries"
@@ -6503,7 +6504,7 @@ msgstr "Relace"
 
 #. Resource IDs: (5996)
 msgid "Set Add/Edit display font"
-msgstr "Nastavit přidat/upravit písmo zobrazení"
+msgstr "Nastavit písmo zobrazení Přidat/Upravit"
 
 #. Resource IDs: (5992)
 #, c-format
@@ -6591,11 +6592,11 @@ msgstr "Shift"
 
 #. Resource IDs: (65535)
 msgid "Shift Double-Click Action"
-msgstr "Akce dvojkliku se Shift"
+msgstr "Akce po dvojkliku se Shift"
 
 #. Resource IDs: (65535)
 msgid "Shift Double-Click Action:"
-msgstr "Akce dvojkliku se Shift:"
+msgstr "Akce po dvojkliku se Shift:"
 
 #. Resource IDs: (5689)
 msgid "Shift+"
@@ -6603,11 +6604,11 @@ msgstr "Shift+"
 
 #. Resource IDs: (3071, 5872)
 msgid "Shift+DCA"
-msgstr "Shift+dvojklik"
+msgstr "Shift+dvojklik akce"
 
 #. Resource IDs: (5873)
 msgid "Shift+Double-Click Action"
-msgstr "Akce Shift+dvojklik"
+msgstr "Akce po dvojkliku se Shift"
 
 #. Resource IDs: (5555)
 msgid "Shift+click to view current policy"
@@ -6620,15 +6621,15 @@ msgstr "Zkratka '%s' je již přiřazena položce menu '%s'."
 
 #. Resource IDs: (5829)
 msgid "Shortcut Base entry"
-msgstr "Základní záznam odkazu"
+msgstr "Základní záznam zástupce"
 
 #. Resource IDs: (5831)
 msgid "Shortcut Base entry - password expired"
-msgstr "Základní záznam odkazu - heslo vypršelo"
+msgstr "Základní záznam zástupce - heslo vypršelo"
 
 #. Resource IDs: (5830)
 msgid "Shortcut Base entry - warning password will expire"
-msgstr "Základní záznam odkazu - heslu vyprší platnost"
+msgstr "Základní záznam zástupce - heslu vyprší platnost"
 
 #. Resource IDs: (5681)
 msgid "Shortcut Key"
@@ -6641,7 +6642,7 @@ msgstr "Zkratka VAROVÁNÍ...."
 #. Resource IDs: (5520)
 #, c-format
 msgid "Shortcut to %s"
-msgstr "Odkaz na %s"
+msgstr "Zástupce pro %s"
 
 #. Resource IDs: (1599, 452, 509)
 msgid "Shortcuts"
@@ -6657,7 +6658,7 @@ msgstr "Zobrazit hlavní heslo"
 
 #. Resource IDs: (5653)
 msgid "Show Notes"
-msgstr "Zobraz poznámky"
+msgstr "Zobrazit poznámky"
 
 #. Resource IDs: (1296)
 msgid "Show Notes as ToolTips in Tree && List views"
@@ -6693,7 +6694,7 @@ msgstr "Zobrazit virtuální klávesnici"
 
 #. Resource IDs: (159)
 msgid "Show a subset of the Password"
-msgstr "Zobrazit podmnožinu hesla"
+msgstr "Zobrazit část hesla"
 
 #. Resource IDs: (1262)
 msgid "Show entries with identical compared fields (Note: Unknown fields were not compared.)"
@@ -6765,7 +6766,7 @@ msgstr "Omluváme se - vaše vyžádaná zkratka je již používána.\n\nTato f
 
 #. Resource IDs: (5712)
 msgid "Sorry but PasswordSafe has had a problem.\n\nMinimal diagnostic information has been written to file: \n\n\t'"
-msgstr "Omlouváme se, ale PasswordSafe má problém.\n\nDiagnostické informace byly zapsány do souboru: \n\n\t'"
+msgstr "Omlouváme se, ale Password Safe má problém.\n\nDiagnostické informace byly zapsány do souboru: \n\n\t'"
 
 #. Resource IDs: (5507)
 msgid "Sorry, 'pronounceable' and 'easy-to-read' are not supported together"
@@ -6813,7 +6814,7 @@ msgstr "Určete prohlížeč, který se má použít, když pole URL položky za
 
 #. Resource IDs: (5390)
 msgid "Specify the destination location to contain all backups."
-msgstr "Prosím specifikujte cílové umístění, které bude obsahovat všechny zálohy"
+msgstr "Prosím specifikujte cílové umístění, které bude obsahovat všechny zálohy."
 
 #. Resource IDs: (5389)
 msgid "Specify the sub-directory to contain all backups."
@@ -7067,7 +7068,7 @@ msgstr "Soubor TXT nebo CSV nebyl importován podle potřeby, protože položky 
 
 #. Resource IDs: (6003)
 msgid "The YubiKey appears uninitialized. Initialize it?"
-msgstr "Zdá se, že Yubikee není inicializován. Incializovat?"
+msgstr "Zdá se, že Yubikey není inicializován. Incializovat?"
 
 #. Resource IDs: (3503)
 msgid "The authentication secret was not found"
@@ -7099,7 +7100,7 @@ msgstr "Databáze:\n%s\n\nje používána:\n%s%s.\n\nOtevřít databázi pouze p
 #. Resource IDs: (5775)
 #, c-format
 msgid "The database:\n\n%s\n\nhas duplicate entries with the same group/title/user combination. You can fix this by validating the database."
-msgstr ""
+msgstr "Databáze:\n\n%s\n\nobsahuje duplicitní záznamy se stejnou kombinací skupina/název/uživatel. Tento problém můžete vyřešit provedením kontroly databáze."
 
 #. Resource IDs: (5250)
 msgid "The entered passwords do not match.  Please re-enter."
@@ -7116,16 +7117,16 @@ msgstr "Soubor nebyl nalezen."
 #. Resource IDs: (3323)
 #, c-format
 msgid "The filter XML version (%d) is greater than that supported by this instance of PasswordSafe (%d)."
-msgstr "Filtr XML verze (%d) je větší než verze podporovaná PasswordSafe (%d)."
+msgstr "Verze filtru XML (%d) je větší než verze podporovaná PasswordSafe (%d)."
 
 #. Resource IDs: (3322)
 #, c-format
 msgid "The filter XML version (%d) is greater than the current schema (%d)."
-msgstr "Filtr XML verze (%d) je větší než současné schéma (%d)."
+msgstr "Verze filtru XML (%d) je větší než současné schéma (%d)."
 
 #. Resource IDs: (3321)
 msgid "The filter XML version is missing."
-msgstr "Filtr XML verze chybí."
+msgstr "Verze filtru XML chybí."
 
 #. Resource IDs: (3442)
 msgid "The following ERRORS were detected and were FIXED."
@@ -7145,7 +7146,7 @@ msgstr "Následující základní záznamy byly exportovány, protože byl zahrn
 
 #. Resource IDs: (3262)
 msgid "The following columns are unrecognized by PasswordSafe and will be ignored: "
-msgstr "Následující sloupce nejsou PasswordSafe rozpoznány a budou ignorovány: "
+msgstr "Následující sloupce nejsou Password Safe rozpoznány a budou ignorovány: "
 
 #. Resource IDs: (3375)
 msgid "The following columns were recognised but only Group/Title, Username and Password will be processed:"
@@ -7179,7 +7180,7 @@ msgstr "Následující záznamy měly prázdné pole Název, což není povoleno
 
 #. Resource IDs: (3271)
 msgid "The following entries had an invalid Password History.  This has been rebuilt with available data.  There may be some loss of history."
-msgstr "Následující záznamy měly neplatnou historii hesel. Ta byla znovu vytvořeno z dostupných dat. Mohlo dojít ke ztrátě historie."
+msgstr "Následující záznamy měly neplatnou historii hesel. Ta byla znovu vytvořena z dostupných dat. Mohlo dojít ke ztrátě historie."
 
 #. Resource IDs: (3270)
 msgid "The following entries had an invalid UUID field.  This has been corrected."
@@ -7232,7 +7233,7 @@ msgstr "Následující záznamy byly přeskočeny:"
 #. Resource IDs: (5951)
 #, c-format
 msgid "The keyboard shortcut '%s' has already been assigned to the menu item:\t'%s'\nThe %s will override this menu item shortcut.\nPress OK/Apply to accept or change your selection."
-msgstr "Klávesová zkratka '%s' je již přiřazena k položce menu:\t'%s'\n%s přepíše zkratku této položky.\nStiskněte OK/Aplikovat pro přijetí nebo změňte svůj výběr."
+msgstr "Klávesová zkratka '%s' je již přiřazena k položce menu:\t'%s'\n%s přepíše zkratku této položky.\nStiskněte OK/Použít pro přijetí nebo změňte svůj výběr."
 
 #. Resource IDs: (5950)
 #, c-format
@@ -7265,7 +7266,7 @@ msgstr ""
 #. Resource IDs: (5465)
 #, c-format
 msgid "The referenced entry '%ls:%ls:%ls' is itself an alias or shortcut. This is not supported."
-msgstr "Odkazovaný záznam '%ls:%ls:%ls' je sám o sobě aliasem nebo odkazem. To není podporováno."
+msgstr "Odkazovaný záznam '%ls:%ls:%ls' je sám o sobě aliasem nebo zástupcem. To není podporováno."
 
 #. Resource IDs: (5770)
 msgid "The selected Failsafe Backup file will be opened instead of selected database."
@@ -7315,12 +7316,12 @@ msgstr "Tato databáze je ta samá jako současná databáze!"
 #. Resource IDs: (3404)
 #, c-format
 msgid "This entry has the following %d %ls:\n%ls\nConfirm to continue (All shortcuts to this entry will be deleted)?"
-msgstr "Tento záznam obsahuje následujících %d %ls:\n%ls\nPotvrďte pro pokračování (všechny odkazy tohoto záznamu budou odstraněny)?"
+msgstr "Tento záznam obsahuje následujících %d %ls:\n%ls\nPotvrďte pro pokračování (všechny zástupce tohoto záznamu budou odstraněny)?“
 
 #. Resource IDs: (3403)
 #, c-format
 msgid "This entry has the following %d %ls:\n%ls\nConfirm to continue (alias entry's passwords will be replaced by this entry's password)?"
-msgstr "Tento záznam obsahuje následujících %d %ls:\n%ls\nPotvrďte pro pokračování (hesla aliasů tohoto záznamu budou nahrazena heslem tohoto záznamu)?"
+msgstr "Tento záznam obsahuje následujících %d %ls:\n%ls\nPotvrďte pro pokračování (hesla aliasů tohoto záznamu budou nahrazena heslem tohoto záznamu)?“
 
 #. Resource IDs: (5248)
 msgid "This entry must have a password."
@@ -7348,19 +7349,19 @@ msgstr "Toto je DeadKey. Stisknete to a poté vyberte jeden z kombinovaných kl�
 
 #. Resource IDs: (5703)
 msgid "This is a shortcut base entry."
-msgstr "Toto je základní záznam pro odkaz."
+msgstr "Toto je základní záznam pro zástupce."
 
 #. Resource IDs: (1294)
 msgid "This is a shortcut to base entry:"
-msgstr "Toto je odkaz na základní záznam:"
+msgstr "Toto je zástupce základního záznamu:"
 
 #. Resource IDs: (5702)
 msgid "This is an alias base entry."
-msgstr "Toto je alias základního záznamu."
+msgstr "Toto je základní záznam."
 
 #. Resource IDs: (1269)
 msgid "This is an alias of:"
-msgstr "Toto je alias:"
+msgstr "Toto je alias pro:"
 
 #. Resource IDs: (6115)
 msgid "This is the current authentication code. Click the button to copy it to the clipboard."
@@ -7384,7 +7385,7 @@ msgstr "Tento program vyžaduje soubor %Ts, který nebyl v tomto systému naleze
 #. Resource IDs: (5500)
 #, c-format
 msgid "This shortcut's target [%ls:%ls:%ls] is not a normal entry."
-msgstr "Cíl tohoto odkazu [%ls:%ls:%ls] není normální záznam."
+msgstr "Cíl tohoto zástupce [%ls:%ls:%ls] není normální záznam."
 
 #. Resource IDs: (5110)
 msgid "This will allow you to migrate your settings from the configuration file in the Password Safe installation directory into a file in your own local Application Data directory at the next invocation of PasswordSafe."
@@ -7392,7 +7393,7 @@ msgstr "Toto vám umožní migrovat nastavení z konfiguračního souboru v inst
 
 #. Resource IDs: (1071)
 msgid "This will be a shortcut to base entry:"
-msgstr "Toto bude odkaz na základní záznam:"
+msgstr "Toto bude zástupce pro základní záznam:"
 
 #. Resource IDs: (6047)
 msgid "This will cancel the edit of the Notes field but leaving it in your external editor and on disk. Do you wish to cancel?"
@@ -7400,7 +7401,7 @@ msgstr "Tím zrušíte úpravu pole Poznámky, ale ponecháte ji ve vašem exter
 
 #. Resource IDs: (5103)
 msgid "This will clear all traces of Password Safe from the machine's registry. It may also cause old versions of Password Safe to revert to default values for some settings."
-msgstr "Tím se vymažou všechny stopy Password Safe z registru stroje. Může také způsobit, že staré verze Password Safe se vrátí k výchozím hodnotám pro některá nastavení."
+msgstr "Tímto se vymažou všechny stopy Password Safe z registru počítače. Může také způsobit, že staré verze Password Safe se vrátí k výchozím hodnotám pro některá nastavení."
 
 #. Resource IDs: (5445)
 #, c-format
@@ -7446,7 +7447,7 @@ msgstr "Pro nahrazení hesel existujících záznamů musí být přítomny vše
 
 #. Resource IDs: (5802)
 msgid "To unprotect this entry, click on Close, use the Edit menu or right-click on the entry and select Unprotect."
-msgstr "Pro odemknutí tohoto záznamu, kliknětě na Zavřít, použijte menu Editovat nebo klikněte pravým tlačítkem na záznam a vyberte Odemknout."
+msgstr "Pro odemknutí tohoto záznamu, kliknětě na Zavřít, použijte menu Upravit nebo klikněte pravým tlačítkem na záznam a vyberte Odemknout."
 
 #. Resource IDs: (32106 - MenuEx)
 msgid "Toolbar &visible"
@@ -7623,7 +7624,7 @@ msgstr "Neznámé"
 
 #. Resource IDs: (5263)
 msgid "Unknown            "
-msgstr "Neznámé"
+msgstr "Neznámé "
 
 #. Resource IDs: (5590)
 msgid "Unknown fields"
@@ -7693,7 +7694,7 @@ msgstr "Urdština"
 
 #. Resource IDs: (5000)
 msgid "Usage:\npwsafe [-r|-v] [password database]\nor pwsafe [-e|-d] filename\nor pwsafe [-c]\nor pwsafe [-s] [password database]\nor pwsafe -m\n\n where:\n  -r = open read-only\n  -v = validate & repair\n  -e/d = encrypt/decrypt file\n  -c = start closed i.e., no open database\n  -s = start silently (minimized)\n  -m = start minimized & closed\n\nIn addition, the following flags may be used:\n -u user (use user's preferences instead of login name)\n -h host (use host to look up preferences instead of the machine's name)\n -g config_file (use config_file instead of pwsafe.cfg)\n -q (don't complain about missing fonts, dlls, etc.)\nSee online help for more options."
-msgstr "Používání:\npwsafe [-r|-v] [databáze hesel]\nnebo pwsafe [-e|-d] název_souboru\nnebo pwsafe [-c]\nnebo pwsafe [-s] [databáze hesel]\nnebo pwsafe -m\n\nkde:\n  -r = otevřít jen pro čtení\n  -v = ověřit a opravit\n  -e/d = zašifrovat/dešifrovat soubor\n  -c = spustit bez databáze, tj. žádná otevřená databáze\n  -s = spustit tiše (minimalizováno)\n  -m = spustit tiše a bez databáze\n\nKromě toho mohou být použity tyto příznaky:\n -u user (místo přihlašovacího jména použít jiného uživatele)\n -h host (místo názvu počítače vyhledat předvolby pomocí jiného hostitele)\n -g config_file (místo pwsafe.cfg použít config_file)\n -q (nestěžovat si na chybějící písma, knihovny DLL atd.)\nDalší možnosti najdete v online nápovědě."
+msgstr "Používání:\npwsafe [-r|-v] [databáze hesel]\nnebo pwsafe [-e|-d] název_souboru\nnebo pwsafe [-c]\nnebo pwsafe [-s] [databáze hesel]\nnebo pwsafe -m\n\nkde:\n  -r = otevřít jen pro čtení\n  -v = ověřit a opravit\n  -e/d = zašifrovat/dešifrovat soubor\n  -c = spustit bez databáze, tj. žádná otevřená databáze\n  -s = spustit tiše (minimalizováno)\n  -m = spustit tiše a bez databáze\n\nKromě toho mohou být použity tyto příznaky:\n -u user (místo přihlašovacího jména použít jiného uživatele)\n -h host (místo názvu počítače vyhledat předvolby pomocí jiného názvu)\n -g config_file (místo pwsafe.cfg použít config_file)\n -q (nestěžovat si na chybějící písma, knihovny DLL atd.)\nDalší možnosti najdete v online nápovědě."
 
 #. Resource IDs: (1029)
 msgid "Use"
@@ -7701,31 +7702,31 @@ msgstr "Použít"
 
 #. Resource IDs: (1049)
 msgid "Use &Digits"
-msgstr "Použij čísli&ce"
+msgstr "Použít čísli&ce"
 
 #. Resource IDs: (1070)
 msgid "Use &Hexadecimal digits only (0-9,a-f)"
-msgstr "Použij &Hexadecimální čísla  (0-9,a-f)"
+msgstr "Použít &hexadecimální číslice (0-9,a-f)"
 
 #. Resource IDs: (1047)
 msgid "Use &Lowercase letters"
-msgstr "Použij ma&lá písmena"
+msgstr "Použít ma&lá písmena"
 
 #. Resource IDs: (1050)
 msgid "Use &Symbols"
-msgstr "Použij &Symboly"
+msgstr "Použít &Symboly"
 
 #. Resource IDs: (1050)
 msgid "Use &Symbols (i.e., &, %, $, etc.)"
-msgstr "Použij &Symboly (např. &, %, $)"
+msgstr "Použít &Symboly (např. &, %, $)"
 
 #. Resource IDs: (1048)
 msgid "Use &UPPERCASE letters"
-msgstr "Použij &VELKÁ písmena"
+msgstr "Použít &VELKÁ písmena"
 
 #. Resource IDs: (1476, 1481)
 msgid "Use Named Policy"
-msgstr "Použij vlastní politiku"
+msgstr "Použít vlastní politiku"
 
 #. Resource IDs: (6062)
 msgid "Use anyway"
@@ -7737,27 +7738,27 @@ msgstr "Počet použití"
 
 #. Resource IDs: (4102)
 msgid "Use digits"
-msgstr "Použij číslice"
+msgstr "Použít číslice"
 
 #. Resource IDs: (4100)
 msgid "Use lowercase characters"
-msgstr "Použij malá písmena"
+msgstr "Použít malá písmena"
 
 #. Resource IDs: (1051)
 msgid "Use only &Easy-to-read characters (i.e., no  'l', '1', etc.)"
-msgstr "N&epoužívej zaměnitelné znaky (jako jsou: .,  'l', '1', etc.)"
+msgstr "N&epoužít zaměnitelné znaky (jako jsou: ., 'l', '1', etc.)"
 
 #. Resource IDs: (4103)
 msgid "Use symbols"
-msgstr "Použij symboly"
+msgstr "Použít symboly"
 
 #. Resource IDs: (1376)
 msgid "Use the P&olicy below:"
-msgstr "P&oužij jiná pravidla:"
+msgstr "P&oužít jiná pravidla:"
 
 #. Resource IDs: (4101)
 msgid "Use uppercase characters"
-msgstr "Použij velká písmena"
+msgstr "Použít velká písmena"
 
 #. Resource IDs: (5223)
 msgid "User Name"
@@ -7834,7 +7835,7 @@ msgstr "Vietnamština"
 
 #. Resource IDs: (32101, 5624)
 msgid "View"
-msgstr "Zobraz"
+msgstr "Zobrazit"
 
 #. Resource IDs: (32098 - MenuEx, 548, 6025)
 msgid "View Attachment"
@@ -7846,7 +7847,7 @@ msgstr "Zobrazit základní záznam"
 
 #. Resource IDs: (32220 - Menu, 5261)
 msgid "View Entry"
-msgstr "Zobraz záznam"
+msgstr "Zobrazit záznam"
 
 #. Resource IDs: (5264)
 #, c-format
@@ -7855,15 +7856,15 @@ msgstr "Zobrazit záznam:   «%s» «%s» «%s»"
 
 #. Resource IDs: (1431, 157)
 msgid "View Report"
-msgstr "Zobraz zprávu"
+msgstr "Zobrazit zprávu"
 
 #. Resource IDs: (5502)
 msgid "View Shortcut"
-msgstr "Zobraz odkaz"
+msgstr "Zobrazit zástupce"
 
 #. Resource IDs: (4006, 5301)
 msgid "View/Edit selected entry"
-msgstr "Zobraz/edituj vybraný záznam"
+msgstr "Zobrazit/upravit vybraný záznam"
 
 #. Resource IDs: (32201 - MenuEx)
 msgid "Visit Password Safe &website..."
@@ -7967,7 +7968,7 @@ msgstr "Zalamovat řádky"
 
 #. Resource IDs: (1363)
 msgid "Word Wrap Notes in Add && Edit"
-msgstr "Zalomit text poznámky při editaci"
+msgstr "Zalomit text poznámek při úpravě záznamu"
 
 #. Resource IDs: (5305)
 #, c-format
@@ -7980,7 +7981,7 @@ msgstr "Chyba zápisu"
 
 #. Resource IDs: (5742)
 msgid "Write operation failed!\nFile may have been corrupted.\nTry saving in a different location"
-msgstr "Zápis selhal!\nSoubor může být poškozen.\nZkus uložit jinam"
+msgstr "Zápis selhal!\nSoubor může být poškozen.\nZkuste uložit jinam"
 
 #. Resource IDs: (5107)
 msgid "Writes the database when an entry was accessed, unless in read-only mode."
@@ -8045,7 +8046,7 @@ msgstr "Měníte základní záznam aliasu na %s. Tím se přesunou všechny akt
 #. Resource IDs: (6041)
 #, c-format
 msgid "You are changing an Shortcut Base entry to a %s. This will cause all shortcuts to this base entry to be deleted. Do you wish to continue?"
-msgstr "Měníte základní záznam odkazu na %s. To způsobí, že budou odstraněny všechny odkazy tohoto základního záznamu. Chcete pokračovat?"
+msgstr "Měníte základní záznam zástupce pro %s. To způsobí, že budou odstraněny všechny zástupce tohoto základního záznamu. Chcete pokračovat?"
 
 #. Resource IDs: (5115)
 msgid "You can click on a field's name to copy its value to the clipboard."
@@ -8057,7 +8058,7 @@ msgstr "Vybral jste neuložit změny - ty budou ztraceny. Chcete pokračovat? "
 
 #. Resource IDs: (5788)
 msgid "You must save this database before it can be exported."
-msgstr "Ulož před provedením exportu."
+msgstr "Uložte databázi před provedením exportu."
 
 #. Resource IDs: (5772)
 msgid "Your currently opened database will be in the first row.  Failsafe Backup files will be displayed below this.  If the passphrase is the same as the current database, the properties of these backups will also be shown.  If you aren't sure, continue with the current database and use the database Compare function to view the differences between the versions."
@@ -8150,15 +8151,15 @@ msgstr "\nHledání citlivé na velikost písmen"
 
 #. Resource IDs: (32134)
 msgid "\nClear Filters"
-msgstr "\nVyčistit filtry"
+msgstr "\nZrušit filtry"
 
 #. Resource IDs: (32302)
 msgid "\nClear Find"
-msgstr "\nVyčistit hledání"
+msgstr "\nVymazat hledání"
 
 #. Resource IDs: (32065)
 msgid "\nClear the clipboard contents"
-msgstr "\nVyčistit obsah schránky"
+msgstr "\nVymazat obsah schránky"
 
 #. Resource IDs: (32004)
 msgid "\nClose Database"
@@ -8214,7 +8215,7 @@ msgstr "\nZobrazit ověřovací kód"
 
 #. Resource IDs: (32067)
 msgid "\nDisplay subset of Password"
-msgstr "\nZobrazit podmnožinu hesel"
+msgstr "\nZobrazit část hesla"
 
 #. Resource IDs: (32063)
 msgid "\nDuplicate Entry"
@@ -8226,15 +8227,15 @@ msgstr "\nDuplikovat skupinu"
 
 #. Resource IDs: (32082)
 msgid "\nEdit Base entry"
-msgstr "\nEditovat základní záznam"
+msgstr "\nUpravit základní záznam"
 
 #. Resource IDs: (32052)
 msgid "\nEdit Entry"
-msgstr "\nUprav záznam"
+msgstr "\nUpravit záznam"
 
 #. Resource IDs: (32113)
 msgid "\nEdit Filters"
-msgstr "\nEditovat filtry"
+msgstr "\nUpravit filtry"
 
 #. Resource IDs: (5517)
 msgid "\nEmail: "
@@ -8319,7 +8320,7 @@ msgstr "\n&Hledat..."
 
 #. Resource IDs: (32157)
 msgid "\nGenerate Password"
-msgstr "\nVytvoř heslo"
+msgstr "\nVytvořit heslo"
 
 #. Resource IDs: (32079)
 msgid "\nGo to Base entry"
@@ -8356,7 +8357,7 @@ msgstr "\nSpravovat filtry"
 #. Resource IDs: (3415)
 #, c-format
 msgid "\nMerge completed: %d %ls added (%d %ls, %d %ls, %d %ls, %d %ls)"
-msgstr "\nSloučení dokončeno: %d %ls přidáno (%d %ls, %d %ls, %d %ls, %d %ls)"
+msgstr "\nSloučení dokončeno: %d %ls přidány (%d %ls, %d %ls, %d %ls, %d %ls)"
 
 #. Resource IDs: (32018)
 msgid "\nMerge into Database"
@@ -8425,7 +8426,7 @@ msgstr "\nOdeslat e-mail"
 
 #. Resource IDs: (32114)
 msgid "\nSet/Clear Filters"
-msgstr "\nNastavit/vyčistit filtry"
+msgstr "\nNastavit/Zrušit filtry"
 
 #. Resource IDs: (32127)
 msgid "\nShow Unsaved Changes"
@@ -8456,12 +8457,12 @@ msgstr "\nSynchronizace dokončena: %d %ls aktualizováno"
 #. Resource IDs: (3412)
 #, c-format
 msgid "\nThe following %ls %ls updated:"
-msgstr "\nNásledující %ls %ls aktualizováno:"
+msgstr "\nNásledující %ls %ls aktualizovány:"
 
 #. Resource IDs: (3419)
 #, c-format
 msgid "\nThe following new %ls %ls merged into this database:"
-msgstr "\nNásledující nové %ls %ls sloučeno do databáze:"
+msgstr "\nNásledující nové %ls %ls sloučeny do databáze:"
 
 #. Resource IDs: (32083)
 msgid "\nUndo"
@@ -8489,7 +8490,7 @@ msgstr "\nZobrazit přílohu"
 
 #. Resource IDs: (32053)
 msgid "\nView Entry"
-msgstr "\nZobraz záznam"
+msgstr "\nZobrazit záznam"
 
 #. Resource IDs: (32261)
 msgid "\nView Reports"
@@ -8556,7 +8557,7 @@ msgstr "Jméno: %ls; Název souboru: %ls"
 #. Resource IDs: (5538)
 #, c-format
 msgid "\tNo entries were found containing search string '%ls' %ls"
-msgstr "\tNebyly nalezeny žádné záznamy obsahující vyhledávací řetězec '%ls' %ls"
+msgstr "\tNebyly nalezeny žádné záznamy obsahující hledaný řetězec '%ls' %ls"
 
 #. Resource IDs: (3434)
 msgid "\tOne or more Password Policy Names were already in this database but had different settings. They have been renamed."
@@ -8588,7 +8589,7 @@ msgstr "\tNásledující omezení byla vybrána:\n\t\t %s"
 
 #. Resource IDs: (3274)
 msgid "\tThis entry has been made an alias of associated base entry."
-msgstr "\tTento záznam byl převeden na alias asociovaného základního záznamu."
+msgstr "\tTento záznam byl převeden na alias přidruženého základního záznamu."
 
 #. Resource IDs: (3276)
 msgid "\tThis entry remains a normal entry and the password has not been changed."
@@ -8596,7 +8597,7 @@ msgstr "\tTento záznam zůstal normálním záznamem a heslo nebylo změněno."
 
 #. Resource IDs: (3285)
 msgid "a base entry of a shortcut"
-msgstr "základní záznam odkazu"
+msgstr "základní záznam zástupce"
 
 #. Resource IDs: (3284)
 msgid "a base entry of an alias"
@@ -8608,7 +8609,7 @@ msgstr "normální záznam"
 
 #. Resource IDs: (3283)
 msgid "a shortcut entry"
-msgstr "záznam typu odkaz"
+msgstr "záznam typu zástupce"
 
 #. Resource IDs: (3370)
 msgid "added but not yet saved to database"
@@ -8644,7 +8645,7 @@ msgstr "výchozí uživatelské jméno"
 
 #. Resource IDs: (3027)
 msgid "autotype:"
-msgstr "předvyplní:"
+msgstr "autotype:"
 
 #. Resource IDs: (3308)
 msgid "before"
@@ -8660,7 +8661,7 @@ msgstr "mezi"
 
 #. Resource IDs: (5665)
 msgid "bottom"
-msgstr "zespoda"
+msgstr "konce"
 
 #. Resource IDs: (3371)
 msgid "changed but not yet saved to database"
@@ -8696,7 +8697,7 @@ msgstr "zkopírováno"
 
 #. Resource IDs: (1093)
 msgid "databases."
-msgstr "použité databáze."
+msgstr "použité databáze"
 
 #. Resource IDs: (1321)
 msgid "day(s)"
@@ -8880,7 +8881,7 @@ msgstr "existuje více záznamů s názvem %ls."
 #. Resource IDs: (5462)
 #, c-format
 msgid "no entry exists in the root with title=%ls and username=%ls."
-msgstr "neexistuje žádný záznam v kořeni s názvem %ls a uživatelským jménem %ls."
+msgstr "neexistuje žádný záznam na základní úrovni s názvem %ls a uživatelským jménem %ls."
 
 #. Resource IDs: (5461)
 #, c-format
@@ -8933,11 +8934,11 @@ msgstr "relativní"
 
 #. Resource IDs: (3279)
 msgid "shortcut"
-msgstr "odkaz"
+msgstr "zástupce"
 
 #. Resource IDs: (3406)
 msgid "shortcuts"
-msgstr "odkazy"
+msgstr "zástupci"
 
 #. Resource IDs: (1265)
 msgid "static"
@@ -8963,23 +8964,23 @@ msgstr "následující text:"
 
 #. Resource IDs: (5966)
 msgid "the passwords and data of all entries in this group"
-msgstr "hesla a údaje všech záznamů v této skupině"
+msgstr "všech záznamů (hesla a údaje) v této skupině"
 
 #. Resource IDs: (6051)
 msgid "the passwords and data of these filtered entries"
-msgstr "hesla a údaje těchto filtrovaných záznamů"
+msgstr "těchto filtrovaných záznamů (hesla a údaje)"
 
 #. Resource IDs: (5815)
 msgid "this entry's password and data"
-msgstr "heslo a datum tohoto záznamu"
+msgstr "tohoto záznamu (heslo a údaje)"
 
 #. Resource IDs: (5663)
 msgid "top"
-msgstr "odshora"
+msgstr "začátku"
 
 #. Resource IDs: (1098)
 msgid "used entries in System Tray menu."
-msgstr "použitých záznamů v menu sytémové lišty"
+msgstr "použitých záznamů v nabídce lišty"
 
 #. Resource IDs: (32011 - MenuEx)
 msgid "v&1.x format..."
@@ -9007,7 +9008,7 @@ msgstr "byl"
 
 #. Resource IDs: (3411)
 msgid "were"
-msgstr "byli"
+msgstr "byly"
 
 #. Resource IDs: (1209)
 msgid "whatever"

@@ -64,7 +64,7 @@ msgstr "."
 
 #: src/ui/wxWidgets/AboutDlg.cpp:150
 msgid "See LICENSE for open source details."
-msgstr "Pro detaily o open source se podívejte na LICENSE"
+msgstr "Pro detaily o open source se podívejte na LICENSE."
 
 #: src/ui/wxWidgets/AboutDlg.cpp:153
 msgid "Copyright (c) 2003-2026 Rony Shapiro"
@@ -108,7 +108,7 @@ msgid ""
 msgstr ""
 "Z bezpečnostních důvodů databáze musí být zavřena než se připojíte k "
 "internetu.\n"
-"Stiskněte OK pro zavření databáze a pokračování (Změny budou uloženy)."
+"Stiskněte OK pro zavření databáze a pokračování (změny budou uloženy)."
 
 #: src/ui/wxWidgets/AboutDlg.cpp:416
 msgid "Confirm Close Dialog"
@@ -281,7 +281,7 @@ msgstr "Uprav/Zobraz záznam"
 #: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:343
 #: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:1703
 msgid "Execute Run command"
-msgstr "Provést Spusť příkaz"
+msgstr "Provést Spustit příkaz"
 
 #: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:344
 #: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:1704
@@ -351,7 +351,7 @@ msgstr "Uživatelské jméno"
 
 #: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:513
 msgid "&Generate"
-msgstr "&Generuj"
+msgstr "&Generovat"
 
 #: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:522
 msgid "Confirm"
@@ -381,7 +381,7 @@ msgstr "URL"
 
 #: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:570
 msgid "Go"
-msgstr "Jdi"
+msgstr "Přejít"
 
 #: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:573
 #: src/ui/wxWidgets/DragBarCtrl.cpp:171
@@ -407,7 +407,7 @@ msgstr "Přidat"
 #: src/ui/wxWidgets/ManagePasswordPoliciesDlg.cpp:157
 #: src/ui/wxWidgets/ToolbarButtons.h:257
 msgid "Edit"
-msgstr "Editovat"
+msgstr "Upravit"
 
 #: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:604
 #: src/ui/wxWidgets/CompareDlg.cpp:503
@@ -429,7 +429,7 @@ msgstr "Automatické zadávání (výchozí řetězec: %s)"
 #: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:141
 #: src/core/core_st.cpp:85 src/core/core_st.cpp:176
 msgid "Run Command"
-msgstr "Spusť příkaz"
+msgstr "Spustit příkaz"
 
 #: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:652
 msgid ""
@@ -439,17 +439,17 @@ msgid ""
 "password, etc."
 msgstr ""
 "Toto pole lze použít k zadání příkazu nebo programu, který se spustí akcí "
-"'Spusť příkaz' (z nabídky Úpravy nebo z místní nabídky pravého tlačítka). "
+"'Spustit příkaz' (z nabídky Úpravy nebo z místní nabídky pravého tlačítka). "
 "Password Safe může příkazu předat argumenty, jako je uživatelské jméno, "
 "heslo atd. záznamu."
 
 #: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:655
 msgid "Double-Click Action"
-msgstr "Dvojklik"
+msgstr "Akce po dvojkliku"
 
 #: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:663
 msgid "Shift-Double-Click Action"
-msgstr "Akce při Shift+dvojkliku"
+msgstr "Akce po dvojkliku se Shift"
 
 #: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:674
 #: src/core/core_st.cpp:185
@@ -485,11 +485,11 @@ msgstr "poslední hesla"
 
 #: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:727
 msgid "Clear History"
-msgstr "Vymaž historii"
+msgstr "Vymazat historii"
 
 #: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:732
 msgid "Copy All"
-msgstr "Kopíruj vše"
+msgstr "Zkopírovat vše"
 
 #: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:751
 msgid "Password Expiry"
@@ -659,7 +659,7 @@ msgstr "tj. žádné 'l', '1' atd."
 #: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:1004
 #: src/ui/wxWidgets/PasswordPolicyDlg.cpp:306
 msgid "Generate pronounceable passwords"
-msgstr "Vytvoř dobře vyslovitelná hesla"
+msgstr "Vytvořit dobře vyslovitelná hesla"
 
 #: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:1010
 #: src/ui/wxWidgets/PasswordPolicyDlg.cpp:312
@@ -915,8 +915,8 @@ msgid ""
 "On changing this entry of type Shortcut Base to an Alias all Shortcut to "
 "this entry will be removed!"
 msgstr ""
-"Při změně tohoto záznamu (je typu základní záznam odkazu) na alias budou odstraněny "
-"všechny odkazy na tento záznam!"
+"Při změně tohoto záznamu (je typu základní záznam zástupce) na alias budou odstraněny "
+"všechny zástupce na tento záznam!"
 
 #: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:2169
 #: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:2190
@@ -930,7 +930,7 @@ msgstr "Varování"
 
 #: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:2193
 msgid "Shortcut or Alias selected, use Base entry instead"
-msgstr "Vybrán odkaz nebo alias, použijte místo toho základní záznam"
+msgstr "Vybrán zástupce nebo alias, použijte místo toho základní záznam"
 
 #: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:2239
 msgid "Hide authentication secret"
@@ -1005,12 +1005,12 @@ msgstr ""
 msgid ""
 "An entry or shortcut with the same Group, Title and Username already exists."
 msgstr ""
-"Záznam nebo odkaz se stejnou skupinou, názvem a uživatelským jménem již "
+"Záznam nebo zástupce se stejnou skupinou, názvem a uživatelským jménem již "
 "existuje."
 
 #: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:2513
 msgid "Duplicate entry"
-msgstr "Duplikuj záznam"
+msgstr "Duplicitní záznam"
 
 #: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:2648
 msgid "Authentication code requires secret key in Additional tab."
@@ -1023,11 +1023,11 @@ msgstr "Chyba hesla aliasu"
 
 #: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:3627
 msgid "&Show"
-msgstr "&Zobraz"
+msgstr "&Zobrazit"
 
 #: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:3627
 msgid "&Hide"
-msgstr "&Skryj"
+msgstr "&Skrýt"
 
 #: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:4138
 msgid "Total Length of policy too small"
@@ -1308,16 +1308,16 @@ msgstr "Porovnávám současnou databázi s: "
 
 #: src/ui/wxWidgets/CreateShortcutDlg.cpp:66
 msgid "Create Shortcut"
-msgstr "Vytvoř odkaz"
+msgstr "Vytvořit zástupce"
 
 #: src/ui/wxWidgets/CreateShortcutDlg.cpp:176
 msgid "Enter the shortcut properties to the selected base entry."
-msgstr "Zadejte vlastnosti odkazu na vybraný základní záznam."
+msgstr "Zadejte vlastnosti zástupce na vybraný základní záznam."
 
 #: src/ui/wxWidgets/CreateShortcutDlg.cpp:179
 #: src/ui/wxWidgets/EditShortcutDlg.cpp:231
 msgid "Shortcut"
-msgstr "Odkaz"
+msgstr "Zástupce"
 
 #: src/ui/wxWidgets/CreateShortcutDlg.cpp:183
 #: src/ui/wxWidgets/CreateShortcutDlg.cpp:205
@@ -1340,7 +1340,7 @@ msgstr "Základní záznam"
 
 #: src/ui/wxWidgets/CreateShortcutDlg.cpp:348
 msgid "Shortcut to "
-msgstr "Odkaz na "
+msgstr "Zástupce pro "
 
 #: src/ui/wxWidgets/CryptKeyEntryDlg.cpp:48
 msgid "Encryption"
@@ -1535,11 +1535,11 @@ msgstr "Neočekávaný výsledek přetahování"
 
 #: src/ui/wxWidgets/EditShortcutDlg.cpp:70
 msgid "Edit Shortcut"
-msgstr "Uprav odkaz"
+msgstr "Upravit zástupce"
 
 #: src/ui/wxWidgets/EditShortcutDlg.cpp:228
 msgid "Edit the shortcut properties to the selected base entry."
-msgstr "Upravte vlastnosti odkazu na vybraný základní záznam."
+msgstr "Upravit vlastnosti zástupce pro vybraný základní záznam."
 
 #: src/ui/wxWidgets/EditShortcutDlg.cpp:255
 msgid "Target last changed on:"
@@ -1887,7 +1887,7 @@ msgstr "Otestovat vybranou politiku"
 #: src/ui/wxWidgets/PasswordPolicyDlg.cpp:333
 #: src/ui/wxWidgets/YubiCfgDlg.cpp:180
 msgid "Generate"
-msgstr "Vytvoř"
+msgstr "Vytvořit"
 
 #: src/ui/wxWidgets/ManagePasswordPoliciesDlg.cpp:190
 #: src/ui/wxWidgets/PasswordPolicyDlg.cpp:339
@@ -1910,12 +1910,12 @@ msgstr "&Ok"
 #: src/ui/wxWidgets/PasswordSafeSearch.cpp:144
 #: src/ui/wxWidgets/ToolbarButtons.h:240
 msgid "Close"
-msgstr "Zavři"
+msgstr "Zavřít"
 
 #: src/ui/wxWidgets/ManagePasswordPoliciesDlg.cpp:242
 #: src/ui/wxWidgets/ViewAttachmentDlg.cpp:44
 msgid "View"
-msgstr "Zobraz"
+msgstr "Zobrazit"
 
 #: src/ui/wxWidgets/ManagePasswordPoliciesDlg.cpp:253
 msgid "Policy Name"
@@ -1966,7 +1966,7 @@ msgstr ""
 
 #: src/ui/wxWidgets/MenuEditHandlers.cpp:407
 msgid "Clear Clipboard"
-msgstr "Vyprázdni schránku"
+msgstr "Vymazat schránku"
 
 #: src/ui/wxWidgets/MenuEditHandlers.cpp:410
 msgid "&Don't remind me again"
@@ -2095,7 +2095,7 @@ msgstr "Uložit změny?"
 #: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:655
 #: src/ui/wxWidgets/ToolbarButtons.h:243
 msgid "Save"
-msgstr "Ulož"
+msgstr "Uložit"
 
 #: src/ui/wxWidgets/MenuFileHandlers.cpp:157
 #: src/ui/wxWidgets/SafeCombinationEntryDlg.cpp:500
@@ -2773,7 +2773,7 @@ msgstr "&Použít aktuální"
 #: src/ui/wxWidgets/MenuViewHandlers.cpp:503
 #: src/ui/wxWidgets/PasswordSafeFrame.cpp:2541
 msgid "&Clear current"
-msgstr "&Smaž aktuální"
+msgstr "&Zrušit aktuální"
 
 #: src/ui/wxWidgets/MergeDlg.cpp:43
 msgid "Merge Another Database"
@@ -2842,7 +2842,7 @@ msgstr "Automatické zadávání"
 #: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:136
 #: src/ui/wxWidgets/ToolbarButtons.h:253 src/core/core_st.cpp:79
 msgid "Browse to URL"
-msgstr "Jdi na adresu"
+msgstr "Otevřít adresu"
 
 #: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:137
 #: src/core/core_st.cpp:81
@@ -2862,7 +2862,7 @@ msgstr "Kopíruj heslo do schránky a minimalizuj"
 #: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:140
 #: src/core/core_st.cpp:80
 msgid "Browse to URL + Autotype"
-msgstr "Jdi na adresu + Automaticky zadej"
+msgstr "Otevřít adresu + Automaticky zadej"
 
 #: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:205
 msgid "Backups"
@@ -2870,7 +2870,7 @@ msgstr "Zálohy"
 
 #: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:215
 msgid "Display"
-msgstr "Zobraz"
+msgstr "Vzhled"
 
 #: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:225
 msgid "Miscellaneous"
@@ -2878,7 +2878,7 @@ msgstr "Různé"
 
 #: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:245
 msgid "Security"
-msgstr "Bezpečnost"
+msgstr "Zabezpečení"
 
 #: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:255
 msgid "Shortcuts"
@@ -2898,7 +2898,7 @@ msgstr "Přechodné zálohy"
 
 #: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:328
 msgid "Create intermediate backups (.ibak) before saving"
-msgstr "Vytvoř zálohu (.ibak) před uložením"
+msgstr "Vytvořit zálohu (.ibak) před uložením"
 
 #: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:332
 msgid "Backup Name"
@@ -2935,7 +2935,7 @@ msgstr "Zálohovací adresář:"
 
 #: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:394
 msgid "Same as database's"
-msgstr "Stejné jako u databáze"
+msgstr "Stejný jako u databáze"
 
 #: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:428
 msgid "Always keep Password Safe on top"
@@ -2963,7 +2963,7 @@ msgstr "Zobrazit poznámky jako tipy v seznamu a stromu"
 
 #: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:452
 msgid "Word Wrap Notes in Add && Edit"
-msgstr "Zalomit text poznámek při editaci"
+msgstr "Zalomit text poznámek při úpravě záznamu"
 
 #: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:456
 msgid "Put Groups first in Tree View"
@@ -3003,7 +3003,7 @@ msgstr "&Vše rozbaleno"
 
 #: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:499
 msgid "&Same as when last saved"
-msgstr "&Zobraz stejně jako při ukončení"
+msgstr "&Zobrazit stejně jako při posledním nastavení"
 
 #: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:500
 msgid "Initial Tree View"
@@ -3023,11 +3023,11 @@ msgstr "Klávesa Escape zavře aplikaci"
 
 #: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:544
 msgid "Double-Click Action:"
-msgstr "Dvojklik:"
+msgstr "Akce po dvojkliku:"
 
 #: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:565
 msgid "Shift-Double-Click Action:"
-msgstr "Akce při Shift+dvojkliku:"
+msgstr "Akce po dvojkliku se Shift:"
 
 #: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:575
 msgid "Minimize after Autotype"
@@ -3067,7 +3067,7 @@ msgstr "předchozí hesla"
 
 #: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:677
 msgid "Default password expiration (days)"
-msgstr "Vypršení platnosti výchozího hesla (dny)"
+msgstr "Výchozí platnost hesla (dny)"
 
 #: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:692
 msgid "Manage password history of current entries"
@@ -3091,19 +3091,19 @@ msgstr "Nastavit maximální počet uložených hesel na hodnotu uvedenou výše
 
 #: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:711
 msgid "Clear password history for ALL entries"
-msgstr "Vymaž historii hesel pro VŠECHNY záznamy"
+msgstr "Vymazat historii hesel pro VŠECHNY záznamy"
 
 #: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:715
 msgid "Apply these changes to Protected Entries (if required)."
-msgstr "Aplikuj tyto změny na uzamčené záznamy (pokud potřeba)."
+msgstr "Použít tyto změny na uzamčené záznamy (pokud je potřeba)"
 
 #: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:738
 msgid "Clear clipboard upon minimize"
-msgstr "Vymaž schránku při minimalizaci"
+msgstr "Vymazat schránku při minimalizaci"
 
 #: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:742
 msgid "Clear clipboard upon exit"
-msgstr "Vymaž schránku před ukončením"
+msgstr "Vymazat schránku před ukončením aplikace"
 
 #: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:746
 msgid "Confirm copy of password to clipboard"
@@ -3111,7 +3111,7 @@ msgstr "Potvrdit zkopírování hesla do schránky"
 
 #: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:750
 msgid "'Browse to URL' copies password to clipboard"
-msgstr "'Jdi na odkaz' zkopíruje heslo do schránky"
+msgstr "'Otevřít adresu' zkopíruje heslo do schránky"
 
 #: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:754
 msgid "Lock password database on minimize"
@@ -3157,7 +3157,7 @@ msgstr "  Pamatuj si poslední"
 
 #: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:868
 msgid "used entries in System Tray menu"
-msgstr "použitých záznamů v nabídce systémové lišty"
+msgstr "záznamů v nabídce systémové lišty"
 
 #: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:871
 msgid "Start Password Safe at Login (Not Implemented)"
@@ -3165,7 +3165,7 @@ msgstr "Spustit Password Safe při přihlášení (není implementováno)"
 
 #: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:876
 msgid "There appears to be no system tray support in your current environment."
-msgstr "Zdá se, že vaše aktuální prostředí nepodporuje systémovou lištu."
+msgstr "Zdá se, že vaše aktuální prostředí nepodporuje systémovou lištu"
 
 #: src/ui/wxWidgets/OptionsPropertySheetDlg.cpp:881
 msgid "Recent Password Safe Databases"
@@ -3320,12 +3320,12 @@ msgstr "Vymazat seznam nedávno otevřených"
 
 #: src/ui/wxWidgets/PasswordSafeFrame.cpp:601
 msgid "&Save..."
-msgstr "&Ulož..."
+msgstr "&Uložit..."
 
 #: src/ui/wxWidgets/PasswordSafeFrame.cpp:602
 #: src/ui/wxWidgets/ViewReportDlg.cpp:76
 msgid "Save &As..."
-msgstr "&Ulož jako..."
+msgstr "&Uložit jako..."
 
 #: src/ui/wxWidgets/PasswordSafeFrame.cpp:606
 msgid "v&1.x format..."
@@ -3350,7 +3350,7 @@ msgstr "&XML formát..."
 
 #: src/ui/wxWidgets/PasswordSafeFrame.cpp:611
 msgid "Export &To"
-msgstr "&Export do"
+msgstr "&Exportuj do"
 
 #: src/ui/wxWidgets/PasswordSafeFrame.cpp:614
 msgid "&Plain Text..."
@@ -3362,7 +3362,7 @@ msgstr "&KeePass..."
 
 #: src/ui/wxWidgets/PasswordSafeFrame.cpp:617
 msgid "Import &From"
-msgstr "&Importuj ze"
+msgstr "&Importuj z"
 
 #: src/ui/wxWidgets/PasswordSafeFrame.cpp:619
 msgid "&Merge..."
@@ -3395,15 +3395,15 @@ msgstr "&Soubor"
 
 #: src/ui/wxWidgets/PasswordSafeFrame.cpp:634
 msgid "&Add Entry...\tCtrl+A"
-msgstr "&Přidej záznam...\tCtrl+A"
+msgstr "&Přidat záznam...\tCtrl+A"
 
 #: src/ui/wxWidgets/PasswordSafeFrame.cpp:636
 msgid "&View Entry...\tCtrl+Enter"
-msgstr "&Zobraz záznam...\tCtrl+Enter"
+msgstr "&Zobrazit záznam...\tCtrl+Enter"
 
 #: src/ui/wxWidgets/PasswordSafeFrame.cpp:639
 msgid "Edit Entry...\tCtrl+Enter"
-msgstr "Uprav záznam...\tCtrl+Enter"
+msgstr "Upravit záznam...\tCtrl+Enter"
 
 #: src/ui/wxWidgets/PasswordSafeFrame.cpp:641
 msgid "&Delete Entry\tDel"
@@ -3411,7 +3411,7 @@ msgstr "&Smazat záznam\tDel"
 
 #: src/ui/wxWidgets/PasswordSafeFrame.cpp:642
 msgid "Rename Entry\tF2"
-msgstr "Přejmenuj záznam\tF2"
+msgstr "Přejmenovat záznam\tF2"
 
 #: src/ui/wxWidgets/PasswordSafeFrame.cpp:643
 msgid "&Find Entry...\tCtrl+F"
@@ -3419,20 +3419,20 @@ msgstr "&Najít záznam...\tCtrl+F"
 
 #: src/ui/wxWidgets/PasswordSafeFrame.cpp:644
 msgid "&Duplicate Entry\tCtrl+D"
-msgstr "&Duplikuj záznam\tCtrl+D"
+msgstr "&Duplikovat záznam\tCtrl+D"
 
 #: src/ui/wxWidgets/PasswordSafeFrame.cpp:645
 #: src/ui/wxWidgets/PasswordSafeFrame.cpp:2022
 msgid "Protect Entry"
-msgstr "Zamkni záznam"
+msgstr "Zamknout záznam"
 
 #: src/ui/wxWidgets/PasswordSafeFrame.cpp:647
 msgid "Add Group"
-msgstr "Přidej skupinu"
+msgstr "Přidat skupinu"
 
 #: src/ui/wxWidgets/PasswordSafeFrame.cpp:651
 msgid "C&lear Clipboard\tCtrl+Del"
-msgstr "V&ymaž schránku\tCtrl+Del"
+msgstr "V&ymazat schránku\tCtrl+Del"
 
 #: src/ui/wxWidgets/PasswordSafeFrame.cpp:653
 msgid "&Copy Password to Clipboard\tCtrl+C"
@@ -3444,7 +3444,7 @@ msgstr "Kopíruj &Uživatelské jméno do schránky\tCtrl+U"
 
 #: src/ui/wxWidgets/PasswordSafeFrame.cpp:655
 msgid "Display subset of Password\tCtrl+B"
-msgstr "Zobraz podmnožinu hesel\tCtrl+B"
+msgstr "Zobrazit část hesla\tCtrl+B"
 
 #: src/ui/wxWidgets/PasswordSafeFrame.cpp:657
 #: src/ui/wxWidgets/PasswordSafeFrame.cpp:1928
@@ -3469,13 +3469,13 @@ msgstr "Kopíruj URL do schránky\tCtrl+Alt+L"
 
 #: src/ui/wxWidgets/PasswordSafeFrame.cpp:663
 msgid "&Browse to URL\tCtrl+L"
-msgstr "&Jdi na odkaz\tCtrl+L"
+msgstr "Otevřít &adresu\tCtrl+L"
 
 #: src/ui/wxWidgets/PasswordSafeFrame.cpp:664
 #: src/ui/wxWidgets/PasswordSafeFrame.cpp:1954
 #: src/ui/wxWidgets/SystemTray.cpp:274
 msgid "Browse to URL + &Autotype"
-msgstr "Jdi na adresu + &Automaticky zadej"
+msgstr "Otevřít adresu + &Automaticky zadej"
 
 #: src/ui/wxWidgets/PasswordSafeFrame.cpp:665
 #: src/ui/wxWidgets/PasswordSafeFrame.cpp:1955
@@ -3486,7 +3486,7 @@ msgstr "Odeslat &e-mail"
 #: src/ui/wxWidgets/PasswordSafeFrame.cpp:1956
 #: src/ui/wxWidgets/SystemTray.cpp:281
 msgid "&Run Command"
-msgstr "&Spusť příkaz"
+msgstr "&Spustit příkaz"
 
 #: src/ui/wxWidgets/PasswordSafeFrame.cpp:667
 msgid "Perform Auto&type\tCtrl+T"
@@ -3495,7 +3495,7 @@ msgstr "Provést au&tomatické zadávání\tCtrl+T"
 #: src/ui/wxWidgets/PasswordSafeFrame.cpp:668
 #: src/ui/wxWidgets/PasswordSafeFrame.cpp:1967
 msgid "Create &Shortcut"
-msgstr "Vytvoř &odkaz"
+msgstr "Vytvořit &zástupce..."
 
 #: src/ui/wxWidgets/PasswordSafeFrame.cpp:669
 msgid "Go to Base entry"
@@ -3503,11 +3503,11 @@ msgstr "Přejít na základní záznam"
 
 #: src/ui/wxWidgets/PasswordSafeFrame.cpp:680
 msgid "Flattened &List"
-msgstr "Zp&loštělý seznam"
+msgstr "P&lochý seznam"
 
 #: src/ui/wxWidgets/PasswordSafeFrame.cpp:681
 msgid "Nested &Tree"
-msgstr "Zobraz jako vnořený s&trom"
+msgstr "Zobrazit jako &strom"
 
 #: src/ui/wxWidgets/PasswordSafeFrame.cpp:685
 msgid "Sort by Group"
@@ -3585,7 +3585,7 @@ msgstr "&Filtry"
 
 #: src/ui/wxWidgets/PasswordSafeFrame.cpp:712
 msgid "Customize &Main Toolbar..."
-msgstr "Upravit &hlavní nástrojovou lištu..."
+msgstr "Upravit &nástrojovou lištu..."
 
 #: src/ui/wxWidgets/PasswordSafeFrame.cpp:715
 msgid "&Tree/List Font"
@@ -3605,7 +3605,7 @@ msgstr "&Písmo poznámek"
 
 #: src/ui/wxWidgets/PasswordSafeFrame.cpp:721
 msgid "Change &Font"
-msgstr "Změň &písmo"
+msgstr "Změnit &písmo"
 
 #: src/ui/wxWidgets/PasswordSafeFrame.cpp:725
 msgid "&Find"
@@ -3665,11 +3665,11 @@ msgstr "&Změnit hlavní heslo..."
 
 #: src/ui/wxWidgets/PasswordSafeFrame.cpp:746
 msgid "Make &Backup...\tCtrl+B"
-msgstr "&Vytvoř zálohu...\tCtrl+B"
+msgstr "&Vytvořit zálohu...\tCtrl+B"
 
 #: src/ui/wxWidgets/PasswordSafeFrame.cpp:747
 msgid "&Restore from Backup...\tCtrl+R"
-msgstr "&Obnov ze zálohy...\tCtrl+R"
+msgstr "&Obnovit ze zálohy...\tCtrl+R"
 
 #: src/ui/wxWidgets/PasswordSafeFrame.cpp:749
 msgid "&Options...\tCtrl+M"
@@ -3681,11 +3681,11 @@ msgstr "Pravidla tvorby hesla..."
 
 #: src/ui/wxWidgets/PasswordSafeFrame.cpp:752
 msgid "Generate &Password...\tCtrl+P"
-msgstr "Vytvoř &heslo...\tCtrl+P"
+msgstr "Vytvořit &heslo...\tCtrl+P"
 
 #: src/ui/wxWidgets/PasswordSafeFrame.cpp:752
 msgid "Generate Password"
-msgstr "Vytvoř heslo"
+msgstr "Vytvořit heslo"
 
 #: src/ui/wxWidgets/PasswordSafeFrame.cpp:754
 msgid "YubiKey..."
@@ -3728,15 +3728,15 @@ msgstr "Neznámý kód: %d"
 #: src/ui/wxWidgets/PasswordSafeFrame.cpp:1901
 #: src/ui/wxWidgets/PasswordSafeFrame.cpp:1917
 msgid "Add &Entry"
-msgstr "Přidej &záznam"
+msgstr "Přidat &záznam"
 
 #: src/ui/wxWidgets/PasswordSafeFrame.cpp:1904
 msgid "Add &Group"
-msgstr "Přidej &skupinu"
+msgstr "Přidat &skupinu"
 
 #: src/ui/wxWidgets/PasswordSafeFrame.cpp:1907
 msgid "&Rename Group"
-msgstr "&Přejmenuj skupinu"
+msgstr "&Přejmenovat skupinu"
 
 #: src/ui/wxWidgets/PasswordSafeFrame.cpp:1908
 msgid "&Delete Group"
@@ -3752,7 +3752,7 @@ msgstr "&Kopíruj heslo do schránky"
 
 #: src/ui/wxWidgets/PasswordSafeFrame.cpp:1926
 msgid "Display subset of Password"
-msgstr "Zobraz podmnožinu hesel"
+msgstr "Zobrazit část hesla"
 
 #: src/ui/wxWidgets/PasswordSafeFrame.cpp:1930
 msgid "Copy Aut&h Code to Clipboard"
@@ -3786,7 +3786,7 @@ msgstr "Kopíruj hodnotu vlastního &pole..."
 #: src/ui/wxWidgets/PasswordSafeFrame.cpp:1953
 #: src/ui/wxWidgets/SystemTray.cpp:273
 msgid "&Browse to URL"
-msgstr "&Jdi na odkaz"
+msgstr "&Otevřít adresu"
 
 #: src/ui/wxWidgets/PasswordSafeFrame.cpp:1957
 msgid "Perform Auto &Type"
@@ -3795,15 +3795,15 @@ msgstr "Provést automatické &zadávání"
 #: src/ui/wxWidgets/PasswordSafeFrame.cpp:1960
 #: src/ui/wxWidgets/SelectAliasDlg.cpp:496
 msgid "&View Entry..."
-msgstr "&Zobraz záznam..."
+msgstr "&Zobrazit záznam..."
 
 #: src/ui/wxWidgets/PasswordSafeFrame.cpp:1963
 msgid "Edit Entry..."
-msgstr "Uprav záznam..."
+msgstr "Upravit záznam..."
 
 #: src/ui/wxWidgets/PasswordSafeFrame.cpp:1965
 msgid "&Duplicate Entry"
-msgstr "&Duplikuj záznam"
+msgstr "&Duplikovat záznam"
 
 #: src/ui/wxWidgets/PasswordSafeFrame.cpp:1966
 msgid "Delete Entry"
@@ -3811,7 +3811,7 @@ msgstr "Smazat záznam"
 
 #: src/ui/wxWidgets/PasswordSafeFrame.cpp:2008
 msgid "Goto &Shortcuts..."
-msgstr "Přejít na &odkazy..."
+msgstr "Přejít na &zástupce..."
 
 #: src/ui/wxWidgets/PasswordSafeFrame.cpp:2011
 msgid "&Go to Base entry"
@@ -3861,11 +3861,11 @@ msgstr "Databázi nelze načíst"
 
 #: src/ui/wxWidgets/PasswordSafeFrame.cpp:3097
 msgid "Change to R/W"
-msgstr "Změň na R/W"
+msgstr "Změnit na R/W"
 
 #: src/ui/wxWidgets/PasswordSafeFrame.cpp:3097
 msgid "Change to R-O"
-msgstr "Změň na R-O"
+msgstr "Změnit na R-O"
 
 #: src/ui/wxWidgets/PasswordSafeFrame.cpp:3126
 msgid "Group copied "
@@ -3959,11 +3959,11 @@ msgstr "Rozšířené možnosti hledání"
 
 #: src/ui/wxWidgets/PasswordSafeSearch.cpp:149
 msgid "Create report of previous Find search"
-msgstr "Zobraz zprávu z předchozího hledání"
+msgstr "Zobrazit zprávu z předchozího hledání"
 
 #: src/ui/wxWidgets/PasswordSafeSearch.cpp:150
 msgid "Clear Find"
-msgstr "Vymaž hledání"
+msgstr "Vymazat hledání"
 
 #: src/ui/wxWidgets/PasswordSafeSearch.cpp:151
 msgid "Search status"
@@ -4024,16 +4024,16 @@ msgstr "Hledání dosáhlo začátku, pokračuje se od konce."
 
 #: src/ui/wxWidgets/PasswordSafeSearch.cpp:801
 msgid "No matches found"
-msgstr "Nenalezeny žádné shody"
+msgstr "Nenalezena žádná shoda"
 
 #: src/ui/wxWidgets/PasswordSafeSearch.cpp:804
 msgid "1 match"
-msgstr "1 shoda"
+msgstr "1 se shoduje"
 
 #: src/ui/wxWidgets/PasswordSafeSearch.cpp:809
 #, c-format
 msgid "%td/%zu matches"
-msgstr "%td/%zu shoda"
+msgstr "%td z %zu se shoduje"
 
 #: src/ui/wxWidgets/PasswordSubsetDlg.cpp:94
 msgid ""
@@ -4503,7 +4503,7 @@ msgstr "Nápověda není definována"
 
 #: src/ui/wxWidgets/QRCodeDlg.cpp:70
 msgid "Closing in "
-msgstr "Zavření za "
+msgstr "Zavře se za "
 
 #: src/ui/wxWidgets/QRCodeDlg.cpp:85
 msgid "Could not generate QR code"
@@ -5087,7 +5087,7 @@ msgstr "&Nastavit ID databáze"
 
 #: src/ui/wxWidgets/SystemTray.cpp:162
 msgid "&Clear Clipboard"
-msgstr "V&ymaž schránku"
+msgstr "V&ymazat schránku"
 
 #: src/ui/wxWidgets/SystemTray.cpp:165
 msgid "&Exit"
@@ -5095,7 +5095,7 @@ msgstr "U&končit"
 
 #: src/ui/wxWidgets/SystemTray.cpp:226
 msgid "&Clear Recent History"
-msgstr "&Vymaž historii"
+msgstr "&Vymazat historii"
 
 #: src/ui/wxWidgets/SystemTray.cpp:227
 msgid "Note: Entry format is «Group» «Title» «Username»"
@@ -5222,7 +5222,7 @@ msgid ""
 "\n"
 "The dropped entry now references that entry's base entry."
 msgstr ""
-"Puštěný záznam '%ls:%ls:%ls' ukazuje na záznam, který je aliasem jiného "
+"Puštěný záznam '%ls:%ls:%ls' odkazuje na záznam, který je aliasem jiného "
 "záznamu.\n"
 "\n"
 "Puštěný záznam nyní odkazuje na základní záznam tohoto záznamu."
@@ -5235,7 +5235,7 @@ msgstr "Cíl tohoto aliasu [%ls:%ls:%ls] není normální záznam."
 #: src/ui/wxWidgets/TreeCtrl.cpp:2690
 #, c-format
 msgid "This shortcut's target [%ls:%ls:%ls] is not a normal entry."
-msgstr "Cíl tohoto odkazu [%ls:%ls:%ls] není normální záznam."
+msgstr "Cíl tohoto zástupce [%ls:%ls:%ls] není normální záznam."
 
 #: src/ui/wxWidgets/TreeCtrl.cpp:2773 src/core/core_st.cpp:110
 #, c-format
@@ -5248,7 +5248,7 @@ msgstr ""
 "Následující záznamy měly název politiky, který již v této databázi "
 "existoval, ale s jinými nastaveními.\n"
 "Nová vlastní politika vytvořena s nynějším datem/časem (%ls) jako "
-"příponou:%ls"
+"příponou: %ls"
 
 #: src/ui/wxWidgets/TreeCtrl.cpp:2776
 msgid "Entry Password Policy Changes"
@@ -5260,8 +5260,8 @@ msgid ""
 "The following alias or shortcut entries did not match to a base entry and "
 "had been converted to normal entries:%ls"
 msgstr ""
-"Následující aliasy nebo odkazy neodpovídaly žádnému základnímu záznamu a "
-"byly převedeny na normální záznamy:%ls"
+"Následující aliasy nebo zástupci neodpovídaly žádnému základnímu záznamu a "
+"byly převedeny na normální záznamy: %ls"
 
 #: src/ui/wxWidgets/TreeCtrl.cpp:2785
 msgid "Entry Type Changed"
@@ -5367,7 +5367,7 @@ msgstr "Tajný klíč YubiKey (20 bajtů hex)"
 #: src/ui/wxWidgets/YubiCfgDlg.cpp:177
 #: src/ui/wxWidgets/YubiCfgDlg.cpp:312
 msgid "Hide"
-msgstr "Skryj"
+msgstr "Skrýt"
 
 #: src/ui/wxWidgets/YubiCfgDlg.cpp:183
 msgid "Set YubiKey"
@@ -5409,15 +5409,15 @@ msgstr "O programu"
 #: src/ui/wxWidgets/AddEditPropSheetDlg.h:132
 #: src/ui/wxWidgets/AddEditPropSheetDlg.h:138
 msgid "Edit Entry"
-msgstr "Uprav záznam"
+msgstr "Upravit záznam"
 
 #: src/ui/wxWidgets/AddEditPropSheetDlg.h:137
 msgid "Add Entry"
-msgstr "Přidej záznam"
+msgstr "Přidat záznam"
 
 #: src/ui/wxWidgets/AddEditPropSheetDlg.h:139
 msgid "View Entry"
-msgstr "Zobraz záznam"
+msgstr "Zobrazit záznam"
 
 #: src/ui/wxWidgets/AddEditPropSheetDlg.h:140
 msgid "Add, Edit or View Entry"
@@ -5451,7 +5451,7 @@ msgstr "Password Safe"
 
 #: src/ui/wxWidgets/PasswordSubsetDlg.h:45
 msgid "Show a subset of the Password"
-msgstr "Zobrazit podmnožinu hesla"
+msgstr "Zobrazit část hesla"
 
 #: src/ui/wxWidgets/PropertiesDlg.h:57
 msgid "Database Properties"
@@ -5467,7 +5467,7 @@ msgstr "Změna hlavního hesla"
 
 #: src/ui/wxWidgets/SafeCombinationEntryDlg.h:56
 msgid "Master Password Entry"
-msgstr "Zadání hlavního hesla"
+msgstr "Zadejte hlavní heslo"
 
 #: src/ui/wxWidgets/SafeCombinationPromptDlg.h:53
 msgid "Unlock Password Database"
@@ -5479,7 +5479,7 @@ msgstr "Nastavit hlavní heslo"
 
 #: src/ui/wxWidgets/SelectAliasDlg.h:52
 msgid "Select Alias"
-msgstr "Vybrat alias"
+msgstr "Alias - Vybrat základní záznam"
 
 #: src/ui/wxWidgets/SetDatabaseIdDlg.h:25
 msgid "Set Database ID"
@@ -5515,7 +5515,7 @@ msgstr "Otevřít"
 
 #: src/ui/wxWidgets/ToolbarButtons.h:239
 msgid "Open Another Database"
-msgstr "Otevřít další databázi"
+msgstr "Otevřít jinou databázi"
 
 #: src/ui/wxWidgets/ToolbarButtons.h:240
 msgid "Close Database"
@@ -5559,7 +5559,7 @@ msgstr "Kopírovat ověřovací kód do schránky"
 
 #: src/ui/wxWidgets/ToolbarButtons.h:248
 msgid "Display Auth"
-msgstr "Zobrazit ověřovací kód"
+msgstr "Zobrazit kód"
 
 #: src/ui/wxWidgets/ToolbarButtons.h:249
 msgid "Copy Notes to Clipboard"
@@ -5571,7 +5571,7 @@ msgstr "Vymazat schránku"
 
 #: src/ui/wxWidgets/ToolbarButtons.h:250
 msgid "Clear the clipboard contents"
-msgstr "Vyčistit obsah schránky"
+msgstr "Vymazat obsah schránky"
 
 #: src/ui/wxWidgets/ToolbarButtons.h:252
 msgid "Perform Autotype"
@@ -5683,7 +5683,7 @@ msgstr ""
 #, c-format
 msgid "no entry exists in the root with title=%ls and username=%ls."
 msgstr ""
-"neexistuje žádný záznam v kořeni s názvem %ls a uživatelským jménem %ls."
+"neexistuje žádný záznam na základní úrovni s názvem %ls a uživatelským jménem %ls."
 
 #: src/core/core_st.cpp:42
 msgid "Password implies this is an alias entry, but "
@@ -5728,7 +5728,7 @@ msgid ""
 "The referenced entry '%ls:%ls:%ls' is itself an alias or shortcut. This is "
 "not supported."
 msgstr ""
-"Odkazovaný záznam '%ls:%ls:%ls' je sám aliasem nebo odkazem. To není "
+"Odkazovaný záznam '%ls:%ls:%ls' je sám aliasem nebo zástupcem. To není "
 "podporováno."
 
 #: src/core/core_st.cpp:51
@@ -5944,7 +5944,7 @@ msgid ""
 msgstr ""
 "Tento záznam má následující %d %ls:\n"
 "%ls\n"
-"Potvrdit a pokračovat (všechny odkazy na tento záznam budou smazány)?"
+"Potvrdit a pokračovat (všechny zástupce na tento záznam budou smazány)?"
 
 #: src/core/core_st.cpp:96
 msgid "does not contain all of"
@@ -6230,7 +6230,7 @@ msgstr "Čas změny záznamu"
 
 #: src/core/core_st.cpp:177
 msgid "Shift+DCA"
-msgstr "Shift+dvojklik"
+msgstr "Dvojklik se Shift"
 
 #: src/core/core_st.cpp:178
 msgid "Symbols"
@@ -6286,11 +6286,11 @@ msgstr "v databázi"
 
 #: src/core/core_st.cpp:195
 msgid "a shortcut entry"
-msgstr "záznam typu odkaz"
+msgstr "záznam typu zástupce"
 
 #: src/core/core_st.cpp:196
 msgid "a base entry of a shortcut"
-msgstr "základní záznam odkazu"
+msgstr "základní záznam zástupce"
 
 #: src/core/core_st.cpp:197
 msgid "changed but not yet saved to database"
@@ -6819,7 +6819,7 @@ msgstr ""
 "\n"
 "Počet varování o aliasech: %d\n"
 "\n"
-"Počet varování o odkazech: %d\n"
+"Počet varování o zástupcích: %d\n"
 "\n"
 "Počet záznamů s poli, která nemohou být plně zobrazena: %d.\n"
 "\n"
@@ -6985,11 +6985,11 @@ msgstr "je nastaven"
 
 #: src/core/core_st.cpp:335
 msgid "shortcut"
-msgstr "odkaz"
+msgstr "zástupce"
 
 #: src/core/core_st.cpp:336
 msgid "shortcuts"
-msgstr "odkazy"
+msgstr "zástupci"
 
 #: src/core/core_st.cpp:337
 msgid "policy specific symbols"
@@ -7005,11 +7005,11 @@ msgstr "Dvojklikem na záznam začít automatické zadávání"
 
 #: src/core/core_st.cpp:340
 msgid "Double-Click on entry to Browse to URL"
-msgstr "Dvojklikem na záznam jít na stránku"
+msgstr "Dvojklikem na záznam jít na adresu"
 
 #: src/core/core_st.cpp:341
 msgid "Double-Click on entry to Browse to URL + Autotype"
-msgstr "Dvojklikem na záznam jít na stránku a začít automatické zadávání"
+msgstr "Dvojklikem na záznam jít na adresu a začít automatické zadávání"
 
 #: src/core/core_st.cpp:342
 msgid "https://pwsafe.org/"
@@ -7041,7 +7041,7 @@ msgstr "Dvojklikem na záznam odeslat e-mail"
 
 #: src/core/core_st.cpp:349
 msgid "Double-Click on entry to View/Edit it"
-msgstr "Dvojklikem na záznam zobrazit/editovat"
+msgstr "Dvojklikem na záznam zobrazit/upravit"
 
 #: src/core/core_st.cpp:352
 #, c-format
