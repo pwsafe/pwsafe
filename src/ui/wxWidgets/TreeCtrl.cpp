@@ -31,11 +31,10 @@
 
 #include "core/core.h"
 #include "core/UTF8Conv.h"
-
 #include "core/PWSprefs.h"
 #include "core/Command.h"
-
 #include "core/Util.h"
+#include "os/clipboard.h"
 
 #include "PasswordSafeFrame.h"
 #include "PWSafeApp.h"
@@ -2152,7 +2151,8 @@ void TreeCtrl::OnDrag(wxAuiToolBarEvent& event)
       pws_os::Trace(L"TreeCtrl::OnDrag Cancel");
       break;
   }
-  
+  pws_os::clearDragData();
+
   if(! fileName.IsEmpty() && wxFileExists(fileName)) {
     wxRemoveFile(fileName);
   }
