@@ -1804,6 +1804,14 @@ Unknown error</seg>
     </tu>
     <tu>
       <tuv lang="en-US">
+        <seg>Arabic</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261220T172517Z" creationid="pm_kan" creationdate="20261220T172517Z">
+        <seg>Арабский</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
         <seg>Are you sure you want to delete the selected entry?</seg>
       </tuv>
       <tuv lang="ru-RU">
@@ -2449,6 +2457,14 @@ Unknown error</seg>
       </tuv>
       <tuv lang="ru-RU" changeid="pm_kan" changedate="20240508T154842Z">
         <seg>Проверить</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>Chinese</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20150105T134926Z" creationid="pm_kan" creationdate="20141226T150507Z">
+        <seg>Китайский</seg>
       </tuv>
     </tu>
     <tu>
@@ -3634,6 +3650,14 @@ offset approximately at %d</seg>
     </tu>
     <tu>
       <tuv lang="en-US">
+        <seg>Czech</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261220T172600Z">
+        <seg>Чешский</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
         <seg>DB Export from database: '%s'</seg>
       </tuv>
       <tuv lang="ru-RU">
@@ -3646,6 +3670,14 @@ offset approximately at %d</seg>
       </tuv>
       <tuv lang="ru-RU" changeid="pm_kan" changedate="20250823T171301Z">
         <seg>Действие по двойному␣щелчку</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>Danish</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20150105T134950Z">
+        <seg>Датский</seg>
       </tuv>
     </tu>
     <tu>
@@ -4322,6 +4354,14 @@ offset approximately at %d</seg>
     </tu>
     <tu>
       <tuv lang="en-US">
+        <seg>Dutch</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20150105T135034Z">
+        <seg>Голландский</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
         <seg>E&amp;xit</seg>
       </tuv>
       <tuv lang="ru-RU">
@@ -4478,6 +4518,14 @@ offset approximately at %d</seg>
       </tuv>
       <tuv lang="ru-RU">
         <seg>Конец отчёта</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>English</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261220T172618Z" creationid="pm_kan" creationdate="20150105T162653Z">
+        <seg>Английский</seg>
       </tuv>
     </tu>
     <tu>
@@ -5594,6 +5642,14 @@ offset approximately at %d</seg>
     </tu>
     <tu>
       <tuv lang="en-US">
+        <seg>French</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20150105T135039Z">
+        <seg>Французский</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
         <seg>Full X11 access may be required for this action to work properly.</seg>
       </tuv>
       <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T125803Z" creationid="pm_kan" creationdate="20261129T125803Z">
@@ -5630,6 +5686,14 @@ offset approximately at %d</seg>
       </tuv>
       <tuv lang="ru-RU" changeid="pm_kan" changedate="20121224T104518Z">
         <seg>Создавать произносимые пароли</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>German</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20150105T135041Z">
+        <seg>Немецкий</seg>
       </tuv>
     </tu>
     <tu>
@@ -5839,6 +5903,14 @@ offset approximately at %d</seg>
       </tuv>
       <tuv lang="ru-RU">
         <seg>История</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>Hungarian</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261220T172712Z">
+        <seg>Венгерский</seg>
       </tuv>
     </tu>
     <tu>
@@ -6478,6 +6550,14 @@ or a corrupt database.</seg>
     </tu>
     <tu>
       <tuv lang="en-US">
+        <seg>Italian</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20150105T135043Z">
+        <seg>Итальянский</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
         <seg>KBytes</seg>
       </tuv>
       <tuv lang="ru-RU">
@@ -6506,6 +6586,14 @@ or a corrupt database.</seg>
       </tuv>
       <tuv lang="ru-RU">
         <seg>Горячая клавиша</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>Korean</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20150105T135045Z">
+        <seg>Корейский</seg>
       </tuv>
     </tu>
     <tu>
@@ -6571,6 +6659,14 @@ or a corrupt database.</seg>
       </tuv>
       <tuv lang="ru-RU" changeid="pm_kan" changedate="20121224T092930Z">
         <seg>Новая версия:</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>Latvian</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261220T172722Z">
+        <seg>Латышский</seg>
       </tuv>
     </tu>
     <tu>
@@ -8327,6 +8423,22 @@ Number of entries with fields that cannot be fully displayed: %d.</seg>
     </tu>
     <tu>
       <tuv lang="en-US">
+        <seg>Polish</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20150105T135053Z" creationid="pm_kan" creationdate="20141226T150516Z">
+        <seg>Польский</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>Portuguese (Brazil)</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261220T172537Z" creationid="pm_kan" creationdate="20261220T172537Z">
+        <seg>Португальский (Бразилия)</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
         <seg>Position 1 is the first character, 2 is the second, etc. up to N for the last character of a password of length N.
 -1 is the last character, -2 the next to last, etc. up to -N for the first password character.</seg>
       </tuv>
@@ -8382,32 +8494,6 @@ to the clipboard.</seg>
       </tuv>
       <tuv lang="ru-RU">
         <seg>Предыдущие пароли</seg>
-      </tuv>
-    </tu>
-    <tu>
-      <tuv lang="en-US">
-        <seg>Project-Id-Version: 
-Report-Msgid-Bugs-To: 
-POT-Creation-Date: 2026-12-19 16:25+0300
-PO-Revision-Date: 2026-11-28 22:00+0300
-Last-Translator:
-Language-Team:
-Language: ru
-MIME-Version: 1.0
-Content-Type: text/plain; charset=UTF-8
-Content-Transfer-Encoding: 8bit</seg>
-      </tuv>
-      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261219T132710Z" creationid="pm_kan" creationdate="20261219T132710Z">
-        <seg>Project-Id-Version: 
-Report-Msgid-Bugs-To: 
-POT-Creation-Date: 2026-12-19 16:25+0300
-PO-Revision-Date: 2026-11-28 22:00+0300
-Last-Translator:
-Language-Team:
-Language: ru
-MIME-Version: 1.0
-Content-Type: text/plain; charset=UTF-8
-Content-Transfer-Encoding: 8bit</seg>
       </tuv>
     </tu>
     <tu>
@@ -8494,8 +8580,8 @@ Content-Transfer-Encoding: 8bit</seg>
       <tuv lang="en-US">
         <seg>Recent Databases on File Menu rather than as a sub-menu</seg>
       </tuv>
-      <tuv lang="ru-RU" changeid="pm_kan" changedate="20190819T162317Z">
-        <seg>Отображать недавние контейнеры в меню Файл, а не в подменю</seg>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261220T171253Z">
+        <seg>Отображать недавние контейнеры в меню «Файл», а не в подменю</seg>
       </tuv>
     </tu>
     <tu>
@@ -8684,10 +8770,18 @@ Content-Transfer-Encoding: 8bit</seg>
     </tu>
     <tu>
       <tuv lang="en-US">
+        <seg>Russian</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20150105T135055Z">
+        <seg>Русский</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
         <seg>S&amp;ynchronize...</seg>
       </tuv>
-      <tuv lang="ru-RU" changeid="pm_kan" changedate="20260906T125117Z">
-        <seg>Синх&amp;ронизировать...</seg>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261220T165312Z">
+        <seg>Синхронизиров&amp;ать...</seg>
       </tuv>
     </tu>
     <tu>
@@ -8720,8 +8814,8 @@ Content-Transfer-Encoding: 8bit</seg>
       <tuv lang="en-US">
         <seg>Same as database's</seg>
       </tuv>
-      <tuv lang="ru-RU">
-        <seg>Такой же как у контейнера</seg>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261220T170058Z">
+        <seg>Такой же, как у контейнера</seg>
       </tuv>
     </tu>
     <tu>
@@ -9409,6 +9503,22 @@ Content-Transfer-Encoding: 8bit</seg>
     </tu>
     <tu>
       <tuv lang="en-US">
+        <seg>Slovak</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261220T172733Z">
+        <seg>Словацкий</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>Slovenian</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261220T172736Z">
+        <seg>Словенский</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
         <seg>Sort by Date</seg>
       </tuv>
       <tuv lang="ru-RU" changeid="pm_kan" changedate="20210131T170413Z" creationid="pm_kan" creationdate="20210131T170413Z">
@@ -9445,6 +9555,14 @@ Content-Transfer-Encoding: 8bit</seg>
       </tuv>
       <tuv lang="ru-RU" changeid="pm_kan" changedate="20130428T142356Z">
         <seg>Пробел</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>Spanish</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20150105T135057Z">
+        <seg>Испанский</seg>
       </tuv>
     </tu>
     <tu>
@@ -9549,6 +9667,14 @@ Content-Transfer-Encoding: 8bit</seg>
       </tuv>
       <tuv lang="ru-RU">
         <seg>Суффикс:</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>Swedish</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20150105T135101Z">
+        <seg>Шведский</seg>
       </tuv>
     </tu>
     <tu>
@@ -10647,6 +10773,14 @@ bypasses the security provided by this program.</seg>
     </tu>
     <tu>
       <tuv lang="en-US">
+        <seg>Turkish</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261220T172549Z" creationid="pm_kan" creationdate="20261220T172549Z">
+        <seg>Турецкий</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
         <seg>Two Factor Key</seg>
       </tuv>
       <tuv lang="ru-RU">
@@ -11632,8 +11766,8 @@ able to abort it mid-way.</seg>
       <tuv lang="en-US">
         <seg>[Mandatory Field]</seg>
       </tuv>
-      <tuv lang="ru-RU" changeid="pm_kan" changedate="20121224T112502Z">
-        <seg>[Обязательное поле]</seg>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261220T171413Z">
+        <seg>[обязательное поле]</seg>
       </tuv>
     </tu>
     <tu>
