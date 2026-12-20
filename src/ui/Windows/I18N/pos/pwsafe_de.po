@@ -5641,27 +5641,27 @@ msgstr "PWS_CPF_TVDD"
 
 #. Resource IDs: (3093)
 msgid "Passkey Algorithm ID"
-msgstr ""
+msgstr "Passkey-Algorithmus-ID"
 
 #. Resource IDs: (3090)
 msgid "Passkey Credential ID"
-msgstr ""
+msgstr "Passkey-Anmelde-ID"
 
 #. Resource IDs: (3094)
 msgid "Passkey Private Key"
-msgstr ""
+msgstr "Passkey Privater Schlüssel"
 
 #. Resource IDs: (3091)
 msgid "Passkey Relying Party ID"
-msgstr ""
+msgstr "Passkey-Vertrauenspartei-ID"
 
 #. Resource IDs: (3095)
 msgid "Passkey Sign Count"
-msgstr ""
+msgstr "Anzahl der Passkey-Anmeldungen"
 
 #. Resource IDs: (3092)
 msgid "Passkey User Handle"
-msgstr ""
+msgstr "Passkey-Benutzerkennung"
 
 #. Resource IDs: (5757)
 msgid "Passphrase"
@@ -7144,7 +7144,7 @@ msgstr "Folgende Spalten werden verarbeitet: "
 
 #. Resource IDs: (3463)
 msgid "The following entries contain incomplete passkeys."
-msgstr ""
+msgstr "Die folgenden Einträge enthalten unvollständige Passkeys."
 
 #. Resource IDs: (3439)
 msgid "The following entries had a duplicate UUID field.  This has been corrected."
