@@ -194,7 +194,9 @@ enum {
 
   // languages
   ID_LANGUAGE_BEGIN,
+  ID_LANGUAGE_ARABIC,
   ID_LANGUAGE_CHINESE,
+  ID_LANGUAGE_CZECH,
   ID_LANGUAGE_DANISH,
   ID_LANGUAGE_DUTCH,
   ID_LANGUAGE_ENGLISH,
@@ -203,12 +205,15 @@ enum {
   ID_LANGUAGE_HUNGARIAN,
   ID_LANGUAGE_ITALIAN,
   ID_LANGUAGE_KOREAN,
+  ID_LANGUAGE_LATVIAN,
   ID_LANGUAGE_POLISH,
+  ID_LANGUAGE_PT_BR,
   ID_LANGUAGE_RUSSIAN,
   ID_LANGUAGE_SLOVAK,
   ID_LANGUAGE_SLOVENIAN,
   ID_LANGUAGE_SPANISH,
   ID_LANGUAGE_SWEDISH,
+  ID_LANGUAGE_TURKISH,
   ID_LANGUAGE_END
 };
 
@@ -252,7 +257,7 @@ public:
 
   bool CanCloseDialogs() const;
   void CloseDB(std::function<void(bool)> callback);
-  
+
   /* Observer Interface Implementation */
 
   /// Implements Observer::DatabaseModified(bool)
@@ -343,10 +348,10 @@ public:
 
   /// wxEVT_COMMAND_MENU_SELECTED event handler for ID_SORT_TREE_BY_DATE
   void OnSortByDateClick( wxCommandEvent& event );
-  
+
   /// wxEVT_COMMAND_MENU_SELECTED event handler for ID_SHOW_EMPTY_GROUP_IN_FILTER
   void OnShowGroupInFilterClick( wxCommandEvent& event );
-  
+
   /// wxEVT_COMMAND_MENU_SELECTED event handler for ID_SHOWHIDE_UNSAVED
   void OnShowUnsavedEntriesClick( wxCommandEvent& event );
 
@@ -451,7 +456,7 @@ public:
 
   /// wxEVT_UPDATE_UI event handler for all command ids
   void OnUpdateUI(wxUpdateUIEvent& evt);
-  
+
   // Supporting Function for OnUpdateUI
   bool CheckReportPresent(int iAction);
 
@@ -481,10 +486,10 @@ public:
 
   /// wxEVT_COMMAND_MENU_SELECTED event handler for ID_COLLAPSEALL
   void OnCollapseAll(wxCommandEvent& evt);
-  
+
   /// wxEVT_COMMAND_MENU_SELECTED event handler for IID_REPORT_COMPARE
   void OnShowReportCompare(wxCommandEvent& evt);
-  
+
   /// wxEVT_COMMAND_MENU_SELECTED event handler for IID_REPORT_SYNCHRONIZE
   void OnShowReportSynchronize(wxCommandEvent& evt);
 
@@ -496,34 +501,34 @@ public:
 
   /// wxEVT_COMMAND_MENU_SELECTED event handler for IID_REPORT_IMPORTXML
   void OnShowReportImportXML(wxCommandEvent& WXUNUSED(evt));
- 
+
   /// wxEVT_COMMAND_MENU_SELECTED event handler for IID_REPORT_IMPORTKEEPASS_TXT
   void OnShowReportImportKeePassV1_TXT(wxCommandEvent& WXUNUSED(evt));
-  
+
   /// wxEVT_COMMAND_MENU_SELECTED event handler for IID_REPORT_IMPORTKEEPASS_CSV
   void OnShowReportImportKeePassV1_CSV(wxCommandEvent& WXUNUSED(evt));
-  
+
   /// wxEVT_COMMAND_MENU_SELECTED event handler for IID_REPORT_EXPORTTEXT
   void OnShowReportExportText(wxCommandEvent& WXUNUSED(evt));
 
   /// wxEVT_COMMAND_MENU_SELECTED event handler for IID_REPORT_EXPORTXML
   void OnShowReportExportXML(wxCommandEvent& WXUNUSED(evt));
-  
+
   /// wxEVT_COMMAND_MENU_SELECTED event handler for IID_REPORT_EXPORT_DB
   void OnShowReportExportDB(wxCommandEvent& WXUNUSED(evt));
-  
+
   /// wxEVT_COMMAND_MENU_SELECTED event handler for ID_REPORT_FIND
   void OnShowReportFind(wxCommandEvent& WXUNUSED(evt));
-  
+
   /// wxEVT_COMMAND_MENU_SELECTED event handler for ID_REPORT_VALIDATE
   void OnShowReportValidate(wxCommandEvent& WXUNUSED(evt));
-  
+
   /// wxEVT_COMMAND_MENU_SELECTED event handler for ID_CHANGEMODE
   void OnChangeMode(wxCommandEvent& WXUNUSED(evt));
-  
+
   // Supporting function for OnShowReport... function
   void RunShowReport(int iAction);
-  
+
   void OnChangeTreeFont(wxCommandEvent& evt);
   void OnChangeAddEditFont(wxCommandEvent& evt);
   void OnChangePasswordFont(wxCommandEvent& evt);
@@ -579,7 +584,7 @@ public:
   void SelectItem(const pws_os::CUUID& uuid);
   // For predefined "last search" filter:
   void SetFilterFindEntries(const UUIDVector *pvFoundUUIDs);
-  
+
   int ImportFilterXMLFile(const FilterPool fpool,
                           const StringX &strXMLData,
                           const stringT &strXMLFileName,
@@ -589,8 +594,8 @@ public:
                                                strXMLFileName,
                                                strXSDFileName, strErrors, pAsker, pReporter);
   }
-  
-  
+
+
   ItemListConstIter FindEntry(const pws_os::CUUID& uuid) const {return m_core.Find(uuid);}
   ItemListConstIter GetEntryIter() const {return m_core.GetEntryIter();}
   ItemListConstIter GetEntryEndIter() const {return m_core.GetEntryEndIter();}
@@ -600,7 +605,7 @@ public:
   void SetViewType(const ViewType& view) { m_currentView = view; }
   bool IsTreeView() const { return m_currentView == ViewType::TREE; }
   bool IsGridView() const { return m_currentView == ViewType::GRID; }
- 
+
   void SetTreeSortType(const TreeSortType& view) { m_currentSort = view; }
   bool IsTreeSortGroup() const { return m_currentSort == TreeSortType::GROUP; }
   bool IsTreeSortName() const { return m_currentSort == TreeSortType::NAME; }
@@ -668,7 +673,7 @@ public:
   /// Get top dialog (shown or hidden)
   wxTopLevelWindow* GetTopWindow() const;
   static void DisplayFileWriteError(int rc, const StringX &fname);
-  
+
   bool LaunchBrowser(const wxString &csURL) const;
 
   PWScore &GetCore() { return m_core; }
@@ -681,7 +686,7 @@ public:
 
 private:
 
-  enum class SaveType { INVALID = -1, NORMALEXIT = 0, IMMEDIATELY, 
+  enum class SaveType { INVALID = -1, NORMALEXIT = 0, IMMEDIATELY,
                         ENDSESSIONEXIT, WTSLOGOFFEXIT, FAILSAFESAVE };
 
   //we need to restrict the size of individual text fields, to prevent creating
@@ -788,7 +793,7 @@ private:
   void UpdateLastClipboardAction(const CItemData::FieldType field);
 
   void ChangeFontPreference(const PWSprefs::StringPrefs fontPreference);
-  
+
   enum CloseFlags { CLOSE_NORMAL = 0, CLOSE_FORCED = 1, LEAVE_MAIN = 2, HIDE_ON_VETO = 4 };
   void CloseAllWindows(TimedTaskChain* taskChain, CloseFlags flags, std::function<void(bool success)> onFinish);
   bool IsCloseInProgress() const;
@@ -820,7 +825,7 @@ private:
 
 #ifndef NO_YUBI
   void DoYubikeyMngClick();
-#endif /* NO_YUBI */  
+#endif /* NO_YUBI */
 
   PWScore &m_core;
   ViewType m_currentView;
@@ -855,19 +860,19 @@ private:
   // Current filter
   st_filters &CurrentFilter() {return m_FilterManager.m_currentfilter;}
   void ResetFilters();
-  
+
   virtual int Enter(wxDialog* dialog) override;
   virtual void Exit(wxDialog* dialog) override;
-  
+
   std::vector<wxTopLevelWindow*> GetTopLevelWindowsList() const;
   void HideTopLevelWindows();
   void ShowHiddenWindows(bool raise);
-  
+
   // Global Filters
   PWSFilters m_MapAllFilters;     // Includes DB and temporary (added, imported, autoloaded etc.)
   FilterPool m_currentfilterpool; // Filter pool of the current active filter
   stringT m_selectedfiltername;   // Is the selected active filter
-  
+
   enum {NONE, EXPIRY, UNSAVED, LASTFIND} m_CurrentPredefinedFilter;
   bool m_bFilterActive;
   bool m_bShowEmptyGroupsInFilter;
