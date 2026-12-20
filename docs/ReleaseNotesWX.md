@@ -18,6 +18,7 @@ Bugs fixed in 1.27.0pre
    * Find now also searches attachment file name and title fields.
    * Find now also searches the entry's Symbols field.
 * Password history is now maintained correctly across platforms, e.g., between Windows and Linux implementations.
+* Clipbarod clearing improvements: clearing upon exit no longer blocks, and PasswordSafe will no longer mistakenly clear texts it didn't place there.
 
 New Features in 1.27.0pre
 ----------------------
