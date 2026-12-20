@@ -51,7 +51,7 @@ msgstr "Besuchen Sie die "
 
 #: ../../../ui/wxWidgets/AboutDlg.cpp:137
 msgid "Password Safe website"
-msgstr "Password Safe Webseite"
+msgstr "Password Safe Website"
 
 #: ../../../ui/wxWidgets/AboutDlg.cpp:140
 msgid "."
@@ -76,7 +76,7 @@ msgstr "&Schließen"
 
 #: ../../../ui/wxWidgets/AboutDlg.cpp:268
 msgid "Could not initialize the Curl library.\n"
-msgstr "Konnte nicht die Curl Bibliothek initialisieren.\n"
+msgstr "Die Curl-Bibliothek konnte nicht initialisiert werden.\n"
 
 #: ../../../ui/wxWidgets/AboutDlg.cpp:281
 msgid "Could not create a connection session.\n"
@@ -84,15 +84,15 @@ msgstr "Konnte keine Verbindung herstellen.\n"
 
 #: ../../../ui/wxWidgets/AboutDlg.cpp:294
 msgid "Could not set 'URL' option.\n"
-msgstr "Konnte nicht die 'URL' Option setzen.\n"
+msgstr "Die Option 'URL' konnte nicht gesetzt werden.\n"
 
 #: ../../../ui/wxWidgets/AboutDlg.cpp:304
 msgid "Could not set 'Timeout' option.\n"
-msgstr "Konnte nicht die 'Timeout' Option setzen.\n"
+msgstr "Die Option 'Timeout' konnte nicht gesetzt werden.\n"
 
 #: ../../../ui/wxWidgets/AboutDlg.cpp:317
 msgid "Could not set 'Write Function' option.\n"
-msgstr "Konnte nicht die 'Write Function' Option setzen.\n"
+msgstr "Die Option 'Write Function' konnte nicht gesetzt werden.\n"
 
 #: ../../../ui/wxWidgets/AboutDlg.cpp:403
 msgid ""
@@ -822,9 +822,9 @@ msgstr "Fehler"
 msgid ""
 "On changing this entry of type Shortcut Base to an Alias all Shortcut to this entry "
 "will be removed!"
-msgstr ""
-"Bei Änderung eines Eintrags vom Typ Verknüpfungs-Basis in einen ALias werden alle "
-"Verweise auf diesen Eintrag gelöscht!"
+msgid ""
+"Wenn dieser Eintrag vom Typ Verknüpfungsbasis in einen Alias umgewandelt wird, "
+"werden alle Verknüpfungen zu diesem Eintrag entfernt!"
 
 #: ../../../ui/wxWidgets/AddEditPropSheetDlg.cpp:1903
 #: ../../../ui/wxWidgets/AddEditPropSheetDlg.cpp:1924
@@ -837,8 +837,8 @@ msgstr "Warnung"
 #: ../../../ui/wxWidgets/AddEditPropSheetDlg.cpp:1927
 msgid "Shortcut or Alias selected, use Base entry instead"
 msgstr ""
-"Verknüpfung oder Alias selektiert, der entsprechende Basiseintrag wird statt dessen "
-"benutzt"
+"Eine Verknüpfung oder ein Alias ist ausgewählt. "
+"Verwenden Sie stattdessen den Basiseintrag."
 
 #: ../../../ui/wxWidgets/AddEditPropSheetDlg.cpp:1973
 msgid "Hide authentication secret"
@@ -913,8 +913,8 @@ msgstr ""
 #: ../../../ui/wxWidgets/AddEditPropSheetDlg.cpp:2246
 msgid "An entry or shortcut with the same Group, Title and Username already exists."
 msgstr ""
-"Ein Eintrag oder Verknüpfung mit der selben Gruppe, Titel und Benutzernamen besteht "
-"bereits."
+"Ein Eintrag oder eine Verknüpfung mit derselben Gruppe, "
+"demselben Titel und Benutzernamen ist bereits vorhanden."
 
 #: ../../../ui/wxWidgets/AddEditPropSheetDlg.cpp:2247
 msgid "Duplicate entry"
@@ -1171,7 +1171,7 @@ msgstr "Einträge Synchronisieren"
 
 #: ../../../ui/wxWidgets/CompareDlg.cpp:840
 msgid "Select fields to synchronize"
-msgstr "Kein Feld zum Synchronisieren ausgewählt"
+msgstr "Zu synchronisierende Felder auswählen"
 
 #: ../../../ui/wxWidgets/CompareDlg.cpp:841
 msgid "You must select some fields to synchronize"
@@ -1224,7 +1224,7 @@ msgstr "Geben Sie die Verknüpfungseigenschaften zum ausgewählten Basiseintrag 
 #: ../../../ui/wxWidgets/CreateShortcutDlg.cpp:179
 #: ../../../ui/wxWidgets/EditShortcutDlg.cpp:231
 msgid "Shortcut"
-msgstr "Schnelltasten"
+msgstr "Verknüpfung"
 
 #: ../../../ui/wxWidgets/CreateShortcutDlg.cpp:183
 #: ../../../ui/wxWidgets/CreateShortcutDlg.cpp:205
@@ -2102,7 +2102,7 @@ msgstr "Exportiere Text"
 
 #: ../../../ui/wxWidgets/MenuFileHandlers.cpp:614
 msgid "Export Text failed"
-msgstr "Text-Import fehlgeschlagen"
+msgstr "Text-Export fehlgeschlagen"
 
 #: ../../../ui/wxWidgets/MenuFileHandlers.cpp:616
 msgid "Name the plaintext file"
@@ -2115,7 +2115,7 @@ msgstr "Textdateien (*.txt)|*.txt|CSV files (*.csv)|*.csv|All files (*.*; *)|*.*
 
 #: ../../../ui/wxWidgets/MenuFileHandlers.cpp:627
 msgid "Advanced Text Export Options"
-msgstr "Erweiterte Optionen für Text Export"
+msgstr "Erweiterte Optionen für Text-Export"
 
 #: ../../../ui/wxWidgets/MenuFileHandlers.cpp:647
 #: ../../../ui/wxWidgets/MenuFileHandlers.cpp:690
@@ -2128,11 +2128,11 @@ msgstr "Exportiere XML"
 
 #: ../../../ui/wxWidgets/MenuFileHandlers.cpp:657
 msgid "Export XML failed"
-msgstr "XML-Import fehlgeschlagen"
+msgstr "XML-Export fehlgeschlagen"
 
 #: ../../../ui/wxWidgets/MenuFileHandlers.cpp:671
 msgid "Advanced XML Export Options"
-msgstr "Erweiterte Optionen für XML Export"
+msgstr "Erweiterte Optionen für XML-Export"
 
 #: ../../../ui/wxWidgets/MenuFileHandlers.cpp:705
 #: ../../../ui/wxWidgets/MenuFileHandlers.cpp:709
@@ -3522,7 +3522,7 @@ msgstr "&Hilfe\tF1"
 
 #: ../../../ui/wxWidgets/PasswordSafeFrame.cpp:748
 msgid "Visit Password Safe &website..."
-msgstr "Password Safe &Webseite besuchen..."
+msgstr "Password Safe &Website besuchen..."
 
 #: ../../../ui/wxWidgets/PasswordSafeFrame.cpp:749
 #: ../../../ui/wxWidgets/SystemTray.cpp:155
@@ -3820,14 +3820,12 @@ msgid "(not case-sensitive)"
 msgstr "(keine Groß-/Kleinschreibung beachtend)"
 
 #: ../../../ui/wxWidgets/PasswordSafeSearch.cpp:711
-#, fuzzy
 msgid "Search hit bottom, continuing at top."
-msgstr "Suche erreichte das Ende und wurde am Anfang fortgesetzt"
+msgstr "Die Suche erreichte das Ende und wird am Anfang fortgesetzt."
 
 #: ../../../ui/wxWidgets/PasswordSafeSearch.cpp:729
-#, fuzzy
 msgid "Search hit top, continuing at bottom."
-msgstr "Suche erreichte den Anfang und wurde am Ende fortgesetzt"
+msgstr "Die Suche erreichte den Anfang und wird am Ende fortgesetzt."
 
 #: ../../../ui/wxWidgets/PasswordSafeSearch.cpp:746
 msgid "No matches found"
@@ -3840,7 +3838,7 @@ msgstr "1 Übereinstimmung"
 #: ../../../ui/wxWidgets/PasswordSafeSearch.cpp:754
 #, c-format
 msgid "%td/%zu matches"
-msgstr ""
+msgstr "%td/%zu Übereinstimmungen"
 
 #: ../../../ui/wxWidgets/PasswordSubsetDlg.cpp:93
 msgid ""
@@ -4668,9 +4666,8 @@ msgid "Do you wish to overtake applied filter?"
 msgstr "Möchten Sie den aktiven Filter übernehmen?"
 
 #: ../../../ui/wxWidgets/StrengthMeter.cpp:26
-#, fuzzy
 msgid "Weak Password"
-msgstr "Schwaches Master-Passwort"
+msgstr "Schwaches Passwort"
 
 #: ../../../ui/wxWidgets/StrengthMeter.cpp:27
 msgid "Medium Password"
@@ -5035,7 +5032,7 @@ msgstr "Das Alias-Ziel [%ls:%ls:%ls] ist kein normaler Eintrag."
 #: ../../../ui/wxWidgets/TreeCtrl.cpp:2649
 #, c-format
 msgid "This shortcut's target [%ls:%ls:%ls] is not a normal entry."
-msgstr "Das Verküpfungsziel [%ls:%ls:%ls] ist kein normaler Eintrag"
+msgstr "Das Ziel der Verknüpfung [%ls:%ls:%ls] ist kein normaler Eintrag."
 
 #: ../../../ui/wxWidgets/TreeCtrl.cpp:2732 ../../../core/core_st.cpp:110
 #, c-format
@@ -5298,9 +5295,8 @@ msgid "Lock Database"
 msgstr "Datenbank sperren"
 
 #: ../../../ui/wxWidgets/ToolbarButtons.h:242
-#, fuzzy
 msgid "Unlock"
-msgstr "&Entsperren"
+msgstr "Entsperren"
 
 #: ../../../ui/wxWidgets/ToolbarButtons.h:242
 msgid "Unlock Database"
@@ -5946,28 +5942,27 @@ msgstr "Tastaturkürzel"
 
 #: ../../../core/core_st.cpp:162
 msgid "Passkey Algorithm ID"
-msgstr ""
+msgstr "Passkey-Algorithmus-ID"
 
 #: ../../../core/core_st.cpp:163
 msgid "Passkey Credential ID"
-msgstr ""
+msgstr "Passkey-Anmelde-ID"
 
 #: ../../../core/core_st.cpp:164
 msgid "Passkey Private Key"
-msgstr ""
+msgstr "Passkey Privater Schlüssel"
 
 #: ../../../core/core_st.cpp:165
 msgid "Passkey Relying Party ID"
-msgstr ""
+msgstr "Passkey-Vertrauenspartei-ID"
 
 #: ../../../core/core_st.cpp:166
-#, fuzzy
 msgid "Passkey Sign Count"
-msgstr "Master-Passwort ungültig"
+msgstr "Anzahl der Passkey-Anmeldungen"
 
 #: ../../../core/core_st.cpp:167
 msgid "Passkey User Handle"
-msgstr ""
+msgstr "Passkey-Benutzerkennung"
 
 #: ../../../core/core_st.cpp:169
 msgid "Password Modified Time"
@@ -6453,9 +6448,9 @@ msgid ""
 "  Adding merged entry as «%ls» «%ls» «%ls».\n"
 "    Differing field(s): %ls"
 msgstr ""
-"Wiedersprüchliche Einträge für «%ls» «%ls» «%ls».\n"
-"  Zusammengefügter Eintrag hinzugefügt als «%ls» «%ls» «%ls».\n"
-"    Unterschiedliche Felder: %ls"
+"Widersprüchliche Einträge für «%ls» «%ls» «%ls».\n"
+"  Der zusammengeführte Eintrag wird als «%ls» «%ls» «%ls» hinzugefügt.\n"
+"    Abweichende Felder: %ls"
 
 #: ../../../core/core_st.cpp:269
 msgid "merged"
@@ -6566,23 +6561,26 @@ msgid ""
 "Number of entries with fields that cannot be fully displayed: %d.\n"
 "\n"
 "Recommend that the database is now saved."
-msgstr ""
-"Anzahl der bearbeiteten Einträge:%d\n"
+
+msgid ""
+"Anzahl der verarbeiteten Einträge: %d\n"
 "\n"
-"Anzahl ausgebesserte ungültige UUIDs: %d\n"
+"Anzahl der korrigierten ungültigen UUIDs: %d\n"
 "\n"
-"Anzahl ausgebesserte doppelte UUID: %d\n"
+"Anzahl der korrigierten doppelten UUIDs: %d\n"
 "\n"
-"Anzahl ausgebesserte nicht eindeutige Gruppe/Titel/Benutzer: %d\n"
+"Anzahl der korrigierten nicht eindeutigen Kombinationen aus Gruppe, Titel und Benutzername: %d\n"
 "\n"
-"Anzahl ausgebesserte Passworthistorien: %d\n"
+"Anzahl der korrigierten Passworthistorien: %d\n"
 "\n"
-"Anzahl ausgegebene Aliaswarnungen: %d\n"
+"Anzahl der ausgegebenen Alias-Warnungen: %d\n"
 "\n"
-"Anzahl ausgegebene Verknüpfungswarnungen: %d\n"
+"Anzahl der ausgegebenen Verknüpfung-Warnungen: %d\n"
 "\n"
-"Anzahl der Einträge mit Felder die nicht ganz angezeigt werden können: %d\"\n"
-"Die Datenbank ist nun gespeichert."
+"Anzahl der Einträge mit Feldern, die nicht vollständig angezeigt werden können: %d.\n"
+"\n"
+"Es wird empfohlen, die Datenbank jetzt zu speichern."
+
 
 #: ../../../core/core_st.cpp:291
 msgid "Password should be mixed case, with at least one digit or punctuation character"
@@ -6622,7 +6620,7 @@ msgstr "Lesefehler"
 
 #: ../../../core/core_st.cpp:306
 msgid "relative"
-msgstr "ralativ"
+msgstr "relativ"
 
 #: ../../../core/core_st.cpp:307
 #, c-format
@@ -6910,18 +6908,17 @@ msgid "The following attachments are not referred to by any entry."
 msgstr "Auf die folgende Anhänge wird von keinen Einträgen verwiesen."
 
 #: ../../../core/core_st.cpp:378
-#, fuzzy
 msgid "The following entries contain incomplete passkeys."
-msgstr "\tFolgende Einträge enthalten den Suchtext '%ls' %ls"
+msgstr "Die folgenden Einträge enthalten unvollständige Passkeys."
 
 #: ../../../core/core_st.cpp:379
 msgid ""
 "The following entries had an invalid Password History.  This has been rebuilt with "
 "available data.  There may be some loss of history."
 msgstr ""
-"Folgede Einträge haben eine ungültige Passworthistorie. Diese wurde aus den "
-"vorhandenen Daten wieder aufgebaut. Ein Teil der Historie könnte verloren gegangen "
-"sein."
+"Die folgenden Einträge hatten eine ungültige Passworthistorie. "
+"Diese wurde anhand der verfügbaren Daten neu aufgebaut. "
+"Dabei kann ein Teil der Historie verloren gegangen sein."
 
 #: ../../../core/core_st.cpp:380
 #, c-format
@@ -7058,7 +7055,7 @@ msgid ""
 "%ls\n"
 "offset approximately at %d"
 msgstr ""
-"XML Fehler:\n"
+"XML-Fehler:\n"
 "%ls\n"
 "%ls\n"
 "Offset ungefähr bei %d"
@@ -7074,7 +7071,7 @@ msgstr "Fehlendes Attribute 'delimiter' in <passwordsafe>"
 
 #: ../../../core/XML/Pugi/PFileXMLProcessor.cpp:167
 msgid "Processing error on XML tag \"<passwordsafe>\""
-msgstr "Verarbeitungsfehler bzgl. dem XML Tag <passwordsafe>"
+msgstr "Verarbeitungsfehler beim XML-Tag \"<passwordsafe>\""
 
 #: ../../../core/XML/Pugi/PFileXMLProcessor.cpp:179
 #, c-format
@@ -7085,23 +7082,23 @@ msgstr "Nicht bekannter XML Node-Typ %d für <%ls>, innerhalb von <passwordsafe>
 #: ../../../core/XML/Pugi/PFileXMLProcessor.cpp:250
 #, c-format
 msgid "Unknown XML tag <%ls> in <%ls>"
-msgstr "Unbekanntes XML Tag <%ls> in <%ls>"
+msgstr "Unbekanntes XML-Tag <%ls> in <%ls>"
 
 #: ../../../core/XML/Pugi/PFileXMLProcessor.cpp:192
 #: ../../../core/XML/Pugi/PFileXMLProcessor.cpp:256
 #, c-format
 msgid "Not allowed XML tag <%ls> in <%ls>"
-msgstr "Nicht erlaubtest XML Tag <%ls> in <%ls>"
+msgstr "Nicht zulässiges XML-Tag <%ls> in <%ls>"
 
 #: ../../../core/XML/Pugi/PFileXMLProcessor.cpp:273
 #, c-format
 msgid "Wrong XML value \"%ls\" for <%ls>"
-msgstr "Falscher XML Wert \"%ls\" für <%ls>"
+msgstr "Falscher XML-Wert \"%ls\" für <%ls>"
 
 #: ../../../core/XML/Pugi/PFilterXMLProcessor.cpp:117
 #, c-format
 msgid "Error in filter XML structure: excpected \"%ls\", found \"%ls\""
-msgstr "Fehler in XML Filterstruktur: Erwartet <%ls>, gefunden <%ls>"
+msgstr "Fehler in XML-Filterstruktur: Erwartet <%ls>, gefunden <%ls>"
 
 #
 #: ../../../core/XML/Pugi/PFilterXMLProcessor.cpp:146
@@ -7112,7 +7109,7 @@ msgstr "Filtername fehlt"
 #: ../../../core/XML/Pugi/PFilterXMLProcessor.cpp:238
 #, c-format
 msgid "Unexpected XML tag \"%ls\", expected tag is \"%ls\""
-msgstr "Unerwartetes XML Tag <%ls>, erwartet wird <%ls>"
+msgstr "Unerwartetes XML-Tag <%ls>, erwartet wird <%ls>"
 
 #: ../../../core/XML/Pugi/PFilterXMLProcessor.cpp:191
 #, c-format
@@ -7131,12 +7128,12 @@ msgstr ""
 #: ../../../core/XML/Pugi/PFilterXMLProcessor.cpp:322
 #, c-format
 msgid "Missing XML tag for field type in filter entry %d of '%ls'"
-msgstr "Fehlendes XML Tag für Feldtyp im Filter Nummer %d von '%ls'"
+msgstr "Fehlendes XML-Tag für Feldtyp im Filter Nummer %d von '%ls'"
 
 #: ../../../core/XML/Pugi/PFilterXMLProcessor.cpp:598
 #, c-format
 msgid "Unknown XML tag \"%ls\" for field type in filter entry %d of '%ls'"
-msgstr "Unbekanntes XML Tag <%ls> für Feldtyp im Filter Nummer %d von '%ls'"
+msgstr "Unbekanntes XML-Tag <%ls> für Feldtyp im Filter Nummer %d von '%ls'"
 
 #: ../../../core/XML/Pugi/PFilterXMLProcessor.cpp:612
 #, c-format
@@ -7161,7 +7158,7 @@ msgstr "Unbekannte Logik \"%ls\" im Filter Nummer %d von Filter '%ls'"
 #: ../../../core/XML/Pugi/PFilterXMLProcessor.cpp:656
 #, c-format
 msgid "Unknown XML tag \"%ls\" in field type in filter entry %d of '%ls'"
-msgstr "Unbekanntes XML Tag <%ls> im Filter Nummer %d von Filter '%ls'"
+msgstr "Unbekanntes XML-Tag <%ls> im Filter Nummer %d von Filter '%ls'"
 
 #: ../../../core/XML/Pugi/PFilterXMLProcessor.cpp:665
 #, c-format
@@ -7171,7 +7168,7 @@ msgstr "Fehlende Logik oder Regel in Filter Nummer %d von Filter '%ls'"
 #: ../../../core/XML/Pugi/PFilterXMLProcessor.cpp:758
 #, c-format
 msgid "Unknown XML tag \"%ls\" in test in filter entry %d of '%ls'"
-msgstr "Unbekanntes XML Tag <%ls> in <test> im Filter Nummer %d von Filter '%ls'"
+msgstr "Unbekanntes XML-Tag <%ls> in <test> im Filter Nummer %d von Filter '%ls'"
 
 #~ msgid ""
 #~ "To add a new entry, simply fill in the fields below. At least a title and\n"
@@ -7544,7 +7541,7 @@ msgstr "Wenn dieses Feld nicht leer ist, wird dessen Inhalt bei der Aktion 'Ausf
 
 #: ../../../ui/wxWidgets/wxUtilities.cpp:379
 msgid "Running on Wayland - make sure the target application is using Xwayland. For some applications, you may need to enable the 'Use alternate AutoType method' option in Options > System."
-msgstr ""
+msgstr "Unter Wayland – stelle sicher, dass die Zielanwendung Xwayland verwendet. Bei einigen Anwendungen musst du möglicherweise die Option 'Alternative AutoType-Methode verwenden' unter Optionen > System aktivieren."
 
 #: ../../../ui/wxWidgets/AddEditPropSheetDlg.cpp:507
 #, c-format
