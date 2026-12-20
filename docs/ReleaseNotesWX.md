@@ -22,6 +22,7 @@ Bugs fixed in 1.27.0pre
 New Features in 1.27.0pre
 ----------------------
 * The status bar's "copied" indication now blinks briefly when a value is copied to the clipboard, making it easier to notice.
+* Added support for Arabic, Czech, Latvian, Portuguese (Brazil) and Turkish. This brings the Mac and Linux versions to parity with the Windows version.
 
 
 PasswordSafe 1.26.1 Release November 10 2026
