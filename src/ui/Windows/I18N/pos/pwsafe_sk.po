@@ -6,12 +6,13 @@
 #, fuzzy
 msgid ""
 msgstr ""
-"Project-Id-Version: PACKAGE VERSION\n"
+"Project-Id-Version: Password Safe\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 1900-01-01 00:00+0000\n"
-"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
-"Language-Team: LANGUAGE <LL@li.org>\n"
+"POT-Creation-Date: 2024-06-08 12:15+0300\n"
+"PO-Revision-Date: 2026-12-19 20:08+0200\n"
+"Last-Translator: Milan Zabka <milan@zabka.top>\n"
+"Language-Team: Milan Zabka <milan@zabka.top>\n"
+"Language: sk\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
@@ -2318,7 +2319,7 @@ msgstr "Kliknutím sa skopíruje do schránky"
 
 #. Resource IDs: (5721)
 msgid "Click to copy to clipboard, Ctrl+Click to also set URL field to this value"
-msgstr "Kliknutím sa skopíruje do schránky, Ctrl+Click ešte aj nastaví pole URL na túto hodnotu"
+msgstr "Kliknutím sa skopíruje do schránky, Ctrl+Click navyše nastaví pole URL na túto hodnotu"
 
 #. Resource IDs: (5615)
 msgid "Click to enable/disable this row"
@@ -2326,7 +2327,7 @@ msgstr "Kliknutím povolíte/zakážete tento riadok"
 
 #. Resource IDs: (8155)
 msgid "Click to enter a character code via virtual numeric keypad. The character is added when this button is clicked again."
-msgstr "Kliknutím zadáte znakový kód cez virtuálnu číselnú klávesnicu. Znak sa pridá po opätovnom kliknutí na toto tlačidlo."
+msgstr "Kliknutím môžete zadať Unicode kód znaku v desiatkovej sústave cez virtuálnu číselnú klávesnicu. Znak sa pridá do buffera po opätovnom kliknutí na toto tlačidlo."
 
 #. Resource IDs: (5658)
 msgid "Click to expand and copy to clipboard, Ctrl+Click to copy unexpanded"
@@ -2334,7 +2335,7 @@ msgstr "AutoType/Spustiť príkaz: Kliknutím sa vyhodnotia vzorce a premenné a
 
 #. Resource IDs: (5669)
 msgid "Click to go to link, Ctrl+Click to go and Autotype"
-msgstr "Kliknutím prejdete na odkaz v prehliadači, Ctrl+Click prejde a zároveň vykoná automatické dopĺňanie"
+msgstr "Kliknutím otvoríte odkaz v prehliadači, Ctrl+Click otvorí odkaz a zároveň vykoná automatické dopĺňanie"
 
 #. Resource IDs: (5616)
 msgid "Click to insert a new row below"
@@ -2342,7 +2343,7 @@ msgstr "Kliknutím vložíte nový riadok nižšie"
 
 #. Resource IDs: (8151)
 msgid "Click to randomise the characters in the virtual keypad."
-msgstr "Kliknutím vygeneruje náhodné rozloženie znakov na virtuálnej klávesnici."
+msgstr "Kliknutím vygenerujete náhodné rozloženie klávesov na virtuálnej klávesnici."
 
 #. Resource IDs: (5617)
 msgid "Click to remove this row"
@@ -5327,7 +5328,7 @@ msgstr "Bol nájdený jeden alebo viac automaticky uložených dokumentov."
 
 #. Resource IDs: (3317)
 msgid "One or more of the filters stored in this database could not be read, and will not be available. They may have been created by a newer version of Password Safe.\n\nKeep them in the database for use with that version?\nIf you choose No, they will be removed the next time the database is saved."
-msgstr ""
+msgstr "Jeden alebo viac filtrov uložených v tejto databáze sa nepodarilo načítať, preto nebudú k dispozícii. Je možné, že boli vytvorené novšou verziou programu Password Safe.\n\nChcete ich ponechať v databáze na použitie s danou verziou?\nAk zvolíte možnosť Nie, pri nasledujúcom uložení databázy budú odstránené."
 
 #. Resource IDs: (5732)
 msgid "One or more preferences have been changed. Are you sure you wish to cancel?"

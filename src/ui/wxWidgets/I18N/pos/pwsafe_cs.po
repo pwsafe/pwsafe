@@ -916,7 +916,7 @@ msgid ""
 "this entry will be removed!"
 msgstr ""
 "Při změně tohoto záznamu (je typu základní záznam zástupce) na alias budou odstraněny "
-"všechny zástupce na tento záznam!"
+"všechny zástupce pro tento záznam!"
 
 #: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:2169
 #: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:2190
@@ -1046,7 +1046,7 @@ msgstr ""
 #: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:4244
 #: src/ui/wxWidgets/PasswordPolicyDlg.cpp:719
 msgid "\"Easy-to-read\" and \"pronounceable\" cannot be both selected."
-msgstr "„Snadno čitelné“ a „vyslovitelné“ nelze vybrat současně."
+msgstr "'Snadno čitelné' a 'Dobře vyslovitelná' nelze vybrat současně."
 
 #: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:4245
 #: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:4272
@@ -1058,7 +1058,7 @@ msgstr "Nepodporovaný výběr"
 #: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:4271
 #: src/ui/wxWidgets/PasswordPolicyDlg.cpp:700
 msgid "\"Pronounceable\" and \"easy-to-read\" cannot be both selected."
-msgstr "„Vyslovitelné“ a „snadno čitelné“ nelze vybrat současně."
+msgstr "'Dobře vyslovitelná' a 'Snadno čitelné' nelze vybrat současně."
 
 #: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:4446
 #: src/ui/wxWidgets/PropertiesDlg.cpp:485
@@ -1312,7 +1312,7 @@ msgstr "Vytvořit zástupce"
 
 #: src/ui/wxWidgets/CreateShortcutDlg.cpp:176
 msgid "Enter the shortcut properties to the selected base entry."
-msgstr "Zadejte vlastnosti zástupce na vybraný základní záznam."
+msgstr "Zadejte vlastnosti zástupce pro vybraný základní záznam."
 
 #: src/ui/wxWidgets/CreateShortcutDlg.cpp:179
 #: src/ui/wxWidgets/EditShortcutDlg.cpp:231
@@ -3379,7 +3379,7 @@ msgstr "S&ynchronizovat..."
 #: src/ui/wxWidgets/PasswordSafeFrame.cpp:622
 #: src/ui/wxWidgets/PasswordSafeFrame.cpp:3108
 msgid "Change R/W Mode"
-msgstr "Změnit režim Č/Z"
+msgstr "Změnit režim R/W"
 
 #: src/ui/wxWidgets/PasswordSafeFrame.cpp:624
 msgid "&Properties"
@@ -5944,7 +5944,7 @@ msgid ""
 msgstr ""
 "Tento záznam má následující %d %ls:\n"
 "%ls\n"
-"Potvrdit a pokračovat (všechny zástupce na tento záznam budou smazány)?"
+"Potvrdit a pokračovat (všechny zástupce pro tento záznam budou smazány)?"
 
 #: src/core/core_st.cpp:96
 msgid "does not contain all of"
