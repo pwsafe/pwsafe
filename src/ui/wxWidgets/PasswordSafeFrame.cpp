@@ -485,29 +485,6 @@ void PasswordSafeFrame::Init()
  Register menu items for available languages
 */
 void PasswordSafeFrame::RegisterLanguageMenuItems() {
-#if 0
-  // dirty trick to push languages into .po
-  _(L"Arabic");
-  _(L"Chinese");
-  _(L"Czech");
-  _(L"Danish");
-  _(L"Dutch");
-  _(L"English");
-  _(L"French");
-  _(L"German");
-  _(L"Hungarian");
-  _(L"Italian");
-  _(L"Korean");
-  _(L"Latvian");
-  _(L"Polish");
-  _(L"Portuguese (Brazil)");
-  _(L"Russian");
-  _(L"Slovak");
-  _(L"Slovenian");
-  _(L"Spanish");
-  _(L"Swedish");
-  _(L"Turkish");
-#endif
   // Using unlocalized language names here, it will be translated in AddLanguageMenu
   AddLanguage( ID_LANGUAGE_ARABIC,    wxLANGUAGE_ARABIC,             L"Arabic"   );  /* code: 'ar' */
   AddLanguage( ID_LANGUAGE_CHINESE,   wxLANGUAGE_CHINESE_SIMPLIFIED, L"Chinese"  );  /* code: 'zh_CN' */
