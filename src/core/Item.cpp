@@ -59,15 +59,11 @@ bool CItem::CompareFields(const CItemField &fthis,
       fthis.GetType() != fthat.GetType())
     return false;
   size_t flength = fthis.GetLength() + BlowFish::BLOCKSIZE;
-  auto *dthis = new unsigned char[flength];
-  auto *dthat = new unsigned char[flength];
-  GetField(fthis, dthis, flength);
+  VectorX<unsigned char> dthis(flength), dthat(flength);
+  GetField(fthis, dthis.data(), flength);
   flength = fthis.GetLength() + BlowFish::BLOCKSIZE; // GetField updates length, reset
-  that.GetField(fthat, dthat, flength);
-  bool retval = (memcmp(dthis, dthat, flength) == 0);
-  trashMemory(dthis, flength); trashMemory(dthis, flength);
-  delete[] dthis; delete[] dthat;
-  return retval;
+  that.GetField(fthat, dthat.data(), flength);
+  return memcmp(dthis.data(), dthat.data(), flength) == 0;
 }
 
 bool CItem::operator==(const CItem &that) const
