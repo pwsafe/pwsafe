@@ -42,6 +42,10 @@
 #include "SafeCombinationSetupDlg.h"
 #include "version.h"
 #include "wxUtilities.h"
+
+#if defined(__WXGTK__)
+#include <gtk/gtk.h>
+#endif
 ////@end includes
 
 #include <iostream> // for debugging
@@ -109,6 +113,17 @@ SafeCombinationEntryDlg::SafeCombinationEntryDlg(wxWindow *parent, PWScore &core
   }
   Centre();
 ////@end SafeCombinationEntryDlg creation
+#if defined(__WXGTK__)
+  // Under XWayland, when this dialog is mapped while the GNOME Shell overview
+  // is closing (launching Password Safe from its icon), mutter shows the
+  // window as focused, but GTK never sees it become active: it stays in the
+  // backdrop state and no control takes keyboard input, even after clicking
+  // or Alt+Tab. This happens with X11 windows of the dialog type that contain
+  // a combo box, but not with normal windows, so give this parentless
+  // dialog the normal window type. Must be done before the window is mapped.
+  if (wxUtilities::WhatWindowSystem() == wxUtilities::XWayland)
+    gtk_window_set_type_hint(GTK_WINDOW(GetHandle()), GDK_WINDOW_TYPE_HINT_NORMAL);
+#endif
 #ifndef NO_YUBI
   SetupMixin(this, FindWindow(ID_YUBIBTN), FindWindow(ID_YUBISTATUS));
 #endif
