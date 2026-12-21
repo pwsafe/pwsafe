@@ -43,6 +43,7 @@
 		57658D7E2FA3C2B100DD0972 /* run.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 57658D7D2FA3C2B100DD0972 /* run.cpp */; };
 		578DF902302813A20045582C /* media.cpp in Sources */ = {isa = PBXBuildFile; fileRef = A2D181451C8FF86C0018AE03 /* media.cpp */; };
 		579BDA4F2C55F0A1004C727B /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 579BDA4E2C55F0A1004C727B /* Assets.xcassets */; };
+		57BA8DA630D87C180069EE1D /* pboard.mm in Sources */ = {isa = PBXBuildFile; fileRef = 57BA8DA530D87C180069EE1D /* pboard.mm */; };
 		57BD7D042B19BEC2005C0123 /* helpEN.zip in Resources */ = {isa = PBXBuildFile; fileRef = E690B95612984B1D007EA508 /* helpEN.zip */; };
 		57C4BD5F3080A8F7002239F7 /* pwsafe.1 in Resources */ = {isa = PBXBuildFile; fileRef = 57C4BD5E3080A8F7002239F7 /* pwsafe.1 */; };
 		57C4BD613080A909002239F7 /* pwsafe-cli.1 in Resources */ = {isa = PBXBuildFile; fileRef = 57C4BD603080A909002239F7 /* pwsafe-cli.1 */; };
@@ -402,6 +403,8 @@
 		57658D7D2FA3C2B100DD0972 /* run.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; name = run.cpp; path = unix/run.cpp; sourceTree = "<group>"; };
 		5797236C2DDD5E5A001582BE /* coretest */ = {isa = PBXFileReference; explicitFileType = "compiled.mach-o.executable"; includeInIndex = 0; path = coretest; sourceTree = BUILT_PRODUCTS_DIR; };
 		579BDA4E2C55F0A1004C727B /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		57BA8DA530D87C180069EE1D /* pboard.mm */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.objcpp; path = pboard.mm; sourceTree = "<group>"; };
+		57BA8DA730D87C5C0069EE1D /* clipboard.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = clipboard.h; sourceTree = "<group>"; };
 		57C329E72A070EFD00454292 /* ReleaseNotesWX.md */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = net.daringfireball.markdown; name = ReleaseNotesWX.md; path = ../docs/ReleaseNotesWX.md; sourceTree = "<group>"; };
 		57C329E82A0715F500454292 /* ReleaseNotes.md */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = net.daringfireball.markdown; name = ReleaseNotes.md; path = ../docs/ReleaseNotes.md; sourceTree = "<group>"; };
 		57C4BD5E3080A8F7002239F7 /* pwsafe.1 */ = {isa = PBXFileReference; lastKnownFileType = text.man; name = pwsafe.1; path = ../docs/pwsafe.1; sourceTree = SOURCE_ROOT; };
@@ -1779,6 +1782,7 @@
 				E6C1253911E1B2BA00D22D92 /* file.cpp */,
 				E6C1253A11E1B2BA00D22D92 /* KeySend.cpp */,
 				E6C1253C11E1B2BA00D22D92 /* mem.cpp */,
+				57BA8DA530D87C180069EE1D /* pboard.mm */,
 				E6C1253D11E1B2BA00D22D92 /* pws_str.cpp */,
 				E6C1253E11E1B2BA00D22D92 /* pws_str.h */,
 				E6C1253F11E1B2BA00D22D92 /* pws_time.cpp */,
@@ -1800,6 +1804,7 @@
 				570781692B0C4CD30082EB6E /* PWYubi.cpp */,
 				570781682B0C4CD30082EB6E /* PWYubi.h */,
 				E6889E011EE4640F0023E376 /* cleanup.cpp */,
+				57BA8DA730D87C5C0069EE1D /* clipboard.h */,
 				E698273C14C01ABC0043C243 /* logit.h */,
 				E698273D14C01ABC0043C243 /* logit.cpp */,
 				E6C6876C137C3EFA00A916C1 /* UUID.h */,
@@ -2364,6 +2369,7 @@
 				E6C1255411E1B2BA00D22D92 /* sleep.cpp in Sources */,
 				E6C1255511E1B2BA00D22D92 /* utf8conv.cpp in Sources */,
 				E6C1255B11E1B35600D22D92 /* macsendstring.cpp in Sources */,
+				57BA8DA630D87C180069EE1D /* pboard.mm in Sources */,
 				E6C6876E137C406300A916C1 /* UUID.cpp in Sources */,
 				E698274014C01ABC0043C243 /* logit.cpp in Sources */,
 			);

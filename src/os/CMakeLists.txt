@@ -54,6 +54,7 @@ endif ()
     mac/utf8conv.cpp
     mac/UUID.cpp
     mac/media.cpp
+    mac/pboard.mm
     )
   set (OS_YUBI_SRC unix/PWYubi.cpp)
   elseif (${CMAKE_SYSTEM_NAME} MATCHES "(Linux|FreeBSD|OpenBSD)")

@@ -23,6 +23,7 @@
 
 ////@begin includes
 #include "core/ItemData.h"
+#include "os/clipboard.h"
 
 #include "DragBarCtrl.h"
 #include "PasswordSafeFrame.h"
@@ -340,6 +341,7 @@ void DragBarCtrl::OnDrag(wxAuiToolBarEvent& event)
       wxLogDebug(_("Unexpected result dragging"));
       break;
     }
+    pws_os::clearDragData();
   }
 }
 
