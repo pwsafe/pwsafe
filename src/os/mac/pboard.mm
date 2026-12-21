@@ -9,7 +9,7 @@
 #import <AppKit/AppKit.h>
 #import "os/clipboard.h"
 
-// Clear the Drag-and-Drop pastboard.  On macOS, this is separate
+// Clear the Drag-and-Drop pasteboard.  On macOS, this is separate
 // from the general pasteboard used for copy/paste operations.
 // wxWidgets does not have a function to do this.
 void pws_os::clearDragData() {
