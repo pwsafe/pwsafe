@@ -138,6 +138,8 @@ void PWSfile::FOpen()
 {
   ASSERT(!m_filename.empty());
   const TCHAR* m = (m_rw == Read) ? _T("rb") : _T("wb");
+  delete m_fish;
+  m_fish = nullptr;
   if (m_fd != nullptr) {
     fclose(m_fd);
     m_fd = nullptr;

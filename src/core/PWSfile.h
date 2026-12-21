@@ -150,7 +150,7 @@ public:
   
 protected:
   PWSfile(const StringX &filename, RWmode mode, VERSION v = UNKNOWN_VERSION);
-  void FOpen(); // calls right variant of m_fd = fopen(m_filename);
+  void FOpen(); // releases any previous m_fd & m_fish, then m_fd = fopen(m_filename);
   virtual size_t WriteCBC(unsigned char type, const StringX &data) = 0;
   virtual size_t WriteCBC(unsigned char type, const unsigned char *data,
                           size_t length);

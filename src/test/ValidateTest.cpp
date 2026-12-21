@@ -23,11 +23,6 @@ protected:
     SetCurFile(L""); // Empty database
   }
 
-  void TearDown() override {
-    // Clean up test environment
-    ClearCommands();
-  }
-
   CReport m_report;
   st_ValidateResults m_vr;
 };

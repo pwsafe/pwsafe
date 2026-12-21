@@ -17,7 +17,6 @@
 #include "../Util.h"
 #include "../PWSprefs.h"
 #include "../PWScore.h"
-#include "../PWSfileV3.h"
 #include "../VerifyFormat.h"
 #include "../Command.h"
 
@@ -57,6 +56,7 @@ XMLFileHandlers::XMLFileHandlers()
   m_iErrorCode = 0;
 
   m_bheader = false;
+  m_bPolicyBeingProcessed = false;
   m_bDatabaseHeaderErrors = false;
   m_bRecordHeaderErrors = false;
   m_bErrors = false;
@@ -74,6 +74,10 @@ XMLFileHandlers::XMLFileHandlers()
 
 XMLFileHandlers::~XMLFileHandlers()
 {
+  // Only if parsing stopped within an entry, or AddXMLEntries() wasn't called
+  for (auto *entry : m_ventries)
+    delete entry;
+  delete m_cur_entry;
   delete m_cur_pwhistory_entry;
   delete m_cur_custom_field;
   m_ukhxl.clear();
@@ -161,7 +165,13 @@ bool XMLFileHandlers::ProcessStartElement(const int icurrent_element)
       if (m_bValidation)
         return false;
 
-      ASSERT(m_cur_pwhistory_entry == nullptr);
+      if (m_cur_pwhistory_entry != nullptr) {
+        // History entry within a history entry, or a previous one that
+        // wasn't within an entry - don't rely on the schema alone to prevent this
+        m_bErrors = true;
+        return false;
+      }
+
       m_cur_pwhistory_entry = new pwhistory_entry;
       m_cur_pwhistory_entry->changed = _T("");
       m_cur_pwhistory_entry->oldpassword = _T("");
@@ -170,7 +180,13 @@ bool XMLFileHandlers::ProcessStartElement(const int icurrent_element)
       if (m_bValidation)
         return false;
 
-      ASSERT(m_cur_custom_field == nullptr);
+      if (m_cur_custom_field != nullptr) {
+        // Custom field within a custom field, or a previous one that
+        // wasn't within an entry - don't rely on the schema alone to prevent this
+        m_bErrors = true;
+        return false;
+      }
+
       m_cur_custom_field = new custom_field_entry;
       m_cur_custom_field->name = _T("");
       m_cur_custom_field->value = _T("");
@@ -458,10 +474,10 @@ void XMLFileHandlers::ProcessEndElement(const int icurrent_element)
 
             // Unpick the password
             StringX sxPwdGroup, sxPwdTitle, sxPwdUser;
-            sxPwdGroup = tmp.substr(0, tmp.find_first_of(_T(";")));
+            sxPwdGroup = tmp.substr(0, tmp.find_first_of(_T(';')));
             // Skip over 'group:'
             tmp = tmp.substr(sxPwdGroup.length() + 1);
-            sxPwdTitle = tmp.substr(0, tmp.find_first_of(_T(";")));
+            sxPwdTitle = tmp.substr(0, tmp.find_first_of(_T(';')));
             // Skip over 'title:'
             sxPwdUser = tmp.substr(sxPwdTitle.length() + 1);
 
@@ -825,7 +841,7 @@ void XMLFileHandlers::AddXMLEntries()
     if (!m_ImportedPrefix.empty()) {
       sxnewgroup = m_ImportedPrefix.c_str();
       if (!cur_entry->group.empty())
-         sxnewgroup += _T(".");
+         sxnewgroup += _T('.');
     }
     sxnewgroup += cur_entry->group;
     EmptyIfOnlyWhiteSpace(sxnewgroup);
@@ -965,7 +981,7 @@ void XMLFileHandlers::AddXMLEntries()
           PWPolicy currentDB_named_st_pp;
           if (!m_pXMLcore->GetPolicyFromName(cur_entry->policyname, currentDB_named_st_pp)) {
             // Not here - make a note and clear the name
-            // As we have no information about it's settings we can't even give
+            // As we have no information about its settings we can't even give
             // this entry a specific policy
             sxMissingPolicyName = cur_entry->policyname;
             cur_entry->policyname = _T("");
@@ -1072,7 +1088,7 @@ void XMLFileHandlers::AddXMLEntries()
         m_numShortcutsRemoved++;
       }
 
-      // Check if already in use as an the PaswordSafe Application HotKey
+      // Check if already in use as the PasswordSafe Application HotKey
       if (m_pXMLcore->GetAppHotKey() == iKBShortcut) {
         // Remove it
         ci_temp.SetKBShortcut(0);
@@ -1091,6 +1107,7 @@ void XMLFileHandlers::AddXMLEntries()
     m_pmulticmds->Add(pcmd);
     delete cur_entry;
   }
+  m_ventries.clear(); // all deleted above
 
   Command *pcmdA = AddDependentEntriesCommand::Create(m_pXMLcore, *m_pPossible_Aliases, m_prpt,
                                                       CItemData::ET_ALIAS,

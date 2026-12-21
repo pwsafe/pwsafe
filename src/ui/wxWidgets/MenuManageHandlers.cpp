@@ -78,7 +78,7 @@ void PasswordSafeFrame::OnPreferencesClick(wxCommandEvent& WXUNUSED(evt))
 void PasswordSafeFrame::DoPreferencesClick()
 {
   PWSprefs* prefs = PWSprefs::GetInstance();
-  bool showMenuSeprator = prefs->GetPref(PWSprefs::ShowMenuSeparator);
+  bool showMenuSeparator = prefs->GetPref(PWSprefs::ShowMenuSeparator);
   bool autoAdjColWidth = prefs->GetPref(PWSprefs::AutoAdjColWidth);
   bool toolbarShowText = prefs->GetPref(PWSprefs::ToolbarShowText);
   bool MRUOnFileMenu = prefs->GetPref(PWSprefs::MRUOnFileMenu);
@@ -88,7 +88,7 @@ void PasswordSafeFrame::DoPreferencesClick()
   OptionsPropertySheetDlg* window = windowWrapper.Get();
 
   if (window->ShowModal() == wxID_OK) {
-    if(showMenuSeprator != prefs->GetPref(PWSprefs::ShowMenuSeparator)) {
+    if (showMenuSeparator != prefs->GetPref(PWSprefs::ShowMenuSeparator)) {
       UpdateMainToolbarSeparators(prefs->GetPref(PWSprefs::ShowMenuSeparator));
     }
     if((autoAdjColWidth != prefs->GetPref(PWSprefs::AutoAdjColWidth)) && IsGridView() && IsShown()) {

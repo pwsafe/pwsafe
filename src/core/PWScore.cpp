@@ -121,6 +121,8 @@ PWScore::PWScore() :
 
 PWScore::~PWScore()
 {
+  ClearCommands();
+
   // do NOT trash m_session_*, as there may be other cores around
   // relying on it. Trashing the ciphertext encrypted with it is enough
   const unsigned int BS = TwoFish::BLOCKSIZE;
