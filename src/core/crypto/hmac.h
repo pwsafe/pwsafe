@@ -18,6 +18,8 @@
 #include "sha1.h"
 #include "sha256.h"
 
+#include <optional>
+
 class HMAC_BASE
 {
 public:
@@ -44,7 +46,6 @@ public:
   static const size_t HASH_LENGTH = HASHLEN;
 
   HMAC(const unsigned char *key, unsigned long keylen)
-    : Hash(nullptr)
   {
     ASSERT(key != nullptr);
 
@@ -52,46 +53,19 @@ public:
     Init(key, keylen);
   }
 
-  HMAC() : Hash(nullptr)
+  HMAC()
   { // Init needs to be called separately
     memset(K, 0, sizeof(K));
   }
 
-  HMAC(const HMAC &hmac) {
-    Hash = nullptr;
-    if (hmac.Hash != nullptr) {
-      Hash = new H;
-      *Hash = *hmac.Hash;
-    }
-    memcpy(K, hmac.K, BLOCKSIZE);
-  }
-
-  HMAC &operator=(const HMAC &that) {
-    if (this != &that) {
-      delete Hash;
-      Hash = nullptr;
-      if (that.Hash != nullptr) {
-        Hash = new H;
-        *Hash = *that.Hash;
-      }
-      memcpy(K, that.K, BLOCKSIZE);
-    }
-    return *this;
-  }
-
-  ~HMAC(){delete Hash;}
-
   unsigned int GetBlockSize() const override {return BLOCKSIZE;}
   unsigned int GetHashLen() const override {return HASHLEN;}
-  bool IsInited() const {return Hash != nullptr;}
+  bool IsInited() const {return Hash.has_value();}
 
   void Init(const unsigned char *key, unsigned long keylen) override {
     ASSERT(key != nullptr);
-    ASSERT(Hash == nullptr);
-    if (IsInited()) {
-      delete Hash;
-    }
-    Hash = new H; // to ensure state's cleared.
+    ASSERT(!IsInited());
+    Hash.emplace(); // to ensure state's cleared.
 
     if (keylen > BLOCKSIZE) {
       H H0;
@@ -109,20 +83,17 @@ public:
     memset(k_ipad, 0, BLOCKSIZE);
   }
 
-  void Update(const unsigned char *in, unsigned long inlen)
-  {
-    ASSERT(Hash != nullptr);
+  void Update(const unsigned char *in, unsigned long inlen) override {
+    ASSERT(IsInited());
     Hash->Update(in, inlen);
   }
 
-  void Final(unsigned char digest[HASHLEN])
-  {
-    ASSERT(Hash != nullptr);
+  void Final(unsigned char digest[HASHLEN]) override {
+    ASSERT(IsInited());
     unsigned char d[HASHLEN];
 
     Hash->Final(d);
-    delete Hash;
-    Hash = nullptr;
+    Hash.reset();
     unsigned char k_opad[BLOCKSIZE];
     for (unsigned int i = 0; i < BLOCKSIZE; i++)
       k_opad[i] = K[i] ^ 0x5c;
@@ -138,7 +109,7 @@ public:
   }
 
 private:
-  H *Hash;
+  std::optional<H> Hash;
   unsigned char K[BLOCKSIZE];
 };
 
