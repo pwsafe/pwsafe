@@ -897,7 +897,7 @@ msgstr "Záznam alebo odkaz s rovnakou skupinou, názvom a používateľským me
 
 #: ../../../ui/wxWidgets/AddEditPropSheetDlg.cpp:2247
 msgid "Duplicate entry"
-msgstr "Duplikovať záznam"
+msgstr "Duplicitný záznam"
 
 #: ../../../ui/wxWidgets/AddEditPropSheetDlg.cpp:2425
 #: ../../../ui/wxWidgets/AddEditPropSheetDlg.cpp:2845
@@ -5030,7 +5030,7 @@ msgstr "Nastavte hlavné heslo"
 
 #: ../../../ui/wxWidgets/SelectAliasDlg.h:52
 msgid "Select Alias"
-msgstr "Vyberte alias"
+msgstr "Alias - Vyberte základný záznam"
 
 #: ../../../ui/wxWidgets/SetDatabaseIdDlg.h:25
 msgid "Set Database ID"

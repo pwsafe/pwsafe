@@ -7316,12 +7316,12 @@ msgstr "Tato databáze je ta samá jako současná databáze!"
 #. Resource IDs: (3404)
 #, c-format
 msgid "This entry has the following %d %ls:\n%ls\nConfirm to continue (All shortcuts to this entry will be deleted)?"
-msgstr "Tento záznam obsahuje následujících %d %ls:\n%ls\nPotvrďte pro pokračování (všechny zástupce tohoto záznamu budou odstraněny)?“
+msgstr "Tento záznam obsahuje následujících %d %ls:\n%ls\nPotvrďte pro pokračování (všechny zástupce tohoto záznamu budou odstraněny)?"
 
 #. Resource IDs: (3403)
 #, c-format
 msgid "This entry has the following %d %ls:\n%ls\nConfirm to continue (alias entry's passwords will be replaced by this entry's password)?"
-msgstr "Tento záznam obsahuje následujících %d %ls:\n%ls\nPotvrďte pro pokračování (hesla aliasů tohoto záznamu budou nahrazena heslem tohoto záznamu)?“
+msgstr "Tento záznam obsahuje následujících %d %ls:\n%ls\nPotvrďte pro pokračování (hesla aliasů tohoto záznamu budou nahrazena heslem tohoto záznamu)?"
 
 #. Resource IDs: (5248)
 msgid "This entry must have a password."
