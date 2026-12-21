@@ -2985,6 +2985,14 @@ This version of PasswordSafe does not support more than %d entries in a database
     </tu>
     <tu>
       <tuv lang="en-US">
+        <seg>Arabic</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261220T172517Z" creationid="pm_kan" creationdate="20261220T172517Z">
+        <seg>Арабский</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
         <seg>Are you sure you want to delete the selected entry?</seg>
       </tuv>
       <tuv lang="ru-RU">
@@ -5119,6 +5127,14 @@ Locked by</seg>
     </tu>
     <tu>
       <tuv lang="en-US">
+        <seg>Czech</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261220T172600Z">
+        <seg>Чешский</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
         <seg>DB Export from database: '%s'</seg>
       </tuv>
       <tuv lang="ru-RU">
@@ -6147,8 +6163,8 @@ Action:</seg>
       <tuv lang="en-US">
         <seg>English</seg>
       </tuv>
-      <tuv lang="ru-RU" changeid="pm_kan" changedate="20150418T083610Z" creationid="pm_kan" creationdate="20150105T162653Z">
-        <seg>неАнглийский</seg>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261220T172618Z" creationid="pm_kan" creationdate="20150105T162653Z">
+        <seg>Английский</seg>
       </tuv>
     </tu>
     <tu>
@@ -7794,6 +7810,14 @@ Action:</seg>
     </tu>
     <tu>
       <tuv lang="en-US">
+        <seg>Hungarian</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261220T172712Z">
+        <seg>Венгерский</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
         <seg>I&amp;Merge</seg>
       </tuv>
       <tuv lang="ru-RU" changeid="pm_kan" changedate="20121224T115555Z">
@@ -8700,6 +8724,14 @@ or a corrupt database.</seg>
       </tuv>
       <tuv lang="ru-RU" changeid="pm_kan" changedate="20121224T092349Z">
         <seg>Новая версия?</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>Latvian</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261220T172722Z">
+        <seg>Латышский</seg>
       </tuv>
     </tu>
     <tu>
@@ -11106,6 +11138,14 @@ to the base entry</seg>
     </tu>
     <tu>
       <tuv lang="en-US">
+        <seg>Portuguese (Brazil)</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261220T172537Z" creationid="pm_kan" creationdate="20261220T172537Z">
+        <seg>Португальский (Бразилия)</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
         <seg>Position 1 is the first character, 2 is the second, etc. up to N for the last character of a password of length N.
 -1 is the last character, -2 the next to last, etc. up to -N for the first password character.</seg>
       </tuv>
@@ -13167,6 +13207,58 @@ Content-Transfer-Encoding: 8bit</seg>
     </tu>
     <tu>
       <tuv lang="en-US">
+        <seg>Project-Id-Version: PACKAGE VERSION
+Report-Msgid-Bugs-To: 
+POT-Creation-Date: 2026-12-20 19:46+0300
+PO-Revision-Date: 2026-12-19 19:00+0300
+Last-Translator:
+Language-Team:
+Language: ru
+MIME-Version: 1.0
+Content-Type: text/plain; charset=UTF-8
+Content-Transfer-Encoding: 8bit</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261220T164649Z" creationid="pm_kan" creationdate="20261220T164649Z">
+        <seg>Project-Id-Version: PACKAGE VERSION
+Report-Msgid-Bugs-To: 
+POT-Creation-Date: 2026-12-20 19:46+0300
+PO-Revision-Date: 2026-12-19 19:00+0300
+Last-Translator:
+Language-Team:
+Language: ru
+MIME-Version: 1.0
+Content-Type: text/plain; charset=UTF-8
+Content-Transfer-Encoding: 8bit</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>Project-Id-Version: PACKAGE VERSION
+Report-Msgid-Bugs-To: 
+POT-Creation-Date: 2026-12-20 19:52+0300
+PO-Revision-Date: 2026-12-19 19:00+0300
+Last-Translator:
+Language-Team:
+Language: ru
+MIME-Version: 1.0
+Content-Type: text/plain; charset=UTF-8
+Content-Transfer-Encoding: 8bit</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261220T170043Z" creationid="pm_kan" creationdate="20261220T170043Z">
+        <seg>Project-Id-Version: PACKAGE VERSION
+Report-Msgid-Bugs-To: 
+POT-Creation-Date: 2026-12-20 19:46+0300
+PO-Revision-Date: 2026-12-19 19:00+0300
+Last-Translator:
+Language-Team:
+Language: ru
+MIME-Version: 1.0
+Content-Type: text/plain; charset=UTF-8
+Content-Transfer-Encoding: 8bit</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
         <seg>Pronounceable passwords</seg>
       </tuv>
       <tuv lang="ru-RU">
@@ -13249,8 +13341,8 @@ Content-Transfer-Encoding: 8bit</seg>
       <tuv lang="en-US">
         <seg>Recent Databases on File Menu rather than as a sub-menu</seg>
       </tuv>
-      <tuv lang="ru-RU" changeid="pm_kan" changedate="20190819T162317Z">
-        <seg>Отображать недавние контейнеры в меню Файл, а не в подменю</seg>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261220T171253Z">
+        <seg>Отображать недавние контейнеры в меню «Файл», а не в подменю</seg>
       </tuv>
     </tu>
     <tu>
@@ -13473,8 +13565,8 @@ Content-Transfer-Encoding: 8bit</seg>
       <tuv lang="en-US">
         <seg>S&amp;ynchronize...</seg>
       </tuv>
-      <tuv lang="ru-RU" changeid="pm_kan" changedate="20260906T125117Z">
-        <seg>Синх&amp;ронизировать...</seg>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261220T165312Z">
+        <seg>Синхронизиров&amp;ать...</seg>
       </tuv>
     </tu>
     <tu>
@@ -13576,8 +13668,8 @@ combination:</seg>
       <tuv lang="en-US">
         <seg>Same as database's</seg>
       </tuv>
-      <tuv lang="ru-RU">
-        <seg>Такой же как у контейнера</seg>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261220T170058Z">
+        <seg>Такой же, как у контейнера</seg>
       </tuv>
     </tu>
     <tu>
@@ -14399,6 +14491,22 @@ Action:</seg>
       </tuv>
       <tuv lang="ru-RU" changeid="pm_kan" changedate="20130428T143000Z">
         <seg>Пропущено</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>Slovak</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261220T172733Z">
+        <seg>Словацкий</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>Slovenian</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261220T172736Z">
+        <seg>Словенский</seg>
       </tuv>
     </tu>
     <tu>
@@ -16089,6 +16197,14 @@ bypasses the security provided by this program.</seg>
     </tu>
     <tu>
       <tuv lang="en-US">
+        <seg>Turkish</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261220T172549Z" creationid="pm_kan" creationdate="20261220T172549Z">
+        <seg>Турецкий</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
         <seg>Two Factor Key</seg>
       </tuv>
       <tuv lang="ru-RU">
@@ -17327,8 +17443,8 @@ able to abort it mid-way.</seg>
       <tuv lang="en-US">
         <seg>[Mandatory Field]</seg>
       </tuv>
-      <tuv lang="ru-RU" changeid="pm_kan" changedate="20121224T112502Z">
-        <seg>[Обязательное поле]</seg>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261220T171413Z">
+        <seg>[обязательное поле]</seg>
       </tuv>
     </tu>
     <tu>
