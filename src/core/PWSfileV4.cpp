@@ -485,10 +485,8 @@ struct PWSfileV4::CKeyBlocks::KeyBlockFinder {
     KeyWrap kwK(&Fish);
     
     bool retval = kwK.Unwrap(kb.m_kw_k, K, sizeof(kb.m_kw_k));
-    if (retval) {
-      trashMemory(Ptag, sizeof(Ptag));
-      trashMemory(K, sizeof(K));
-    }
+    trashMemory(Ptag, sizeof(Ptag));
+    trashMemory(K, sizeof(K));
     return retval;
   }
 private:
