@@ -25,7 +25,7 @@ It is organized in the following sections:
 
 1. Install the dependencies via homebrew:
 
-Note: The default wxWidgets in Homebrew is v3.3.x. Password Safe does not yet build with that version.  wxwidgets@3.2 should work better.
+Note: The default wxWidgets in Homebrew is v3.4.x. Password Safe does build and run with that version, but 3.2.x is still used in the released builds.  Install wxwidgets@3.2 to use that version.
 
 ```
 brew install wxwidgets@3.2 yubikey-personalization googletest
@@ -153,7 +153,7 @@ There are a number of issues with version 3.0.5. For example, see
 [https://github.com/wxWidgets/wxWidgets/issues/19005](https://github.com/wxWidgets/wxWidgets/issues/19005).
 There are also Mac specific bugs in 3.2.2.1 and 3.2.9.
 
-**wxWidgets 3.2.10 is recommended.  3.2.4 and 3.2.8 are also known to work well.**
+**wxWidgets 3.2.12 is recommended.  3.2.4, 8, and 10 are also known to work well.  Other versions are not well tested.**
 
 ### International users
 When changing the language from English to another language you might encounter problems with onStateImgage (mark indicating the selected menu item) or chevron ">>" extending the tool bar in case space is not sufficient. This is a problem in Apple's SVG library, see [https://github.com/wxWidgets/wxWidgets/issues/19023](https://github.com/wxWidgets/wxWidgets/issues/19023). setlocale(LC_NUMERIC, ...) must be left as "C" or one of the languages using a dot as decimal point.
