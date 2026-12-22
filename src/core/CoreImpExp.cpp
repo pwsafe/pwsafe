@@ -871,6 +871,13 @@ static StringX UnescapeCustomFieldsFromTextImport(const stringT &s)
   return unescaped;
 }
 
+// Remove trailing \r, if any [GH1560]
+static inline void trimCR(std::string &str) {
+  if (!str.empty() && str.back() == '\r') {
+    str.pop_back();
+  }
+}
+
 int PWScore::ImportPlaintextFile(const StringX &ImportedPrefix,
                                  const StringX &filename,
                                  const TCHAR &fieldSeparator, const TCHAR &delimiter,
@@ -993,6 +1000,9 @@ int PWScore::ImportPlaintextFile(const StringX &ImportedPrefix,
     rpt.WriteLine(strError);
     return FAILURE;  // not even a title record!
   }
+  // A file with CRLF line endings (e.g., exported on Windows) keeps the \r
+  // here on other platforms, as the record lines do (removed below)
+  trimCR(headerRow);
 
   // Capture individual column titles from headerRow:
   // columns[ft] will be the column number where a name of ft was found (e.g., 'Password, 'password'. 'passwd' as defined in column2ft)
@@ -1585,13 +1595,6 @@ int PWScore::ImportPlaintextFile(const StringX &ImportedPrefix,
 
   return ((numSkipped + numRenamed + numPWHErrors + numshortcutsremoved)) == 0 ?
              SUCCESS : OK_WITH_ERRORS;
-}
-
-    // Remove trailing \r, if any [GH1560]
-static inline void trimCR(std::string &str) {
-  if (!str.empty() && str.back() == '\r') {
-    str.pop_back();
-  }
 }
 
 int PWScore::ImportKeePassV1TXTFile(const StringX &filename,

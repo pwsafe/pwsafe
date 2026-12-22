@@ -37,7 +37,7 @@ protected:
 
   int numImported, numSkipped, numPWHErrors, numRenamed, numWarnings, numNoPolicy;
 
-  void createTestFile(const stringT& fname, const char* contents);
+  void createTestFile(const stringT& fname, const char* contents, bool binary = false);
   void importText(const stringT& fname, TCHAR fieldSeparator, int expectedImports);
   void testImport(); // for testFiles 1, 2, and 3
 
@@ -68,11 +68,12 @@ void ImportTextTest::TearDown()
   ASSERT_TRUE(pws_os::chdir(L".."));
 }
 
-// Writes a file for a test in the data directory; it's deleted after the test
-void ImportTextTest::createTestFile(const stringT& fname, const char* contents)
+// Writes a file for a test in the data directory; it's deleted after the test.
+// binary: write the contents as they are (no newline translation on Windows)
+void ImportTextTest::createTestFile(const stringT& fname, const char* contents, bool binary)
 {
   pws_os::DeleteAFile(fname); // in case a previous run failed
-  FILE *f = pws_os::FOpen(fname, L"wt");
+  FILE *f = pws_os::FOpen(fname, binary ? L"wb" : L"wt");
   ASSERT_NE(f, nullptr);
   createdFiles.push_back(fname);
   fputs(contents, f);
@@ -247,6 +248,29 @@ TEST_F(ImportTextTest, keepass_v1_csv_short_line)
   iter = core.Find(L"ImportedKeePass", L"Wiki", L"carol");
   ASSERT_NE(iter, core.GetEntryEndIter());
   EXPECT_EQ(core.GetEntry(iter).GetPassword(), L"secret2");
+}
+
+TEST_F(ImportTextTest, crlf_line_endings)
+{
+  // A text export from Password Safe for Windows has CRLF line endings. Elsewhere
+  // the header kept its \r, so the last column ("Notes\r") wasn't recognized and
+  // every record was skipped for having one field less than the header
+  const stringT txtFile = L"import-text-crlf.txt";
+  createTestFile(txtFile,
+                 "Group/Title\tUsername\tPassword\tNotes\r\n"
+                 "Bank.Main\tbob\tsecret\tone-line note\r\n"
+                 "Mail\talice\tpw2\t\"first line\r\n"
+                 "second line\"\r\n",
+                 true);
+  importText(txtFile, L'\t', 2);
+
+  auto iter = core.Find(L"Bank", L"Main", L"bob");
+  ASSERT_NE(iter, core.GetEntryEndIter());
+  EXPECT_EQ(core.GetEntry(iter).GetPassword(), L"secret");
+  EXPECT_EQ(core.GetEntry(iter).GetNotes(), L"one-line note");
+  iter = core.Find(L"", L"Mail", L"alice");
+  ASSERT_NE(iter, core.GetEntryEndIter());
+  EXPECT_EQ(core.GetEntry(iter).GetNotes(), L"first line\r\nsecond line");
 }
 
 TEST_F(ImportTextTest, shortcut_to_alias_base_is_dropped)
