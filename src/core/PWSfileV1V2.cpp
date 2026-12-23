@@ -134,10 +134,9 @@ int PWSfileV1V2::Open(const StringX &passkey)
 
   LPCTSTR passstr = m_passkey.c_str();
   size_t passLen = passkey.length();
-  unsigned char *pstr;
-
   size_t pstr_len = 3 * passLen;
-  pstr = new unsigned char[pstr_len];
+  VectorX<unsigned char> passbuf(pstr_len);
+  unsigned char *pstr = passbuf.data();
   size_t len = pws_os::wcstombs(reinterpret_cast<char *>(pstr), 3 * passLen, passstr, passLen, false);
   ASSERT(len != 0);
   // hack around OS-dependent semantics - too widespread to fix systematically :-(
@@ -171,8 +170,6 @@ int PWSfileV1V2::Open(const StringX &passkey)
   } else { // open for read
     status = CheckPasskey(m_filename, m_passkey, m_fd);
     if (status != SUCCESS) {
-      trashMemory(pstr, pstr_len);
-      delete[] pstr;
       Close();
       return status;
     }
@@ -187,8 +184,6 @@ int PWSfileV1V2::Open(const StringX &passkey)
  exit:
   if (status != SUCCESS)
     Close();
-  trashMemory(pstr, pstr_len);
-  delete[] pstr;
   return status;
 }
 
@@ -256,15 +251,12 @@ size_t PWSfileV1V2::WriteCBC(unsigned char type, const StringX &data)
   wchar_t *wcPtr = const_cast<wchar_t *>(data.c_str());
   size_t wcLen = data.length() + 1;
   size_t mbLen = 3 * wcLen;
-  unsigned char *acp = new unsigned char[mbLen];
-  size_t acpLen = pws_os::wcstombs(reinterpret_cast<char *>(acp), mbLen,
-                                   wcPtr, wcLen, false);
-  ASSERT(acpLen != 0);
-  acpLen--; // remove unneeded null termination
-  size_t retval = PWSfile::WriteCBC(type, acp, acpLen);
-  trashMemory(acp, mbLen);
-  delete[] acp;
-  return retval;
+  VectorX<unsigned char> mbData(mbLen);
+  size_t mbDataLen = pws_os::wcstombs(reinterpret_cast<char *>(mbData.data()), mbLen,
+                                      wcPtr, wcLen, /*isUTF8*/ false);
+  ASSERT(mbDataLen != 0);
+  mbDataLen--; // remove unneeded null termination
+  return PWSfile::WriteCBC(type, mbData.data(), mbDataLen);
 }
 
 int PWSfileV1V2::WriteRecord(const CItemData &item)

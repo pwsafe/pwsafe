@@ -16,6 +16,7 @@
 #include <cstring>
 
 #include "Fish.h"
+#include "../Util.h"
 #include "os/typedefs.h"
 
 static const unsigned char default_iv[] = {
@@ -70,7 +71,7 @@ bool KeyWrap::Unwrap(const unsigned char *in, unsigned char *out,
 	t =  6 * (inlen >> 3);
   std::memcpy(A, in, 8);
   std::memcpy(out, in + 8, inlen);
-	for (j = 0; j < 6; j++) {
+  for (j = 0; j < 6; j++) {
     R = out + inlen - 8;
     for (i = 0; i < inlen; i += 8, t--, R -= 8) {
       A[7] ^= static_cast<unsigned char>(t & 0xff);
@@ -85,5 +86,7 @@ bool KeyWrap::Unwrap(const unsigned char *in, unsigned char *out,
     }
   }
   const unsigned char *iv = default_iv;
-	return std::memcmp(A, iv, 8) == 0;
+  const bool retval = std::memcmp(A, iv, 8) == 0;
+  trashMemory(B, sizeof(B)); // B+8 holds the first unwrapped key block
+  return retval;
 }

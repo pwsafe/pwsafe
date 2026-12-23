@@ -619,6 +619,25 @@ TEST_F(FileV4Test, CoreRWTest)
   ASSERT_EQ(0U, core.GetNumAtts());
 }
 
+TEST_F(FileV4Test, CoreFullDeviceAttachmentWrite)
+{
+  // Exceed stdio buffering so the write error is raised while the
+  // decrypted attachment content is held in memory (run with ASan).
+  if (!pws_os::FileExists(_T("/dev/full")))
+    GTEST_SKIP() << "/dev/full not available";
+  CItemAtt largeAtt;
+  largeAtt.CreateUUID();
+  largeAtt.SetTitle(L"Large attachment");
+  largeAtt.SetMediaType(L"application/octet-stream");
+  const std::vector<unsigned char> content(64 * 1024, 0x5a);
+  largeAtt.SetContent(content.data(), content.size());
+  smallItem.SetAttUUID(largeAtt.GetUUID());
+
+  core.SetPassKey(passphrase);
+  core.Execute(AddEntryCommand::Create(&core, smallItem, pws_os::CUUID::NullUUID(), &largeAtt));
+  EXPECT_EQ(PWScore::FAILURE, core.WriteFile(_T("/dev/full"), PWSfile::V40, false));
+}
+
 TEST_F(FileV4Test, PasskeyTest)
 {
   CItemData ci;

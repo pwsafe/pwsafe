@@ -494,31 +494,27 @@ size_t CItemAtt::WriteIfSet(FieldType ft, PWSfile *out, bool isUTF8) const
     const CItemField &field = fiter->second;
     ASSERT(!field.IsEmpty());
     size_t flength = field.GetLength() + BlowFish::BLOCKSIZE;
-    auto *pdata = new unsigned char[flength];
-    CItem::GetField(field, pdata, flength);
+    VectorX<unsigned char> fdata(flength);
+    GetField(field, fdata.data(), flength);
     if (isUTF8) {
-      wchar_t *wpdata = reinterpret_cast<wchar_t *>(pdata);
+      auto *wpdata = reinterpret_cast<wchar_t *>(fdata.data());
       size_t srclen = field.GetLength()/sizeof(TCHAR);
       wpdata[srclen] = 0;
       size_t dstlen = pws_os::wcstombs(nullptr, 0, wpdata, srclen);
       ASSERT(dstlen > 0);
 
-      char *dst = new char[dstlen+1];
-      dstlen = pws_os::wcstombs(dst, dstlen, wpdata, srclen);
+      VectorX<char> dst(dstlen + 1);
+      dstlen = pws_os::wcstombs(dst.data(), dstlen, wpdata, srclen);
       ASSERT(dstlen != size_t(-1));
 
       //[BR1150, BR1167]: Discard the terminating NULLs in text fields
       if (dstlen && !dst[dstlen-1])
         dstlen--;
 
-      retval = out->WriteField(static_cast<unsigned char>(ft), reinterpret_cast<unsigned char *>(dst), dstlen);
-      trashMemory(dst, dstlen);
-      delete[] dst;
+      retval = out->WriteField(static_cast<unsigned char>(ft), reinterpret_cast<unsigned char *>(dst.data()), dstlen);
     } else {
-      retval = out->WriteField(static_cast<unsigned char>(ft), pdata, field.GetLength());
+      retval = out->WriteField(static_cast<unsigned char>(ft), fdata.data(), field.GetLength());
     }
-    trashMemory(pdata, flength);
-    delete[] pdata;
   }
   return retval;
 }
@@ -550,11 +546,9 @@ int CItemAtt::Write(PWSfile *out) const
     ASSERT(out4 != nullptr);
 
     size_t clength = fiter->second.GetLength() + BlowFish::BLOCKSIZE;
-    auto *content = new unsigned char[clength];
-    CItem::GetField(fiter->second, content, clength);
-    out4->WriteContentFields(content, clength);
-    trashMemory(content, clength);
-    delete[] content;
+    VectorX<unsigned char> content(clength);
+    GetField(fiter->second, content.data(), clength);
+    out4->WriteContentFields(content.data(), clength);
   }
 
   if (out->WriteField(END, _T("")) > 0) {

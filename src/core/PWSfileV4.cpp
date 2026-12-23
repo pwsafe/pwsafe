@@ -485,10 +485,8 @@ struct PWSfileV4::CKeyBlocks::KeyBlockFinder {
     KeyWrap kwK(&Fish);
     
     bool retval = kwK.Unwrap(kb.m_kw_k, K, sizeof(kb.m_kw_k));
-    if (retval) {
-      trashMemory(Ptag, sizeof(Ptag));
-      trashMemory(K, sizeof(K));
-    }
+    trashMemory(Ptag, sizeof(Ptag));
+    trashMemory(K, sizeof(K));
     return retval;
   }
 private:
@@ -722,9 +720,9 @@ int PWSfileV4::WriteHeader()
       num = 255;  // Only save up to max as defined by FormatV3.
 
     size_t buflen = (num * sizeof(uuid_array_t)) + 1;
-    auto *buf = new unsigned char[buflen];
+    VectorX<unsigned char> buf(buflen);
     buf[0] = static_cast<unsigned char>(num);
-    unsigned char *buf_ptr = buf + 1;
+    unsigned char *buf_ptr = buf.data() + 1;
 
     auto iter = m_hdr.m_RUEList.begin();
     
@@ -734,9 +732,7 @@ int PWSfileV4::WriteHeader()
       buf_ptr += sizeof(uuid_array_t);
     }
 
-    numWritten = WriteCBC(HDR_RUE, buf, buflen);
-    trashMemory(buf, buflen);
-    delete[] buf;
+    numWritten = WriteCBC(HDR_RUE, buf.data(), buflen);
     if (numWritten <= 0) { status = FAILURE; goto end; }
   }
 
@@ -763,13 +759,12 @@ int PWSfileV4::WriteHeader()
         symSetLen;
     }
 
-    // Allocate buffer in calculated size
-    auto *buf = new unsigned char[totlen];
-    memset(buf, 0, totlen); // in case we truncate some names, don't leak info.
+    // in case we truncate some names, don't leak info.
+    VectorX<unsigned char> buf(totlen);
 
     // fill buffer
     buf[0] = static_cast<unsigned char>(numPols);
-    unsigned char *buf_ptr = buf + 1;
+    unsigned char *buf_ptr = buf.data() + 1;
     for (iter = m_MapPSWDPLC.begin(); iter != m_MapPSWDPLC.end(); iter++) {
       size_t polNameLen = pws_os::wcstombs(nullptr, 0, iter->first.c_str(), iter->first.length());
       if (polNameLen > 255) // too bad if too long...
@@ -800,10 +795,8 @@ int PWSfileV4::WriteHeader()
       }
     } // for loop over policies
 
-    ASSERT(buf_ptr == buf + totlen); // check our math...
-    numWritten = WriteCBC(HDR_PSWDPOLICIES, buf, totlen);
-    trashMemory(buf, totlen);
-    delete[] buf;
+    ASSERT(buf_ptr == buf.data() + totlen); // check our math...
+    numWritten = WriteCBC(HDR_PSWDPOLICIES, buf.data(), totlen);
     if (numWritten <= 0) { status = FAILURE; goto end; }
   } // named policies
 
