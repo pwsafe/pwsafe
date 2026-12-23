@@ -116,19 +116,19 @@ TEST_F(LegacyFileTest, V2ReopenWithoutClose)
   EXPECT_EQ(PWSfile::SUCCESS, fr.Close());
 }
 
-#ifdef __linux__
 TEST_F(LegacyFileTest, V2FullDeviceHeaderWrite)
 {
   // Exceed stdio buffering so the V2 header write fails inside Open(),
   // while the converted passphrase and header fields are held in memory
   // (run with ASan).
+  if (!pws_os::FileExists(_T("/dev/full")))
+    GTEST_SKIP() << "/dev/full not available";
   PWSfileHeader hdr;
   hdr.m_prefString = StringX(64 * 1024, _T('x'));
   PWSfileV1V2 fw(_T("/dev/full"), PWSfile::Write, PWSfile::V20);
   fw.SetHeader(hdr);
   EXPECT_ANY_THROW(fw.Open(passphrase));
 }
-#endif
 
 TEST_F(LegacyFileTest, V2HistoricalHeader)
 {
@@ -990,10 +990,11 @@ TEST_P(RUEListTest, LegacyFormatsAndUpgradesRespectVersionGuard)
   }
 }
 
-#ifdef __linux__
 TEST_P(RUEListTest, FullDeviceWritePreservesHeaderAndBaseline)
 {
   // Exceed stdio buffering to exercise a write error before successful Close().
+  if (!pws_os::FileExists(_T("/dev/full")))
+    GTEST_SKIP() << "/dev/full not available";
   CItemData largeItem(smallItem);
   largeItem.SetNotes(StringX(64 * 1024, _T('x')));
   core.Execute(EditEntryCommand::Create(&core, smallItem, largeItem));
@@ -1008,6 +1009,7 @@ TEST_P(RUEListTest, FullDeviceWritePreservesHeaderAndBaseline)
   EXPECT_FALSE(core.HasRUEListChanged());
 }
 
+#ifdef __linux__
 TEST_P(RUEListTest, CloseFailurePreservesHeaderAndBaseline)
 {
   const PWSfileHeader savedHeader = core.GetHeader();

@@ -619,11 +619,12 @@ TEST_F(FileV4Test, CoreRWTest)
   ASSERT_EQ(0U, core.GetNumAtts());
 }
 
-#ifdef __linux__
 TEST_F(FileV4Test, CoreFullDeviceAttachmentWrite)
 {
   // Exceed stdio buffering so the write error is raised while the
   // decrypted attachment content is held in memory (run with ASan).
+  if (!pws_os::FileExists(_T("/dev/full")))
+    GTEST_SKIP() << "/dev/full not available";
   CItemAtt largeAtt;
   largeAtt.CreateUUID();
   largeAtt.SetTitle(L"Large attachment");
@@ -636,7 +637,6 @@ TEST_F(FileV4Test, CoreFullDeviceAttachmentWrite)
   core.Execute(AddEntryCommand::Create(&core, smallItem, pws_os::CUUID::NullUUID(), &largeAtt));
   EXPECT_EQ(PWScore::FAILURE, core.WriteFile(_T("/dev/full"), PWSfile::V40, false));
 }
-#endif
 
 TEST_F(FileV4Test, PasskeyTest)
 {
