@@ -7,10 +7,10 @@ https://pwsafe.org/. Details about changes to older releases may be found in the
 
 In the following, SFxxxx refers to Bug Reports, Feature Requests and Service Requests in PasswordSafe SourceForge Project tickets, and GHxxxx refers to issues in the PasswordSafe GitHub project.
 
-PasswordSafe 1.27.0pre Release December 19 2026
-===============================================
+PasswordSafe 1.27.0 Release December 24 2026
+============================================
 
-Bugs fixed in 1.27.0pre
+Bugs fixed in 1.27.0
 --------------------
 * [SF1639](https://sourceforge.net/p/passwordsafe/bugs/1639/) Changed View->Subviews menu item "Entries with Expiry dates" to "Entries with an Expiry Date",
  as an entry can only have one expiry date.
@@ -20,7 +20,7 @@ Bugs fixed in 1.27.0pre
 * Password history is now maintained correctly across platforms, e.g., between Windows and Linux implementations.
 * Clipbarod clearing improvements: clearing upon exit no longer blocks, and PasswordSafe will no longer mistakenly clear texts it didn't place there.
 
-New Features in 1.27.0pre
+New Features in 1.27.0
 ----------------------
 * The status bar's "copied" indication now blinks briefly when a value is copied to the clipboard, making it easier to notice.
 * Added support for Arabic, Czech, Latvian, Portuguese (Brazil) and Turkish. This brings the Mac and Linux versions to parity with the Windows version.
