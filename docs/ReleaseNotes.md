@@ -9,7 +9,7 @@ PasswordSafe 3.74.0 Release Dec 24 2026
 Bugs fixed in 3.74.0
 --------------------
 * [GH1997](https://github.com/pwsafe/pwsafe/issues/1997) It's now possible to remove a malformed filter that's stored in the database by clicking on "No" in the error message.
-* [GH1963](https://github.com/pwsafe/pwsafe/issues/1963) The MSI installer now removes previous version when updating to the latest. Stored passwords and preferernce settings are preserved.
+* [GH1963](https://github.com/pwsafe/pwsafe/issues/1963) The MSI installer now removes previous version when updating to the latest. Stored passwords and preference settings are preserved.
 * [GH1953](https://github.com/pwsafe/pwsafe/issues/1953) When dragging an entry with a named password policy between instances (drag & drop), the named policy is now added correctly to the receiver.
 * [GH1889](https://github.com/pwsafe/pwsafe/issues/1889) The 'Apply' button is no longer enabled when no change was made in an entry's data (regression).
 * [SF1639](https://sourceforge.net/p/passwordsafe/bugs/1639/) Changed View->Subviews menu item "Entries with Expiry dates" to "Entries with an Expiry Date",
@@ -39,7 +39,7 @@ PasswordSafe 3.72.2 Release September 6 2026
 Bugs Fixed in 3.72.2
 --------------------
 * [GH1898](https://github.com/pwsafe/pwsafe/issues/1898) Arrow keys can now be used to navigate between Custom Value rows.
-* [GH1892](https://github.com/pwsafe/pwsafe/issues/1892) Regression: In the Add/Edit dialog's Basic tab, Alt-N (or the equivalent for non-English langauges) set the keyboard focus to the Notes field.
+* [GH1892](https://github.com/pwsafe/pwsafe/issues/1892) Regression: In the Add/Edit dialog's Basic tab, Alt-N (or the equivalent for non-English languages) set the keyboard focus to the Notes field.
 * [SF1636](https://sourceforge.net/p/passwordsafe/bugs/1636/) Minor UI issues in Custom Values display (column width) and edit (use correct font).
 * [SF1635](https://sourceforge.net/p/passwordsafe/bugs/1635/) Values in password subset dialog are no longer truncated.
 * [SF1614](https://sourceforge.net/p/passwordsafe/bugs/1614/) The Find search bar's visibility state is now consistently persistent.
@@ -48,7 +48,7 @@ Bugs Fixed in 3.72.2
 
 New Features in 3.72.2
 -------------------------
-* Users can now turn of the tooltips displayed in the Virtual Keyboard by clearing the new "Display Tooltips" checkbox. This is useful when the tooltips hide some of the buttons.
+* Users can now turn off the tooltips displayed in the Virtual Keyboard by clearing the new "Display Tooltips" checkbox. This is useful when the tooltips hide some of the buttons.
 
 PasswordSafe 3.72.1 Release July 3 2026
 =======================================
@@ -90,7 +90,7 @@ PasswordSafe 3.71.0 Release March 27 2026
 Bugs Fixed in 3.71.0
 --------------------
 * [SF1623](https://sourceforge.net/p/passwordsafe/bugs/1623/) File paths may be enclosed in double-quotes in "Master Password Entry" and File->Compare dialogs.
-* [SF933](https://sourceforge.net/p/passwordsafe/feature-requests/933/) 'Back' button has been added to final 'Export' windows, allowing re-exporting with chnaged parameters.
+* [SF933](https://sourceforge.net/p/passwordsafe/feature-requests/933/) 'Back' button has been added to final 'Export' windows, allowing re-exporting with changed parameters.
 
 New Features in 3.71.0
 ----------------------
