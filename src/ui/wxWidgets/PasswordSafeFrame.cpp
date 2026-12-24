@@ -91,6 +91,7 @@ BEGIN_EVENT_TABLE( PasswordSafeFrame, wxFrame )
   EVT_CHAR_HOOK(                        PasswordSafeFrame::OnChar                        )
   EVT_CLOSE(                            PasswordSafeFrame::OnCloseWindow                 )
   EVT_ICONIZE(                          PasswordSafeFrame::OnIconize                     )
+  EVT_SYS_COLOUR_CHANGED(               StatusBar::OnColourChange                        )
 
   ////////////////////////////////////////////////////////////////////////////////////////
   // Menu: "File"

@@ -76,6 +76,15 @@ class StatusBar : public wxStatusBar
       SetStatusText(m_clipboardActionText, Field::CLIPBOARDACTION);
   }
 
+  void OnColourChange(wxSysColourChangedEvent& event)
+  {
+#ifdef __WXOSX__
+    SetBackgroundColour(wxSystemSettings::GetColour(wxSYS_COLOUR_WINDOW));
+    SetForegroundColour(wxSystemSettings::GetColour(wxSYS_COLOUR_INACTIVECAPTIONTEXT));
+#endif
+    event.Skip();
+  }
+
  private:
   void OnFlashTimer(wxTimerEvent& WXUNUSED(event))
   {
