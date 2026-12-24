@@ -45,6 +45,19 @@ jobs:
     - name: Test
       run: cmake --build build --target test
 
+    # Separate build tree, so that the packaged binaries aren't instrumented
+    - name: Build tests with ASAN (ubuntu-latest)
+      if: ${{ matrix.os == 'ubuntu-latest' }}
+      run: |
+        cmake -B build-asan --preset linux-asan-debug
+        cmake --build build-asan --target coretest pwsafe-cli-test
+
+    - name: Test with ASAN (ubuntu-latest)
+      if: ${{ matrix.os == 'ubuntu-latest' }}
+      env:
+        ASAN_OPTIONS: detect_leaks=1
+      run: ctest --test-dir build-asan --output-on-failure
+
     - name: Package (Linux)
       if: ${{ runner.os == 'Linux' }}
       working-directory: build

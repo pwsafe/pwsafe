@@ -394,6 +394,18 @@ install (TARGETS pwsafe RUNTIME DESTINATION "bin")
 
 target_link_libraries(pwsafe harden_interface)
 
+# Workarounds for wxWidgets built from source locally
+if (wxWidgets_CONFIG_EXECUTABLE)
+  get_filename_component(PWS_WX_CONFIG_REALPATH "${wxWidgets_CONFIG_EXECUTABLE}" REALPATH)
+  if (PWS_WX_CONFIG_REALPATH MATCHES "^/home/")
+    if (CMAKE_CXX_COMPILER_ID STREQUAL "GNU")
+      # Under LTO, GCC reports a false positive (GCC bug 85783) for the
+      # new[] call in wx/event.h.
+      target_link_options(pwsafe PRIVATE -Wno-error=alloc-size-larger-than=)
+    endif ()
+  endif ()
+endif ()
+
 add_custom_command(TARGET pwsafe POST_BUILD
   COMMAND "${CMAKE_COMMAND}" -E copy_if_different
           "${PROJECT_SOURCE_DIR}/xml/pwsafe.xsd"

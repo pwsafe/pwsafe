@@ -82,7 +82,7 @@ protected:
   void SetUp() override;
   void TearDown() override;
 
-  void exportXml(PWScore &exportCore, const stringT &xmlFile, int expectedExports);
+  void exportXml(const stringT &xmlFile, int expectedExports);
   void importXml(const stringT &xmlFile, int expectedImports);
 
   PWScore core;
@@ -119,7 +119,7 @@ void ImportXmlTest::TearDown()
   ASSERT_TRUE(pws_os::chdir(L".."));
 }
 
-void ImportXmlTest::exportXml(PWScore &exportCore, const stringT &xmlFile, int expectedExports)
+void ImportXmlTest::exportXml(const stringT &xmlFile, int expectedExports)
 {
   pws_os::DeleteAFile(xmlFile);
 
@@ -201,7 +201,7 @@ TEST_F(ImportXmlTest, export_import_custom_fields_roundtrip)
 
   ASSERT_EQ(exportCore.Execute(AddEntryCommand::Create(&exportCore, ci)), 0);
 
-  exportXml(exportCore, exportFile, 1);
+  exportXml(exportFile, 1);
   importXml(exportFile, 1);
 
   auto iter = core.Find(_T("network"), _T("router"), _T("admin"));
@@ -241,7 +241,7 @@ TEST_F(ImportXmlTest, export_import_custom_fields_special_chars_roundtrip)
 
   ASSERT_EQ(exportCore.Execute(AddEntryCommand::Create(&exportCore, ci)), 0);
 
-  exportXml(exportCore, exportFile, 1);
+  exportXml(exportFile, 1);
   importXml(exportFile, 1);
 
   auto iter = core.Find(_T("network"), _T("router-special"), _T("admin"));
@@ -274,7 +274,7 @@ TEST_F(ImportXmlTest, export_import_custom_fields_utf8_roundtrip)
 
   ASSERT_EQ(exportCore.Execute(AddEntryCommand::Create(&exportCore, ci)), 0);
 
-  exportXml(exportCore, exportFile, 1);
+  exportXml(exportFile, 1);
   importXml(exportFile, 1);
 
   auto iter = core.Find(_T("network"), _T("router-utf8"), _T("admin"));
@@ -306,7 +306,7 @@ TEST_F(ImportXmlTest, import_custom_fields_with_sensitive_element)
 
   ASSERT_EQ(exportCore.Execute(AddEntryCommand::Create(&exportCore, ci)), 0);
 
-  exportXml(exportCore, exportFile, 1);
+  exportXml(exportFile, 1);
   importXml(exportFile, 1);
 
   auto iter = core.Find(_T("network"), _T("router-sensitive"), _T("admin"));
@@ -340,7 +340,7 @@ TEST_F(ImportXmlTest, import_custom_fields_without_sensitive_element_defaults_fa
 
   ASSERT_EQ(exportCore.Execute(AddEntryCommand::Create(&exportCore, ci)), 0);
 
-  exportXml(exportCore, exportFile, 1);
+  exportXml(exportFile, 1);
   removeSensitiveElement(exportFile);
   importXml(exportFile, 1);
 
