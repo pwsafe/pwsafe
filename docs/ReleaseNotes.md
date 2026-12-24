@@ -4,10 +4,10 @@ https://pwsafe.org/. Details about changes to older releases may be found in the
 
 In the following, SFxxxx refers to Bug Reports, Feature Requests and Support Requests in PasswordSafe SourceForge Project tickets, and GHxxxx refers to issues in the PasswordSafe GitHub project.
 
-PasswordSafe 3.74.0pre Release Dec 19 2026
-==========================================
-Bugs fixed in 3.74.0pre
------------------------
+PasswordSafe 3.74.0 Release Dec 24 2026
+=======================================
+Bugs fixed in 3.74.0
+--------------------
 * [GH1997](https://github.com/pwsafe/pwsafe/issues/1997) It's now possible to remove a malformed filter that's stored in the database by clicking on "No" in the error message.
 * [GH1963](https://github.com/pwsafe/pwsafe/issues/1963) The MSI installer now removes previous version when updating to the latest. Stored passwords and preferernce settings are preserved.
 * [GH1953](https://github.com/pwsafe/pwsafe/issues/1953) When dragging an entry with a named password policy between instances (drag & drop), the named policy is now added correctly to the receiver.
@@ -18,8 +18,8 @@ Bugs fixed in 3.74.0pre
 * [SF1637](https://sourceforge.net/p/passwordsafe/bugs/1637/) Notes no longer scroll to the bottom when an entry is opened with "Show Notes in Edit" enabled.
 * Password history is now maintained correctly across platforms, e.g., between Windows and Linux implementations.
 
-New Features in 3.74.0pre
--------------------------
+New Features in 3.74.0
+----------------------
 * The status bar's "copied" indication now blinks briefly when a value is copied to the clipboard, making it easier to notice.
 
 
