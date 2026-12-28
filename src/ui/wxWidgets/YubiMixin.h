@@ -79,7 +79,9 @@ private:
   bool m_inRequest = false; // challenge-response in progress?
   // Following is unused without YUBI_USE_POLLING_THREAD, but is unconditional
   // so that the class's layout doesn't depend on it.
+#ifdef YUBI_USE_POLLING_THREAD
   bool m_pollUser = false; // registered with the background polling thread?
+#endif
   static std::atomic<int> s_pollingInterval; // also read by the poller thread
 };
 
