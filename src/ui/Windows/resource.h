@@ -415,6 +415,10 @@
 #define IDB_VIEW2FAAUTHCODE_CLASSIC     583
 #define IDB_VIEW2FAAUTHCODE_NEW         584
 #define IDB_VIEW2FAAUTHCODE_NEW_D       585
+#define IDB_DRAGAUTHCODE_NEW            586
+#define IDB_DRAGAUTHCODEX_NEW           587
+#define IDB_DRAGAUTHCODE_CLASSIC        588
+#define IDB_DRAGAUTHCODEX_CLASSIC       589
 #define IDD_DISPLAY_AUTH_CODE           600
 #define IDD_ADDEDIT_BASIC_NOTES         574
 #define IDD_ADDEDIT_BASIC_CUSTOMFIELDS  575
@@ -950,6 +954,7 @@
 #define IDC_CF_SENSITIVE                1632
 #define IDC_BASIC_TABHOST               1633
 #define IDC_DISPLAYMODE                 1634
+#define IDC_STATIC_DRAGAUTHCODE         1635
 
 // Next default values for new objects
 // 
@@ -957,7 +962,7 @@
 #ifndef APSTUDIO_READONLY_SYMBOLS
 #define _APS_NEXT_RESOURCE_VALUE        578
 #define _APS_NEXT_COMMAND_VALUE         30001
-#define _APS_NEXT_CONTROL_VALUE         1635
+#define _APS_NEXT_CONTROL_VALUE         1636
 #define _APS_NEXT_SYMED_VALUE           557
 #endif
 #endif

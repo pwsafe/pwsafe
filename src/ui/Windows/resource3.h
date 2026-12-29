@@ -828,3 +828,4 @@
 #define IDS_DISPLAYMODE_SYSTEM                              6117
 #define IDS_DISPLAYMODE_LIGHT                               6118
 #define IDS_DISPLAYMODE_DARK                                6119
+#define IDS_DRAGTOCOPYAUTHCODE                              6120

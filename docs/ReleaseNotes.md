@@ -4,6 +4,15 @@ https://pwsafe.org/. Details about changes to older releases may be found in the
 
 In the following, SFxxxx refers to Bug Reports, Feature Requests and Support Requests in PasswordSafe SourceForge Project tickets, and GHxxxx refers to issues in the PasswordSafe GitHub project.
 
+PasswordSafe 3.75.0pre Release ??? ?? 2027
+==========================================
+Bugs fixed in 3.75.0pre
+-----------------------
+
+New Features in 3.75.0pre
+-------------------------
+* [GH1873](https://github.com/pwsafe/pwsafe/issues/1873) Added "Auth code" to the draggable items in the dragbar.
+
 PasswordSafe 3.74.0 Release Dec 24 2026
 =======================================
 Bugs fixed in 3.74.0
