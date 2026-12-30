@@ -3266,6 +3266,10 @@ msgstr "Dubultklikšķa darbība esošam ierakstam"
 msgid "Drag this image onto another window to paste the '%s' field."
 msgstr "Velciet šo attēlu uz citu logu, lai ielīmētu lauku \"%s\"."
 
+#. Resource IDs: (6120)
+msgid "Drag this image onto another window to paste the authentication code."
+msgstr ""
+
 #. Resource IDs: (5862)
 msgid "Drag this image onto another window to start AutoType from there."
 msgstr "Velciet šo attēlu uz citu logu, lai veiktu Autoievadi."

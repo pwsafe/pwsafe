@@ -3318,6 +3318,10 @@ msgstr "Dobbeltklik-handling for aktuel post"
 msgid "Drag this image onto another window to paste the '%s' field."
 msgstr "Træk dette billede over i et andet vindue for at indsætte '%s' feltet."
 
+#. Resource IDs: (6120)
+msgid "Drag this image onto another window to paste the authentication code."
+msgstr ""
+
 #. Resource IDs: (5862)
 msgid "Drag this image onto another window to start AutoType from there."
 msgstr "Træk dette billede til et andet vindue for at starte AutoType derfra."

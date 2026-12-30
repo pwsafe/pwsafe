@@ -443,6 +443,7 @@ void DboxMain::DoDataExchange(CDataExchange* pDX)
   DDX_Control(pDX, IDC_STATIC_DRAGNOTES, m_DDNotes);
   DDX_Control(pDX, IDC_STATIC_DRAGURL, m_DDURL);
   DDX_Control(pDX, IDC_STATIC_DRAGEMAIL, m_DDemail);
+  DDX_Control(pDX, IDC_STATIC_DRAGAUTHCODE, m_DDAuthCode);
   DDX_Control(pDX, IDC_STATIC_DRAGAUTO, m_DDAutotype);
   //}}AFX_DATA_MAP
 }
@@ -595,6 +596,7 @@ void DboxMain::UpdateToolBarForSelectedItem(const CItemData *pci)
         m_DDNotes.SetStaticState(false);
         m_DDURL.SetStaticState(false);
         m_DDemail.SetStaticState(false);
+        m_DDAuthCode.SetStaticState(false);
         m_DDAutotype.SetStaticState(false);
       } else {
         m_DDGroup.SetStaticState(!pci_entry->IsFieldValueEmpty(CItemData::GROUP, pbci));
@@ -604,6 +606,7 @@ void DboxMain::UpdateToolBarForSelectedItem(const CItemData *pci)
         m_DDNotes.SetStaticState(!pci_entry->IsFieldValueEmpty(CItemData::NOTES, pbci));
         m_DDURL.SetStaticState(!pci_entry->IsFieldValueEmpty(CItemData::URL, pbci));
         m_DDemail.SetStaticState(!pci_entry->IsFieldValueEmpty(CItemData::EMAIL, pbci));
+        m_DDAuthCode.SetStaticState(pTotpItem != nullptr && pTotpItem->HasTwoFactorKey());
         m_DDAutotype.SetStaticState(true);
       }
     }
@@ -624,6 +627,7 @@ void DboxMain::UpdateToolBarForSelectedItem(const CItemData *pci)
     m_DDNotes.SetStaticState(false);
     m_DDURL.SetStaticState(false);
     m_DDemail.SetStaticState(false);
+    m_DDAuthCode.SetStaticState(false);
     m_DDAutotype.SetStaticState(false);
   }
 }
@@ -775,6 +779,8 @@ void DboxMain::setupBars()
     m_DDURL.ShowWindow(SW_SHOW);
     m_DDemail.EnableWindow(TRUE);
     m_DDemail.ShowWindow(SW_SHOW);
+    m_DDAuthCode.EnableWindow(TRUE);
+    m_DDAuthCode.ShowWindow(SW_SHOW);
     m_DDAutotype.EnableWindow(TRUE);
     m_DDAutotype.ShowWindow(SW_SHOW);
   }
@@ -1611,6 +1617,10 @@ void DboxMain::OnSize(UINT nType, int cx, int cy)
       m_DDemail.GetWindowRect(&dragrect);
       ScreenToClient(&dragrect);
       m_DDemail.SetWindowPos(NULL, dragrect.left, j, 0, 0, SWP_NOSIZE | SWP_NOZORDER);
+
+      m_DDAuthCode.GetWindowRect(&dragrect);
+      ScreenToClient(&dragrect);
+      m_DDAuthCode.SetWindowPos(NULL, dragrect.left, j, 0, 0, SWP_NOSIZE | SWP_NOZORDER);
 
       m_DDAutotype.GetWindowRect(&dragrect);
       ScreenToClient(&dragrect);
@@ -2514,6 +2524,7 @@ void DboxMain::SetToolbar(const int menuItem, bool bInit)
       m_DDNotes.Init(IDB_DRAGNOTES_NEW, IDB_DRAGNOTESX_NEW);
       m_DDURL.Init(IDB_DRAGURL_NEW, IDB_DRAGURLX_NEW);
       m_DDemail.Init(IDB_DRAGEMAIL_NEW, IDB_DRAGEMAILX_NEW);
+      m_DDAuthCode.Init(IDB_DRAGAUTHCODE_NEW, IDB_DRAGAUTHCODEX_NEW);
       m_DDAutotype.Init(IDB_AUTOTYPE_NEW, IDB_DRAGAUTOX_NEW);
     } else if (menuItem == ID_MENUITEM_OLD_TOOLBAR) {
       m_DDGroup.Init(IDB_DRAGGROUP_CLASSIC, IDB_DRAGGROUPX_CLASSIC);
@@ -2523,6 +2534,7 @@ void DboxMain::SetToolbar(const int menuItem, bool bInit)
       m_DDNotes.Init(IDB_DRAGNOTES_CLASSIC, IDB_DRAGNOTESX_CLASSIC);
       m_DDURL.Init(IDB_DRAGURL_CLASSIC, IDB_DRAGURLX_CLASSIC);
       m_DDemail.Init(IDB_DRAGEMAIL_CLASSIC, IDB_DRAGEMAILX_CLASSIC);
+      m_DDAuthCode.Init(IDB_DRAGAUTHCODE_CLASSIC, IDB_DRAGAUTHCODEX_CLASSIC);
       m_DDAutotype.Init(IDB_AUTOTYPE_CLASSIC, IDB_DRAGAUTOX_CLASSIC);
     } else {
       ASSERT(0);
@@ -2542,6 +2554,7 @@ void DboxMain::SetToolbar(const int menuItem, bool bInit)
       m_DDNotes.ReInit(IDB_DRAGNOTES_NEW, IDB_DRAGNOTESX_NEW);
       m_DDURL.ReInit(IDB_DRAGURL_NEW, IDB_DRAGURLX_NEW);
       m_DDemail.ReInit(IDB_DRAGEMAIL_NEW, IDB_DRAGEMAILX_NEW);
+      m_DDAuthCode.ReInit(IDB_DRAGAUTHCODE_NEW, IDB_DRAGAUTHCODEX_NEW);
       m_DDAutotype.ReInit(IDB_AUTOTYPE_NEW, IDB_DRAGAUTOX_NEW);
     } else if (menuItem == ID_MENUITEM_OLD_TOOLBAR) {
       m_DDGroup.ReInit(IDB_DRAGGROUP_CLASSIC, IDB_DRAGGROUPX_CLASSIC);
@@ -2551,13 +2564,14 @@ void DboxMain::SetToolbar(const int menuItem, bool bInit)
       m_DDNotes.ReInit(IDB_DRAGNOTES_CLASSIC, IDB_DRAGNOTESX_CLASSIC);
       m_DDURL.ReInit(IDB_DRAGURL_CLASSIC, IDB_DRAGURLX_CLASSIC);
       m_DDemail.ReInit(IDB_DRAGEMAIL_CLASSIC, IDB_DRAGEMAILX_CLASSIC);
+      m_DDAuthCode.ReInit(IDB_DRAGAUTHCODE_CLASSIC, IDB_DRAGAUTHCODEX_CLASSIC);
       m_DDAutotype.ReInit(IDB_AUTOTYPE_CLASSIC, IDB_DRAGAUTOX_CLASSIC);
     } else {
       ASSERT(0);
     }
     m_DDGroup.Invalidate(); m_DDTitle.Invalidate(); m_DDUser.Invalidate();
     m_DDPassword.Invalidate(); m_DDNotes.Invalidate(); m_DDURL.Invalidate();
-    m_DDemail.Invalidate(); m_DDAutotype.Invalidate();
+    m_DDemail.Invalidate(); m_DDAuthCode.Invalidate(); m_DDAutotype.Invalidate();
   }
   m_menuManager.SetImageList(&m_MainToolBar);
 
@@ -4166,7 +4180,7 @@ void DboxMain::SetToolBarPositions()
   bool bDragBarState = PWSprefs::GetInstance()->GetPref(PWSprefs::ShowDragbar);
   CDDStatic *DDs[] = { &m_DDGroup, &m_DDTitle, &m_DDUser,
                        &m_DDPassword, &m_DDNotes, &m_DDURL, &m_DDemail,
-                       &m_DDAutotype};
+                       &m_DDAuthCode, &m_DDAutotype};
   if (bDragBarState) {
     // Get the image states just incase another entry selected
     // since last shown
@@ -4180,11 +4194,13 @@ void DboxMain::SetToolBarPositions()
       m_DDNotes.SetStaticState(false);
       m_DDURL.SetStaticState(false);
       m_DDemail.SetStaticState(false);
+      m_DDAuthCode.SetStaticState(false);
       m_DDAutotype.SetStaticState(false);
     } else {
       if (pci_entry->IsDependent()) {
         pbci = GetBaseEntry(pci_entry);
       }
+      const CItemData *pTotpItem = m_core.GetCredentialEntry(pci_entry);
       m_DDGroup.SetStaticState(!pci_entry->IsFieldValueEmpty(CItemData::GROUP, pbci));
       m_DDTitle.SetStaticState(true);
       m_DDPassword.SetStaticState(true);
@@ -4192,6 +4208,7 @@ void DboxMain::SetToolBarPositions()
       m_DDNotes.SetStaticState(!pci_entry->IsFieldValueEmpty(CItemData::NOTES, pbci));
       m_DDURL.SetStaticState(!pci_entry->IsFieldValueEmpty(CItemData::URL, pbci));
       m_DDemail.SetStaticState(!pci_entry->IsFieldValueEmpty(CItemData::EMAIL, pbci));
+      m_DDAuthCode.SetStaticState(pTotpItem != nullptr && pTotpItem->HasTwoFactorKey());
       m_DDAutotype.SetStaticState(true);
     }
 

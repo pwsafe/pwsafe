@@ -604,6 +604,15 @@ StringX CDDStatic::GetData(const CItemData *pci)
     case IDC_STATIC_DRAGEMAIL:
       cs_dragdata = pci->GetEmail();
       break;
+    case IDC_STATIC_DRAGAUTHCODE:
+    {
+      // Calculate the code when the drop target asks for it (normally when dropped),
+      // as it's time-sensitive.
+      const CItemData *pci_cred = app.GetMainDlg()->GetCredentialEntry(pci);
+      if (pci_cred != nullptr)
+        (void)PWSTotp::GetNextTotpAuthCodeString(*pci_cred, cs_dragdata);
+      break;
+    }
     case IDC_STATIC_DRAGAUTO:
       cs_dragdata = L"";
       break;

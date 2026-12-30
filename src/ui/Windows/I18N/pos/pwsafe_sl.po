@@ -3058,6 +3058,10 @@ msgstr "Akcija dvoklika za trenutni vnos"
 msgid "Drag this image onto another window to paste the '%s' field."
 msgstr "Povlecite to sliko v drugo okno, da prilepite polje '%s'."
 
+#. Resource IDs: (6120)
+msgid "Drag this image onto another window to paste the authentication code."
+msgstr ""
+
 #. Resource IDs: (5862)
 msgid "Drag this image onto another window to start AutoType from there."
 msgstr "Povlecite to sliko v drugo okno, za začetek samodejnega vtipkanja od tam."

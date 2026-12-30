@@ -252,6 +252,8 @@
     <Image Include="..\graphics\cpane.bmp" />
     <Image Include="..\graphics\cpane.ico" />
     <Image Include="..\graphics\cpane_s.bmp" />
+    <Image Include="..\graphics\dragbar\classic\AuthCode.bmp" />
+    <Image Include="..\graphics\dragbar\classic\AuthCodeX.bmp" />
     <Image Include="..\graphics\dragbar\classic\AutotypeX.bmp" />
     <Image Include="..\graphics\dragbar\classic\email.bmp" />
     <Image Include="..\graphics\dragbar\classic\emailX.bmp" />
@@ -267,6 +269,8 @@
     <Image Include="..\graphics\dragbar\classic\URLX.bmp" />
     <Image Include="..\graphics\dragbar\classic\User.bmp" />
     <Image Include="..\graphics\dragbar\classic\UserX.bmp" />
+    <Image Include="..\graphics\dragbar\new\AuthCode.bmp" />
+    <Image Include="..\graphics\dragbar\new\AuthCodeX.bmp" />
     <Image Include="..\graphics\dragbar\new\AutotypeX.bmp" />
     <Image Include="..\graphics\dragbar\new\email.bmp" />
     <Image Include="..\graphics\dragbar\new\emailX.bmp" />
