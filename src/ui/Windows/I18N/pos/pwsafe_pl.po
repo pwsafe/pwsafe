@@ -3305,6 +3305,10 @@ msgstr "Kliknij dwukrotnie akcję dla bieżącego wpisu"
 msgid "Drag this image onto another window to paste the '%s' field."
 msgstr "Przeciągnij ten obraz do innego okna by wkleić pole '%s'."
 
+#. Resource IDs: (6120)
+msgid "Drag this image onto another window to paste the authentication code."
+msgstr ""
+
 #. Resource IDs: (5862)
 msgid "Drag this image onto another window to start AutoType from there."
 msgstr "Przenieś ten obraz do innego okna by uruchomić AutoTyp."

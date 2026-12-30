@@ -3474,6 +3474,10 @@ msgstr "Dubbelklicksval för aktuell post"
 msgid "Drag this image onto another window to paste the '%s' field."
 msgstr "Drag ikonen till ett fönsterfält för att klistra in '%s'-fältet."
 
+#. Resource IDs: (6120)
+msgid "Drag this image onto another window to paste the authentication code."
+msgstr ""
+
 #. Resource IDs: (5862)
 msgid "Drag this image onto another window to start AutoType from there."
 msgstr "Drag ikonen till ett fönsterfält för att starta Autoskriv därifrån."

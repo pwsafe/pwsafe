@@ -3111,6 +3111,10 @@ msgstr "Akcia pri dvojkliku pre aktuálny záznam"
 msgid "Drag this image onto another window to paste the '%s' field."
 msgstr "Pretiahnite tento obrázok do iného okna aby ste vložili pole '%s'."
 
+#. Resource IDs: (6120)
+msgid "Drag this image onto another window to paste the authentication code."
+msgstr ""
+
 #. Resource IDs: (5862)
 msgid "Drag this image onto another window to start AutoType from there."
 msgstr "Pretiahnite tento obrázok do iného okna aby ste odtiaľ spustili automatické dopĺňanie."

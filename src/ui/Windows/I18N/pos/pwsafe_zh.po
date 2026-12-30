@@ -3318,6 +3318,10 @@ msgstr "用于当前条目的双击动作"
 msgid "Drag this image onto another window to paste the '%s' field."
 msgstr "拖动这个图像到另一个窗口上来粘贴“%s”字段."
 
+#. Resource IDs: (6120)
+msgid "Drag this image onto another window to paste the authentication code."
+msgstr ""
+
 #. Resource IDs: (5862)
 msgid "Drag this image onto another window to start AutoType from there."
 msgstr "拖动这个图像到另一个窗口表示从那里开始自动键入."
