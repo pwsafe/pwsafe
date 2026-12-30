@@ -68,13 +68,18 @@ wxlocale:
 lang: pwsI18N wxlocale
 	@set -e;					\
 	rm -rf $(RESOURCES)/*.lproj;			\
-	langList=`find $(MOS) -depth 1`;		\
+	langList=`find $(MOS) -type d -depth 1`;	\
 	for langPath in $$langList; do			\
 		l=`basename $$langPath`;		\
 		echo "Copying files for $$l ...";	\
 		$(MDBIN) $(RESOURCES)/$$l.lproj ;	\
 		$(CPBIN) $$langPath/LC_MESSAGES/pwsafe.mo $(RESOURCES)/$$l.lproj;	\
-		$(CPBIN) $(WXDIR)/$$l.mo $(RESOURCES)/$$l.lproj/wxstd.mo;		\
+		if [ -f $(WXDIR)/$$l.mo ] ;		\
+		then					\
+			$(CPBIN) $(WXDIR)/$$l.mo $(RESOURCES)/$$l.lproj/wxstd.mo;	\
+		else					\
+			echo no file $(WXDIR)/$$l.mo ;	\
+		fi ;					\
 		plutil -insert CFBundleLocalizations -string $${l:0:2} -append $(RESOURCES)/../Info.plist; \
 	done
 
