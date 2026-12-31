@@ -176,11 +176,11 @@ doCocoaBuild() {
         # Fetch some parameters from the macos-latest.yaml workflow
         if [ -z $WX_ARCH ]
         then
-            eval `grep WX_ARCH: $WORKFLOW | sed -E -H -e 's/^\s*(.*):\s*(".*")$/\1=\2/'`
+            eval `grep WX_ARCH: $WORKFLOW | sed -E -e 's/^[ \t]*(.*):[ \t]*(".*")$/\1=\2/'`
         fi
         if [ -z $MACOS_VER_MIN ]
         then
-            eval `grep MACOS_VER_MIN: $WORKFLOW | sed -E -H -e 's/^\s*(.*):\s*(\d.*)$/\1=\2/'`
+            eval `grep MACOS_VER_MIN: $WORKFLOW | sed -E -e 's/^[ \t]*(.*):[ \t]*([0-9].*)$/\1=\2/'`
         fi
 
         # The configure command in the workflow file uses the above variables.
