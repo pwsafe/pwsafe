@@ -186,6 +186,13 @@ doCocoaBuild() {
         # The configure command in the workflow file uses the above variables.
         # This trick will expand them into the CONF_OPTS variable
         CONF_OPTS=`grep "./configure --enable-universal_binary=" $WORKFLOW | cut -w -f 3-`
+	# With wxWidget 3.4.0 unicode is enabled by default and the
+	# --enable-unicode flag is not known
+	if [[ $WX_VER == "3.4.0" || $WX_VER > "3.4.0" ]]
+	then
+		CONF_OPTS=${CONF_OPTS//"--enable-unicode"/}
+	fi
+
         CONF_OPTS=`eval echo $CONF_OPTS`
 
         # This is about the only cocoa build customization we support because everything
