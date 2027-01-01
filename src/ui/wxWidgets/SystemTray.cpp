@@ -150,7 +150,9 @@ wxMenu* SystemTray::RepopulateMenu(wxMenu* menu)
     menu->AppendSeparator();
     menu->Append(wxID_CLOSE, _("&Close"))->SetBitmap(wxBitmap(close_xpm));
     menu->Enable(wxID_CLOSE, m_frame->CanCloseDialogs());
-    menu->AppendSubMenu(GetRecentHistory(), _("&Recent Entries History"));
+    wxMenuItem* recentHistory = menu->AppendSubMenu(GetRecentHistory(), _("&Recent Entries History"));
+    // Don't allow clearing the list without unlocking the database
+    recentHistory->Enable(m_status == TrayStatus::UNLOCKED);
   }
 
   menu->AppendSeparator();
@@ -233,6 +235,8 @@ wxMenu* SystemTray::GetRecentHistory()
 
   std::vector<RUEntryData> menulist;
   m_frame->GetAllMenuItemStrings(menulist);
+
+  menu->Enable(ID_SYSTRAY_CLEAR_RUE, !menulist.empty());
 
   for (size_t idx = 0; idx < menulist.size(); ++idx) {
     if (menulist[idx].pci && !menulist[idx].string.empty()) {
