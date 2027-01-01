@@ -375,6 +375,7 @@ void PasswordSafeFrame::OnDuplicateEntry(wxCommandEvent& WXUNUSED(event))
   UpdateStatusBar();
 
   m_RUEList.AddRUEntry(uuid);
+  RefreshTrayMenu();
 }
 
 /*!

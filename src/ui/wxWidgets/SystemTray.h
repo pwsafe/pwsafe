@@ -28,6 +28,9 @@ class SystemTray : public wxTaskBarIcon
     void SetTrayStatus(TrayStatus status);
     TrayStatus GetTrayStatus() const { return m_status; }
     void ShowIcon(void) { SetTrayStatus(m_status); }
+
+    // To be called when the contents of the menu changed, but not the status
+    void RefreshMenu();
     bool IsLocked(void) const { return m_status == TrayStatus::LOCKED; }
     
     /// event handler for a wxEVT_TASKBAR_LEFT_DCLICK

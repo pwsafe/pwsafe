@@ -1300,9 +1300,10 @@ int PasswordSafeFrame::Load(const StringX &passwd)
   if (status == PWScore::SUCCESS) {
     wxGetApp().ConfigureIdleTimer();
     SetTitle(m_core.GetCurFile().c_str());
+    // Must precede SetTrayStatus(), which may build the tray menu from this list
+    m_RUEList.SetRUEList(m_core.GetRUEList());
     m_sysTray->SetTrayStatus(SystemTray::TrayStatus::UNLOCKED);
     m_core.ResumeOnDBNotification();
-    m_RUEList.SetRUEList(m_core.GetRUEList());
   } else {
     SetTitle(wxEmptyString);
     m_sysTray->SetTrayStatus(SystemTray::TrayStatus::CLOSED);
@@ -1793,6 +1794,7 @@ void PasswordSafeFrame::UpdateAccessTime(CItemData &ci)
   // Mark access time if so configured
   // First add to RUE List
   m_RUEList.AddRUEntry(ci.GetUUID());
+  RefreshTrayMenu();
   bool bMaintainDateTimeStamps = PWSprefs::GetInstance()->
               GetPref(PWSprefs::MaintainDateTimeStamps);
 
@@ -3011,6 +3013,15 @@ void PasswordSafeFrame::LockDb()
 void PasswordSafeFrame::SetTrayStatus(bool locked)
 {
   m_sysTray->SetTrayStatus(locked ? SystemTray::TrayStatus::LOCKED : SystemTray::TrayStatus::UNLOCKED);
+}
+
+void PasswordSafeFrame::RefreshTrayMenu()
+{
+  // Deferred, as we may be called from a handler of the menu being rebuilt
+  CallAfter([this]() {
+    if (m_sysTray)
+      m_sysTray->RefreshMenu();
+  });
 }
 
 void PasswordSafeFrame::SetTrayClosed()

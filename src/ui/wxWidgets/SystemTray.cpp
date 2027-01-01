@@ -285,6 +285,15 @@ wxMenu* SystemTray::SetupRecentEntryMenu(const CItemData* pci, size_t idx)
   return menu;
 }
 
+void SystemTray::RefreshMenu()
+{
+#if wxUSE_APPINDICATOR
+  // The desktop shows a copy of the menu that's only updated by SetIcon();
+  // elsewhere the menu is created anew each time it's opened.
+  SetTrayStatus(m_status);
+#endif
+}
+
 void SystemTray::OnSysTrayMenuItem(wxCommandEvent& evt)
 {
   EventHandlerDisabler ehd(this);
