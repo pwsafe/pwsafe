@@ -1302,6 +1302,7 @@ int PasswordSafeFrame::Load(const StringX &passwd)
     SetTitle(m_core.GetCurFile().c_str());
     // Must precede SetTrayStatus(), which may build the tray menu from this list
     m_RUEList.SetRUEList(m_core.GetRUEList());
+    m_bKeepRUEList = false;
     m_sysTray->SetTrayStatus(SystemTray::TrayStatus::UNLOCKED);
     m_core.ResumeOnDBNotification();
   } else {
@@ -2749,6 +2750,10 @@ bool PasswordSafeFrame::SaveAndClearDatabaseOnLock()
 
     // clear the application data before locking
     ClearAppData();
+
+    // Using an entry doesn't make the DB dirty, so the list in the file may be
+    // outdated. Keep the current one for when this DB is unlocked again.
+    m_bKeepRUEList = true;
     return true;
   }
   return false;
@@ -2791,7 +2796,15 @@ void PasswordSafeFrame::UnlockSafe(bool restoreUI, bool iconizeOnCancel)
     switch (scp->ShowModal()) {
       case (wxID_OK):
       {
+        // Must precede ReloadDatabase(), which replaces the list with the one from the file
+        const bool keepRUEList = m_bKeepRUEList;
+        UUIDList recentEntries;
+        m_RUEList.GetRUEList(recentEntries);
+
         if (ReloadDatabase(scp->GetPassword())) {
+          if (keepRUEList) {
+            m_RUEList.SetRUEList(recentEntries);
+          }
           m_sysTray->SetTrayStatus(SystemTray::TrayStatus::UNLOCKED);
         }
         else {

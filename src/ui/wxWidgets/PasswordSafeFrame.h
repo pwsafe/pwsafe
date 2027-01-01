@@ -837,6 +837,7 @@ private:
   SystemTray* m_sysTray;
   bool m_bRestoredDBUnsaved;
   CRUEList m_RUEList;
+  bool m_bKeepRUEList = false; // m_RUEList is still valid for the locked database
   GuiInfo* m_guiInfo;
   bool m_bTSUpdated;
   wxString m_savedDBPrefs;
