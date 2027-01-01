@@ -146,7 +146,8 @@ void CRUEList::SetRUEList(const UUIDList &RUElist)
 {
   m_RUEList.clear();
   m_RUEList.resize(RUElist.size());
-  std::copy(RUElist.rbegin(), RUElist.rend(), m_RUEList.begin());
+  // Same order as GetRUEList(): most recently used entry first
+  std::copy(RUElist.begin(), RUElist.end(), m_RUEList.begin());
   if (m_RUEList.size() > m_maxentries)
     m_RUEList.resize(m_maxentries);
 }
