@@ -838,6 +838,7 @@ private:
   bool m_bRestoredDBUnsaved;
   CRUEList m_RUEList;
   bool m_bKeepRUEList = false; // m_RUEList is still valid for the locked database
+  pws_os::CUUID m_editedEntry = pws_os::CUUID::NullUUID(); // while its edit dialog is open
   GuiInfo* m_guiInfo;
   bool m_bTSUpdated;
   wxString m_savedDBPrefs;

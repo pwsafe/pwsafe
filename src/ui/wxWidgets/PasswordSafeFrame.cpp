@@ -2651,6 +2651,11 @@ void PasswordSafeFrame::DatabaseModified(bool modified)
     wxFAIL_MSG(wxT("What changed in the DB if not entries or preferences?"));
   }
 
+  // Add it before saving, otherwise the saved list won't include it
+  if (m_editedEntry != CUUID::NullUUID()) {
+    m_RUEList.AddRUEntry(m_editedEntry);
+  }
+
   // Save Immediately if user requested it
   if (PWSprefs::GetInstance()->GetPref(PWSprefs::SaveImmediately)) {
     SaveImmediately();
