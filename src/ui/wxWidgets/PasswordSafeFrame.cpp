@@ -1300,9 +1300,11 @@ int PasswordSafeFrame::Load(const StringX &passwd)
   if (status == PWScore::SUCCESS) {
     wxGetApp().ConfigureIdleTimer();
     SetTitle(m_core.GetCurFile().c_str());
+    // Must precede SetTrayStatus(), which may build the tray menu from this list
+    m_RUEList.SetRUEList(m_core.GetRUEList());
+    m_bKeepRUEList = false;
     m_sysTray->SetTrayStatus(SystemTray::TrayStatus::UNLOCKED);
     m_core.ResumeOnDBNotification();
-    m_RUEList.SetRUEList(m_core.GetRUEList());
   } else {
     SetTitle(wxEmptyString);
     m_sysTray->SetTrayStatus(SystemTray::TrayStatus::CLOSED);
@@ -1793,6 +1795,7 @@ void PasswordSafeFrame::UpdateAccessTime(CItemData &ci)
   // Mark access time if so configured
   // First add to RUE List
   m_RUEList.AddRUEntry(ci.GetUUID());
+  RefreshTrayMenu();
   bool bMaintainDateTimeStamps = PWSprefs::GetInstance()->
               GetPref(PWSprefs::MaintainDateTimeStamps);
 
@@ -2648,6 +2651,11 @@ void PasswordSafeFrame::DatabaseModified(bool modified)
     wxFAIL_MSG(wxT("What changed in the DB if not entries or preferences?"));
   }
 
+  // Add it before saving, otherwise the saved list won't include it
+  if (m_editedEntry != CUUID::NullUUID()) {
+    m_RUEList.AddRUEntry(m_editedEntry);
+  }
+
   // Save Immediately if user requested it
   if (PWSprefs::GetInstance()->GetPref(PWSprefs::SaveImmediately)) {
     SaveImmediately();
@@ -2747,6 +2755,10 @@ bool PasswordSafeFrame::SaveAndClearDatabaseOnLock()
 
     // clear the application data before locking
     ClearAppData();
+
+    // Using an entry doesn't make the DB dirty, so the list in the file may be
+    // outdated. Keep the current one for when this DB is unlocked again.
+    m_bKeepRUEList = true;
     return true;
   }
   return false;
@@ -2789,7 +2801,15 @@ void PasswordSafeFrame::UnlockSafe(bool restoreUI, bool iconizeOnCancel)
     switch (scp->ShowModal()) {
       case (wxID_OK):
       {
+        // Must precede ReloadDatabase(), which replaces the list with the one from the file
+        const bool keepRUEList = m_bKeepRUEList;
+        UUIDList recentEntries;
+        m_RUEList.GetRUEList(recentEntries);
+
         if (ReloadDatabase(scp->GetPassword())) {
+          if (keepRUEList) {
+            m_RUEList.SetRUEList(recentEntries);
+          }
           m_sysTray->SetTrayStatus(SystemTray::TrayStatus::UNLOCKED);
         }
         else {
@@ -3011,6 +3031,15 @@ void PasswordSafeFrame::LockDb()
 void PasswordSafeFrame::SetTrayStatus(bool locked)
 {
   m_sysTray->SetTrayStatus(locked ? SystemTray::TrayStatus::LOCKED : SystemTray::TrayStatus::UNLOCKED);
+}
+
+void PasswordSafeFrame::RefreshTrayMenu()
+{
+  // Deferred, as we may be called from a handler of the menu being rebuilt
+  CallAfter([this]() {
+    if (m_sysTray)
+      m_sysTray->RefreshMenu();
+  });
 }
 
 void PasswordSafeFrame::SetTrayClosed()
