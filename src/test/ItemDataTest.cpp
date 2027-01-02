@@ -394,16 +394,16 @@ TEST_F(ItemDataTest, PasswordHistoryPreservesRowsWhenOutgoingPasswordIsTooLong)
 
 TEST_F(ItemDataTest, PasswordHistoryRotationPreservesUnwritableRetainedRow)
 {
-  StringX password;
+  StringX weird_password;
   // This fits a four-digit scalar count and exceeds a four-digit UTF-16 count.
   for (size_t i = 0; i < 0x8000; ++i)
-    password += L"\U0001f34e";
+    weird_password += L"\U0001f34e";
 
-  const StringX stored = L"10301" L"600000008000" + password;
+  const StringX stored = L"10301" L"600000008000" + weird_password;
   PWHistList decoded(stored, PWSUtil::TMC_ASC_UNKNOWN);
   ASSERT_EQ(1U, decoded.size());
   EXPECT_EQ(0U, decoded.getErr());
-  EXPECT_TRUE(password == decoded.front().password);
+  EXPECT_TRUE(weird_password == decoded.front().password);
   EXPECT_TRUE(stored == static_cast<StringX>(decoded));
 
   fullItem.SetPWHistory(stored);
@@ -415,11 +415,11 @@ TEST_F(ItemDataTest, PasswordHistoryRotationPreservesUnwritableRetainedRow)
     EXPECT_TRUE(stored == fullItem.GetPWHistory());
   } else {
     EXPECT_TRUE(fullItem.GetPWHistory() ==
-                L"10302" L"600000008000" + password + L"600000010008previous");
+                L"10302" L"600000008000" + weird_password + L"600000010008previous");
   }
 
   // With a limit of one, the long row expires and rotation can proceed.
-  fullItem.SetPWHistory(L"10101" L"600000008000" + password);
+  fullItem.SetPWHistory(L"10101" L"600000008000" + weird_password);
   fullItem.SetPassword(L"previous");
   fullItem.SetPMTime(0x60000001);
   fullItem.UpdatePassword(L"new-password");
