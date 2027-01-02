@@ -184,14 +184,20 @@ wxMenu* SystemTray::CreatePopupMenu()
 
   wxMenu* menu = RepopulateMenu(nullptr);
 
-  // whe there are active modal dialogs, we need to reparent menu, so it could process context menu events
+  // when there are active modal dialogs, we need to reparent menu, so it could process context menu events
   // "fix" for https://github.com/wxWidgets/wxWidgets/blob/v3.0.5/src/gtk/menu.cpp#L49
+  //
+  // However, this causes problems on macOS. Several SystemTray menu items lead to a crash.
+  // Without it, the menu is simply grayed-out while a modal dialog is up; consistent
+  // with the wxWidgets taskbar sample program.
+#ifndef __WXOSX__
   wxTopLevelWindow *parent = m_frame->GetTopWindow();
   if (parent) {
     menu->SetEventHandler(this);
     parent->PopupMenu(menu, wxPoint(-1, -1));
     return nullptr;
   }
+#endif
   return menu;
 }
 
