@@ -12,6 +12,7 @@ Bugs fixed in 3.75.0pre
 New Features in 3.75.0pre
 -------------------------
 * [GH1873](https://github.com/pwsafe/pwsafe/issues/1873) Added "Auth code" to the draggable items in the dragbar.
+* The minimum number of key stretching iterations has been raised from 327,680 to 524,288, to keep up with faster hardware. Databases with a lower value are updated the next time they're saved, after which opening and saving them takes somewhat longer.
 
 PasswordSafe 3.74.0 Release Dec 24 2026
 =======================================

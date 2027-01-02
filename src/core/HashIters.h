@@ -19,8 +19,9 @@
 // HASH_ITERATIONS is used by the key stretching algorithm.
 // MIN_HASH_ITERATIONS is a lower limit - anything lower than this
 // is considered inherently insecure.
-// Changing MIN_HASH_ITERATIONS causes the database to be re-saved with the new value, if its current value is below it.
-#define MIN_HASH_ITERATIONS 0x50000  // 327,680
+// A database with a lower value is raised to MIN_HASH_ITERATIONS the next time it's saved.
+// Raising the minimum does not, by itself, cause a database to be saved.
+#define MIN_HASH_ITERATIONS 0x80000  // 524,288
 // MAX_USABLE_HASH_ITERS is a guesstimate on what's acceptable to a user
 // with a reasonably powerful CPU. Real limit's 2^32-1.
 #define MAX_USABLE_HASH_ITERS (1 << 25)
