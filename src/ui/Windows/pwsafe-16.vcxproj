@@ -1099,6 +1099,10 @@
   <ItemGroup>
     <Image Include="graphics\black.bmp" />
     <Image Include="graphics\checked_disabled.bmp" />
+    <Image Include="graphics\dragbar\classic\AuthCode.bmp" />
+    <Image Include="graphics\dragbar\classic\AuthCodeX.bmp" />
+    <Image Include="graphics\dragbar\new\AuthCode.bmp" />
+    <Image Include="graphics\dragbar\new\AuthCodeX.bmp" />
     <Image Include="graphics\empty_disabled.bmp" />
     <Image Include="graphics\green.bmp" />
     <Image Include="graphics\locked_tray_index.bmp" />

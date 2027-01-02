@@ -150,7 +150,9 @@ wxMenu* SystemTray::RepopulateMenu(wxMenu* menu)
     menu->AppendSeparator();
     menu->Append(wxID_CLOSE, _("&Close"))->SetBitmap(wxBitmap(close_xpm));
     menu->Enable(wxID_CLOSE, m_frame->CanCloseDialogs());
-    menu->AppendSubMenu(GetRecentHistory(), _("&Recent Entries History"));
+    wxMenuItem* recentHistory = menu->AppendSubMenu(GetRecentHistory(), _("&Recent Entries History"));
+    // Don't allow clearing the list without unlocking the database
+    recentHistory->Enable(m_status == TrayStatus::UNLOCKED);
   }
 
   menu->AppendSeparator();
@@ -234,6 +236,8 @@ wxMenu* SystemTray::GetRecentHistory()
   std::vector<RUEntryData> menulist;
   m_frame->GetAllMenuItemStrings(menulist);
 
+  menu->Enable(ID_SYSTRAY_CLEAR_RUE, !menulist.empty());
+
   for (size_t idx = 0; idx < menulist.size(); ++idx) {
     if (menulist[idx].pci && !menulist[idx].string.empty()) {
       menu->AppendSubMenu(SetupRecentEntryMenu(menulist[idx].pci, idx), towxstring(menulist[idx].string));
@@ -283,6 +287,15 @@ wxMenu* SystemTray::SetupRecentEntryMenu(const CItemData* pci, size_t idx)
   menu->Append(MakeCommandId(RUE_DELETERUEENTRY, idx), _("&Delete from Recent Entry List"))->SetBitmap(wxBitmap(delete_xpm));
 
   return menu;
+}
+
+void SystemTray::RefreshMenu()
+{
+#if wxUSE_APPINDICATOR
+  // The desktop shows a copy of the menu that's only updated by SetIcon();
+  // elsewhere the menu is created anew each time it's opened.
+  SetTrayStatus(m_status);
+#endif
 }
 
 void SystemTray::OnSysTrayMenuItem(wxCommandEvent& evt)

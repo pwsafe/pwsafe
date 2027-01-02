@@ -3292,6 +3292,10 @@ msgstr "Geçerli girdi için çift tıklama eylemi"
 msgid "Drag this image onto another window to paste the '%s' field."
 msgstr "'%s' alanını yapıştırmak için bu görüntüyü başka bir pencereye sürükleyin."
 
+#. Resource IDs: (6120)
+msgid "Drag this image onto another window to paste the authentication code."
+msgstr ""
+
 #. Resource IDs: (5862)
 msgid "Drag this image onto another window to start AutoType from there."
 msgstr "Otomatik Doldurmanın orada başlaması için bu görüntüyü başka bir pencereye sürükleyin"

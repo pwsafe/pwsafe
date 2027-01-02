@@ -1507,6 +1507,8 @@ void DboxMain::SetDragbarToolTips()
     cs_field.LoadString(IDS_EMAIL);
     cs_ToolTip.Format(IDS_DRAGTOCOPY, static_cast<LPCWSTR>(cs_field));
     m_pToolTipCtrl->AddTool(GetDlgItem(IDC_STATIC_DRAGEMAIL), cs_ToolTip);
+    cs_ToolTip.LoadString(IDS_DRAGTOCOPYAUTHCODE);
+    m_pToolTipCtrl->AddTool(GetDlgItem(IDC_STATIC_DRAGAUTHCODE), cs_ToolTip);
     cs_ToolTip.Format(IDS_DRAGTOAUTOTYPE, static_cast<LPCWSTR>(cs_field));
     m_pToolTipCtrl->AddTool(GetDlgItem(IDC_STATIC_DRAGAUTO), cs_ToolTip);    
   }

@@ -3051,6 +3051,10 @@ msgstr ""
 msgid "Drag this image onto another window to paste the '%s' field."
 msgstr ""
 
+#. Resource IDs: (6120)
+msgid "Drag this image onto another window to paste the authentication code."
+msgstr ""
+
 #. Resource IDs: (5862)
 msgid "Drag this image onto another window to start AutoType from there."
 msgstr ""

@@ -633,9 +633,12 @@ public:
   void UnlockUI(bool restoreFrame);
 
   void GetAllMenuItemStrings(std::vector<RUEntryData>& vec) const { m_RUEList.GetAllMenuItemStrings(vec); }
-  void DeleteRUEntry(size_t index) { m_RUEList.DeleteRUEntry(index); }
+  void DeleteRUEntry(size_t index) { m_RUEList.DeleteRUEntry(index); RefreshTrayMenu(); }
 
-  void ClearRUEList() { m_RUEList.ClearEntries(); }
+  void ClearRUEList() { m_RUEList.ClearEntries(); RefreshTrayMenu(); }
+
+  /// Rebuild the system tray menu after the list of recent entries changed
+  void RefreshTrayMenu();
   void OnUpdateClearRecentHistory();
 
   void ViewReport(CReport& rpt);
@@ -834,6 +837,8 @@ private:
   SystemTray* m_sysTray;
   bool m_bRestoredDBUnsaved;
   CRUEList m_RUEList;
+  bool m_bKeepRUEList = false; // m_RUEList is still valid for the locked database
+  pws_os::CUUID m_editedEntry = pws_os::CUUID::NullUUID(); // while its edit dialog is open
   GuiInfo* m_guiInfo;
   bool m_bTSUpdated;
   wxString m_savedDBPrefs;

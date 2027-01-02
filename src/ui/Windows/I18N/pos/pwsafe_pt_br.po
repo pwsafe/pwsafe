@@ -3305,6 +3305,10 @@ msgstr "Ação de duplo clique para entrada atual"
 msgid "Drag this image onto another window to paste the '%s' field."
 msgstr "Arrastar esta imagem para outra janela para colar o campo '%s'."
 
+#. Resource IDs: (6120)
+msgid "Drag this image onto another window to paste the authentication code."
+msgstr ""
+
 #. Resource IDs: (5862)
 msgid "Drag this image onto another window to start AutoType from there."
 msgstr "Arrastar esta imagem para outra janela para iniciar o preenchimento automático a partir daí."

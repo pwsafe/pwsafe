@@ -3175,6 +3175,10 @@ msgstr "Azione doppio clic per elemento attuale"
 msgid "Drag this image onto another window to paste the '%s' field."
 msgstr "Trascina questa immagine sopra un'altra finestra per incollarvi il campo '%s'."
 
+#. Resource IDs: (6120)
+msgid "Drag this image onto another window to paste the authentication code."
+msgstr ""
+
 #. Resource IDs: (5862)
 msgid "Drag this image onto another window to start AutoType from there."
 msgstr "Trascina questa immagine sopra un'altra finestra per avviare il completamento automatico."

@@ -65,6 +65,9 @@ void PasswordSafeFrame::DoEdit(CItemData item)
 {
   int returnCode = 0;
 
+  // The dialogs update the database, which may save it immediately
+  m_editedEntry = item.GetUUID();
+
   if (!item.IsShortcut()) {
     bool isItemReadOnly = m_core.IsReadOnly() || item.IsProtected();
 
@@ -77,6 +80,8 @@ void PasswordSafeFrame::DoEdit(CItemData item)
   else {
     returnCode = ShowModalAndGetResult<EditShortcutDlg>(this, m_core, &item);
   }
+
+  m_editedEntry = CUUID::NullUUID();
 
   if (returnCode == wxID_OK) {
     uuid_array_t uuid;
@@ -366,15 +371,15 @@ void PasswordSafeFrame::OnDuplicateEntry(wxCommandEvent& WXUNUSED(event))
     pcmd = AddEntryCommand::Create(&m_core, ci2);
   }
 
+  // Must precede Execute(), which may save the database immediately
+  CUUID uuid = ci2.GetUUID();
+  m_RUEList.AddRUEntry(uuid);
+
   Execute(pcmd);
 
-  CUUID uuid = ci2.GetUUID();
-  auto iter = m_core.Find(uuid);
-  ASSERT(iter != m_core.GetEntryEndIter());
-  wxUnusedVar(iter); // used in assert only
+  ASSERT(m_core.Find(uuid) != m_core.GetEntryEndIter());
   UpdateStatusBar();
-
-  m_RUEList.AddRUEntry(uuid);
+  RefreshTrayMenu();
 }
 
 /*!

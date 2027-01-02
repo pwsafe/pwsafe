@@ -3214,6 +3214,10 @@ msgstr "Dubbelklik actie voor huidige invoer"
 msgid "Drag this image onto another window to paste the '%s' field."
 msgstr "Sleep deze afbeelding naar een ander scherm om het '%s' veld te plakken."
 
+#. Resource IDs: (6120)
+msgid "Drag this image onto another window to paste the authentication code."
+msgstr ""
+
 #. Resource IDs: (5862)
 msgid "Drag this image onto another window to start AutoType from there."
 msgstr "Versleep deze afbeelding naar een ander scherm om Auto invul van daaraf te starten."

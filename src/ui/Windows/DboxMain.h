@@ -345,6 +345,9 @@ public:
   {return m_core.GetBaseEntry(pAliasOrSC);}
   CItemData *GetBaseEntry(const CItemData *pAliasOrSC)
   {return m_core.GetBaseEntry(pAliasOrSC);}
+  // Entry supplying the 2FA key: the entry itself, or its base (see CItemData::UseBaseTotp)
+  const CItemData *GetCredentialEntry(const CItemData *pAny) const
+  {return m_core.GetCredentialEntry(pAny);}
 
   int GetEntryImage(const CItemData &ci) const;
   HICON GetEntryIcon(const int nImage) const;
@@ -482,7 +485,7 @@ public:
   CColumnChooserDlg *m_pCC;
   CPoint m_RCMousePos;
   CDDStatic m_DDGroup, m_DDTitle, m_DDUser, m_DDPassword, m_DDNotes, m_DDURL, m_DDemail,
-            m_DDAutotype;
+            m_DDAuthCode, m_DDAutotype;
   //}}AFX_DATA
 
   CRUEList m_RUEList;   // recent entry lists
