@@ -16,11 +16,14 @@
 
 #include "../os/typedefs.h"
 
+#include <array>
+
 // HASH_ITERATIONS is used by the key stretching algorithm.
 // MIN_HASH_ITERATIONS is a lower limit - anything lower than this
 // is considered inherently insecure.
-// Changing MIN_HASH_ITERATIONS causes the database to be re-saved with the new value, if its current value is below it.
-#define MIN_HASH_ITERATIONS 0x50000  // 327,680
+// A database with a lower value is raised to MIN_HASH_ITERATIONS the next time it's saved.
+// Raising the minimum does not, by itself, cause a database to be saved.
+#define MIN_HASH_ITERATIONS 0x80000  // 524,288
 // MAX_USABLE_HASH_ITERS is a guesstimate on what's acceptable to a user
 // with a reasonably powerful CPU. Real limit's 2^32-1.
 #define MAX_USABLE_HASH_ITERS (1 << 25)
@@ -34,25 +37,50 @@ static_assert(MIN_HASH_ITERATIONS < MAX_USABLE_HASH_ITERS,
  * Iterations are between MIN_HASH_ITERATIONS and MAX_USABLE_HASH_ITERS. Both limits are raised
  * periodically to keep up with Moore's law.
  * Unlock Difficulty is between 0 and MAX_UNLOCK_DIFFICULTY.
- * We maintain a linear mapping between the two ranges. -- TODO: Change to logarithmic mapping.
- *
+ * The mapping is logarithmic: each level multiplies the number of iterations by the same factor,
+ * (MAX_USABLE_HASH_ITERS / MIN_HASH_ITERATIONS)^(1 / MAX_UNLOCK_DIFFICULTY).
  */
 
 constexpr int MAX_UNLOCK_DIFFICULTY = 31;
+
+// Builds the iteration count for each level. Evaluated only at compile time,
+// so there's no floating point arithmetic at runtime.
+constexpr std::array<uint32, MAX_UNLOCK_DIFFICULTY + 1> MakeUnlockDifficultyTable()
+{
+  // Find the factor by bisection, as std::pow() isn't constexpr
+  const double range = static_cast<double>(MAX_USABLE_HASH_ITERS) / MIN_HASH_ITERATIONS;
+  double lo = 1.0, hi = range;
+  for (int i = 0; i < 64; i++) {
+    const double mid = (lo + hi) / 2;
+    double power = 1.0;
+    for (int level = 0; level < MAX_UNLOCK_DIFFICULTY; level++)
+      power *= mid;
+    if (power < range)
+      lo = mid;
+    else
+      hi = mid;
+  }
+
+  std::array<uint32, MAX_UNLOCK_DIFFICULTY + 1> table{};
+  double iters = MIN_HASH_ITERATIONS;
+  for (int level = 0; level < MAX_UNLOCK_DIFFICULTY; level++) {
+    table[level] = static_cast<uint32>(iters);
+    iters *= lo;
+  }
+  table[MAX_UNLOCK_DIFFICULTY] = MAX_USABLE_HASH_ITERS; // exact, regardless of rounding
+  return table;
+}
+
+inline constexpr auto UNLOCK_DIFFICULTY_TABLE = MakeUnlockDifficultyTable();
 
 // Returns the lowest level whose iteration count is >= iters,
 // so that a value between levels is never shown as weaker than it is.
 constexpr int HashItersToUnlockDifficulty(uint32 iters)
 {
-  if (iters <= MIN_HASH_ITERATIONS)
-    return 0;
-  if (iters >= MAX_USABLE_HASH_ITERS)
-    return MAX_UNLOCK_DIFFICULTY;
-  // ceil((iters - MIN) * MAX_LEVEL / range), the inverse of
-  // UnlockDifficultyToHashIters() rounded up
-  const uint64 range = MAX_USABLE_HASH_ITERS - MIN_HASH_ITERATIONS;
-  const uint64 delta = iters - MIN_HASH_ITERATIONS;
-  return static_cast<int>((delta * MAX_UNLOCK_DIFFICULTY + range - 1) / range);
+  int level = 0;
+  while (level < MAX_UNLOCK_DIFFICULTY && UNLOCK_DIFFICULTY_TABLE[level] < iters)
+    level++;
+  return level;
 }
 
 constexpr uint32 UnlockDifficultyToHashIters(int level)
@@ -61,8 +89,7 @@ constexpr uint32 UnlockDifficultyToHashIters(int level)
     return MIN_HASH_ITERATIONS;
   if (level >= MAX_UNLOCK_DIFFICULTY)
     return MAX_USABLE_HASH_ITERS;
-  const uint64 range = MAX_USABLE_HASH_ITERS - MIN_HASH_ITERATIONS;
-  return MIN_HASH_ITERATIONS + static_cast<uint32>(range * level / MAX_UNLOCK_DIFFICULTY);
+  return UNLOCK_DIFFICULTY_TABLE[level];
 }
 
 // As above, but if level is what currentIters maps to (i.e., the user didn't change it),

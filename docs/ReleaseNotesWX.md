@@ -7,6 +7,19 @@ https://pwsafe.org/. Details about changes to older releases may be found in the
 
 In the following, SFxxxx refers to Bug Reports, Feature Requests and Service Requests in PasswordSafe SourceForge Project tickets, and GHxxxx refers to issues in the PasswordSafe GitHub project.
 
+
+PasswordSafe 1.28.0pre Release ??? ?? 2027
+==========================================
+
+Bugs fixed in 1.28.0pre
+--------------------
+
+New Features in 1.28.0pre
+----------------------
+* The minimum number of key stretching iterations has been raised from 327,680 to 524,288, to keep up with faster hardware. Databases with a lower value are updated the next time they're saved, after which opening and saving them takes somewhat longer.
+* The "Unlock Difficulty" slider in the Security options is now logarithmic: each step increases the time to open and save a database by the same proportion. The slider's position may differ from previous versions for the same database, but the database's setting is unchanged unless the slider is moved.
+
+
 PasswordSafe 1.27.0 Release December 24 2026
 ============================================
 

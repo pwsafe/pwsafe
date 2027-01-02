@@ -15,6 +15,8 @@
 
 #include "gtest/gtest.h"
 
+#include <cmath>
+
 constexpr uint32 kMinIters = MIN_HASH_ITERATIONS;
 constexpr uint32 kMaxIters = MAX_USABLE_HASH_ITERS;
 
@@ -49,6 +51,16 @@ TEST(HashItersTest, StrictlyIncreasingAndRoundTrips)
     }
     EXPECT_EQ(level, HashItersToUnlockDifficulty(iters)) << "level " << level;
     prev = iters;
+  }
+}
+
+TEST(HashItersTest, LevelsAreLogarithmic)
+{
+  const double range = static_cast<double>(kMaxIters) / kMinIters;
+  for (int level = 0; level <= MAX_UNLOCK_DIFFICULTY; level++) {
+    const double expected = kMinIters * std::pow(range, static_cast<double>(level) / MAX_UNLOCK_DIFFICULTY);
+    // Levels are truncated to an integer, allow for rounding differences
+    EXPECT_NEAR(expected, UnlockDifficultyToHashIters(level), 2.0) << "level " << level;
   }
 }
 
